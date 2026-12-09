@@ -7,7 +7,8 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.katkitarayici.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -16,7 +17,8 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.katkitarayici.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -25,7 +27,7 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "Ürün barkodunu okutmak için kamera kullanılır.",
+          "cameraPermission": "Barkod okutmak ve içindekiler etiketinin fotoğrafını çekmek için kamera kullanılır. Görüntüler kaydedilmez.",
           "recordAudioAndroid": false
         }
       ]

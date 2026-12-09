@@ -6,13 +6,14 @@ import { barkodGecerli, BaglantiHatasi } from './src/lib/off';
 import { barkodSonucu, etiketSonucu, Sonuc } from './src/lib/akis';
 import { etiketOku, fotoHazirla } from './src/lib/etiket';
 import { Profil, profilleriKaydet, profilleriYukle } from './src/lib/profiles';
+import { Hakkinda } from './src/screens/Hakkinda';
 import { Profiller } from './src/screens/Profiller';
 import { SonucEkrani } from './src/screens/SonucEkrani';
 import { Lejant } from './src/ui/Lejant';
 import { Buton, s } from './src/ui/stil';
 
 type Ekran =
-  | { ad: 'ana' } | { ad: 'profiller' } | { ad: 'foto'; barkod: string | null } | { ad: 'tara' }
+  | { ad: 'ana' } | { ad: 'profiller' } | { ad: 'hakkinda' } | { ad: 'foto'; barkod: string | null } | { ad: 'tara' }
   | { ad: 'yukleniyor'; yazi: string } | { ad: 'sonuc'; sonuc: Sonuc } | { ad: 'hata'; mesaj: string };
 
 export default function App() {
@@ -97,9 +98,11 @@ export default function App() {
             <Buton yazi="Sorgula" ikincil onPress={() => elle.trim() && sorgula(elle.trim())} />
             <Buton yazi="Etiketi fotoğrafla" ikincil onPress={() => setEkran({ ad: 'foto', barkod: null })} />
             <Buton yazi={`Aile profilleri (${profiller.length})`} ikincil onPress={() => setEkran({ ad: 'profiller' })} />
+            <Buton yazi="Hakkında ve kaynaklar" ikincil onPress={() => setEkran({ ad: 'hakkinda' })} />
             <Lejant />
           </>
         )}
+        {ekran.ad === 'hakkinda' && <Hakkinda geri={ana} />}
         {ekran.ad === 'profiller' && <Profiller liste={profiller} degis={profilGuncelle} geri={ana} />}
         {ekran.ad === 'yukleniyor' && <View style={s.orta}><ActivityIndicator /><Text style={s.p}>{ekran.yazi}</Text></View>}
         {ekran.ad === 'hata' && <><Text style={s.p}>{ekran.mesaj}</Text><Buton yazi="Ana sayfa" onPress={ana} /></>}
