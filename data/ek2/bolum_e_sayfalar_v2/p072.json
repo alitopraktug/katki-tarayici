@@ -1,0 +1,398 @@
+{
+ "sayfa": 72,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numara:",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a mas",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numara:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.329468,
+    91.413216,
+    95.411667,
+    20.057983,
+    96.050758,
+    90.813377
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "auantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.542007,
+    91.068443,
+    70.059662,
+    null,
+    88.721344
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160biii)",
+    "Anatto norbiksin",
+    "8",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160blii)",
+    "Anatto norbiksin",
+    "8",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "min_guven": [
+    null,
+    67.421066,
+    90.474365,
+    94.412247,
+    null,
+    81.492126
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık-beyaz ürünler"
+   ],
+   "min_guven": [
+    null,
+    87.362778,
+    73.580231,
+    90.282631,
+    null,
+    90.081375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece red marbled ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece red marbled ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.089691,
+    91.816811,
+    83.884422,
+    null,
+    92.665123
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.226532,
+    95.911209,
+    89.7127,
+    null,
+    91.305008
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "ik acit — Sorbik asit - potasyum sorbat",
+    "1000",
+    "; DE)",
+    "sadece olgunlaştırılmamış ürünler; hazır ambalajlı, dilimlenmiş olgunlaştırılmış ürünler; katmanlı olgunlaştırılmış ürünler ve çeşitli gıda bileşenleri ilave edilmic alaıınlactırılmtc firlinlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202 i",
+    "ik acit — Sorbik asit - potasyum sorbat",
+    "1000",
+    "; DE)",
+    "sadece olgunlaştırılmamış ürünler; hazır ambalajlı, dilimlenmiş olgunlaştırılmış ürünler; katmanlı olgunlaştırılmış ürünler ve çeşitli gıda bileşenleri ilave edilmic alaıınlactırılmtc firlinlar"
+   ],
+   "min_guven": [
+    null,
+    0,
+    49.956436,
+    72.724304,
+    68.746933,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünlerin yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "guantum Satis",
+    "",
+    "sadece olgunlaştırılmış ürünlerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    92.487808,
+    92.94593,
+    68.253571,
+    null,
+    80.011719
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "29)",
+    "sadece olgunlaştırılmış ve işlenmiş ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "29)",
+    "sadece olgunlaştırılmış ve işlenmiş ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.153656,
+    92.470367,
+    96.299171,
+    20.874336,
+    89.750168
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 235",
+    "Natamisin",
+    "1 mmi u 5 mmi init uunmama",
+    "",
+    "sadece kesilmemiş/dilimlenmemiş sert, yarı-sert ve yarı. . AE , yumuş; © ş yüzey uygulamaları içi"
+   ],
+   "hucreler_ham": [
+    "",
+    "B 235",
+    "Natamisin",
+    "1 mg/dm?'lik yüzeyde (5 mm'lik derinlikte bulunmamalı)",
+    "",
+    "sadece kesilmemiş/dilimlenmemiş sert, yarı-sert ve yarı. . AE , yumuş; © ş yüzey uygulamaları içi"
+   ],
+   "min_guven": [
+    null,
+    63.588097,
+    92.352234,
+    38.56955,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "30)",
+    "sadece sert, yarı-sert ve yarı-yumuşak olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "30)",
+    "sadece sert, yarı-sert ve yarı-yumuşak olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.024933,
+    91.816437,
+    96.738884,
+    96.938187,
+    85.575592
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — prapiyonatlar",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünlerin yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — prapiyonatlar",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünlerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    90.66523,
+    91.416054,
+    69.137138,
+    null,
+    90.234238
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfe di-, tri- — Olifosfatlar fosfatlar — di-, tri- ve",
+    "2000",
+    "1)(4)",
+    "sadece olgunlaştırılmamış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "> E 338-452",
+    "Fosforik asit — fosfe di-, tri- — Olifosfatlar fosfatlar — di-, tri- ve",
+    "2 000",
+    "1)(4)",
+    "sadece olgunlaştırılmamış ürünler"
+   ],
+   "min_guven": [
+    null,
+    59.953476,
+    12.306122,
+    66.809212,
+    80.468323,
+    89.335136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "3460",
+    "Toz selüloz",
+    "uantum satis",
+    "",
+    "sadece rendelenmiş ve dilimlenmiş olgunlaştırılmış ürünler ve olgunlastırılmamıs ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "3460",
+    "Toz selüloz",
+    "güuantum satiş",
+    "",
+    "sadece rendelenmiş ve dilimlenmiş olgunlaştırılmış ürünler ve olgunlastırılmamıs ürünler"
+   ],
+   "min_guven": [
+    null,
+    82.260323,
+    92.572708,
+    36.728088,
+    null,
+    85.720505
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "3504",
+    "vfagnezyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "3504",
+    "vfagnezyum karbonatlar",
+    "gudüntum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    78.601311,
+    0,
+    35.977356,
+    null,
+    81.613861
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

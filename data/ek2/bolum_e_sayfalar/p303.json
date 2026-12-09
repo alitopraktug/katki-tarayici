@@ -1,0 +1,359 @@
+{
+ "sayfa": 303,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "en men (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.31414,
+    92.014221,
+    92.707375,
+    0,
+    96.283234,
+    91.34919
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.208733,
+    88.375221,
+    96.980431,
+    null,
+    96.379097
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    92.651108,
+    92.179733,
+    96.747108,
+    74.085617,
+    96.669716
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "300 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "300 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.998367,
+    90.957413,
+    90.383064,
+    null,
+    96.334831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.347496,
+    91.714607,
+    96.418793,
+    null,
+    96.287712
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya",
+    "sititt uantaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    17.163757,
+    63.072746,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tami iin ii",
+    "miktarlar serbest asi",
+    "cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir veb",
+    "miktarlar serbest asi",
+    "cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    93.47538,
+    81.636505,
+    95.168358,
+    96.648804
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P20: cinsind",
+    "tia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P20: cinsind",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    11.736229,
+    73.192192,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6): Propiyonik asit ve tuzları, İyi Ü:",
+    "tim uamaani ta",
+    "iben gerçekleşen feri",
+    "entasyon işlemi sonucu bazı fermente ürünlerde bulunabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(6): Propiyonik asit ve tuzları, İyi Ü:",
+    "tim Uygulamalarını/GMP te",
+    "iben gerçekleşen feri",
+    "entasyon işlemi sonucu bazı fermente ürünlerde bulunabilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    88.697151,
+    90.657837,
+    86.338852,
+    92.290207
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(CD: Limitler (a) Asesülfam K eşdeği",
+    "i a satam s",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(CD: Limitler (a) Asesülfam K eşdeği",
+    "i veya (b) Aspartam eşdeğer",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    25.199463,
+    92.432472,
+    95.681221,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için kullanım miktarlarına göre belir",
+    "asimum uianm mitai, ni.",
+    "nun ana bileşenleri |",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için kullanım miktarlarına göre belir",
+    "aksimum kullanım miktarı, :nir.",
+    "nun ana bileşenleri |",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    72.774567,
+    46.910976,
+    18.770569,
+    89.723213
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E951 hemde E 950'nin ir",
+    "tatai, satam ssia",
+    ": tuzunun tek başına *",
+    ":ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E951 hemde E 950'nin ir",
+    "<tarları, Aspartam- Asesülfa",
+    ": tuzunun tek başına *",
+    ":ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": ", *",
+   "min_guven": [
+    null,
+    null,
+    26.740944,
+    16.047943,
+    62.39954,
+    50.174042
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları",
+    "ttst asit insinn ia",
+    "ir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları",
+    ":2rbest asit cinsinden ifade ed",
+    "ir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    59.414963,
+    31.024544,
+    93.252716,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

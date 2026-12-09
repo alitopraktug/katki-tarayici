@@ -1,0 +1,404 @@
+{
+ "sayfa": 118,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ;",
+    "Sınırlamalar/istisnalar MR"
+   ],
+   "min_guven": [
+    63.709034,
+    91.544449,
+    95.937843,
+    64.199623,
+    50.10038,
+    20.551285
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.217102,
+    91.376328,
+    96.662941,
+    96.568481,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "25",
+    "(0)",
+    "sadece kurutulmuş (dehidrate) patatesler"
+   ],
+   "min_guven": [
+    null,
+    93.125664,
+    89.480858,
+    96.723816,
+    71.659431,
+    92.677597
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452 .",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "DG)",
+    "ön kızartma işlemi yapılarak dondurulmuş ve derin- dondurulmuş patatesler de dâhil"
+   ],
+   "min_guven": [
+    null,
+    0,
+    87.739326,
+    50.783012,
+    57.837185,
+    91.673592
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(46)",
+    "sadece kurutulmuş (dehidrate) patates ürünleri"
+   ],
+   "min_guven": [
+    null,
+    89.80793,
+    96.288383,
+    96.539055,
+    95.87822,
+    92.48912
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.994373,
+    83.405045,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri",
+    "| toplamı için geçerlidir ve",
+    "yu miktarlar serbest as:",
+    "olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    63.970093,
+    72.607254,
+    66.254608,
+    95.646965
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tü: SO: içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek to",
+    "am miktar olarak SO>",
+    "insinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.359432,
+    53.520828,
+    88.645477,
+    79.003685
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinde",
+    "ifade edilir. -",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.445312,
+    69.763031,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asi",
+    "cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.612473,
+    96.701271,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): ' E 160b(i) (Anatto biksin) ve E li belirlenir, fakat bu miktar Anattc",
+    ")blii) (Anatto norbiksin) b biksin veya Anatto norbik:",
+    "'likte eklendiğinde; da n için ayrı ayrı belirler",
+    "a yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.983112,
+    84.37912,
+    0,
+    93.828148
+   ]
+  },
+  {
+   "hucreler": [
+    "05",
+    "Şekerlemeler",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.741707,
+    96.510437,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "05.1",
+    "Türk Gıda Kodeksi Kak",
+    "(o ve Çikolata Ürünleri Tebliği'nde yer.",
+    "lan kakao ve çikolata üri",
+    "nleri",
+    ""
+   ],
+   "min_guven": [
+    95.413666,
+    93.566261,
+    65.883438,
+    91.969063,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    76.514755,
+    96.093559,
+    null,
+    null,
+    96.111816
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    89.480103,
+    89.500336,
+    88.498016,
+    null,
+    96.269043
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "70 000",
+    "*)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.082245,
+    96.092712,
+    84.003967,
+    46.108696,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.006454,
+    91.39315,
+    79.249336,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EF 322a",
+    "Yulaf lesitini",
+    "20 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    77.861984,
+    92.335739,
+    88.462006,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.23011,
+    96.482239,
+    85.886925,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "10 000",
+    "",
+    "sadece sütlü çikolata"
+   ],
+   "min_guven": [
+    null,
+    92.976448,
+    96.177376,
+    92.054398,
+    null,
+    96.653145
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.173271,
+    84.912407,
+    79.525955,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "guantum satiş",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    87.182846,
+    92.801384,
+    90.649155,
+    null,
+    96.160385
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

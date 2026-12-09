@@ -1,0 +1,332 @@
+{
+ "sayfa": 65,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "GARİ Yaya maa",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.157074,
+    91.584137,
+    95.460945,
+    0,
+    96.483818,
+    91.008537
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "10",
+    "",
+    "sadece mascarpone"
+   ],
+   "min_guven": [
+    null,
+    92.879234,
+    92.386818,
+    96.811638,
+    null,
+    91.869713
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "guantum satis",
+    "",
+    "sadece mozzarella"
+   ],
+   "min_guven": [
+    null,
+    93.115448,
+    95.926407,
+    72.282524,
+    null,
+    93.214821
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    "sadece mozzarella"
+   ],
+   "min_guven": [
+    null,
+    93.122612,
+    96.187141,
+    79.255379,
+    null,
+    94.675659
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    "sadece mozzarella"
+   ],
+   "min_guven": [
+    null,
+    92.860512,
+    96.504021,
+    90.00119,
+    null,
+    95.775604
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifosfatlar fosfatlar — di-, tri- ve",
+    "2 000",
+    "(1)4)",
+    "sadece yumuşak taze peynirler, mozzarella hariç"
+   ],
+   "min_guven": [
+    null,
+    91.10894,
+    0,
+    77.587296,
+    48.355259,
+    95.317871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460(ii)",
+    "Toz selüloz",
+    "guantum satis",
+    "",
+    "sadece rendelenmiş ve dilimlenmiş mozzarella"
+   ],
+   "min_guven": [
+    null,
+    20.750244,
+    96.482422,
+    88.554352,
+    null,
+    89.136192
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 504",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    "mozzarella hariç"
+   ],
+   "min_guven": [
+    null,
+    93.186119,
+    96.038902,
+    77.162994,
+    null,
+    95.591171
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    "sadece mozzarella"
+   ],
+   "min_guven": [
+    null,
+    93.039604,
+    91.001549,
+    70.061493,
+    null,
+    96.178833
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birlikt",
+    "kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0.719078,
+    96.245125,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topls",
+    "nı için geçerlidir ve bu m",
+    "<tarlar serbest asit<",
+    "1sinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.084118,
+    93.296249,
+    49.564713,
+    49.124207
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>0ş cinsinden ifade",
+    "2dilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    7.423691,
+    50.414536,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "OL7.2",
+    "Olgunlaştırılmış pey",
+    "ir",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    64.633179,
+    88.606651,
+    95.644699,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.810638,
+    92.142822,
+    56.702301,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "125",
+    "(83)",
+    "sadece red marbled peynir ve red pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    93.196259,
+    91.58857,
+    96.569359,
+    96.62542,
+    92.393555
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "sadece sâge Derby cheese"
+   ],
+   "min_guven": [
+    null,
+    93.199738,
+    91.901375,
+    67.480087,
+    null,
+    42.63187
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece morbier cheese"
+   ],
+   "min_guven": [
+    null,
+    92.304001,
+    96.437698,
+    83.51545,
+    null,
+    92.068878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı — kırık beyaz renkte peynir"
+   ],
+   "min_guven": [
+    null,
+    92.839645,
+    91.42038,
+    88.924843,
+    null,
+    91.65274
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

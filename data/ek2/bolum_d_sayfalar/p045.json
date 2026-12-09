@@ -1,0 +1,233 @@
+{
+ "sayfa": 45,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.934563,
+    96.220947
+   ]
+  },
+  {
+   "hucreler": [
+    "02.3",
+    "Tavalar için püskürtülebilir bitkisel yağ"
+   ],
+   "hucreler_ham": [
+    "02.3",
+    "Tavalar için püskürtülebilir bitkisel yağ"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.662537,
+    92.106575
+   ]
+  },
+  {
+   "hucreler": [
+    "03.",
+    "Yenilebilir buzlar ve Dondurma"
+   ],
+   "hucreler_ham": [
+    "03.",
+    "Yenilebilir buzlar ve Dondurma"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.633713,
+    95.856689
+   ]
+  },
+  {
+   "hucreler": [
+    "04.",
+    "Meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.",
+    "Meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.884743,
+    94.783958
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1",
+    "İşlenmemiş meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.1",
+    "İşlenmemiş meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.565163,
+    96.281044
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.1",
+    "Bütün haldeki taze meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.1.1",
+    "Bütün haldeki taze meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.9608,
+    95.640877
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.2",
+    "Soyulmuş, kesilmiş ve dilimlenmiş meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.1.2",
+    "Soyulmuş, kesilmiş ve dilimlenmiş meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.675865,
+    95.463013
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.3",
+    "Dondurulmuş meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.1.3",
+    "Dondurulmuş meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.22541,
+    95.948616
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2",
+    "İşlenmiş meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.2",
+    "İşlenmiş meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.365784,
+    95.795639
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.1",
+    "Kurutulmuş meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.2.1",
+    "Kurutulmuş meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.572327,
+    94.981659
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.2",
+    "Sirke, yağ veya salamura içindeki meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.2.2",
+    "Sirke, yağ veya salamura içindeki meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    84.182579,
+    95.438507
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.3",
+    "Teneke veya cam ambalajdaki meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "04.2.3",
+    "Teneke veya cam ambalajdaki meyve ve sebzeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.310379,
+    90.594254
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4",
+    "Meyve ve sebze preparatları, kategori 5.4 kapsamındaki ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "04.2.4",
+    "Meyve ve sebze preparatları, kategori 5.4 kapsamındaki ürünler hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.682747,
+    92.236664
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4.1",
+    "Meyve ve sebze preparatları (komposto hariç)"
+   ],
+   "hucreler_ham": [
+    "04.2.4.1",
+    "Meyve ve sebze preparatları (komposto hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    82.939369,
+    95.625076
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4.2",
+    "Komposto, kategori 16 kapsamında yer alan ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "04.2.4.2",
+    "Komposto, kategori 16 kapsamında yer alan ürünler hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    86.492416,
+    95.784058
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

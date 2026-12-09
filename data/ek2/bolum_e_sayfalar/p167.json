@@ -1,0 +1,278 @@
+{
+ "sayfa": 167,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m71 aa m8",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Mari aya me/ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.321213,
+    90.645706,
+    95.919838,
+    0,
+    71.502457,
+    91.51017
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(76): E 120 karminik asit, karmina alüminyum laklar kullanılama",
+    "1 tnniiin aian",
+    "alüminyum laklarındı",
+    ". gelen alüminyum için maksimum miktar 5mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(76): E 120 karminik asit, karmina alüminyum laklar kullanılama",
+    "1renklendiriciden hazırlan?",
+    "alüminyum laklarındı",
+    ". gelen alüminyum için maksimum miktar 5mg/kg'dır. Diğer"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    34.667038,
+    0,
+    58.342392,
+    73.887405
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E 3",
+    "8452 iin inn masi",
+    "Mum miktarı geçemez.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E 3",
+    "8-452 için belirlenen maksi",
+    "Mum miktarı geçemez.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    54.112545,
+    95.671974,
+    30.769379,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08",
+    "E",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08",
+    "Et",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.82505,
+    96.959358,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.1",
+    "avaa Gidaar",
+    "in Özel Hijyen Kuralları Yönetmeliği",
+    "isamina tanimanan i",
+    "*t (hazırlanmış et kar",
+    "çımları hariç)"
+   ],
+   "hucreler_ham": [
+    "08.1",
+    "Hayvansal Gıdalar",
+    "in Özel Hijyen Kuralları Yönetmeliği",
+    "psamında tanımlanan çiğ",
+    "*t (hazırlanmış et kar",
+    "çımları hariç)"
+   ],
+   "dipnot_wl": "** (",
+   "min_guven": [
+    96.347023,
+    93.681786,
+    66.078308,
+    35.263321,
+    28.682381,
+    91.470551
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AĞ",
+    "uantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AĞ",
+    "guanlum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.1605,
+    74.449402,
+    82.999207,
+    null,
+    96.183159
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "uantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "guantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.731689,
+    92.372375,
+    76.724899,
+    null,
+    95.958397
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 155",
+    "Brown HT",
+    "uantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 155",
+    "Brown HT",
+    "guantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.768196,
+    96.262375,
+    88.458862,
+    null,
+    96.216652
+   ]
+  },
+  {
+   "hucreler": [
+    "08.2",
+    "avaai Gidaiar",
+    "in Özel Hijyen Kuralları Yönetmeliği |",
+    "isamina tanimanan a",
+    "rlanmış et karışımlar",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.2",
+    "Hayvansal Gıdalar",
+    "in Özel Hijyen Kuralları Yönetmeliği |",
+    "ıpsamında tanımlanan ha",
+    "rlanmış et karışımlar",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    94.579269,
+    34.201057,
+    92.775429,
+    66.399536,
+    78.160126,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece merguez tipi ürünler, salsicha fresca, butifarra fresca, Tonganiza fresca ve chorizo fresco"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece merguez tipi ürünler, salsicha fresca, butifarra fresca, Tonganiza fresca ve chorizo fresco"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.062706,
+    91.748177,
+    96.970337,
+    null,
+    43.698082
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

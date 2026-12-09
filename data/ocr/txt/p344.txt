@@ -1,0 +1,33 @@
+E kodu Adı
+E 942 Azot oksit
+E 948 Oksijen
+E 949 Hidrojen
+E 1103 İnvertaz
+E 1200 Polidekstroz
+E 1404 Okside edilmiş nişasta
+E 1410 Mononişasta fosfat
+E 1412 Dinişasta fosfat
+E 1413 Fosfatlandırılmış dinişasta fosfat
+E 1414 Asetillendirilmiş dinişasta fosfat
+E 1420 Asetillendirilmiş nişasta
+E 1422 Asetillendirilmiş dinişasta adipat
+E 1440 Hidroksi propil nişasta
+E 1442 Hidroksi propil dinişasta fosfat
+E 1450 Nişasta sodyum oktenil suksinat
+E 1451 Asetillendirilmiş okside edilmiş nişasta
+Tablo 2
+Sorbik asit — potasyum sorbat
+E - kodu Adı
+E 200 Sorbik asit
+E 202 Potasyum sorbat
+Tablo 3
+Kükürt dioksit — sülfitler
+E- kodu Adı
+E 220 Kükürt dioksit
+E221 Sodyum sülfit
+E 222 Sodyum hidrojen sülfit
+E 223 Sodyum metabisülfit
+E 224 Potasyum metabisülfit
+E 226 Kalsiyum sülfit
+E 227 Kalsiyum hidrojen sülfit
+E 228 Potasyum hidrojen sülfit

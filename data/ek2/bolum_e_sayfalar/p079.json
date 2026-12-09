@@ -1,0 +1,359 @@
+{
+ "sayfa": 79,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksiman aka) (me/ veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.474045,
+    92.824547,
+    94.830643,
+    0,
+    96.16156,
+    88.687218
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "uantum satis",
+    "",
+    "yağı azaltılmış tereyağı hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guantum satis",
+    "",
+    "yağı azaltılmış tereyağı hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.285011,
+    91.02533,
+    85.987297,
+    null,
+    96.348465
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.707069,
+    91.896332,
+    87.867798,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "yağı azaltılmış tereyağı hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "yağı azaltılmış tereyağı hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    77.38475,
+    91.431305,
+    96.88903,
+    null,
+    95.922356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    "Sraülsiyonları (aroyağı kani ağ içeren katı yağ"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1.000",
+    "(1)(2)",
+    "Sraülsiyonları (aroyağı kani ağ içeren katı yağ"
+   ],
+   "dipnot_wl": "(1) (2)",
+   "min_guven": [
+    null,
+    92.838997,
+    92.826645,
+    50.15007,
+    85.131256,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2000",
+    "(1)(2)",
+    "sadece 460'tan az yağ içeren katı yağ emülsiyonları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "(1)(2)",
+    "sadece 460'tan az yağ içeren katı yağ emülsiyonları"
+   ],
+   "dipnot_wl": "(1) (2)",
+   "min_guven": [
+    null,
+    16.327698,
+    90.522736,
+    68.773972,
+    84.908112,
+    11.700096
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)(2)",
+    "sadece kızartmalık katı yağ"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)(2)",
+    "sadece kızartmalık katı yağ"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    48.261147,
+    91.035751,
+    96.837418,
+    88.551376,
+    96.093399
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 321",
+    "Bütillendirilmiş hidroksitoluen (BHT) —",
+    "100",
+    "",
+    "sadece kızartmalık katı yağ"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 321",
+    "Bütillendirilmiş hidroksitoluen (BHT) —",
+    "100",
+    "",
+    "sadece kızartmalık katı yağ"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.25618,
+    67.235794,
+    95.430122,
+    null,
+    95.387489
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolfoshaler fosfatlar — di., tri- ve —",
+    "5 000",
+    "0)(4)",
+    "sadece sürülebilir katı yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolfoshaler fosfatlar — di., tri- ve —",
+    "< 609",
+    "0)(4)",
+    "sadece sürülebilir katı yağlar"
+   ],
+   "dipnot_wl": "1)(4)",
+   "min_guven": [
+    null,
+    92.500786,
+    0,
+    51.02462,
+    28.292786,
+    96.717049
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "Kalsiyum disodyum etilen diamin tetra- asetat (Kalsiyum disodyum EDTA)",
+    "100",
+    "",
+    "sadece 41 veya daha az yağ içeriğine sahip sürülebilir yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "Kalsiyum disodyum etilen diamin tetra- asetat (Kalsiyum disodyum EDTA)",
+    "100",
+    "",
+    "sadece 41 veya daha az yağ içeriğine sahip sürülebilir yağlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.045456,
+    91.440697,
+    96.156303,
+    null,
+    29.178398
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    "sadece yağ içeriği Y080'in altında olan sürülebilir yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    "sadece yağ içeriği Y080'in altında olan sürülebilir yağlar"
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    93.264427,
+    92.575455,
+    95.859055,
+    70.67691,
+    35.354836
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "3 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "3 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.351982,
+    23.490463,
+    80.87896,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10 000",
+    "(1D",
+    "sadece fırıncılık için katı yağ emülsiyonları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10 000",
+    "(1D",
+    "sadece fırıncılık için katı yağ emülsiyonları"
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    92.304375,
+    92.362434,
+    87.904205,
+    0,
+    80.604256
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

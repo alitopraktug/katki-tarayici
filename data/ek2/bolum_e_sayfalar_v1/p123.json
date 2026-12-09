@@ -1,0 +1,206 @@
+{
+ "sayfa": 123,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/I veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.289253,
+    92.103127,
+    94.396263,
+    4.084999,
+    96.406898,
+    87.433434
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EOS,",
+    "MET Kinolin sarısı",
+    "300",
+    "(61)",
+    "sadece genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve-bazlı veya kakao-bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    38.190952,
+    22.906044,
+    95.93943,
+    88.511452,
+    91.563004
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "ET10",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "meyve ve sebze şekerlemeleri hariç; genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve-bazlı veya kakao-bazlı şekerlemeler hariç"
+   ],
+   "min_guven": [
+    null,
+    54.156578,
+    68.981857,
+    53.561882,
+    87.239914,
+    84.763573
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    76.584473,
+    91.443771,
+    96.438957,
+    96.831734,
+    96.225868
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "ET10",
+    "Sunset Yellow FCE/Orange Yellow S —",
+    "S0",
+    "(61)",
+    "sadece genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve-bazlı veya kakao-bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    63.051067,
+    11.303513,
+    57.044632,
+    93.48526,
+    91.509705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "r Ponceu 4R, Koşincal Red A",
+    "20",
+    "(61)",
+    "meyve ve sebze şekerlemeleri hariç; genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve-bazlı veya kakao-bazlı şekerlemeler hariç"
+   ],
+   "min_guven": [
+    null,
+    61.63942,
+    3.444183,
+    96.996048,
+    83.135437,
+    91.170341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşinecal Red A",
+    "10",
+    "(61)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    2.965302,
+    60.749741,
+    96.474731,
+    96.667336,
+    96.109314
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "4 : Ponceau AR, Koşineal Red A",
+    "50",
+    "(61)",
+    "sadece genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve-bazlı veya kakao-bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    53.786655,
+    0,
+    95.724228,
+    96.034843,
+    90.338684
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "30",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    77.618408,
+    90.391563,
+    96.980972,
+    67.833282,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160blii)",
+    "Anatto norbiksin",
+    "25",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    2.683777,
+    90.704933,
+    96.548424,
+    95.504089,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.1315,
+    91.822594,
+    96.854614,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

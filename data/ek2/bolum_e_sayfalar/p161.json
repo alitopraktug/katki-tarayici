@@ -1,0 +1,467 @@
+{
+ "sayfa": 161,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "keriz (mz/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.380974,
+    90.93808,
+    95.664268,
+    15.655579,
+    96.246925,
+    88.02623
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472f",
+    "Yağ asitlerinin mono- ve digliseritlerinin tartarik ve asetik asit karışımlarının esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472f",
+    "Yağ asitlerinin mono- ve digliseritlerinin tartarik ve asetik asit karışımlarının esterleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.834694,
+    92.042969,
+    86.458755,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "07.1.2",
+    "ai caura frac",
+    ";; Friss büzakenyör, fehâör &s felbarna",
+    "in",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "07.1.2",
+    "Pain courant françs",
+    ";; Friss büzakenyör, fehâör &s felbarna",
+    "(enyerek",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.788284,
+    57.867603,
+    0,
+    69.224823,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.987015,
+    96.52977,
+    80.78595,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E261",
+    "Potasyum asetatlar",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyer, fehör &ş felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E261",
+    "Potasyum asetatlar",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyer, fehör &ş felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.629898,
+    92.510178,
+    73.39695,
+    null,
+    24.331573
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyöer, fehör &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyöer, fehör &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.2388,
+    92.070999,
+    75.909805,
+    null,
+    44.192131
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "uantum sis",
+    "",
+    "sadece Friss büzakenyer, feher &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "guantum Sâtiİs",
+    "",
+    "sadece Friss büzakenyer, feher &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.225624,
+    96.411362,
+    11.434402,
+    null,
+    28.88623
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör es felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör es felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.755432,
+    96.313797,
+    88.82988,
+    null,
+    30.650665
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.120415,
+    95.777069,
+    86.558098,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    "sadece Priss büzakenyör, feher Es felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    "sadece Priss büzakenyör, feher Es felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.036034,
+    90.99926,
+    88.775955,
+    null,
+    26.271301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    "sadece & Friss büzakenyör, feher &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    "sadece & Friss büzakenyör, feher &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.249664,
+    92.175201,
+    80.664047,
+    null,
+    3.434105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.196068,
+    96.221771,
+    80.41201,
+    null,
+    39.277916
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.762543,
+    91.36731,
+    91.161057,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyer, fehâr &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyer, fehâr &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.652328,
+    96.631065,
+    62.162796,
+    null,
+    23.532204
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyör, feher &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyör, feher &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.207306,
+    96.141983,
+    75.025101,
+    null,
+    28.384315
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör &s felbarna kenyerek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    "sadece Friss büzakenyör, fehör &s felbarna kenyerek"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.055862,
+    96.057343,
+    87.492729,
+    null,
+    81.809464
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    37.437698,
+    61.923462,
+    81.685547,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

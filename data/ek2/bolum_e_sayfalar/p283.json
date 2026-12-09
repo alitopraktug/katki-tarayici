@@ -1,0 +1,278 @@
+{
+ "sayfa": 283,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa ma8",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Masa Turka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.179008,
+    92.224632,
+    94.161049,
+    0,
+    96.558556,
+    84.744667
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "50",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "50",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    92.836258,
+    46.956017,
+    96.856873,
+    95.201286,
+    90.159935
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "100",
+    "(27)",
+    "sadece bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "100",
+    "(27)",
+    "sadece bitter vino"
+   ],
+   "dipnot_wl": "(27)",
+   "min_guven": [
+    null,
+    92.742264,
+    75.019684,
+    96.280785,
+    96.835716,
+    9.511627
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "",
+    "sadece aperatif şaraplar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "",
+    "sadece aperatif şaraplar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.05143,
+    85.593933,
+    96.691841,
+    null,
+    96.500618
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece americano"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece americano"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.847961,
+    91.079933,
+    82.542686,
+    null,
+    91.301201
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    92.663132,
+    92.625473,
+    96.885742,
+    83.148415,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit -— sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit -— sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    90.205055,
+    62.179893,
+    96.578423,
+    94.5718,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "dipnot_wl": "(24)",
+   "min_guven": [
+    null,
+    89.103905,
+    92.195763,
+    96.883713,
+    96.560097,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "soliftelar tatlar dir tri ve",
+    "1000",
+    "04)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "soliftelar tatlar dir tri ve",
+    "1 09g",
+    "04)",
+    ""
+   ],
+   "dipnot_wl": "04)",
+   "min_guven": [
+    null,
+    81.798592,
+    0,
+    10.892944,
+    61.015419,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Saraaleler CZ esterleri —",
+    "5 000",
+    "a)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Saraaleler CZ esterleri —",
+    "5 000",
+    "a)",
+    ""
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    91.335365,
+    0,
+    92.204605,
+    57.754875,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

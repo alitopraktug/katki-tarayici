@@ -1,0 +1,218 @@
+{
+ "sayfa": 51,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.874222,
+    83.175362
+   ]
+  },
+  {
+   "hucreler": [
+    "12.3",
+    "Sirkeler ve seyreltik asetik asit (hacmen ?44-30 oranında su ile seyreltilmiş)"
+   ],
+   "hucreler_ham": [
+    "12.3",
+    "Sirkeler ve seyreltik asetik asit (hacmen ?44-30 oranında su ile seyreltilmiş)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.25573,
+    52.419556
+   ]
+  },
+  {
+   "hucreler": [
+    "12.4",
+    "Hardal"
+   ],
+   "hucreler_ham": [
+    "12.4",
+    "Hardal"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.470711,
+    95.642097
+   ]
+  },
+  {
+   "hucreler": [
+    "12.5",
+    "Çorbalar ve et suları"
+   ],
+   "hucreler_ham": [
+    "12.5",
+    "Çorbalar ve et suları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.594315,
+    95.819351
+   ]
+  },
+  {
+   "hucreler": [
+    "12.6",
+    "Soslar"
+   ],
+   "hucreler_ham": [
+    "12.6",
+    "Soslar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.530457,
+    96.775581
+   ]
+  },
+  {
+   "hucreler": [
+    "12.7",
+    "Salatalar ve sandviç arasına sürülebilir tuzlu / baharatlı soslar"
+   ],
+   "hucreler_ham": [
+    "12.7",
+    "Salatalar ve sandviç arasına sürülebilir tuzlu / baharatlı soslar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.41832,
+    93.119339
+   ]
+  },
+  {
+   "hucreler": [
+    "12.8",
+    "Maya ve maya ürünleri"
+   ],
+   "hucreler_ham": [
+    "12.8",
+    "Maya ve maya ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.735703,
+    95.887756
+   ]
+  },
+  {
+   "hucreler": [
+    "12.9",
+    "Protein ürünleri, kategori 1.8 kapsamında yer alan ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "12.9",
+    "Protein ürünleri, kategori 1.8 kapsamında yer alan ürünler hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.954597,
+    96.035507
+   ]
+  },
+  {
+   "hucreler": [
+    "13.",
+    "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar Özel tıbbi amaçlı diyet gıdalar Gluten intoleranclı hirevleare tıvonun oıdalar"
+   ],
+   "hucreler_ham": [
+    "13.",
+    "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar Özel tıbbi amaçlı diyet gıdalar Gluten intoleranclı hirevleare tıvonun oıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.861488,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1",
+    "Bebek ve küçük çocuklara yönelik gıdalar"
+   ],
+   "hucreler_ham": [
+    "13.1",
+    "Bebek ve küçük çocuklara yönelik gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.023491,
+    60.901985
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.1",
+    "Bebek formülleri"
+   ],
+   "hucreler_ham": [
+    "13.1.1",
+    "Bebek formülleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    84.708374,
+    96.189674
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.2",
+    "Devam formülleri"
+   ],
+   "hucreler_ham": [
+    "13.1.2",
+    "Devam formülleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.931931,
+    96.479752
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.3",
+    "Bebek ve küçük çocuk ek gıdaları"
+   ],
+   "hucreler_ham": [
+    "13.1.3",
+    "Bebek ve küçük çocuk ek gıdaları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.949364,
+    62.425831
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.4",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller"
+   ],
+   "hucreler_ham": [
+    "13.14 o",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    21.117638,
+    90.798164
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,216 @@
+{
+ "sayfa": 188,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita ma7 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/İ veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    89.323738,
+    89.323738,
+    96.414703,
+    7.990143,
+    96.668045,
+    88.888565
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler br",
+    "100",
+    "639)",
+    "sadece kuru kürlenmiş (dry cured) ham ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249.250",
+    "Nitritler br",
+    "100",
+    "639)",
+    "sadece kuru kürlenmiş (dry cured) ham ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    90.87339,
+    10.93306,
+    95.950417,
+    59.160835,
+    91.493698
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar ,",
+    "250",
+    "(39) (59)",
+    "sadece kuru kürlenmiş (dry cured) ham ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar ,",
+    "250",
+    "(39) (59)",
+    "sadece kuru kürlenmiş (dry cured) ham ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    43.467926,
+    29.441345,
+    96.948608,
+    46.599815,
+    92.223763
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Ni Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece Jfamon curado, paleta curada, lomo embuchado y cecina ve benzeri ürünler: En az 10 günlük stabilizasyon periyodu ve 45 günden fazla süren olgunlaştırma periyoduna sahip kuru kürleme işlemidir."
+   ],
+   "hucreler_ham": [
+    "",
+    "E251-252",
+    "Ni Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece Jfamon curado, paleta curada, lomo embuchado y cecina ve benzeri ürünler: En az 10 günlük stabilizasyon periyodu ve 45 günden fazla süren olgunlaştırma periyoduna sahip kuru kürleme işlemidir."
+   ],
+   "min_guven": [
+    null,
+    91.49752,
+    27.768852,
+    93.269279,
+    76.611816,
+    30.084801
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler KT",
+    "100",
+    "39) v",
+    "sadece presunto, presunto da pa ve paio do lombo ve benzeri ürünler: 10 — 15 gün süren kuru kürleme işleminin ardından 30 — 45 gün stabilizasyon periyodu ve en az 2 aylık olgunlaşma periyodu uygulanır; jamön curado, paleta curada, lomo embuchado ve cecina ve benzeri ürünler: En az 10 gün kuru kürleme ile birlikte stabilizasyon ve 45 günden fazla süren olgunlaşma periyodu uygulanır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250 B",
+    "Nitritler KT",
+    "100",
+    "39) v",
+    "sadece presunto, presunto da pa ve paio do lombo ve benzeri ürünler: 10 — 15 gün süren kuru kürleme işleminin ardından 30 — 45 gün stabilizasyon periyodu ve en az 2 aylık olgunlaşma periyodu uygulanır; jamön curado, paleta curada, lomo embuchado ve cecina ve benzeri ürünler: En az 10 gün kuru kürleme ile birlikte stabilizasyon ve 45 günden fazla süren olgunlaşma periyodu uygulanır."
+   ],
+   "min_guven": [
+    null,
+    0,
+    14.75029,
+    96.857292,
+    29.533424,
+    80.471832
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Sitratlar",
+    "250",
+    "39) (59)",
+    "sadece presunto, presunto dapa ve paio do lombo ve benzeri ürünler: 10 —15 gün süren kuru kürleme işleminin ardından 30—45 gün stabilizasyon periyodu ve en az 2 aylık olgunlaşma periyodu uygulanır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Sitratlar",
+    "250",
+    "39) (59)",
+    "sadece presunto, presunto dapa ve paio do lombo ve benzeri ürünler: 10 —15 gün süren kuru kürleme işleminin ardından 30—45 gün stabilizasyon periyodu ve en az 2 aylık olgunlaşma periyodu uygulanır."
+   ],
+   "min_guven": [
+    null,
+    87.217735,
+    44.244797,
+    95.266579,
+    34.517479,
+    36.058331
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Ri Nitratlar",
+    "250",
+    "39) (40) (59) .",
+    "sadece jambon sec, jambon sel ve diğer benzeri kuru kürlenmiş ürünler: 3 gün * 1 gün/kg kuru kürleme işleminin ardından, | hafta tuzlama sonrası periyod ve 45 gün — 18 ay olgunlaştırma periyodu uygulanır."
+   ],
+   "hucreler_ham": [
+    "",
+    "z il 5251252",
+    "Ri Nitratlar",
+    "ise",
+    "39) (40) (59) .",
+    "sadece jambon sec, jambon sel ve diğer benzeri kuru kürlenmiş ürünler: 3 gün * 1 gün/kg kuru kürleme işleminin ardından, | hafta tuzlama sonrası periyod ve 45 gün — 18 ay olgunlaştırma periyodu uygulanır."
+   ],
+   "min_guven": [
+    null,
+    0,
+    18.07106,
+    25.204437,
+    0,
+    72.910789
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "50",
+    "39)",
+    "sadece rohschinken, trockengepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 10-14 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "5 249-250",
+    "Nitritler",
+    "50",
+    "39)",
+    "sadece rohschinken, trockengepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 10-14 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    47.413399,
+    92.738121,
+    93.333557,
+    95.808853,
+    57.869068
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,224 @@
+{
+ "sayfa": 115,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ", Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar .",
+    "TER Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ", Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "TER Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    32.40818,
+    92.005226,
+    89.813492,
+    43.486206,
+    29.790863,
+    17.678795
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1 000",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.80706,
+    96.227463,
+    65.308441,
+    null,
+    95.753944
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    ". FAR . Siklamıik asit ve sodyum ve kalsiyum tuzları",
+    "500",
+    "(51)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı üritlehilir firi sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    ". FAR . Siklamıik asit ve sodyum ve kalsiyum tuzları",
+    "500",
+    "(51)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı üritlehilir firi sürülebilir ürünler"
+   ],
+   "dipnot_wl": "51)",
+   "min_guven": [
+    null,
+    91.885635,
+    0,
+    96.698906,
+    96.257286,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve Yum, potasyul . kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler An TAkilir Gazi,"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve Yum, potasyul . kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler An TAkilir Gazi,"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    93.059486,
+    0,
+    96.705559,
+    96.869896,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.279305,
+    91.089485,
+    96.630219,
+    null,
+    95.471199
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.809204,
+    90.144577,
+    82.260254,
+    null,
+    94.24469
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 9604",
+    ": . Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    ": . Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    87.342087,
+    0,
+    96.53064,
+    90.529617,
+    78.6735
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.882935,
+    90.019234,
+    96.721352,
+    null,
+    94.315445
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

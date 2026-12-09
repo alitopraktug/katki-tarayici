@@ -1,0 +1,17 @@
+(m) EE 481 — 482: Stearol-2-laktilatlar
+E - kodu Adı
+E 481 Sodyum stearol-2-laktilat
+E 482 Kalsiyum stearol-2-laktilat
+(n) FE 491 — 495: Sorbitan esterleri :
+E - kodu Adı
+E 491 Sorbitan monostearat
+E 492 Sorbitan tristearat
+E 493 Sorbitan monolaurat
+E 494 Sorbitan monooleat
+E 495 Sorbitan monopalmitat
+(0) E 520 — 523: Alüminyum sülfatlar
+E - kodu Adı
+E 520 Alüminyum sülfat
+E 521 Alüminyum sodyum sülfat
+E 522 Alüminyum potasyum sülfat
+E 523 Alüminyum amonyum sülfat

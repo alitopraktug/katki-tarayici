@@ -1,0 +1,346 @@
+{
+ "sayfa": 174,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.610809,
+    91.809418,
+    93.186569,
+    26.105797,
+    96.487259,
+    88.70356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut 1 içeriği dikkate alınmaz.",
+    "m tanaaan t",
+    "wm miktar olarak SO23<",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut 1 içeriği dikkate alınmaz.",
+    "m kaynaklardan gelecek top",
+    "wm miktar olarak SO23<",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.152924,
+    87.235863,
+    19.620392,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsin:",
+    "m ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsin:",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.418182,
+    41.225082,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek",
+    "tasimum mitat, a02",
+    "ya NaNOs cinsinden if",
+    "le edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek",
+    "1aksimum miktar, NANO> v",
+    "ya NaNOs cinsinden if",
+    "le edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.707703,
+    40.301098,
+    18.384338,
+    63.757523
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): E 120 karminik asit, karmin ac alüminyum laklar kullanılamaz",
+    "tnniiin aianat",
+    "1lüminyum laklardan £",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(66): E 120 karminik asit, karmin ac alüminyum laklar kullanılamaz",
+    "renklendiriciden hazırlanar",
+    "1lüminyum laklardan £",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    75.774582,
+    51.87645,
+    7.733391,
+    94.284729
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "60ii natta nisin isin a natt ni",
+    "likte eklendiğinde; dat 1 için ayrı ayrı belirlen",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "6üb(ii) (Anatto norbiksin) b » biksin veya Anatto norbikt",
+    "likte eklendiğinde; dat 1 için ayrı ayrı belirlen",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.090279,
+    27.92701,
+    90.268074,
+    86.852089
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3",
+    "E ureri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.3",
+    "Et ürünleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.693611,
+    96.123268,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.1",
+    "Iii iev gre",
+    "et ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.3.1",
+    "Isıl işlem görmem",
+    "et ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.943718,
+    83.629044,
+    96.515938,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    61.074902,
+    96.687744,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    92.836754,
+    91.673615,
+    96.773491,
+    null,
+    91.871193
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "uantum atis",
+    "",
+    "sadece pasturmas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guantum şatiş",
+    "",
+    "sadece pasturmas"
+   ],
+   "min_guven": [
+    null,
+    92.88958,
+    92.158058,
+    60.407581,
+    null,
+    33.733818
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece pasturmas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece pasturmas"
+   ],
+   "min_guven": [
+    null,
+    86.873665,
+    90.757744,
+    88.684967,
+    null,
+    81.195312
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "15",
+    "",
+    "sadece sobrasada"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "15",
+    "",
+    "sadece sobrasada"
+   ],
+   "min_guven": [
+    null,
+    91.167732,
+    84.923531,
+    93.346107,
+    null,
+    88.887421
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,188 @@
+{
+ "sayfa": 52,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.536011,
+    96.22081
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.4.1",
+    "Yenidoğan için özel tıbbi amaçlı diyet gıdalar ve yenidoğan için özel formüller"
+   ],
+   "hucreler_ham": [
+    "13.1.4.1",
+    "Yenidoğan için özel tıbbi amaçlı diyet gıdalar ve yenidoğan için özel formüller"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.120193,
+    94.515053
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.4.2",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar"
+   ],
+   "hucreler_ham": [
+    "13.1.4.2 Hed",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    15.855972,
+    89.037582
+   ]
+  },
+  {
+   "hucreler": [
+    "13.2",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan özel tıbbi amaçlı diyet gıdalar ((13.1.4) numaralı kategoride belirtilenler hariç)"
+   ],
+   "hucreler_ham": [
+    "13.2 ”",
+    "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan özel tıbbi amaçlı diyet gıdalar ((13.1.4) numaralı kategoride belirtilenler hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    30.85968,
+    91.826874
+   ]
+  },
+  {
+   "hucreler": [
+    "13.3",
+    "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü için diyetin yerini alan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar"
+   ],
+   "hucreler_ham": [
+    "13.3",
+    "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü için diyetin yerini alan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.80513,
+    52.193634
+   ]
+  },
+  {
+   "hucreler": [
+    "13.4",
+    "| Gluten intoleranslı bireylere uygun gıdalar"
+   ],
+   "hucreler_ham": [
+    "13.4",
+    "| Gluten intoleranslı bireylere uygun gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.982407,
+    58.285927
+   ]
+  },
+  {
+   "hucreler": [
+    "14.",
+    "İçecekler"
+   ],
+   "hucreler_ham": [
+    "14.",
+    "İçecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.480186,
+    96.4524
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1",
+    "Alkolsüz içecekler"
+   ],
+   "hucreler_ham": [
+    "14.1",
+    "Alkolsüz içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.586082,
+    95.71299
+   ]
+  },
+  {
+   "hucreler": [
+    "141.1",
+    "dürk Gida Kodeksi Meyve Süyü ve Benzeri Ürünler 1ebliği'nde tanımlanan meyve suları, Sebze suları"
+   ],
+   "hucreler_ham": [
+    "141.1",
+    "dürk Gida Kodeksi Meyve Süyü ve Benzeri Ürünler 1ebliği'nde tanımlanan meyve suları, Sebze suları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    28.286163,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.2",
+    "Türk Gıda Kodeksi Meyve Suyu ve Benzeri Ürünler Tebliği'nde tanımlanan meyve nektarları ve benzeri ürünler, Sebze nektarları ve benzeri ürünler"
+   ],
+   "hucreler_ham": [
+    "14.1.2",
+    "Türk Gıda Kodeksi Meyve Suyu ve Benzeri Ürünler Tebliği'nde tanımlanan meyve nektarları ve benzeri ürünler, Sebze nektarları ve benzeri ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.972206,
+    92.127983
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.3",
+    "Aromalandırılmış içecekler"
+   ],
+   "hucreler_ham": [
+    "14.1.3",
+    "Aromalandırılmış içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.046478,
+    90.549896
+   ]
+  },
+  {
+   "hucreler": [
+    "14.14",
+    "Kahve, çay, bitkisel ve meyve infüzyonları, hindiba; çay, bitkisel ve meyve infüzyonları ve hindiba ekstraktları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu ürünlerin karışımları ve hazır/instant karışımları"
+   ],
+   "hucreler_ham": [
+    "14.14",
+    "Kahve, çay, bitkisel ve meyve infüzyonları, hindiba; çay, bitkisel ve meyve infüzyonları ve hindiba ekstraktları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu ürünlerin karışımları ve hazır/instant karışımları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.275612,
+    86.637161
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

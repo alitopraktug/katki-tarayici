@@ -1,0 +1,242 @@
+{
+ "sayfa": 120,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum mintan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    70.290077,
+    89.834953,
+    95.542244,
+    19.397415,
+    96.65757,
+    87.706314
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "s0",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.245392,
+    91.824623,
+    60.762131,
+    null,
+    96.274155
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.910156,
+    91.359924,
+    96.488029,
+    null,
+    96.046364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "270",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    88.517548,
+    91.505363,
+    96.972572,
+    90.620415,
+    96.262238
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "65",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    90.701897,
+    91.376793,
+    95.504463,
+    null,
+    96.430771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(1D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.831345,
+    89.969299,
+    96.750511,
+    70.084595,
+    95.834839
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.91571,
+    92.748192,
+    91.607956,
+    null,
+    95.917786
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.188805,
+    91.175133,
+    96.730728,
+    null,
+    96.17305
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(©) E 170, E 500-504, E 524-528 ve E",
+    "530: Yağsız kuru maddede",
+    "7, potasyum karbon",
+    "tlar cinsinden"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    46.747757,
+    33.007324,
+    87.185364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya £",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.25119,
+    92.693451,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğer",
+    "veya (b) Aspartam eşdeğer",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.347183,
+    82.686401,
+    96.434982,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirle",
+    "ksimum kullanım miktarı, ir.",
+    "unun ana bileşenleri o",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    87.623421,
+    72.059425,
+    17.897408,
+    84.562294
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mil",
+    "arları, Aspartam- Asesülfa",
+    "n tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.061157,
+    91.027161,
+    91.027161,
+    90.153992
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

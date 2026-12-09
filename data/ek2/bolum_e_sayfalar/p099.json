@@ -1,0 +1,467 @@
+{
+ "sayfa": 99,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a mas",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum Tİkar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.844032,
+    91.700294,
+    94.735367,
+    0,
+    95.919479,
+    91.896255
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirle",
+    "simum uanm mitai, unu i.",
+    "ana bileşenleri olan",
+    "ıspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirle",
+    "<simum kullanım miktarı, bunu! ir.",
+    "ana bileşenleri olan",
+    "ıspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    60.143642,
+    84.160759,
+    93.185837,
+    51.055141
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mi",
+    "aai, satam ssam tu",
+    "ınun tek başına vey:",
+    "3 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mi",
+    "arları, Aspartam- Asesülfam tu:",
+    "ınun tek başına vey:",
+    "3 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    79.865517,
+    90.934135,
+    52.623001,
+    85.852753
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları s",
+    "st asit insinn ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları s",
+    "best asit cinsinden ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    92.049301,
+    95.94072,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları sı",
+    "st imi insinn ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları sı",
+    "best imid cinsinden ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    95.738556,
+    92.513962,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(55): Sn cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(55): Sn cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    96.353012,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(56): Fe cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(56): Fe cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    95.420662,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4",
+    "exve ve ebe prepar",
+    "ları, kategori 5.4 kapsamındaki ürünler",
+    "ani",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.4",
+    "Meyve ve sebze prepar",
+    "ları, kategori 5.4 kapsamındaki ürünler",
+    "ıriç",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.292847,
+    84.322151,
+    73.931633,
+    75.357361,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4.1",
+    "eve ve ebe prepar",
+    "ları (komposto hariç)",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.4.1",
+    "Meyve ve sebze prepar",
+    "ları (komposto hariç)",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.633514,
+    92.305405,
+    43.001518,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    49.178429,
+    96.318642,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 11",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satiş",
+    "",
+    "sadece mostarda di frutta"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    51.290668,
+    73.666405,
+    55.307079,
+    null,
+    91.437576
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "sadece mostarda di frutta"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    59.241409,
+    92.523224,
+    96.525467,
+    null,
+    80.13282
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz ürünler, bunların meyve suyu bazlı içeceklerin üretimi için amaçlananları hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz ürünler, bunların meyve suyu bazlı içeceklerin üretimi için amaçlananları hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    84.470741,
+    91.038254,
+    82.198288,
+    null,
+    92.067245
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "50",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "50",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.10128,
+    89.198997,
+    96.412773,
+    null,
+    96.252106
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.639053,
+    90.542221,
+    56.216885,
+    null,
+    96.085526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum stis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum sülis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.234497,
+    91.49585,
+    58.56929,
+    null,
+    95.893303
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(6D)",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(6D)",
+    "sadece mostarda di frutta"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    92.865326,
+    88.840034,
+    96.809769,
+    46.052361,
+    88.497475
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

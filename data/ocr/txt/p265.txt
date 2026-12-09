@@ -1,0 +1,19 @@
+(1): Katkı maddeleri tek başına veya birlikte kullanılabilir.
+
+(2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir.
+
+(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir
+SO: içeriği dikkate alınmaz.
+
+(44: Maksimum miktar P>05 cinsinden ifade edilir.
+
+(11): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir.
+
+(24): Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir.
+
+(60):  Steviol eşdeğerleri olarak ifade edilir.
+
+(93): Maksimum miktar içime hazır ürünlere (tenekedeki içecekler gibi) ve bunların karışımlarına ve hazırlanıp tüketime hazır hale getirilmiş konsantrelere
+uygulanır.
+
+14.2 Alkollü içkiler, alkolsüz ve düşük alkollü içkiler dâhil

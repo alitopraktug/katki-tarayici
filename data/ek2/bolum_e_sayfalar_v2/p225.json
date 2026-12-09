@@ -1,0 +1,424 @@
+{
+ "sayfa": 225,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.269508,
+    92.828728,
+    95.632866,
+    54.855915,
+    96.385941,
+    90.81295
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit",
+    "insinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit",
+    ":insinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    27.933472,
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içinn kullanım miktarlarına göre belirl",
+    "simum uanm mita i.",
+    "bunun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içinn kullanım miktarlarına göre belirl",
+    "ksimum kullanım miktar vir.",
+    "bunun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.073853,
+    41.927113,
+    81.222351,
+    84.984962
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E9Sİ hem de E 950'nin mi",
+    "taai, satam ss",
+    "m tuzunun tek başına v",
+    "va E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E9Sİ hem de E 950'nin mi",
+    ":arları, Aspartam- Asesül",
+    "m tuzunun tek başına v",
+    "va E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.595882,
+    19.507782,
+    91.911217,
+    85.495895
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları s",
+    "st imi insinn iat",
+    ":(dilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları s",
+    "best imid cinsinden ifade",
+    ":(dilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    68.243973,
+    91.113556,
+    37.309631,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade &",
+    "i.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade &",
+    "lir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    46.853947,
+    95.095619,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(619): E 104, E 110, E 124 ve Grup İl?",
+    "i nniiiin t",
+    "1 miktarı, Grup Il! için |",
+    ":lirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(619): E 104, E 110, E 124 ve Grup İl?",
+    "ki renklendiricilerin topl",
+    "1 miktarı, Grup Il! için |",
+    ":lirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    50.854179,
+    63.586052,
+    88.929756
+   ]
+  },
+  {
+   "hucreler": [
+    "12.5",
+    "arbaar ve efu",
+    "rı",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.5",
+    "Çarbalar ve etsul",
+    "rı",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.531578,
+    91.368027,
+    95.697205,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    64.318001,
+    96.027664,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.93586,
+    31.862076,
+    84.463837,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IlI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "50",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    30.520828,
+    91.767281,
+    94.327316,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    58.434296,
+    91.36454,
+    96.578957,
+    96.550713,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    29.479004,
+    91.211227,
+    96.740303,
+    96.778595,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "20",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "20",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.841873,
+    92.502258,
+    96.956581,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik ben a Ratasyu m sorbat; Benzoik",
+    "500",
+    "()(2)",
+    "sadece sıvı çorbalar ve etsuları (teneke ambalajdakiler hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik ben a Ratasyu m sorbat; Benzoik",
+    "500",
+    "()(2)",
+    "sadece sıvı çorbalar ve etsuları (teneke ambalajdakiler hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.191185,
+    0,
+    95.625168,
+    44.192245,
+    90.760666
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "; Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece suyu alınmış/kurutulmuş çorbalar ve etsuları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "; Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece suyu alınmış/kurutulmuş çorbalar ve etsuları"
+   ],
+   "min_guven": [
+    null,
+    93.157524,
+    45.296558,
+    96.779945,
+    2.750587,
+    88.501068
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

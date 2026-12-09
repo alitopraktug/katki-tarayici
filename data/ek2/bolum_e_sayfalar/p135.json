@@ -1,0 +1,305 @@
+{
+ "sayfa": 135,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m7 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.898361,
+    75.414413,
+    95.461945,
+    83.352135,
+    96.260262,
+    89.005005
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Ouantum satiş prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(73)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Ouantum satiş prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(73)",
+    ""
+   ],
+   "dipnot_wl": "(73)",
+   "min_guven": [
+    null,
+    78.628654,
+    10.934906,
+    84.149918,
+    96.625244,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    ". (25) (73)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    ". (25) (73)",
+    ""
+   ],
+   "dipnot_wl": "(25) (73)",
+   "min_guven": [
+    null,
+    82.555809,
+    87.470474,
+    96.986183,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.347176,
+    89.483818,
+    83.498093,
+    null,
+    96.169693
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.211884,
+    91.515137,
+    96.469818,
+    96.815102,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    82.983208,
+    79.698563,
+    42.89341,
+    95.783112,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.167938,
+    91.721214,
+    96.665321,
+    96.820328,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "300",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "300",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.425972,
+    91.444061,
+    96.824966,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; i Benzoik asit — benzoatlar",
+    "1500",
+    "02)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "> Ni E 200-213",
+    "Sorbik asit — potasyum sorbat; i Benzoik asit — benzoatlar",
+    "1500",
+    "02)",
+    ""
+   ],
+   "dipnot_wl": "(1) (2)",
+   "min_guven": [
+    null,
+    0,
+    12.486893,
+    86.40506,
+    7.488739,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "2000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "2 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.648994,
+    92.386444,
+    84.001129,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "400",
+    "(D)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "400",
+    "(D)",
+    ""
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    92.314095,
+    86.737633,
+    96.495247,
+    38.829025,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

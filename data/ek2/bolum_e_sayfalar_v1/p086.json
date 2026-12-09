@@ -1,0 +1,134 @@
+{
+ "sayfa": 86,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.836235,
+    91.280212,
+    94.802994,
+    56.579094,
+    96.22377,
+    90.165237
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 464",
+    "Hidroksipropil metil selüloz",
+    "10",
+    "",
+    "sadece turunçgiller, kavun, karpuz ve narlarda. Kullanım amacı: — mevzuata göre zorunlu olan bilgilerin tamamının veya bir kısmının verilmesi. — isteğe bağlı bilgilendirme kapsamında üretim metodu, PLU (price look-up) - kod, OR (guick response) - kod, barkod ve/veva ticari adı gibi bilgilerin sağlanması."
+   ],
+   "min_guven": [
+    null,
+    93.266541,
+    92.103012,
+    96.516418,
+    null,
+    62.360176
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "(0)",
+    "sadece turunçgil meyvesi, kavun, kal TPuz, ananas, muz, papaya, mango, avokado, narın yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    88.770782,
+    91.760231,
+    84.978905,
+    73.589905,
+    17.430099
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "; guantum satis",
+    "(1)",
+    "sadece taze meyvelerin yüzey uygulamaları in vü"
+   ],
+   "min_guven": [
+    null,
+    92.306725,
+    91.568207,
+    25.843849,
+    96.047646,
+    41.044163
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece turunçgil meyvesi, kavun, karpuz, elma, armut, şeftali, ananas, muz, mango, avokado, narın yüzey uygulamaları için ve sert kabuklu meyvelerde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.939407,
+    96.145042,
+    77.159988,
+    null,
+    93.492798
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece turunçgil meyvesi, kavun, karpuz, elma, armut, şeftali ve ananasın yüzey uygulamaları için ve sert kabuklu meyvelerde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.976791,
+    92.604263,
+    80.869568,
+    null,
+    92.406258
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece turunçgil meyvesi, kavun, karpuz, elma, armut, şeftali, ananas, nar, mango, avokado ve papayanın yüzey uygulamaları için ve sert kabuklu meyvelerde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.618797,
+    92.414238,
+    96.85907,
+    null,
+    93.253288
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,467 @@
+{
+ "sayfa": 246,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.933868,
+    92.425941,
+    95.58905,
+    58.070492,
+    96.072983,
+    91.311218
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler m",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastro-intestinal bozukluk durumlarında kullanılan ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 440",
+    "Pektinler m",
+    "16 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastro-intestinal bozukluk durumlarında kullanılan ürünlerde"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.79567,
+    6.196754,
+    74.179337,
+    null,
+    92.455193
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, metabolik bozuklukların diyet Hite n , yönetimine yönelik üretilen ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, metabolik bozuklukların diyet Hite n , yönetimine yönelik üretilen ürünlerde"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.152496,
+    92.359329,
+    89.349869,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "YER A KALALIRTASI Yağ asitlerinin mono- ve digliseritleri",
+    "5 0600",
+    "",
+    "Doğuştan itibaren kullanılabilen özel diyetlerde, özellikle proteinden yoksun diyetler için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "YER A KALALIRTASI Yağ asitlerinin mono- ve digliseritleri",
+    "5 000",
+    "",
+    "Doğuştan itibaren kullanılabilen özel diyetlerde, özellikle proteinden yoksun diyetler için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    84.107025,
+    0,
+    79.738602,
+    null,
+    96.007591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 4720",
+    "Yağ asitlerinin mono- ve digliseritlerinin GRU aci ; sitrik asit esterleri",
+    "7 500",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece toz formunda satılan gıdalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin GRU aci ; sitrik asit esterleri",
+    "7 500",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece toz formunda satılan gıdalarda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.35511,
+    0,
+    92.887314,
+    null,
+    75.997696
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin TL ai . sitrik asit esterleri",
+    "9 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece sıvı formda satılan gıdalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin TL ai . sitrik asit esterleri",
+    "9 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece sıvı formda satılan gıdalarda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.080688,
+    0,
+    79.929825,
+    null,
+    76.937889
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "",
+    "sadece hidrolize protein, peptid veya aminoasit içeren ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "",
+    "sadece hidrolize protein, peptid veya aminoasit içeren ürünlerde"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.787277,
+    96.288872,
+    96.452766,
+    null,
+    96.190765
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.222839,
+    91.846245,
+    84.690079,
+    null,
+    92.248192
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "ES01",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    54.64756,
+    92.729477,
+    88.3228,
+    null,
+    92.096321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 507",
+    "Hidroklorik asit",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 507",
+    "Hidroklorik asit",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.813614,
+    96.137932,
+    83.558372,
+    null,
+    89.500465
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "uantum satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "guantum satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.814522,
+    95.904854,
+    73.267441,
+    null,
+    91.986664
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 525",
+    "Potasyum hidroksit",
+    "uantum satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 525",
+    "Potasyum hidroksit",
+    "guantum Satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.731308,
+    96.320351,
+    75.413132,
+    null,
+    96.273178
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 526",
+    "Kalsiyum hidroksit",
+    "uantum satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 526",
+    "Kalsiyum hidroksit",
+    "guantum satis",
+    "",
+    "sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.260803,
+    96.094032,
+    51.012405,
+    null,
+    96.298912
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "20 000",
+    "",
+    "sadece bebek formüllerinde ve devam formüllerinde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "20 000",
+    "",
+    "sadece bebek formüllerinde ve devam formüllerinde"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.193611,
+    91.238037,
+    78.874512,
+    null,
+    92.236603
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına veya",
+    "iit uantaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    40.355255,
+    31.634285,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    72.642853,
+    95.821449,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(20): E339, E340 ve E 341 adlı katkı",
+    "nainin t aina",
+    "birlikte kullanılmasır",
+    "izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(20): E339, E340 ve E 341 adlı katkı",
+    "naddelerinin tek başına ve;",
+    "birlikte kullanılmasır",
+    "izin verilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    72.395714,
+    62.208637,
+    90.490303,
+    66.872398
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

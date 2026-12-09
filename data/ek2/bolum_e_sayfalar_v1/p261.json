@@ -1,0 +1,260 @@
+{
+ "sayfa": 261,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/ke)",
+    "Dipnotlar :",
+    "TA Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    33.821213,
+    88.023384,
+    95.157417,
+    22.775955,
+    40.121708,
+    20.981873
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Kl selişeiler esterleri —",
+    "10 000",
+    "(1)",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılanı tozlar"
+   ],
+   "min_guven": [
+    null,
+    92.948219,
+    0,
+    78.778046,
+    70.992104,
+    29.59996
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Sodyum ve Kalsiyum stearol-2-laktilatlar",
+    "2 000",
+    "(D",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar"
+   ],
+   "min_guven": [
+    null,
+    93.169594,
+    91.825211,
+    95.884644,
+    75.559456,
+    96.378365
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.754868,
+    91.869804,
+    96.790787,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.182297,
+    90.335411,
+    96.822304,
+    null,
+    96.325813
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "600",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    0,
+    96.534279,
+    96.579323,
+    null,
+    96.026428
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum ——",
+    "359",
+    "(51)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    74.116798,
+    30.658188,
+    32.650497,
+    93.226791,
+    96.32663
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsiyum ye sodyum, potasyum ve",
+    "80",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.013115,
+    11.204544,
+    96.789955,
+    95.930412,
+    96.127586
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz “gaseosa”"
+   ],
+   "min_guven": [
+    null,
+    90.756638,
+    91.43985,
+    96.063515,
+    96.688568,
+    17.014244
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz.",
+    "300",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.124657,
+    69.293289,
+    95.922211,
+    null,
+    96.352005
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC : P",
+    "30",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler, süt ve süt türevi bazlı aromalandırılmış içecekler hariç"
+   ],
+   "min_guven": [
+    null,
+    87.629822,
+    12.748795,
+    96.883812,
+    null,
+    92.181801
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC P",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz süt ve süt türevi bazlı aromalandırılmış içecekler"
+   ],
+   "min_guven": [
+    null,
+    91.183487,
+    79.785271,
+    94.597321,
+    null,
+    91.476418
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E957",
+    "Taumatin",
+    "0.5 :",
+    "",
+    "sadece su bazlı aromalandırılmış alkolsüz içecekler, sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    87.614883,
+    90.785904,
+    0,
+    null,
+    92.052811
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "80",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    82.388435,
+    90.395973,
+    96.912338,
+    79.313301,
+    94.623344
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,305 @@
+{
+ "sayfa": 265,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Tia) (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.138405,
+    90.074677,
+    95.370232,
+    5.594933,
+    96.473099,
+    89.254562
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "30",
+    "(1) (60) (93)",
+    "Bile nfüaşon Recall a şeker ilavesiz kahve, çay ve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960-9603",
+    "Steviol glikozitler",
+    "30",
+    "(1) (60) (93)",
+    "Bile nfüaşon Recall a şeker ilavesiz kahve, çay ve"
+   ],
+   "dipnot_wl": "(1) (60) (93)",
+   "min_guven": [
+    null,
+    0,
+    81.805618,
+    96.985275,
+    94.262535,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya b",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    89.044235,
+    73.943893,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "ami iin ii u",
+    "ıiktarlar serbest asit |",
+    "nsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "ıiktarlar serbest asit |",
+    "nsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    84.253395,
+    76.62677,
+    0,
+    92.140579
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO: içeriği dikkate alınmaz.",
+    "anaaan i tan",
+    "miktar olarak SO2 ci:",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO: içeriği dikkate alınmaz.",
+    ":aynaklardan gelecek toplan",
+    "miktar olarak SO2 ci:",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    57.221752,
+    87.346962,
+    72.289528,
+    70.425766
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    53.340698,
+    95.555565,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğer",
+    "a satam i",
+    "larak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğer",
+    "veya (b) Aspartam eşdeğeri",
+    "larak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    80.260941,
+    95.642189,
+    92.133636,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mi",
+    "ta. ainti tsit immi",
+    ":tedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mi",
+    "tar. Kalıntı tespit edilemem",
+    ":tedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    62.978909,
+    33.792389,
+    91.310913,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "i.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "lir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    41.339104,
+    96.791771,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(93): Maksimum miktar içime hazır üri uygulanır.",
+    "i tni i",
+    "bi) ve bunların karışı",
+    "larına ve hazırlanıp tüketime hazır hale getirilmiş konsantrelere"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(93): Maksimum miktar içime hazır üri uygulanır.",
+    "lere (tenekedeki içecekler £",
+    "bi) ve bunların karışı",
+    "larına ve hazırlanıp tüketime hazır hale getirilmiş konsantrelere"
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    null,
+    91.032814,
+    28.642494,
+    93.396362,
+    76.038208
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2",
+    "i iier, a",
+    "colsüz ve düşük alkollü içkiler dâhil",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2",
+    "Alkollü içkiler, a",
+    "colsüz ve düşük alkollü içkiler dâhil",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.702553,
+    91.986732,
+    67.534561,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

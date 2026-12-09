@@ -1,0 +1,19 @@
+09.101 İşlenmemiş balık
+; . sadece dondurulmuş ve derin dondurulmuş işlenmemiş balık,
+Grup IV Polioller guantum satis | tatlandırma amacı dışında
+E 300 Askorbik asit (96) sadece ton balığı
+E 301 Sodyum askorbat (96) sadece ton balığı
+E 302 Kalsiyum askorbat (96) sadece ton balığı
+E 315 1500 sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık
+E316 Sodyum eritorbat 1500 sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık
+ven — amman — |
+
+E 338-452 bolfosfatlar atlar dinar ve 5000 (1)(4) sadece dondurulmuş ve derin dondurulmuş balık filetoları
+
+(0): Katkı maddeleri tek başına veya birlikte kullanılabilir.
+
+(4): Maksimum miktar P205 cinsinden ifade edilir.
+
+(0): E 315 ve E 316 tek başına veya birlikte kullanılabilir, maksimum miktar eritorbik asit cinsinden ifade edilir.
+
+(96): E 300, E 301 ve E 302 tek başına veya birlikte kullanılabilir, maksimum miktar askorbik asit cinsinden ifade edilen toplam miktar için geçerlidir.

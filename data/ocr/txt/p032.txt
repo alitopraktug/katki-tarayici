@@ -1,0 +1,37 @@
+E - kodu Adı
+
+E 150c Amonyak karamel
+
+E 150d Amonyum sülfit karamel
+
+E 153 Bitkisel karbon
+
+E 160a Karotenler
+
+E 160c Paprika ekstraktı, kapsantir, kapsorubin
+
+E 162 Pancar kökü kırmızısı, betanin
+
+E 163 Antosiyaninler
+
+E 170 Kalsiyum karbonat
+
+E 172 Demir oksitler ve hidroksitler
+
+(3) Grup ll: Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri
+
+E - kodu Adı
+
+E 100 Kurkumin
+
+E 102 Tartrazin
+
+E 120 Karminik asit, Karmin
+
+E 122 Azorubin, Karmosin
+
+E 129 Allura red AC
+
+E 131 Patent Blue V
+
+E 132 İndigotin, İndigo karmin

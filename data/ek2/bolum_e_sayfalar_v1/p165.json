@@ -1,0 +1,206 @@
+{
+ "sayfa": 165,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.416168,
+    91.062653,
+    96.159531,
+    48.665771,
+    96.614563,
+    90.147232
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    78.176849,
+    96.666245,
+    93.973984,
+    null,
+    91.767845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "800",
+    "(52)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    92.252716,
+    92.049797,
+    96.871658,
+    96.623505,
+    92.718437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    92.34053,
+    91.661148,
+    96.78376,
+    null,
+    91.115112
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "330",
+    "(1) (60)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    89.628128,
+    90.714951,
+    96.963669,
+    94.471992,
+    91.634079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "60",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    90.25267,
+    92.608017,
+    96.806198,
+    null,
+    91.507736
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(1D)b (49) (50)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    93.069702,
+    91.483055,
+    73.744385,
+    9.350082,
+    92.306686
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    93.266403,
+    91.742447,
+    96.734604,
+    null,
+    91.370049
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "300 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.156883,
+    91.25621,
+    95.009499,
+    null,
+    96.320679
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.277008,
+    80.052277,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri",
+    "toplamı için geçerlidir vet -",
+    "| miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.058456,
+    0,
+    95.634201,
+    96.190941
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

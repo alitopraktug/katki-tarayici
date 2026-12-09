@@ -1,0 +1,263 @@
+{
+ "sayfa": 148,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Maksimum miktar (mg/l . e Adı | veya me/ke) | Dipnotlar | Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Maksimum miktar (mg/l . e Adı | veya me/ke) | Dipnotlar | Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    16.457176,
+    90.627457,
+    4.813011
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO» içeriği dikkate alınmaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO» içeriği dikkate alınmaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    2.593048
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.273834
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5): E 214-219: p-hidroksibenzoatlar (PHB), maximum 300 mg/kg"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(5): E 214-219: p-hidroksibenzoatlar (PHB), maximum 300 mg/kg"
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.730095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(119): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(119): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.91893
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): — Yağüzerinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): — Yağüzerinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.149567
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.756859
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.316338
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    46.559853
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.413204
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25). E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l'yi geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(25). E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l'yi geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.400974
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.264336
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup III için belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup III için belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    21.398247
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(73): — Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 300 mg/kg'dır."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(73): — Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 300 mg/kg'dır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.650425
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    23.503754
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

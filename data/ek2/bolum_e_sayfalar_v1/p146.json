@@ -1,0 +1,188 @@
+{
+ "sayfa": 146,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "aden (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.293304,
+    91.419365,
+    95.54068,
+    22.76107,
+    95.94323,
+    88.131516
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "330",
+    "(1) (60)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    81.165611,
+    91.966675,
+    96.497292,
+    91.82547,
+    94.530083
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.910118,
+    87.288544,
+    97.001526,
+    null,
+    96.289604
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(1 D)a (49) (50)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.970291,
+    91.899002,
+    96.685768,
+    23.791931,
+    95.86689
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.053131,
+    92.15612,
+    96.767273,
+    null,
+    96.402878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    89.10701,
+    91.304749,
+    94.609467,
+    null,
+    96.295166
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI",
+    "Aspartam P",
+    "2000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    63.221886,
+    75.113495,
+    96.573257,
+    null,
+    95.884132
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "500",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    88.530914,
+    92.281418,
+    88.591209,
+    95.32795,
+    90.287079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955 E 957",
+    "Sukraloz Taumatin",
+    "800 50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    79.749626,
+    90.184059,
+    95.691742,
+    null,
+    89.637909
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959 E 9602 — 960d",
+    "Neohesperidin DC Steviol glikozitler",
+    "100 270",
+    "*1)(60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    49.371052,
+    91.394791,
+    96.787148,
+    6.125374,
+    94.754517
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

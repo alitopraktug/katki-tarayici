@@ -1,0 +1,372 @@
+{
+ "sayfa": 147,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Barr (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    74.155136,
+    91.157166,
+    96.471237,
+    17.713303,
+    96.638657,
+    89.809753
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asestilfam tuzu",
+    "500",
+    "(1D)a (49) (50)",
+    "Hrm bin Ya azl ten a şeker ilavesiz kakao veya"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asestilfam tuzu",
+    "500",
+    "(1D)a (49) (50)",
+    "Hrm bin Ya azl ten a şeker ilavesiz kakao veya"
+   ],
+   "min_guven": [
+    null,
+    93.035652,
+    63.497547,
+    96.824966,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "kurutulmuş meyve bazlı ürünler A A VEYE"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "kurutulmuş meyve bazlı ürünler A A VEYE"
+   ],
+   "min_guven": [
+    null,
+    85.263077,
+    76.387955,
+    96.976692,
+    null,
+    5.776489
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.374397,
+    91.862709,
+    96.579224,
+    null,
+    96.421448
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9S51",
+    "Aspartam",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    36.074829,
+    96.194344,
+    96.876022,
+    null,
+    96.635338
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalin ve sody um, potasyum ve",
+    "160",
+    "(52)",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalin ve sody um, potasyum ve",
+    "160",
+    "(52)",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.955719,
+    33.145546,
+    96.588875,
+    96.737259,
+    96.313293
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "450",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "450",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.557449,
+    90.771736,
+    96.623344,
+    null,
+    96.395668
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "S0",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.891953,
+    90.840424,
+    67.042091,
+    null,
+    96.29541
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.884216,
+    92.059067,
+    95.952675,
+    null,
+    96.194344
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece soslar, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece soslar, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.063538,
+    90.698929,
+    96.977592,
+    null,
+    91.308929
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(11)b (49) (50)",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(11)b (49) (50)",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    93.267555,
+    90.346809,
+    96.260529,
+    0,
+    96.310356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.754814,
+    91.279121,
+    96.658401,
+    null,
+    96.143105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya b",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.233246,
+    94.584915,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "aami iin ii u",
+    "niktarlar serbest asit c",
+    "isinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "niktarlar serbest asit c",
+    "isinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.806992,
+    88.430824,
+    32.531853,
+    81.503662
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

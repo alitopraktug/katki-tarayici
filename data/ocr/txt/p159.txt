@@ -1,0 +1,19 @@
+Kategori numarası E-kodu Adi Maksimum miktar (mg/| Dipnotlar Sınırlamalar/istisnalar
+veya me/kg)
+E 280-283 Propiyonik asit — propiyonatlar ro | (1) (6) sadece hazır ambalajlı ekmek
+Fosforik asit — fosfatlar — di-, tri- ve Fi yi
+E 338-452 polifosfatlar 20 000 (1)4) sadece soda ekmeği (sodyum bikarbonatlı ekmek)
+, sadece pizza, kiş, tart ve benzeri ürünler için baz olarak kullanılan
+E 450 Difosfatlar an 4) hazır ambalajlı soğutulmuş/dondurulmuş maya bazlı hamurlar
+E 450 (ix) Magnezyum dihidrojen difosfat sess | (4) (80) sadece pizza hamuru (dondurulmuş veya soğutulmuş) ve “tortilla”
+E 481-482 Stearol-2-laktilatlar kategori 7.1.1 ve 7.1.2 kapsamında yer alan ürünler hariç
+E 483 4 000 | kategori 7.1.1 ve 7.1.2 kapsamında yer alan ürünler hariç
+(Dr: — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir.
+(4): — Maksimum miktar P>Oş cinsinden ifade edilir.
+(6): — Propiyonik asit ve tuzları, İyi Üretim Uygulamalarını/GMP takiben gerçekleşen fermentasyon işlemi sonucu bazı fermente ürünlerde bulunabilir.
+(81): Fosfatların toplam miktarı, E 338-452 için belirlenen maksimum miktarı geçemez.
+071.1 Türk Gıda Kodeksi Ekmek ve Ekmek Çeşitleri Tebliği'nde yer alan ekmek, ekşi hamur ekmeği, tam buğday ekmeği, tam buğday unlu ekmek, kepekli ekmek
+071.11 Ambalajsız olarak piyasaya arz edilen ürünler
+07.1.1.2 Hazır ambalajlı olarak piyasaya arz edilen ürünler
+aaa

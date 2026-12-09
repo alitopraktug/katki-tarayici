@@ -1,0 +1,332 @@
+{
+ "sayfa": 62,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Gaal veya mba",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.183319,
+    91.60247,
+    95.485565,
+    0,
+    96.19799,
+    88.908165
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.06749,
+    95.917061,
+    89.895233,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlil",
+    ":e kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.432076,
+    58.381802,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsinden ifa",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.680984,
+    96.303276,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    95.776108,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit cins",
+    "nden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.962379,
+    96.648026,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6",
+    "Krema ve toz krema",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.622269,
+    95.581558,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.1",
+    "Aromalandırılmamış",
+    "astörize krema (yağı azaltılmış kremalar |",
+    "ıriç)",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.812721,
+    86.292435,
+    24.005798,
+    84.392075,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.643753,
+    91.278412,
+    91.334763,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.166977,
+    91.669167,
+    91.347382,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.871712,
+    90.988602,
+    90.971283,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.231873,
+    92.303429,
+    90.64756,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.101952,
+    90.269104,
+    80.508224,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.2",
+    "Aromalandırılmamış",
+    "fermentasyonu devam eden krema ürünler",
+    "ve 020'den az yağ içi",
+    "ren ikame ürünler",
+    ""
+   ],
+   "min_guven": [
+    91.542809,
+    91.576233,
+    89.957535,
+    19.358551,
+    95.703667,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 406",
+    "Agar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.350098,
+    94.262451,
+    89.005875,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.180817,
+    90.457733,
+    86.069504,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "guantuüm satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.615662,
+    90.092613,
+    51.011292,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 412",
+    "Guar gam",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    19.546852,
+    92.161392,
+    84.924248,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

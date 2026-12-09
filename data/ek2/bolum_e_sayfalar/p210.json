@@ -1,0 +1,440 @@
+{
+ "sayfa": 210,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum milan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.022751,
+    91.302834,
+    95.562523,
+    36.372295,
+    95.747581,
+    90.650948
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95i",
+    "Aspartam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 951",
+    "Aspartam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.678741,
+    96.822922,
+    31.252892,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.188278,
+    37.946289,
+    88.395416,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalin ve sodyum, potasyum ve",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalin ve sodyum, potasyum ve",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.118378,
+    26.628845,
+    91.608864,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.974014,
+    89.865074,
+    89.791611,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.236336,
+    90.277229,
+    89.908554,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.631454,
+    89.949173,
+    85.945801,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "uantum satis",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "guantum satis",
+    "(1) (60)",
+    ""
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    91.441216,
+    90.894234,
+    88.072098,
+    78.11013,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.063545,
+    91.260109,
+    75.453522,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.985413,
+    91.597229,
+    85.119301,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219",
+    "Sorbik asıt — potasyum sorbat; Benzoik asit — benzoatlar;",
+    "500",
+    "(0)(2)",
+    "sadece su içeriği 0675'ten fazla olan ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-219",
+    "Sorbik asıt — potasyum sorbat; Benzoik asit — benzoatlar;",
+    "500",
+    "(0)(2)",
+    "sadece su içeriği 0675'ten fazla olan ürünler"
+   ],
+   "dipnot_wl": "(2)",
+   "min_guven": [
+    null,
+    92.751953,
+    71.775482,
+    96.737381,
+    39.1604,
+    25.510193
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.642479,
+    96.690552,
+    78.640236,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.432335,
+    92.023956,
+    83.093132,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum salis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.706696,
+    91.623459,
+    75.123344,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.399818,
+    91.047508,
+    83.989227,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.08268,
+    91.934555,
+    71.02964,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

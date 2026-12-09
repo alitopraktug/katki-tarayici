@@ -1,0 +1,20 @@
+veya mg/kg)
+(4): Maksimum miktar P2>05 cinsinden ifade edilir.
+(14): E322,E47I, E 472c ve E 473 kodlu gıda katkı maddelerinin birden fazlası bir gıdaya ilave edilirse, bu katkı maddelerinin herbiri için izin verilen
+maksimum miktar, gıdaya eklenen diğer katkı maddelerinin miktarı kadar oransal olarak azaltılır.
+(15): E339 ve E 340 adlı katkı maddelerinin, Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini
+Alan Gıdalar Yönetmeliği, Türk Gıda Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek Gıdaları
+Tebliği'nde belirlenen miktarlarla uyumlu olarak tek başına veya birlikte kullanılmasına izin verilir.
+(16) E306, E 307, E 308 ve E 309 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir.
+(43): — E331 ve E 332 kodlu gida katkı maddelerinin Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin
+Yerini Alan Gıdalar Yönetmeliği, Türk Gıda Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek
+Gıdaları Tebliği'nde belirlenen miktarlarla uyumlu olarak tek başına veya birlikte kullanılmasına izin verilir.
+(44): — Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda
+Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla
+uyumlu olarak kullanılır.
+13.12 Devam formülleri
+| Nat: Asitlendirilmiş sütlerin üretiminde, patojen olmayan L(4)-laktik asit üreten kültürler kullanılabilir.
+E 306 Tokoferolce-zengin ekstrakt 6 | (16)
+E307 Alfrakoler ——— 6
+E 308 Gama-tokoferol 0 | (16)
+E 309 Delta-tokaferol 0 | (16)

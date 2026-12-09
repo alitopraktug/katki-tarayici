@@ -1,0 +1,224 @@
+{
+ "sayfa": 309,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Masa aa) (mg/l | Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Masa aa) (mg/l | Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.265526,
+    90.514412,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1521",
+    "Polietilen glikol | 10 000 | | sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1521",
+    "Polietilen glikol | 10 000 | | sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.220474,
+    74.199982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    26.506973
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    94.196274
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(OD): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(OD): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    52.697296
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    75.812958
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    69.282593
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    81.339027
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    86.758041
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.978149
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    61.840202
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): — E 104, E 110, E 124 ve Grup İlİ'teki renklendiricilerin toplam miktarı, Grup HI için belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): — E 104, E 110, E 124 ve Grup İlİ'teki renklendiricilerin toplam miktarı, Grup HI için belirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    1.891083
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

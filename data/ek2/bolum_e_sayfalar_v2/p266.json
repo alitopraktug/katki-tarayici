@@ -1,0 +1,372 @@
+{
+ "sayfa": 266,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.566116,
+    92.102776,
+    96.147621,
+    91.805405,
+    96.657776,
+    90.190773
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.1",
+    "ira ve a iec",
+    "deri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.1",
+    "Bira ve malt içe",
+    "deri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.336472,
+    32.317764,
+    90.906914,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a,b,d",
+    "Sade karamel, Kostik sülfit karamel, Amonyum sülfit karamel",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a,b,d",
+    "Sade karamel, Kostik sülfit karamel, Amonyum sülfit karamel",
+    ". zşuantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    87.673088,
+    95.741402,
+    19.179153,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.522087,
+    96.136948,
+    78.272858,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "9 500",
+    "",
+    "sadece “Biere de table/Tafelbier/Table beer” (orijinal malt içeriği 9406'dan az); Brown ale, porter, stout ve old ale”"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "5 ŞO",
+    "",
+    "sadece “Biere de table/Tafelbier/Table beer” (orijinal malt içeriği 9406'dan az); Brown ale, porter, stout ve old ale”"
+   ],
+   "min_guven": [
+    null,
+    84.454582,
+    92.996536,
+    28.540642,
+    null,
+    45.030079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece alkolsüz bira; Y00,5'ten daha fazla ilave fermente edilebilir şeker ve/veya meyve suyu veya meyve konsantresi içeren fiçi birası"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece alkolsüz bira; Y00,5'ten daha fazla ilave fermente edilebilir şeker ve/veya meyve suyu veya meyve konsantresi içeren fiçi birası"
+   ],
+   "min_guven": [
+    null,
+    93.18486,
+    91.135162,
+    96.845314,
+    0,
+    13.424057
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "e aci Sorbik asit — potasyum sorbat",
+    "200",
+    "DI)",
+    "sadece 40,5'ten daha fazla ilave fermente edilebilir şeker ve/veya meyve suyu veya meyve konsantresi içeren fıçı birası"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "e aci Sorbik asit — potasyum sorbat",
+    "200",
+    "DI)",
+    "sadece 40,5'ten daha fazla ilave fermente edilebilir şeker ve/veya meyve suyu veya meyve konsantresi içeren fıçı birası"
+   ],
+   "min_guven": [
+    null,
+    77.714836,
+    28.937149,
+    96.957962,
+    37.698662,
+    33.379807
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "20",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "20",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.972893,
+    92.377266,
+    96.991447,
+    96.77562,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "",
+    "sadece ikinci fermantasyonu fıçıda yapılmış biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "",
+    "sadece ikinci fermantasyonu fıçıda yapılmış biralar"
+   ],
+   "min_guven": [
+    null,
+    83.159019,
+    92.256844,
+    96.95694,
+    null,
+    89.248833
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 246",
+    "Glikolipitler",
+    "50",
+    "",
+    "sadece alkolsüz bira ve malt içecekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 246",
+    "Glikolipitler",
+    "50",
+    "",
+    "sadece alkolsüz bira ve malt içecekleri"
+   ],
+   "min_guven": [
+    null,
+    90.443222,
+    90.130997,
+    80.31469,
+    null,
+    95.625732
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.905357,
+    96.187286,
+    67.221756,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.879837,
+    18.766159,
+    81.302765,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.919579,
+    91.526115,
+    77.606621,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum sas",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.281631,
+    96.104439,
+    67.698837,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

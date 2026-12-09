@@ -1,0 +1,242 @@
+{
+ "sayfa": 176,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "nl (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.330986,
+    91.08889,
+    96.796883,
+    0,
+    95.962967,
+    91.400124
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "20",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    91.775116,
+    91.775772,
+    96.614914,
+    null,
+    91.619385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(li)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "sadece chorizo sausage, salchichon, pasturmas ve sobrasada"
+   ],
+   "min_guven": [
+    null,
+    3.498932,
+    91.771378,
+    96.993912,
+    96.324234,
+    91.019424
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "sadece chorizo sausage, salchichon, pasturmas ve sobrasada"
+   ],
+   "min_guven": [
+    null,
+    38.558811,
+    91.637703,
+    96.843292,
+    96.492455,
+    75.329811
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1600",
+    "kapsorbin kapsantin,",
+    "10",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    6.69323,
+    0,
+    96.670105,
+    null,
+    92.113472
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    93.278412,
+    91.649506,
+    78.732376,
+    null,
+    92.166374
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar; p- hidroksibenzoatlar",
+    "guantum satis",
+    "(1) (2)",
+    "sadece kurutulmuş et ürünlerinin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    93.165977,
+    91.092415,
+    82.595306,
+    10.069458,
+    96.067406
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 235",
+    "Natamisin",
+    "I",
+    "(8)",
+    "sadece kurutulmuş kürlenmiş sosislerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    92.746544,
+    90.150177,
+    17.907608,
+    95.973541,
+    91.217598
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "150",
+    "(©",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.786781,
+    92.347115,
+    96.247887,
+    28.110268,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.370163,
+    92.121643,
+    96.414093,
+    13.783455,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)(13)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "min_guven": [
+    null,
+    92.995277,
+    90.890106,
+    96.915222,
+    7.508842,
+    96.243362
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "500",
+    "(9)",
+    "sadece kürlenmiş ürünler ve korunmuş ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.868919,
+    88.927544,
+    96.425926,
+    75.413078,
+    91.314796
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 316",
+    "Sodyum eritorbat",
+    "500",
+    "(9)",
+    "sadece kürlenmiş ürünler ve korunmuş ürünler"
+   ],
+   "min_guven": [
+    null,
+    12.707092,
+    92.31826,
+    96.299904,
+    96.737007,
+    92.813995
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

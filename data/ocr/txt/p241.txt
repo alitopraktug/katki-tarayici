@@ -1,0 +1,21 @@
+veya me/kg)
+E 401 Sodyum aljinat (23) sadece tatlılar ve pudingler
+E 402 Potasyum aljinat (23) sadece tatlılar ve pudingler
+Kalsiyum aljinat (23) sadece tatlılar ve pudingler
+E410 Locust bean gum/ Keçiboynuzu gami 10 000 adalar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+E412 10 000 21) sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gidalar
+E414 Gam arabik (akasya gamı) 10 000 21) salar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+EB415 10 000 Bideler tahıl bazlı ek gidalar ve tahil bazlı olmayan ek
+E 440 Pektin 10 000 (21) sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gidalar
+E410 Locust bean gum/ Keçiboynuzu gamı 20 000 sadece glutensiz işlenmiş tahıl bazlı ek gıdalar
+E412 20 000 (21) sadece glutensiz işlenmiş tahıl bazlı ek gıdalar
+Gam arabik (akasya gamı) 20 000 (21) sadece glutensiz işlenmiş tahıl bazlı ek gidalar
+E415 20 000 (21) sadece glutensiz işlenmiş tahıl bazlı ek gıdalar
+E 440 20 000 (21) sadece glutensiz işlenmiş tahıl bazlı ek gıdalar
+E 450 Difosfatlar 5 000 (4) (42) sadece bisküviler ve gevrekler/peksimetler
+KA LiLİ i SER sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek
+E471 Yağ asitlerinin mono- ve digliseritleri 5 000 (22) gıdalar, tahıl bazlı olmayan ek gıdalar
+E472a Yağ asitlerinin mono- ve digliseritlerinin 5 000 (22) sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek
+asetik asit esterleri gıdalar, tahtl bazlı olmayan ek gıdalar

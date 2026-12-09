@@ -1,0 +1,242 @@
+{
+ "sayfa": 254,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/i veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.249969,
+    92.507729,
+    95.423531,
+    29.823929,
+    96.282936,
+    63.486771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    51.331833,
+    48.49445,
+    90.224106,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.182823,
+    91.038071,
+    89.997322,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.213814,
+    92.297081,
+    94.48494,
+    85.42395,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Buna ilaveten, glu",
+    "m içeren benzer ürünlerdeki tüm gıda katl",
+    ". maddelerine izin verilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.186333,
+    77.186172,
+    61.493248,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bi",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.959492,
+    63.097698,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>0s cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.846809,
+    96.576035,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "4",
+    "İçecekler",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    85.948784,
+    96.186249,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1",
+    "Alkolsüz içecekle",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.455589,
+    95.980827,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "14.11 e",
+    "Türk Gıda Kodek. Sebze suları",
+    "| Meyve Suyu ve Benzeri Ürünler Tebliği",
+    "nde tanımlanan meyve su",
+    "arı,",
+    ""
+   ],
+   "min_guven": [
+    17.003777,
+    64.781525,
+    55.924625,
+    90.124023,
+    95.791573,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece sebze suları (şalgam suyu hariç)"
+   ],
+   "min_guven": [
+    null,
+    51.399616,
+    96.287506,
+    null,
+    null,
+    95.740913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "",
+    "",
+    "sadece üzüm suyu"
+   ],
+   "min_guven": [
+    null,
+    93.178513,
+    96.275551,
+    null,
+    null,
+    95.548019
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "500",
+    "(1)(2)",
+    "sadece Sed saft ve sadet saft ... ..."
+   ],
+   "min_guven": [
+    null,
+    93.079178,
+    91.760895,
+    95.560883,
+    53.707813,
+    79.091568
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

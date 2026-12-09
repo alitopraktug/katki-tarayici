@@ -1,0 +1,233 @@
+{
+ "sayfa": 50,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.98687,
+    96.533752
+   ]
+  },
+  {
+   "hucreler": [
+    "11.1 .",
+    "“Türk Gıda Kodeksi Şeker Tebliği” nde tanımlanan şekerler ve şuruplar"
+   ],
+   "hucreler_ham": [
+    "11.1 .",
+    "“Türk Gıda Kodeksi Şeker Tebliği” nde tanımlanan şekerler ve şuruplar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    21.155853,
+    94.794197
+   ]
+  },
+  {
+   "hucreler": [
+    "11.2",
+    "Diğer şekerler ve şuruplar"
+   ],
+   "hucreler_ham": [
+    "11.2",
+    "Diğer şekerler ve şuruplar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.477379,
+    96.395042
+   ]
+  },
+  {
+   "hucreler": [
+    "11.3",
+    "“Türk Gıda Kodeksi Bal Tebliği” nde tanımlanan bal İşlenmemiş arı ürünleri"
+   ],
+   "hucreler_ham": [
+    "11.3",
+    "“Türk Gıda Kodeksi Bal Tebliği” nde tanımlanan bal İşlenmemiş arı ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.436378,
+    92.914268
+   ]
+  },
+  {
+   "hucreler": [
+    "11.4",
+    "Sofralık tatlandırıcılar"
+   ],
+   "hucreler_ham": [
+    "11.4",
+    "Sofralık tatlandırıcılar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    77.462242,
+    96.26355
+   ]
+  },
+  {
+   "hucreler": [
+    "11.4.1",
+    "Sıvı formdaki sofralık tatlandırıcılar"
+   ],
+   "hucreler_ham": [
+    "11.4.1",
+    "Sıvı formdaki sofralık tatlandırıcılar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.438538,
+    95.918465
+   ]
+  },
+  {
+   "hucreler": [
+    "114.2",
+    "Toz formdaki sofralık tatlandırıcılar"
+   ],
+   "hucreler_ham": [
+    "11.4.2",
+    "Toz formdaki sofralık tatlandırıcılar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.084496,
+    83.287125
+   ]
+  },
+  {
+   "hucreler": [
+    "11.4.3",
+    "Tablet formundaki sofralık tatlandırıcılar"
+   ],
+   "hucreler_ham": [
+    "11.4.3",
+    "Tablet formundaki sofralık tatlandırıcılar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.305305,
+    95.643631
+   ]
+  },
+  {
+   "hucreler": [
+    "12.",
+    "Tuzlar, baharatlar, çorbalar, soslar, salatalar ve protein ürünleri"
+   ],
+   "hucreler_ham": [
+    "12.",
+    "Tuzlar, baharatlar, çorbalar, soslar, salatalar ve protein ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.892693,
+    95.922264
+   ]
+  },
+  {
+   "hucreler": [
+    "12.1",
+    "Tuz ve tuz ikameleri"
+   ],
+   "hucreler_ham": [
+    "12.1",
+    "Tuz ve tuz ikameleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.675842,
+    92.714256
+   ]
+  },
+  {
+   "hucreler": [
+    "12.1.1",
+    "Tuz"
+   ],
+   "hucreler_ham": [
+    "12.1.1",
+    "Tuz"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    88.094864,
+    96.88649
+   ]
+  },
+  {
+   "hucreler": [
+    "12.1.2",
+    "Tuz ikameleri"
+   ],
+   "hucreler_ham": [
+    "12.1.2",
+    "Tuz ikameleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.952942,
+    91.673309
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2",
+    "Otlar, baharatlar, çeşniler"
+   ],
+   "hucreler_ham": [
+    "12.2",
+    "Otlar, baharatlar, çeşniler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.454735,
+    91.446175
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.1",
+    "Otlar ve baharatlar"
+   ],
+   "hucreler_ham": [
+    "12.2.1",
+    "Otlar ve baharatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.732269,
+    96.683205
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.2",
+    "Çeşniler ve lezzet verici soslar"
+   ],
+   "hucreler_ham": [
+    "12.2.2",
+    "Çeşniler ve lezzet verici soslar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.243851,
+    95.290688
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

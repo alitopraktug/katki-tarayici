@@ -1,0 +1,26 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg) P
+Yağ asitlerinin mono- ve digliseritlerinin sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek
+B472b laktik asit esterleri 5 000 (22) gıdalar, tahıl bazlı olmayan ek gidalar
+E472c Yağ asitlerinin mono- ve digliseritlerinin 5000 (22) sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek
+sitrik asit esterleri gidalar, tahıl bazlı olmayan ek gidalar
+ese | Sodyum karbonatlar Oarantum satis OP sadece kabartıcı olarak
+Desor | Potasyum karbonatlar aranan sasi | sadece kabartıcı olarak
+E 503 Amonyum karbonatlar “gaantum sazı PE) sadece kabartıcı olarak
+E 507 Hidroklorik asit uantum satis sadece işlenmiş tahı! bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gi gıdalar, sadece pH ayarlaması için
+E 524 Sodyum hidroksit uantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+Y d gıdalar, sadece pH ayarlaması için
+3 . . ; sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+E 525 Potasyum hidroksit guantum satis ea gıdalar, sadece pH ayarlaması için
+E 526 Kalsi hidroksit uantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+5 Kl gıdalar, sadece pH ayarlaması için
+E5SI Silikon dioksit iza | sadece kuru tahıllar
+E 575 Glukono-delta-lakton 5 000 (42) sadece bisküviler ve gevrekler/peksimetler
+F 220 testin Plas OD sadece bebekler ve Küçük çocuklar için bisküviler
+E 1404 Okside edilmiş nişasta 50 000 ın sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gıdalar
+E 1410 Mononişaşta fosfat 50 000 sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gidalar
+E 1412 Dinişasta fosfat 50 000 | sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gıdalar

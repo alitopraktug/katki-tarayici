@@ -1,0 +1,332 @@
+{
+ "sayfa": 292,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum mintan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.474579,
+    91.697495,
+    96.006828,
+    34.460938,
+    95.832092,
+    90.509979
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "250",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "250",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.907829,
+    89.586632,
+    96.466805,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.095871,
+    90.777008,
+    96.276283,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "150",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "150",
+    "(1) (60)",
+    ""
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    88.407196,
+    92.22467,
+    96.656517,
+    90.031677,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.778679,
+    91.003815,
+    96.875168,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    ""
+   ],
+   "dipnot_wl": "(10) (49) (50)",
+   "min_guven": [
+    null,
+    92.927544,
+    89.119789,
+    96.874306,
+    66.409683,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.232513,
+    92.024155,
+    96.446671,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "AE Lisezim",
+    "uantum satis",
+    "",
+    "sadece nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napöj winny Owocowy İub miodowy, aromatyzowany napöj winny Owocowy İub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB Ttos",
+    "AE Lisezim",
+    ", guantum satis",
+    "",
+    "sadece nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napöj winny Owocowy İub miodowy, aromatyzowany napöj winny Owocowy İub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    13.15477,
+    80.86174,
+    null,
+    30.059647
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına vey:",
+    "sitit uanitaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına vey:",
+    "»irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    28.06974,
+    52.534477,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 taami iin ii",
+    "miktarlar serbest asi",
+    "cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir veb",
+    "miktarlar serbest asi",
+    "cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    89.913773,
+    84.622055,
+    94.085045,
+    96.084045
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut ti SO: içeriği dikkate alınmaz.",
+    "1 anaaan s ti",
+    "1 miktar olarak SO> «",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut ti SO: içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek topli",
+    "1 miktar olarak SO> «",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "1 2",
+   "min_guven": [
+    null,
+    null,
+    42.239685,
+    90.096779,
+    33.866028,
+    51.189796
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsind",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsind",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    59.548805,
+    55.311157,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

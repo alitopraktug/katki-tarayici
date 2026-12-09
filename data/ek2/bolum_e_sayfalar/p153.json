@@ -1,0 +1,521 @@
+{
+ "sayfa": 153,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita im1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimn kiri (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.618881,
+    83.512459,
+    95.800407,
+    0,
+    91.35984,
+    89.990387
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): Maksimum miktar yağ cinsi",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(13): Maksimum miktar yağ cinsi",
+    "len ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    95.23568,
+    94.337616,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu i kullanım miktarlarına göre ©",
+    "n masimum uanm mii itni.",
+    "rt, bunun ana bileşenle",
+    "olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu i kullanım miktarlarına göre ©",
+    "n maksimum kullanım miki lirlenir.",
+    "rt, bunun ana bileşenle",
+    "olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    35.14032,
+    89.516754,
+    40.021435,
+    60.971348
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50) Hem EE 951 hemde E950'ni",
+    "mitaa, satam ss",
+    "İfam tuzunun tek başır",
+    "veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50) Hem EE 951 hemde E950'ni",
+    "miktarları, Aspartam- Ases",
+    "İfam tuzunun tek başır",
+    "veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    0,
+    92.547874,
+    32.267166,
+    80.47979
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktar!",
+    "ti sst imi insinn i",
+    "e edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktar!",
+    "rı serbest imid cinsinden ife",
+    "e edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    48.986748,
+    36.8475,
+    96.022087,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(53): E120, E 162 ve E 163 kodlu",
+    "tati mai t aina",
+    "ya birlikte kullanılabil",
+    "."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(53): E120, E 162 ve E 163 kodlu",
+    "zatkı maddeleri tek başına v",
+    "ya birlikte kullanılabil",
+    "."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    43.832287,
+    35.8685,
+    91.091988,
+    91.839523
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak if",
+    "t ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak if",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    41.529884,
+    94.340256,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4",
+    "aara",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.4",
+    "Makarna",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.65654,
+    96.366455,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.1",
+    "ae aara",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.4.1",
+    "Taze makarna",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    88.822334,
+    95.865158,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.375366,
+    96.682663,
+    82.884132,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.699135,
+    95.648285,
+    85.412811,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.976189,
+    92.131218,
+    89.116364,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.18541,
+    91.903053,
+    88.641151,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.993996,
+    96.514572,
+    87.540543,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "güudcantuüm satiş",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.924118,
+    87.719856,
+    23.379669,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.328026,
+    60.157925,
+    52.636078,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.787666,
+    88.326111,
+    87.440353,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.2",
+    "uru aara",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.4.2",
+    "Kuru makarna",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.777733,
+    95.723343,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece glutensiz makarnalar ve/veya hipoproteik diyetler için amaçlanan makarnalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece glutensiz makarnalar ve/veya hipoproteik diyetler için amaçlanan makarnalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.902153,
+    96.391327,
+    null,
+    null,
+    91.729179
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

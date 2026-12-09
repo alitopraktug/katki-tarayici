@@ -1,0 +1,548 @@
+{
+ "sayfa": 109,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veyi",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.808022,
+    92.298714,
+    96.431648,
+    18.863533,
+    96.443771,
+    90.984116
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.478363,
+    90.9198,
+    86.297928,
+    null,
+    96.409584
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.783203,
+    92.079506,
+    88.663963,
+    null,
+    96.522568
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    83.2957,
+    91.490868,
+    96.875877,
+    96.771576,
+    96.462021
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160blii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    71.207283,
+    90.347343,
+    96.94825,
+    96.873871,
+    96.114273
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "uantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.618393,
+    91.614395,
+    86.496765,
+    null,
+    96.456757
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": "81)",
+   "min_guven": [
+    null,
+    91.622368,
+    91.998077,
+    96.856232,
+    94.776634,
+    96.521118
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": "61)",
+   "min_guven": [
+    null,
+    83.944008,
+    90.312309,
+    96.842087,
+    96.43943,
+    96.406639
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantuüm satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.216721,
+    92.674049,
+    40.078716,
+    null,
+    95.785172
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "auantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.809738,
+    91.429352,
+    89.448364,
+    null,
+    95.929688
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "01)(2)",
+    "sadece düşük şekerli ve benzer düşük kalorılı veya şekersiz ürünler,"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "01)(2)",
+    "sadece düşük şekerli ve benzer düşük kalorılı veya şekersiz ürünler,"
+   ],
+   "dipnot_wl": "(0)(2)",
+   "min_guven": [
+    null,
+    91.767654,
+    91.713211,
+    96.957977,
+    39.650227,
+    41.076736
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 214-219",
+    "p-hidroksibenzoatlar (PHB)",
+    "10",
+    "",
+    "Sanılamacan am halailardaki illimi renal İle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 214-219",
+    "p-hidroksibenzoatlar (PHB)",
+    "10",
+    "",
+    "Sanılamacan am halailardaki illimi renal İle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.16201,
+    90.982658,
+    96.57502,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    92.015923,
+    92.302849,
+    96.88768,
+    94.7659,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "6)",
+    "sadece sülfitle muamele edilmiş meyvelerden yapılan reçel,"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "6)",
+    "sadece sülfitle muamele edilmiş meyvelerden yapılan reçel,"
+   ],
+   "dipnot_wl": "(6)",
+   "min_guven": [
+    null,
+    92.964523,
+    92.682564,
+    96.897095,
+    72.317894,
+    85.449615
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.327072,
+    96.508232,
+    84.71994,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.258942,
+    84.408707,
+    70.008583,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.881104,
+    96.104179,
+    87.175232,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.307922,
+    95.6092,
+    89.078125,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.220856,
+    96.425644,
+    75.486488,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    83.615524,
+    92.365639,
+    87.305771,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

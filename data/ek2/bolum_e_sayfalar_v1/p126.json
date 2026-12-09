@@ -1,0 +1,188 @@
+{
+ "sayfa": 126,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "nen (meg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.425285,
+    91.770012,
+    95.075027,
+    0,
+    96.041855,
+    89.257965
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    89.491936,
+    91.053276,
+    83.208672,
+    null,
+    95.266541
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 520-523",
+    "Alüminyum sülfatlar",
+    "200",
+    "(1) (38)",
+    "sadece kiraz şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    92.498772,
+    92.610222,
+    96.886902,
+    24.448257,
+    96.392754
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "(1)",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    92.954956,
+    91.227951,
+    90.357681,
+    89.718712,
+    96.384689
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.486259,
+    91.817047,
+    96.621246,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    90.971611,
+    96.235168,
+    85.403641,
+    null,
+    96.186058
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.159119,
+    91.354439,
+    47.894356,
+    null,
+    96.349136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.226265,
+    92.046669,
+    96.647659,
+    null,
+    96.247917
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.325081,
+    91.298843,
+    90.54454,
+    null,
+    95.112785
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.237076,
+    71.499359,
+    88.883209,
+    null,
+    96.301422
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

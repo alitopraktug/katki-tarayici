@@ -1,0 +1,170 @@
+{
+ "sayfa": 74,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.028603,
+    92.028625,
+    95.347099,
+    23.818573,
+    96.479424,
+    92.358208
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    "sadece çırpılmış krema analogları"
+   ],
+   "min_guven": [
+    null,
+    93.127731,
+    90.029793,
+    57.478523,
+    77.305267,
+    91.30069
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "30 000",
+    "(1)(4)",
+    ": sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    91.884811,
+    90.195892,
+    80.977791,
+    59.838417,
+    16.060822
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "50 000",
+    "(1)(4)",
+    "sadece otomatik satış makineleri için kullanılan içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    92.542015,
+    91.947929,
+    69.871346,
+    40.863487,
+    91.196938
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    "sadece süt ve krema analogları"
+   ],
+   "min_guven": [
+    null,
+    92.292557,
+    92.237267,
+    65.758835,
+    33.995888,
+    96.007385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "slreslseriler esterleri —",
+    "5 000",
+    "(1)",
+    "sadece krema analogları"
+   ],
+   "min_guven": [
+    null,
+    93.174446,
+    0,
+    20.844261,
+    95.89222,
+    94.956665
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "20 000",
+    "(DD)",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    92.267685,
+    66.367912,
+    53.688183,
+    45.624657,
+    91.546501
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    "sadece süt ve krema analogları"
+   ],
+   "min_guven": [
+    null,
+    84.204521,
+    91.825806,
+    88.954124,
+    null,
+    94.051514
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "500",
+    "",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    91.554375,
+    91.196228,
+    77.316696,
+    null,
+    91.572037
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

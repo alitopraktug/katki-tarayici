@@ -1,0 +1,450 @@
+{
+ "sayfa": 160,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sinırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sinırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.47921,
+    91.269501,
+    94.540787,
+    57.378548,
+    95.93174,
+    83.247162
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 261",
+    "Potasyum asetatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E261",
+    "Potasyum asetatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.58609,
+    90.252716,
+    84.84626,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.138794,
+    90.878357,
+    89.386284,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.976448,
+    96.395699,
+    84.700096,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.279198,
+    95.491638,
+    91.312241,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.165581,
+    96.278587,
+    90.398682,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.030426,
+    93.074203,
+    85.441887,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.149162,
+    91.762955,
+    82.180313,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.253464,
+    96.399979,
+    88.970947,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.742203,
+    92.429825,
+    62.822243,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.805305,
+    94.272217,
+    72.258049,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.629883,
+    93.514626,
+    91.543816,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.224129,
+    94.378487,
+    69.754829,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E4T7I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.326134,
+    75.524368,
+    77.511841,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EH 472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "Ri guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    69.954445,
+    33.376534,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E472d",
+    "Yağ asitlerinin mono- ve digliseritlerinin tartarik asit esterleri —",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E472d",
+    "Yağ asitlerinin mono- ve digliseritlerinin tartarik asit esterleri —",
+    "- YVANtum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    79.922073,
+    81.86219,
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472e",
+    "Yağ asitlerinin mono- ve digliseritlerinin mono- ve diasetil tartarik asit esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472e",
+    "Yağ asitlerinin mono- ve digliseritlerinin mono- ve diasetil tartarik asit esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.545418,
+    91.569527,
+    82.000603,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

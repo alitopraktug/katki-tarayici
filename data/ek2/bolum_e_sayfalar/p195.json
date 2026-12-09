@@ -1,0 +1,521 @@
+{
+ "sayfa": 195,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    94.58403,
+    91.488625,
+    96.407112,
+    50.23468,
+    96.185051,
+    91.12149
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": "(35)",
+   "min_guven": [
+    null,
+    83.163849,
+    96.198807,
+    96.371407,
+    96.330551,
+    96.033684
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    21.684006,
+    95.90255,
+    79.249344,
+    null,
+    95.860596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.039413,
+    91.872673,
+    78.550804,
+    null,
+    95.340736
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    45.579163,
+    90.509995,
+    96.592789,
+    96.435852,
+    96.080025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    38.935097,
+    92.20903,
+    96.986252,
+    96.15686,
+    91.47921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(ii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "160blii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    70.790932,
+    91.92028,
+    96.927536,
+    96.655403,
+    96.146805
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(i)",
+    "Anatto norbiksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "160b(ii)",
+    "Anatto norbiksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    56.881081,
+    91.329117,
+    96.98423,
+    96.6856,
+    91.402298
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubi!",
+    "uantum ss",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubi!",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.091003,
+    47.121307,
+    88.393417,
+    null,
+    96.215652
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": "65)",
+   "min_guven": [
+    null,
+    88.533859,
+    87.022278,
+    96.836357,
+    95.49485,
+    96.078377
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": "(35)",
+   "min_guven": [
+    null,
+    91.583633,
+    91.773987,
+    96.417053,
+    96.784424,
+    82.625618
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.172203,
+    92.585876,
+    82.761749,
+    null,
+    96.253212
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "auantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.276161,
+    91.201988,
+    90.079033,
+    null,
+    95.781631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.26944,
+    95.890968,
+    80.47374,
+    null,
+    96.157791
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 172",
+    "Demir oksitler ve hidroksitler",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 172",
+    "Demir oksitler ve hidroksitler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    31.343536,
+    91.067856,
+    86.381264,
+    null,
+    96.097122
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    91.788986,
+    89.681824,
+    96.625877,
+    96.849693,
+    96.340584
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.945351,
+    90.185989,
+    89.03627,
+    null,
+    96.327591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "66)",
+   "min_guven": [
+    null,
+    92.264778,
+    91.416801,
+    96.33828,
+    96.56041,
+    95.235504
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    92.99794,
+    90.822433,
+    96.205376,
+    96.229523,
+    96.060844
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,44 @@
+{
+ "sayfa": 157,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan Takan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    94.730392,
+    91.535812,
+    95.007652,
+    5.392319,
+    96.512054,
+    89.523643
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 338-452 Polifasfa asit — fosfatlar — di, tri- ve 12 099 (1)(4)",
+  "E 450 (ix) Magnezyum dihidrojen difosfat 12 000 (4) (81)",
+  "E 900 Dimetil polisiloksan 10",
+  "(1): — Katkı maddeleri tek başına vey birlikte kullanılabilir.",
+  "(2): Maksimum miktar, bu maddele n toplamı için geçerlidir ve u miktarlar serbest asi cinsinden ifade edilir.",
+  "(4): — Maksimum miktar P>Os cinsinc n ifade edilir.",
+  "(6D: E 104, E 110, E 124 ve Grup Jİ teki renklendiricilerin topla miktarı, Grup Ill için elirtilen maksimum miktarı geçemez.",
+  "(81): Fosfatların toplam miktarı, E 3: -452 için belirlenen maksir ım miktarı geçemez.",
+  "(94): E I60b(i) (Anatto biksin) ve E — Ob(ii) (Anatto norbiksin)b ikte eklendiğinde; dat yüksek olan bireysel maksimum miktar, toplam miktar olarak",
+  "belirlenir, fakat bu miktar Anat biksin veya Anatto norbiks 1 için ayrı ayrı belirler 1iş maksimum miktarları geçemez.",
+  "06.7 Ön pişirme yapılmı: veya işlenmiş tahıllar",
+  "Grup | Katkı maddeleri",
+  "Cuantum satis prensibine göre",
+  "Grup II kullanımına izin verilen gıda guantum satis",
+  "renklendiricileri",
+  "E 200-202 Sorbik asit — potasyum sorbat 200 (1) (2) sadece polenta",
+  "E 200-202 Sorbik asit — potasyum sorbat 2.000 (1) (2) sadece Semmelknödelteig"
+ ]
+}

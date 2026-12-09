@@ -1,0 +1,440 @@
+{
+ "sayfa": 277,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". , Kategori numara:",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Ri Dipnotlar",
+    "TE Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ". , Kategori numara:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mpe/kg)",
+    "Ri Dipnotlar",
+    "TE Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    18.12233,
+    91.504845,
+    96.082161,
+    42.772141,
+    20.954956,
+    30.582794
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>O5 cinsinc",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>O5 cinsinc",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    0,
+    92.296928,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen —",
+    "ita. ant tsit im",
+    "(ektedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen —",
+    "iktar. Kalıntı tespit edileme",
+    "(ektedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    51.105991,
+    66.609009,
+    91.236374,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ",
+    "ti nniiitin tia",
+    "| miktarı, Grup Ill içi",
+    "belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ",
+    "teki renklendiricilerin topla",
+    "| miktarı, Grup Ill içi",
+    "belirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ", 1",
+   "min_guven": [
+    null,
+    null,
+    52.12505,
+    86.737572,
+    0.919914,
+    95.2173
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.5",
+    "ai ir (eac",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.5",
+    "Bal likörü (Meac",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.383751,
+    80.462265,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    78.768661,
+    96.315498,
+    null,
+    null,
+    92.161301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    34.468414,
+    42.9006,
+    81.445892,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "0)(2)",
+   "min_guven": [
+    null,
+    93.150505,
+    89.482399,
+    96.868851,
+    67.786789,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    92.432777,
+    91.309692,
+    96.891731,
+    95.642403,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit—fosfatlar—di-,tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit—fosfatlar—di-,tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    ""
+   ],
+   "dipnot_wl": "0)(4)",
+   "min_guven": [
+    null,
+    92.118408,
+    67.418068,
+    72.68457,
+    64.707382,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri— sukrogliseritler",
+    "5 000",
+    "(24)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri— sukrogliseritler",
+    "5 000",
+    "(24)",
+    ""
+   ],
+   "dipnot_wl": "(24)",
+   "min_guven": [
+    null,
+    92.993896,
+    83.488091,
+    89.587067,
+    96.569099,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya",
+    "iiit uanitaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    21.611336,
+    48.666763,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tami iin ii t",
+    "| miktarlar serbest asi",
+    "zinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir vet",
+    "| miktarlar serbest asi",
+    "zinsinden ifade edilir."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    94.790672,
+    87.540878,
+    89.650002,
+    37.203964
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksımum miktarlar, mevcut tü SO> içeriği dikkate alınmaz.",
+    "1 anaaan t1",
+    "n miktar olarak SO>(",
+    "2sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksımum miktarlar, mevcut tü SO> içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek topl",
+    "n miktar olarak SO>(",
+    "2sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02 (",
+   "min_guven": [
+    null,
+    null,
+    91.009369,
+    85.672943,
+    52.996193,
+    23.456833
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "| ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    74.433296,
+    60.04623,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen ir",
+    "ta. ainti tsit imt",
+    "ktedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen ir",
+    "<tar. Kalıntı tespit edilemen",
+    "ktedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    0,
+    85.816833,
+    90.753578,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,14 @@
+i Maksimum miktar (mg/l , MR
+Kategori numarası E-kodu Adı veya mg/kg) Dipnotlar Sınırlamalar/istisnalar
+E 962 Aspartam-Asesülfam tuzu (11)a (49) (50)
+E 962 Aspartam-Asesülfam tuzu 2 000 (11D)a (49) (50) sadece çiğnenebilir formdaki takviye edici gıdalar
+E 1201 Polivinilpirolidon gremim sari || sdalar tablet ve kaplanmış tablet formundaki takviye edici
+E 1202 Polivinilpolipirolidon aI sdelar tablet ve kaplanmış tablet formundaki takviye edici
+E 1203 Polivinil alkol (PVA) 18 000 ıı sadece kapsül ve tablet formundaki takviye edici gıdalar
+E 1204 Aa Sadece kapstll ve tablet formundaki takviye edici gıdalar
+Bazik metakrilat kopolimeri 100 000 e çiğnenebilir formdaki takviye edici gıdalar hariç
+Nötr metakrilat kopolimeri 200 000 çiğnenebilir formdaki takviye edici gıdalar hariç
+Anyonik metakrilat kopolimeri 100 000 çiğnenebilir formdaki takviye edici gıdalar hariç
+Polivinilpirolidon-vinil asetat kopolimeri | 100 000 çiğnenebilir formdaki takviye edici gıdalar hariç
+E 1209 Koreli Polietilen glikolaşılı- — | 100 000 m çiğnenebilir formdaki takviye edici gıdalar hariç
+E 1505 3 500 ıı sadece kapsül ve tablet formundaki takviye edici gıdalar

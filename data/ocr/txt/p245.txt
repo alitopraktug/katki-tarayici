@@ -1,0 +1,29 @@
+. Maksimum miktar (mg/l ; ri
+Kategori numarası E-kodu Adı veya me/kg) Dipnotlar Sınırlamalar/istisnalar
+13.1.4.1 Yenidoğan için özel tıbbi amaçlı diyet gıdalar ve yenidoğan için özel formüller
+13.1.1 ve 13.1.2 numaralı kategorilerde izin verilen katkı maddeleri kullanılabilir.
+
+E 339 Sodyum fosfatlar 1000 (1) (4) (20)
+
+E 340 Potasyum fosfatlar İto | (1) (4) (20)
+
+E341 Kalsiyum fosfatlar İtoo0 | (1)(4) (20)
+4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple
+
+E401 Sodyum aljinat beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip
+özel gıda ürünlerinde
+12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya
+
+E 405 Propan-1, 2-diol aljinat 200 doğuştan gelen metabolizma bozukluklukları oları küçük çocuklar
+için amaçlanan özel diyetlerde
+
+E410 Locust bean gum/ Keçiboynuzu gamı 10.000 Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması
+için amaçlanan ürünlerde
+Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya
+
+E412 Guar gam 10 000 '.. aminoasit içeren sıvı formüle sahip ürünlerde
+Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu
+olan, protein malabsorbsiyonu olan veya doğuştan metabolizma
+
+Ed5 Ksantan gam 1200 bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı
+ürünlerde

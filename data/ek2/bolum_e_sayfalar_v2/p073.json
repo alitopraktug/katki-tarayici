@@ -1,0 +1,294 @@
+{
+ "sayfa": 73,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ma",
+    "Dila",
+    "Sınırlamalar/ istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum kan (mg/l veya",
+    "Dila",
+    "Sınırlamalar/ istisnalar"
+   ],
+   "min_guven": [
+    95.847336,
+    90.911491,
+    94.958611,
+    3.832176,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum Satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.47657,
+    95.820793,
+    70.173599,
+    null,
+    91.559074
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit —silikatlar",
+    "10 000",
+    "1)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit —silikatlar",
+    "10 000",
+    "1)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert"
+   ],
+   "min_guven": [
+    null,
+    93.136124,
+    89.359528,
+    76.605888,
+    23.08197,
+    72.4627
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.821442,
+    90.460388,
+    86.689667,
+    null,
+    72.364197
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bir",
+    "t uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bir",
+    "«te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.818344,
+    75.12661,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tı",
+    "ami iin iii u mita",
+    "ar serbest asit olar",
+    ": ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tı",
+    "lamı için geçerlidir ve bu mikta",
+    "ar serbest asit olar",
+    ": ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.015648,
+    25.261391,
+    65.908821,
+    88.487816
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsinden i:",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsinden i:",
+    "de edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    33.313805,
+    96.304031,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde fi",
+    "mntasn imi snuuna",
+    "11 olarak bulunabil",
+    "-"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde fi",
+    "mentasyon işlemi sonucunda do",
+    "11 olarak bulunabil",
+    "-"
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.949577,
+    81.398354,
+    45.35244,
+    24.766228
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "ti suunun uaatinimasinin a",
+    "lından eşdeğer mit",
+    "arda yerine eklenen suda"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "tı suyunun uzaklaştırılmasının a",
+    "lından eşdeğer mit",
+    "arda yerine eklenen suda"
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.792152,
+    51.265564,
+    36.969406,
+    90.771378
+   ]
+  },
+  {
+   "hucreler": [
+    "01.8",
+    "i aagari, iece bi",
+    "azlatıcıları dâhil",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.8",
+    "Süt analogları, içecek bı",
+    "azlatıcıları dâhil",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.777794,
+    79.302933,
+    79.302933,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    23.173256,
+    96.394562,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

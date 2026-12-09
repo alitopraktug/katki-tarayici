@@ -1,0 +1,33 @@
+: Maksimum miktar (mg/l . e
+Kategori numarası veya me/ke) Dipnotlar Sınırlamalar/istisnalar
+
+(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir
+SO» içeriği dikkate alınmaz.
+
+(4): Maksimum miktar P>05 cinsinden ifade edilir.
+
+(5): E 214-219: p-hidroksibenzoatlar (PHB), maximum 300 mg/kg
+
+(119): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir.
+
+(41): — Yağüzerinden ifade edilir.
+
+(46): — Toplam karnosol ve karnosik asit cinsinden
+
+(49): Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum
+kullanım miktarlarına göre belirlenir.
+
+(50): — Hem E951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz.
+
+(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.
+
+(25). E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l'yi geçemez.
+
+(60): — Steviol eşdeğerleri olarak ifade edilir.
+
+(60): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup III için belirtilen maksimum miktarı geçemez.
+
+(73): — Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 300 mg/kg'dır.
+
+(94): — E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak
+belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez.

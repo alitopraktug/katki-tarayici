@@ -1,0 +1,296 @@
+{
+ "sayfa": 159,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adi",
+    "Maksimum miktar (mg/| veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.221001,
+    92.398071,
+    72.736931,
+    0,
+    96.429596,
+    89.519913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — propiyonatlar",
+    "1000",
+    "(1) (6)",
+    "sadece hazır ambalajlı ekmek"
+   ],
+   "min_guven": [
+    null,
+    93.156586,
+    92.165497,
+    87.1278,
+    69.638802,
+    95.645874
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "20 000",
+    "(1)4)",
+    "Fi yi sadece soda ekmeği (sodyum bikarbonatlı ekmek)"
+   ],
+   "min_guven": [
+    null,
+    93.049492,
+    91.060608,
+    92.435867,
+    28.470093,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450",
+    "Difosfatlar ,",
+    "12 000",
+    "4)",
+    "sadece pizza, kiş, tart ve benzeri ürünler için baz olarak kullanılan hazır ambalajlı soğutulmuş/dondurulmuş maya bazlı hamurlar"
+   ],
+   "min_guven": [
+    null,
+    40.308838,
+    52.845734,
+    90.27948,
+    73.644768,
+    91.142891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "15 000",
+    "(4) (80)",
+    "sadece pizza hamuru (dondurulmuş veya soğutulmuş) ve “tortilla”"
+   ],
+   "min_guven": [
+    null,
+    90.346657,
+    91.510361,
+    87.906708,
+    56.461311,
+    95.588867
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "3 000",
+    "(1)",
+    "kategori 7.1.1 ve 7.1.2 kapsamında yer alan ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    93.211006,
+    81.726646,
+    82.549057,
+    82.141052,
+    92.479752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "4 000",
+    "",
+    "kategori 7.1.1 ve 7.1.2 kapsamında yer alan ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    92.705841,
+    91.457565,
+    85.380386,
+    null,
+    92.952766
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(Dr — Katkı maddeleri tek başına veyi",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    3.319153,
+    96.252861,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele",
+    "n toplamı için geçerlidir ve",
+    "u miktarlar serbest asit",
+    "olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    90.210426,
+    89.235291,
+    96.347679
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Oş cinsind",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    29.01165,
+    92.732094,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6): — Propiyonik asit ve tuzları, İyi Ü",
+    "stim Uygulamalarını/GMP 1",
+    "kiben gerçekleşen fern",
+    "2ntasyon işlemi sonucu bazı fermente ürünlerde bulunabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.563732,
+    50.19865,
+    79.523186,
+    16.96669
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E 33",
+    "-452 için belirlenen maksim",
+    "im miktarı geçemez.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    82.455978,
+    91.005798,
+    80.798927,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "071.1",
+    "Türk Gıda Kodeksi",
+    "ikmek ve Ekmek Çeşitleri Tebliği'ndı",
+    "yer alan ekmek, ekşi hamı",
+    "r ekmeği, tam buğday",
+    "ekmeği, tam buğday unlu ekmek, kepekli ekmek"
+   ],
+   "min_guven": [
+    41.389347,
+    93.003494,
+    55.188011,
+    91.48613,
+    91.481987,
+    95.857948
+   ]
+  },
+  {
+   "hucreler": [
+    "071.11",
+    "Ambalajsız olarak p",
+    "yasaya arz edilen ürünler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    0,
+    78.308716,
+    96.237328,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "07.1.1.2",
+    "Hazır ambalajlı ola",
+    "ik piyasaya arz edilen ürünler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    83.899948,
+    30.986145,
+    87.301575,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.133179,
+    96.035217,
+    90.153458,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

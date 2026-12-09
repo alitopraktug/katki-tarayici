@@ -1,0 +1,278 @@
+{
+ "sayfa": 197,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m7",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-ködu",
+    "Adı",
+    "Mae aaa maka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.954224,
+    72.846924,
+    78.440048,
+    0,
+    96.369858,
+    91.187897
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.226006,
+    89.738235,
+    71.214912,
+    null,
+    90.121826
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(37)",
+   "min_guven": [
+    null,
+    93.070595,
+    91.871231,
+    96.52536,
+    81.108391,
+    96.275826
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satiş",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.61058,
+    92.191933,
+    74.235947,
+    null,
+    95.870773
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(37)",
+   "min_guven": [
+    null,
+    93.129524,
+    91.772041,
+    96.8619,
+    96.353157,
+    96.269958
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(3D)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(3D)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(37)",
+   "min_guven": [
+    null,
+    93.273964,
+    90.633789,
+    96.516541,
+    24.78138,
+    96.262932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "bone ilerin veklorofilinlerin bakır",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E141",
+    "bone ilerin veklorofilinlerin bakır",
+    "guantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    54.787903,
+    10.663536,
+    66.314575,
+    null,
+    96.360275
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E15İ",
+    "Brilliant Black PN",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": "(37)",
+   "min_guven": [
+    null,
+    28.966789,
+    96.33699,
+    96.884315,
+    92.828697,
+    96.288445
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.918404,
+    96.642395,
+    69.596077,
+    null,
+    96.326103
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.60099,
+    63.161449,
+    39.107994,
+    null,
+    96.102097
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

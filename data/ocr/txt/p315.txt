@@ -1,0 +1,8 @@
+Taşıpclan E Taşıyıcının eklenebileceği gıda katkı
+E 432 — E 436 Köpüklenmeyi önleyiciler
+E 460 guantum satis Tüm gıda katkı maddeleri
+E461 Metil selüloz
+E 462 Etil selüloz HE
+E 472e digliseritlerinin mono- ve diasetil
+tartarik asit esterleri
+E 1404 guanlum satis Tüm gıda katkı maddeleri

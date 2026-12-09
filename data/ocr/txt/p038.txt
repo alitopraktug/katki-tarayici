@@ -1,0 +1,16 @@
+OG) E310 —320: Propil gallat, TBHO ve BHA
+E - kodu Adı
+E 310 Propil gallat
+E 319 Tersinir-bütil hidrokinon (TBHO)
+E 320 Bütillendirilmiş hidroksianisol (BHA)
+(i) E338 — 341, E 343 ve E 450 — 452: Fosforik asit — fosfatlar—di-,tri-ve polifosfatlar
+E - kodu Adı
+E 338 Fosforik asit
+E 339 Sodyum fosfatlar
+E 340 Potasyum fosfatlar
+E 341 Kalsiyum fosfatlar
+E 343 Magnezyum fosfatlar
+E 450 Difosfatlar (')
+E 451 Trifosfatlar
+E 452 Polifosfatlar
+() E 450 (ix) kodlu katkı maddesini kapsamamaktadır.

@@ -1,0 +1,22 @@
+{
+  "kaynak": "TGK Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği (RG 26.01.2017, 29960 Mük.) Ek-1 – metin Tarım ve Orman Bakanlığı sayfasından alındı",
+  "kaynak_url": "https://www.tarimorman.gov.tr/Konu/2023/Toplu_Tuketim_Yerlerinde_Alerjen_Bildirimi",
+  "erisim_tarihi": "2026-12-09",
+  "not": "Yönetmeliğin Resmî Gazete ek PDF'i indirilemedi (zaman aşımı); metin Bakanlık sayfasından. 2024 değişikliklerinin Ek-1'i etkileyip etkilemediği doğrulanmadı.",
+  "alerjenler": [
+    { "no": 1, "id": "gluten", "ad": "Gluten içeren tahıllar", "tam_metin": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri", "off": ["en:gluten"] },
+    { "no": 2, "id": "kabuklular", "ad": "Kabuklular", "tam_metin": "Kabuklular (Crustacea) ve bunların ürünleri", "off": ["en:crustaceans"] },
+    { "no": 3, "id": "yumurta", "ad": "Yumurta", "tam_metin": "Yumurta ve yumurta ürünleri", "off": ["en:eggs"] },
+    { "no": 4, "id": "balik", "ad": "Balık", "tam_metin": "Balık ve balık ürünleri", "off": ["en:fish"] },
+    { "no": 5, "id": "yerfistigi", "ad": "Yerfıstığı", "tam_metin": "Yerfıstığı ve yerfıstığı ürünleri", "off": ["en:peanuts"] },
+    { "no": 6, "id": "soya", "ad": "Soya", "tam_metin": "Soya fasulyesi ve soya fasulyesi ürünleri", "off": ["en:soybeans"] },
+    { "no": 7, "id": "sut", "ad": "Süt (laktoz dahil)", "tam_metin": "Süt ve süt ürünleri (laktoz dahil)", "off": ["en:milk"] },
+    { "no": 8, "id": "sert_kabuklu", "ad": "Sert kabuklu meyveler (fındık, badem, ceviz…)", "tam_metin": "Sert kabuklu meyveler: Badem, fındık, ceviz, kaju fıstığı, pikan cevizi, brezilya fındığı, antep fıstığı, macadamia fındığı ve Queensland fındığı ve bunların ürünleri", "off": ["en:nuts"] },
+    { "no": 9, "id": "kereviz", "ad": "Kereviz", "tam_metin": "Kereviz ve kereviz ürünleri", "off": ["en:celery"] },
+    { "no": 10, "id": "hardal", "ad": "Hardal", "tam_metin": "Hardal ve hardal ürünleri", "off": ["en:mustard"] },
+    { "no": 11, "id": "susam", "ad": "Susam", "tam_metin": "Susam tohumu ve susam tohumu ürünleri", "off": ["en:sesame-seeds"] },
+    { "no": 12, "id": "sulfit", "ad": "Kükürt dioksit ve sülfitler", "tam_metin": "Kükürt dioksit ve sülfitler (tüketime hazır ürünlerde toplam SO2 cinsinden 10 mg/kg veya 10 mg/L'den fazla olanlar)", "off": ["en:sulphur-dioxide-and-sulphites"], "e_kodlari": ["E220","E221","E222","E223","E224","E225","E226","E227","E228"], "e_kodlari_kaynagi": "Ek-1 kod vermez; E220-E228 eşleştirmesi Claude çıkarımı, doğrulanmalı" },
+    { "no": 13, "id": "aci_bakla", "ad": "Acı bakla (lupin)", "tam_metin": "Acı bakla ve acı bakla ürünleri", "off": ["en:lupin"] },
+    { "no": 14, "id": "yumusakcalar", "ad": "Yumuşakçalar", "tam_metin": "Yumuşakçalar ve ürünleri", "off": ["en:molluscs"] }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+ "sayfa": 163,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan kap (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.29129,
+    90.836205,
+    93.598335,
+    0,
+    96.387283,
+    90.227859
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifeailar — fosfatlar — di-, tri- ve",
+    "20 000",
+    "(1) (4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.274551,
+    0,
+    83.357964,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "15 000",
+    "(4) (81)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.054344,
+    91.617554,
+    89.711914,
+    96.085045,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.707581,
+    96.502274,
+    96.773575,
+    95.81926,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1I, 2-diol aljinat",
+    "2000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.44635,
+    0,
+    82.000755,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "3 000",
+    "()",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.558609,
+    78.504959,
+    89.242477,
+    24.031136,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Kalaoaliseritler sukroz esterleri —",
+    "10 000",
+    "a)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    34.071648,
+    0,
+    92.808464,
+    37.65583,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "10 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.49955,
+    90.628967,
+    71.271133,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    35.528572,
+    41.940235,
+    72.537491,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.721306,
+    90.56073,
+    88.188766,
+    34.708908,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E483",
+    "Sicaril tartarat",
+    "4 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.124672,
+    37.502609,
+    68.79303,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 491-495 Sorbitan esterleri 10 000 Id)"
+ ]
+}

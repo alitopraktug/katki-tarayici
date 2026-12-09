@@ -1,0 +1,24 @@
+E - kodu Adı
+E 444 Sukroz asetat izobütirat
+E 445 Ağaç reçinesinin gliserol esterleri
+E 450 Difosfatlar
+E451 Trifosfatlar
+E 452 Polifosfatlar
+E 456 Potasyum poliaspartat
+E 459 Beta-siklodekstrin
+E 460 Selüloz l
+E 461 Metil selüloz
+E 462 Etil selüloz
+E 463 Hidroksipropil selüloz
+E 463a Düşük sübstitüe hidroksipropil selüloz (L-HPC)
+E 464 Hidroksipropil metil selüloz
+E 465 Etil metil selüloz
+E 466 Sodyum karboksi metil selüloz, Selüloz gam
+E 468 Çapraz-bağlı sodyum karboksi metil selüloz, çapraz bağlı selüloz gam
+E 469 Enzimatik hidrolize karboksi metil selüloz, Enzimatik hidrolize selüloz
+gam
+E 470a Yağ asitlerinin sodyum, potasyum ve kalsiyum tuzları
+E 470b Yağ asitlerinin magnezyum tuzları
+E 471 Yağ asitlerinin mono- ve digliseritleri
+E 472a Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri
+E 472b Yağ asitlerinin mono- ve digliseritlerinin laktik asit esterleri

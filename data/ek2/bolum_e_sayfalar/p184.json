@@ -1,0 +1,305 @@
+{
+ "sayfa": 184,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimn mia (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.52507,
+    92.664284,
+    96.181335,
+    3.051483,
+    96.78067,
+    91.726982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    "sadece yenilebilir kılıflar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    "sadece yenilebilir kılıflar"
+   ],
+   "dipnot_wl": "(62)",
+   "min_guven": [
+    null,
+    92.333572,
+    92.770691,
+    96.838837,
+    96.884499,
+    95.969994
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece yenilebilir kılıflar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece yenilebilir kılıflar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.883255,
+    91.75531,
+    96.862717,
+    null,
+    95.942528
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "uantum satis",
+    "",
+    "sadece su aktivitesi 0,6'dan yüksek olan kollajen bazlı kılıflar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "guantum satis",
+    "",
+    "sadece su aktivitesi 0,6'dan yüksek olan kollajen bazlı kılıflar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.124168,
+    92.03566,
+    90.997604,
+    null,
+    92.00267
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202, 214-219",
+    "Sara ao Bolasyum sorbat;",
+    "1 000",
+    "1)02)",
+    "Kan inin jelatin kaplamaları (pişmiş, kürlenmiş veya"
+   ],
+   "hucreler_ham": [
+    "",
+    "asla",
+    "Sara ao Bolasyum sorbat;",
+    "1 000",
+    "1)02)",
+    "Kan inin jelatin kaplamaları (pişmiş, kürlenmiş veya"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    30.07428,
+    0,
+    74.945755,
+    37.734001,
+    2.044632
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifosfa asit — fosfatlar — di-, tri- ve",
+    "4 000",
+    "(1)(4)",
+    "sadece et için kaplama ajanı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolifosfa asit — fosfatlar — di-, tri- ve",
+    "4 000",
+    "(1)(4)",
+    "sadece et için kaplama ajanı olarak"
+   ],
+   "dipnot_wl": "(4)",
+   "min_guven": [
+    null,
+    92.601425,
+    0,
+    84.959427,
+    62.412827,
+    96.417068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "12 600",
+    "(4) (89)",
+    "sadece sosisler için doğal kılıflar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "12 600",
+    "(4) (89)",
+    "sadece sosisler için doğal kılıflar"
+   ],
+   "dipnot_wl": "(4) (89)",
+   "min_guven": [
+    null,
+    90.40255,
+    96.324059,
+    95.729958,
+    90.93898,
+    90.575783
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): — Katkı maddeleri tek başına veya",
+    "siit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): — Katkı maddeleri tek başına veya",
+    "»irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    53.707108,
+    52.135254,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tami iin ii",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve |",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    93.549164,
+    63.6702,
+    56.333122,
+    96.122437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsind",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsind",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    40.005489,
+    53.056213,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İİİ",
+    "i nniiiin ta",
+    "miktarı, Grup IN için",
+    "2lirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İİİ",
+    "eki renklendiricilerin toplar",
+    "miktarı, Grup IN için",
+    "2lirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    61.539272,
+    90.962303,
+    32.854248,
+    37.1031
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

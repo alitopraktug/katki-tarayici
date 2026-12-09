@@ -1,0 +1,21 @@
+; Maksimum miktar (mg/l : NR
+Kategori numarası E-kodu Adı veya mg/kg) Dipnotlar Sınırlamalar/istisnalar
+E 310-320 Propil gallat, TBHO ve BHA sadece ön pişirme yapılmış tahıllar
+E471 Yağ asitlerinin mono- ve digliseritleri anantim sadi sadece yarı pişmiş pirinç
+E472a Yağ asitlerinin mono- ve uanfüm Satis sadece yarı pişmiş pirinç
+digliseritlerinin asetik asit esterleri 7
+E 481-482 Stearol-2-laktilatlar 4 000 sadece yarı pişmiş pirinç
+(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir.
+07 Fırıncılık ürünleri
+OZ7.1 Ekmek ve ekmek çeşitleri
+Katkı maddeleri aaıım kategori 7.1.1 ve 7.1.2 kapsamındaki ürünler hariç
+ali azminin O Panama sadece mah neki
+sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar
+i He acit ekmeği, kısmen pişirilmiş perakende satış için amaçlanan hazır
+E-200.202 Sorbik asit potasyum sorbat 2 000 (1)(2) ambalajlı fırıncılık ürünleri ve perakende satış için amaçlanan enerjisi
+azaltılmış ekmek
+E 280-283 Propiyonik asit — propiyonatlar (1) (6) sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği
+sadece enerjisi azaltılmış ekmek, kısmen pişirilmiş hazır ambalajlı
+E 280-283 Propiyonik asit — propiyonatlar 2 000 (1)(6) ekmek, hazır ambalajlı sandviç ekmeği, tortilla ve hazır
+ambalajlı polsebrad, böller ve dansk flutes

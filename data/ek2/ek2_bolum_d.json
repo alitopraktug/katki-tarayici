@@ -1,0 +1,1378 @@
+{
+ "kaynak": "TGK Gıda Katkı Maddeleri Yönetmeliği EK-II Bölüm D, s.43-54 (çizgi tespiti + OCR)",
+ "kayit_sayisi": 149,
+ "tekrar": [],
+ "kategoriler": [
+  {
+   "no": "00",
+   "ad": "Tüm gıda kategorileri (özellikle belirtilmedikçe, bebek ve küçük çocuklar için gıdalar hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01",
+   "ad": "Süt ürünleri ve analogları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.1",
+   "ad": "Aromalandırılmamış pastorize ve sterilize (UHT dâhil) süt",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.2",
+   "ad": "Aromalandırılmamış fermente süt ürünleri, fermantasyondan sonra ısıl işlem görmemiş doğal aromalandırılmamış yayık altı dâhil (sterilize yayık altı hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.3",
+   "ad": "Fermantasyondan sonra ısıl işlem görmüş, aromalandırılmamış fermente süt ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.4",
+   "ad": "Aromalandırılmış fermente süt ürünleri, ısıl işlem görmüş ürünler dâhil",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.5",
+   "ad": "Türk Gıda Kodeksi Koyulaştırılmış Süt ve Süttozu Tebliği'nde tanımlanan koyulaştırılmış süt ve süttozu",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.6",
+   "ad": "Krema ve toz krema",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.6.1",
+   "ad": "Aromalandırılmamış pastörize krema (yağı azaltılmış kremalar hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.6.2",
+   "ad": "Aromalandırılmamış, fermentasyonu devam eden krema ürünleri ve 9420'den az yağ içeren ikame ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.6.3",
+   "ad": "Diğer kremalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7",
+   "ad": "Peynir ve peynir ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 43
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.1",
+   "ad": "Olgunlaştırılmamış peynirler (kategori 16 kapsamındaki ürünler hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.2",
+   "ad": "Olgunlaştırılmış peynir",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.3",
+   "ad": "Yenilebilir peynir kabuğu",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.4",
+   "ad": "Peynir altı suyu peynirleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.5",
+   "ad": "İşlenmiş peynir (Eritme peyniri dâhil)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.7.6",
+   "ad": "Peynir ürünleri (kategori 16 kapsamındaki ürünler hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.8",
+   "ad": "Süt analogları, içecek beyazlatıcıları dâhil",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "01.9",
+   "ad": "Yenilebilir kazeinatlar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02",
+   "ad": "Katı yağlar ve sıvı yağlar ve katı ve sıvı yağ emülsiyonları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02.1",
+   "ad": "Temel olarak susuz katı ve sıvı yağlar (sadeyağ hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02.2",
+   "ad": "Ağırlıklı olarak yağ-içinde-su tipi katı ve sıvı yağ emülsiyonları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02.2.1",
+   "ad": "Tereyağı ve konsantre tereyağı ve sıvı tereyağı ve sadeyağ",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02.2.2",
+   "ad": "Türk Gıda Kodeksi Sürülebilir Yağlar / Margarin ve Yoğun Yağlar Tebliği'nde tanımlanan sürülebilir yağlar dâhil olmak üzere diğer katı ve sıvı yağ emülsiyonları Sıvı emülsiyonlar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 44
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "02.3",
+   "ad": "Tavalar için püskürtülebilir bitkisel yağ",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "03",
+   "ad": "Yenilebilir buzlar ve Dondurma",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04",
+   "ad": "Meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.1",
+   "ad": "İşlenmemiş meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.1.1",
+   "ad": "Bütün haldeki taze meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.1.2",
+   "ad": "Soyulmuş, kesilmiş ve dilimlenmiş meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.1.3",
+   "ad": "Dondurulmuş meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2",
+   "ad": "İşlenmiş meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.1",
+   "ad": "Kurutulmuş meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.2",
+   "ad": "Sirke, yağ veya salamura içindeki meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.3",
+   "ad": "Teneke veya cam ambalajdaki meyve ve sebzeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.4",
+   "ad": "Meyve ve sebze preparatları, kategori 5.4 kapsamındaki ürünler hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.4.1",
+   "ad": "Meyve ve sebze preparatları (komposto hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.4.2",
+   "ad": "Komposto, kategori 16 kapsamında yer alan ürünler hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 45
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.5",
+   "ad": "Reçel, jöle ve marmelatlar ve benzer ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.5.1",
+   "ad": "“Türk Gıda Kodeksi Reçel, Jöle, Marmelat ve Tatlandırılmış Kestane Püresi Tebliği” nde tanımlanan ekstra reçel, ekstra geleneksel reçel, geleneksel reçel, geleneksel marmelat ve ekstra jöle",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.5.2",
+   "ad": "“Türk Gıda Kodeksi Reçel, Jöle, Marmelat ve Tatlandırılmış Kestane Püresi Tebliği” nde tanımlanan reçel, jöle, marmelat ve tatlandırılmış kestane püresi",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.5.3",
+   "ad": "Diğer benzeri sürülebilir meyve ve sebze ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.5.4",
+   "ad": "Sert kabuklu meyvelerin ezmeleri ve sürülebilir ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "04.2.6",
+   "ad": "İşlenmiş patates ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "05",
+   "ad": "Şekerlemeler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "05.1",
+   "ad": "“Türk Gıda Kodeksi Kakao ve Çikolata Ürünleri Tebliği” kapsamında yer alan kakao ve çikolata ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "05.2",
+   "ad": "Diğer şekerlemeler, nefes tazeleyici minik şekerlemeler dâhil",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "05.3",
+   "ad": "Sakız",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "05.4",
+   "ad": "Süslemeler, kaplamalar ve dolgular, kategori 4.2.4 kapsamında yer alan meyve bazlı dolgular hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06",
+   "ad": "Tahıllar ve tahıl ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.1",
+   "ad": "Bütün veya kırık, tahıl veya tahıl gevreği",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.2",
+   "ad": "Unlar ve diğer öğütülmüş ürünler ve nişastalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 46
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.2.1",
+   "ad": "Unlar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.2.2",
+   "ad": "Nişastalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.3",
+   "ad": "Kahvaltılık tahıllar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.4",
+   "ad": "Makarna",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.4.1",
+   "ad": "Taze makarna",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.4.2",
+   "ad": "Kuru makarna",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.4.3",
+   "ad": "Taze ön pişirilme yapılmış makarna",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.4.5",
+   "ad": "Dolgu makarnanın dolguları (ravioli ve benzeri)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.5",
+   "ad": "Noodle",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.6",
+   "ad": "Yağ, un ve yumurta karışımı yarı-akışkan hamur (Batters)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "06.7",
+   "ad": "Ön pişirme yapılmış veya işlenmiş tahıllar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07",
+   "ad": "Fırıncılık ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 47
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.1",
+   "ad": "Ekmek ve ekmek çeşitleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.1.1",
+   "ad": "Türk Gıda Kodeksi Ekmek ve Ekmek Çeşitleri Tebliği'nde yer alan ekmek, ekşi hamur ekmeği, tam buğday ekmeği, tam buğday unlu ekmek, kepekli ekmek",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.1.1.1",
+   "ad": "Ambalajsız olarak piyasaya arz edilen ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.1.1.2",
+   "ad": "Hazır ambalajlı olarak piyasaya arz edilen ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.1.2",
+   "ad": "Pain courant français; Friss büzakenyör, feh&r €s felbarna kenyerek",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "07.2",
+   "ad": "Hafif fırıncılık ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08",
+   "ad": "Et",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.1",
+   "ad": "Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği kapsamında tanımlanan çiğ et (hazırlanmış et karışımları hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.2",
+   "ad": "Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği kapsamında tanımlanan hazırlanmış et karışımları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3",
+   "ad": "Et ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.1",
+   "ad": "Isıl işlem görmemiş et ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.2",
+   "ad": "Isıl işlem görmüş et ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.3",
+   "ad": "Et için süslemeler, kaplamalar ve kılıflar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.4",
+   "ad": "Nitrit ve Nitratlarla ilgili özel hükümler içeren geleneksel kürlenmiş et ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 48
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.4.1",
+   "ad": "Daldırma yöntemi ile kürlenmiş geleneksel ürünler (Nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren bir kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.4.2",
+   "ad": "Geleneksel kuru kürlenmiş ürünler (Kuru kürleme işlemi; nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren kür karışımının et yüzeyine kuru olarak uygulanmasının ardından, stabilizasyon/olgunlaştırma periyodu ile devam eder)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "08.3.4.3",
+   "ad": "Diğer geleneksel kürlenmiş ürünler (Daldırma ve kuru kürleme işlemlerinin birlikte uygulandığı veya nitrit ve/veya nitratın bileşik bir ürün içerisinde yer aldığı veya kürleme çözeltisinin pişirme öncesinde ürünün içine enjekte edildiği ürünler)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09",
+   "ad": "Balık ve su ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09.1",
+   "ad": "İşlenmemiş balık ve su ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09.1.1",
+   "ad": "İşlenmemiş balık",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09.1.2",
+   "ad": "İşlenmemiş yumuşakçalar ve kabuklular",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09.2",
+   "ad": "İşlenmiş balık ve işlenmiş su ürünleri, yumuşakçalar ve kabuklular dâhil",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "09.3",
+   "ad": "Balık yumurtası",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "10",
+   "ad": "Yumurta ve yumurta ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "10.1",
+   "ad": "İşlenmemiş yumurta",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "10.2",
+   "ad": "İşlenmiş yumurta ve yumurta ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11",
+   "ad": "Şekerler, şuruplar, bal ve sofralık tatlandırıcılar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 49
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11.2",
+   "ad": "Diğer şekerler ve şuruplar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11.3",
+   "ad": "“Türk Gıda Kodeksi Bal Tebliği” nde tanımlanan bal İşlenmemiş arı ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11.4",
+   "ad": "Sofralık tatlandırıcılar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11.4.1",
+   "ad": "Sıvı formdaki sofralık tatlandırıcılar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "11.4.3",
+   "ad": "Tablet formundaki sofralık tatlandırıcılar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12",
+   "ad": "Tuzlar, baharatlar, çorbalar, soslar, salatalar ve protein ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.1",
+   "ad": "Tuz ve tuz ikameleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.1.1",
+   "ad": "Tuz",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.1.2",
+   "ad": "Tuz ikameleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.2",
+   "ad": "Otlar, baharatlar, çeşniler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.2.1",
+   "ad": "Otlar ve baharatlar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.2.2",
+   "ad": "Çeşniler ve lezzet verici soslar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 50
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.3",
+   "ad": "Sirkeler ve seyreltik asetik asit (hacmen ?44-30 oranında su ile seyreltilmiş)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.4",
+   "ad": "Hardal",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.5",
+   "ad": "Çorbalar ve et suları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.6",
+   "ad": "Soslar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.7",
+   "ad": "Salatalar ve sandviç arasına sürülebilir tuzlu / baharatlı soslar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.8",
+   "ad": "Maya ve maya ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "12.9",
+   "ad": "Protein ürünleri, kategori 1.8 kapsamında yer alan ürünler hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13",
+   "ad": "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar Özel tıbbi amaçlı diyet gıdalar Gluten intoleranclı hirevleare tıvonun oıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1",
+   "ad": "Bebek ve küçük çocuklara yönelik gıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.1",
+   "ad": "Bebek formülleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.2",
+   "ad": "Devam formülleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.3",
+   "ad": "Bebek ve küçük çocuk ek gıdaları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.4",
+   "ad": "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 51
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.4.1",
+   "ad": "Yenidoğan için özel tıbbi amaçlı diyet gıdalar ve yenidoğan için özel formüller",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.1.4.2",
+   "ad": "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.2",
+   "ad": "Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan özel tıbbi amaçlı diyet gıdalar ((13.1.4) numaralı kategoride belirtilenler hariç)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.3",
+   "ad": "Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü için diyetin yerini alan gıdalar, Kilo verme amaçlı öğün yerine geçen gıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "13.4",
+   "ad": "| Gluten intoleranslı bireylere uygun gıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14",
+   "ad": "İçecekler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.1",
+   "ad": "Alkolsüz içecekler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.1.2",
+   "ad": "Türk Gıda Kodeksi Meyve Suyu ve Benzeri Ürünler Tebliği'nde tanımlanan meyve nektarları ve benzeri ürünler, Sebze nektarları ve benzeri ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.1.3",
+   "ad": "Aromalandırılmış içecekler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.14",
+   "ad": "Kahve, çay, bitkisel ve meyve infüzyonları, hindiba; çay, bitkisel ve meyve infüzyonları ve hindiba ekstraktları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu ürünlerin karışımları ve hazır/instant karışımları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 52
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.1.4.1",
+   "ad": "Kahve, kahve ekstraktları",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.1.4.2",
+   "ad": "Diğerleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2",
+   "ad": "Alkollü içkiler, alkolsüz ve düşük alkollü benzer ürünler dâhil",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.1",
+   "ad": "Bira ve malt içecekleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.2",
+   "ad": "Zürk Gıda Kodeksi — Şarap Tebliği'nde tanımlanan şarap ve diğer ürünler Alkolsüz şarap benzeri ürünler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.3",
+   "ad": "Elma şarabı ve armut şarabı",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.24",
+   "ad": "Meyve şarabı ve made wine",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.5",
+   "ad": "Bal likörü (Mead)",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.6",
+   "ad": "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde tanımlanan distile alkollü içkiler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.7",
+   "ad": "Türk Gıda Kodeksi Aromatize Şarap, Aromatize Şarap Bazlı İçki ve Aromatize Şarap Kokteyli Tebliği 'nde tanımlanan aromatize şarap ürünleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.7.1",
+   "ad": "Aromatize şaraplar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.7.2",
+   "ad": "Aromatize şarap bazlı içkiler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.7.3",
+   "ad": "Aromatize şarap kokteylleri",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "14.2.8",
+   "ad": "9615'ten az alkol içeren distile alkollü içkiler dâhil diğer alkollü içkiler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 53
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "15",
+   "ad": "Tüketime hazır atıştırmalıklar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "15.1",
+   "ad": "Patates-, tahıl-, un- veya nişasta-bazlı atıştırmalıklar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "15.2",
+   "ad": "İşlenmiş sert kabuklu meyveler",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "16",
+   "ad": "Tatlılar; kategori 1, 3 ve 4 kapsamında yer alan ürünler hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "17",
+   "ad": ". .. Takviye edici gıdalar",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "17.1",
+   "ad": "Katı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "17.2",
+   "ad": "| Sıvı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  },
+  {
+   "no": "18",
+   "ad": "Kategori 1 — 17 kapsamı dışında kalan işlenmiş gıdalar, bebek ve küçük çocuklar için olan gıdalar hariç",
+   "kaynak": {
+    "dosya": "RG_20231013M1-1-1_ekler.pdf",
+    "sayfa": 54
+   },
+   "dogrulama": "ocr_kontrol_bekliyor"
+  }
+ ],
+ "supheli_satirlar": [
+  {
+   "sayfa": 47,
+   "hucreler": [
+    "064.4",
+    "Patates Gnocchi /Patates niyokki"
+   ]
+  },
+  {
+   "sayfa": 50,
+   "hucreler": [
+    "11.1 .",
+    "“Türk Gıda Kodeksi Şeker Tebliği” nde tanımlanan şekerler ve şuruplar"
+   ]
+  },
+  {
+   "sayfa": 50,
+   "hucreler": [
+    "114.2",
+    "Toz formdaki sofralık tatlandırıcılar"
+   ]
+  },
+  {
+   "sayfa": 52,
+   "hucreler": [
+    "141.1",
+    "dürk Gida Kodeksi Meyve Süyü ve Benzeri Ürünler 1ebliği'nde tanımlanan meyve suları, Sebze suları"
+   ]
+  }
+ ]
+}

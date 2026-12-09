@@ -1,0 +1,413 @@
+{
+ "sayfa": 192,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita im1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maas a Takan (mgf",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    92.30265,
+    89.920799,
+    96.364479,
+    0,
+    95.875069,
+    89.619202
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1.2",
+    "erei u",
+    "(akçalar ve kabuklular",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09.1.2",
+    "İşlenmemiş yum",
+    "(akçalar ve kabuklular",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.933228,
+    95.434494,
+    38.933712,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş işlenmemiş yumuşakçalar, kabuklular ve kafadanbacaklılar; tatlandırma amacı dışında"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş işlenmemiş yumuşakçalar, kabuklular ve kafadanbacaklılar; tatlandırma amacı dışında"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.087906,
+    91.256081,
+    84.463516,
+    null,
+    67.786247
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "(3) (10)",
+    "sadece taze, dondurulmuş ve derin dondurulmuş kabuklular : ve kafadanbacaklılar; 80 adet/kg'a kadar Penaeidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "(3) (10)",
+    "sadece taze, dondurulmuş ve derin dondurulmuş kabuklular : ve kafadanbacaklılar; 80 adet/kg'a kadar Penaeidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "dipnot_wl": "(3) (10)",
+   "min_guven": [
+    null,
+    90.24823,
+    92.010712,
+    96.883781,
+    40.514278,
+    32.753754
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    ". . Kükürt dioksit — sülfitler",
+    "200",
+    "(3) (10)",
+    "sadece 80 — 120 adet/kg arası Penaeidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    ". . Kükürt dioksit — sülfitler",
+    "200",
+    "(3) (10)",
+    "sadece 80 — 120 adet/kg arası Penaeidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "dipnot_wl": "(3) (10)",
+   "min_guven": [
+    null,
+    86.290894,
+    24.874962,
+    96.992027,
+    78.455353,
+    88.773712
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler ER",
+    "300",
+    "(3) (10)",
+    "sadece 120 adet/kg üzeri Penaecidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler ER",
+    "300",
+    "(3) (10)",
+    "sadece 120 adet/kg üzeri Penaecidae, Solenoceridae ve Aristaeidae familyasının kabukluları"
+   ],
+   "dipnot_wl": "(3) (10)",
+   "min_guven": [
+    null,
+    93.086174,
+    21.120468,
+    95.852264,
+    53.686218,
+    46.290668
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.045731,
+    95.620285,
+    84.530548,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.351044,
+    90.404243,
+    85.725929,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.34391,
+    92.16021,
+    86.673782,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.84375,
+    96.502068,
+    84.739464,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E33i",
+    "Sodyum sitratlar",
+    "uantum sitis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E33İ",
+    "Sodyum sitratlar",
+    "guantum sütis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    72.6642,
+    91.660454,
+    84.264763,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.879166,
+    92.64286,
+    44.127304,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.115898,
+    93.032967,
+    88.590004,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "DE)",
+    "sadece dondurulmuş ve derin dondurulmuş yumuşakçalar ve kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "DE)",
+    "sadece dondurulmuş ve derin dondurulmuş yumuşakçalar ve kabuklular"
+   ],
+   "dipnot_wl": "1)4)",
+   "min_guven": [
+    null,
+    90.853951,
+    91.246155,
+    78.904129,
+    37.596573,
+    95.998932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "asel (Kal yare cdr EDTA) >",
+    "75",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "asel (Kal yare cdr EDTA) >",
+    "75",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.069481,
+    0,
+    94.033775,
+    null,
+    96.103195
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

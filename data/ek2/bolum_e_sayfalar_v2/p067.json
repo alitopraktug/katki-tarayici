@@ -1,0 +1,372 @@
+{
+ "sayfa": 67,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "BRE vanenz (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.452248,
+    90.757149,
+    95.739235,
+    0,
+    96.063499,
+    89.184265
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit—propiyonatlar",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 280-283",
+    "Propiyonik asit—propiyonatlar",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.185486,
+    89.622536,
+    84.517929,
+    null,
+    96.229095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Toz selüloz",
+    "uantum satis",
+    "",
+    "sadece dilimlenmiş ve rendelenmiş olgunlaştırılmış peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460",
+    "Toz selüloz",
+    "guantum satis",
+    "",
+    "sadece dilimlenmiş ve rendelenmiş olgunlaştırılmış peynir"
+   ],
+   "min_guven": [
+    null,
+    91.490448,
+    96.282852,
+    90.271538,
+    null,
+    91.662865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500(ii)",
+    "Sodyum hidrojen karbonat",
+    "uantum satis",
+    "",
+    "sadece ekşitilmiş sütten yapılmış peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500(ii)",
+    "Sodyum hidrojen karbonat",
+    "guantum satis",
+    "",
+    "sadece ekşitilmiş sütten yapılmış peynir"
+   ],
+   "min_guven": [
+    null,
+    55.315571,
+    96.439484,
+    85.408379,
+    null,
+    92.344025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.96991,
+    90.272415,
+    84.104774,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.825623,
+    96.202148,
+    60.999146,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit—-silikatlar",
+    "10 000",
+    "(0)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert peynirler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit—-silikatlar",
+    "10 000",
+    "(0)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert peynirler"
+   ],
+   "min_guven": [
+    null,
+    93.179794,
+    31.526268,
+    94.753281,
+    59.978706,
+    95.988968
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.275932,
+    89.533394,
+    89.773903,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına veya bir.",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına veya bir.",
+    "<te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.528427,
+    82.683998,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin tı",
+    "iami iin ii i",
+    "miktarlar serbest a",
+    "t cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin tı",
+    "ilamı için geçerlidir ve bı",
+    "miktarlar serbest a",
+    "t cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.918098,
+    29.516045,
+    93.291962,
+    92.813019
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde f",
+    "mntasn imi snu",
+    "ıda doğal olarak b",
+    "unabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde f",
+    "\"mentasyon işlemi sonuc",
+    "ıda doğal olarak b",
+    "unabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    19.978745,
+    51.821865,
+    92.829773,
+    92.409622
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "ti suunun uaatiim",
+    "sının ardından yeri",
+    "2 eşit miktarda eklenen suda"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "İtı suyunun uzaklaştırılm",
+    "sının ardından yeri",
+    "2 eşit miktarda eklenen suda"
+   ],
+   "min_guven": [
+    null,
+    null,
+    75.397598,
+    31.205856,
+    86.203438,
+    82.248276
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(83): E 120 Karminik asit, karmin adlı re alüminyum laklar kullanılamaz.",
+    "niiin aianan",
+    "üminyum laklarda",
+    "gelen alüminyum için maksimum miktar 3,2 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(83): E 120 Karminik asit, karmin adlı re alüminyum laklar kullanılamaz.",
+    "clendiriciden hazırlanan",
+    "üminyum laklarda",
+    "gelen alüminyum için maksimum miktar 3,2 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    18.301529,
+    52.837654,
+    52.837654,
+    55.852188
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 1601 belirlenir, fakat bu miktar Anatto bi",
+    "i natt nisin i sin a natt nisii",
+    "<te eklendiğinde; « için ayrı ayrı belir.",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 1601 belirlenir, fakat bu miktar Anatto bi",
+    "ii) (Anatto norbiksin) bir sin veya Anatto norbiksi:",
+    "<te eklendiğinde; « için ayrı ayrı belir.",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    82.073921,
+    1.187325,
+    85.585159,
+    90.362518
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,188 @@
+{
+ "sayfa": 68,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "lann (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.358307,
+    90.120377,
+    96.077255,
+    24.78196,
+    96.03289,
+    89.069717
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.3",
+    "Yenilebilir peynir ka",
+    "uğu",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.803429,
+    93.000076,
+    91.853142,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.727356,
+    93.089935,
+    96.574989,
+    96.572517,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.582993,
+    91.40789,
+    96.884262,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 180",
+    "Litolrubin BK",
+    "guantum satis",
+    "(67)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.75042,
+    90.012413,
+    89.266632,
+    96.794228,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    81.674553,
+    92.637596,
+    96.945961,
+    91.308212,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    28.40596,
+    91.381516,
+    96.718582,
+    96.712944,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(62): E 104 ve Grup İİT'teki renklendirici",
+    "in toplam miktarı, Grup |",
+    "I'te belirtilen maks",
+    "mum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    20.967636,
+    90.870216,
+    16.545288,
+    75.584106
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(67). E 120 Karminik asit, karmin ve E 18! mg/kg'dır. Diğer alüminyum laklar k",
+    "Litolrubin BK adlı renkk Ilanılamaz.",
+    "1diricilerden hazır!",
+    "nan alüminyum laklardan gelen alüminyum için maksimum miktar 10"
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.827438,
+    30.943535,
+    23.699432,
+    91.786423
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b( belirlenir, fakat bu miktar Anatto bik:",
+    ") (Anatto norbiksin) birlil n veya Anatto norbiksin *",
+    "te eklendiğinde; da çin ayrı ayrı belirler",
+    "a yüksek olan bireysel maksimum miktar, toplam miktar olarak miş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.792336,
+    47.517433,
+    51.364418,
+    95.717636
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

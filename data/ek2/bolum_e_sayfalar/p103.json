@@ -1,0 +1,332 @@
+{
+ "sayfa": 103,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 s m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miray (mg/l veye",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.343498,
+    88.863678,
+    94.739586,
+    0,
+    96.783791,
+    87.239632
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338 -452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1) (4)",
+    ", sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338 -452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1) (4)",
+    ", sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": "((4)",
+   "min_guven": [
+    null,
+    90.643112,
+    84.762932,
+    73.890045,
+    48.585987,
+    25.22699
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "4 000",
+    "(1) (4)",
+    "sadece sebze ürünleri için parlatıcılar AED LAKE TA"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "4 000",
+    "(1) (4)",
+    "sadece sebze ürünleri için parlatıcılar AED LAKE TA"
+   ],
+   "dipnot_wl": "(1) (4)",
+   "min_guven": [
+    null,
+    92.079475,
+    88.745323,
+    72.778564,
+    0,
+    4.27227
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(46)",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(46)",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    93.162224,
+    96.399338,
+    96.365555,
+    96.760452,
+    95.648186
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-I, 2-diol aljinat",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-I, 2-diol aljinat",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.625092,
+    68.331779,
+    87.640701,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "500",
+    "(1)",
+    "sadece hindistan cevizi sütü"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "500",
+    "(1)",
+    "sadece hindistan cevizi sütü"
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    92.080826,
+    91.791267,
+    96.42337,
+    94.11747,
+    96.500099
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2000",
+    "(1)",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2000",
+    "(1)",
+    "sadece mostarda di frutta"
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    91.432846,
+    90.392334,
+    76.048325,
+    77.588791,
+    89.875519
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.228477,
+    90.909569,
+    96.592392,
+    null,
+    91.380112
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    56.736649,
+    96.556732,
+    88.330902,
+    null,
+    96.340034
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E952",
+    "Siklamik asit ve sodyum ve kalsiyum",
+    "250",
+    "(51)",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E952",
+    "Siklamik asit ve sodyum ve kalsiyum",
+    "250",
+    "(51)",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "dipnot_wl": "(51)",
+   "min_guven": [
+    null,
+    87.862,
+    88.752792,
+    96.200432,
+    58.803425,
+    95.8256
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsiyam ye södyu 'm, potasyum ve",
+    "50",
+    "(52)",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalsiyam ye södyu 'm, potasyum ve",
+    "50",
+    "(52)",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    91.568634,
+    0,
+    95.750313,
+    96.949776,
+    96.197739
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalanı ya TAKİM, potasyum ve",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalanı ya TAKİM, potasyum ve",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış ürünler"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    92.770134,
+    0,
+    95.887146,
+    96.65419,
+    95.78022
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

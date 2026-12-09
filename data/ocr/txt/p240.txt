@@ -1,0 +1,2 @@
+Kategori numarası Sınırlamalar/istisnalar
+sadece L(4)-formu; sadece bisküviler ve gevrekler/peksimetler

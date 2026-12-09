@@ -1,0 +1,332 @@
+{
+ "sayfa": 153,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimn kiri (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.991516,
+    83.512459,
+    95.800407,
+    0,
+    91.35984,
+    89.990387
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): Maksimum miktar yağ cinsit",
+    "den ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.945877,
+    91.066574,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu ix kullanım miktarlarına göre £",
+    "n maksimum kullanım mikt lirlenir.",
+    "rt, bunun ana bileşenle",
+    "i olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.008026,
+    36.692814,
+    63.332611,
+    88.561363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50) Hem E 951 hemde E950'ni",
+    "miktarları, Aspartam- Ases",
+    "İfam tuzunun tek başır",
+    "ı veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    92.442322,
+    45.304375,
+    38.395866
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarl",
+    "rı serbest imid cinsinden ifa",
+    "e edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.309822,
+    92.415329,
+    95.677856,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(53): — E 120, E 162 ve E 163 kodlu",
+    "<atkı maddeleri tek başına v",
+    "ya birlikte kullanılabil:",
+    "."
+   ],
+   "min_guven": [
+    null,
+    null,
+    28.550156,
+    10.29213,
+    85.906784,
+    82.948303
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifa",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.401634,
+    96.665131,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4",
+    "Makarna",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.65654,
+    96.366455,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.1",
+    "Taze makarna",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    88.822334,
+    95.865158,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.375366,
+    96.682663,
+    82.884132,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.699135,
+    95.648285,
+    85.412811,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.976189,
+    92.131218,
+    89.116364,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.18541,
+    91.903053,
+    88.641151,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.993996,
+    96.514572,
+    87.540543,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "güudcantuüm satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.924118,
+    87.719856,
+    23.379669,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.328026,
+    60.157925,
+    52.636078,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.2",
+    "E 575 Kuru makarna E",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    87.777733,
+    0,
+    88.326111,
+    87.440353,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece glutensiz makarnalar ve/veya hipoproteik diyetler için amaçlanan makarnalar"
+   ],
+   "min_guven": [
+    null,
+    74.902153,
+    96.391327,
+    null,
+    null,
+    91.729179
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

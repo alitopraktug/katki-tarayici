@@ -1,0 +1,206 @@
+{
+ "sayfa": 130,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Makama irca) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.133774,
+    91.471436,
+    84.444633,
+    0,
+    96.341949,
+    91.508179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9Si",
+    "Aspart: spartam",
+    "2 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    15.60746,
+    25.82869,
+    64.12027,
+    null,
+    95.823463
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "300",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    75.592331,
+    91.998024,
+    96.408867,
+    95.938477,
+    96.116257
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.258659,
+    89.324783,
+    78.852341,
+    null,
+    96.108345
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "ön Neohesperidin DC",
+    "150",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.267899,
+    34.488884,
+    96.829185,
+    null,
+    96.094254
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E961",
+    "Neatam",
+    "65",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    71.448196,
+    62.507126,
+    96.412369,
+    null,
+    94.611977
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    89.949844,
+    90.281013,
+    96.98674,
+    null,
+    95.887093
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    90.890076,
+    91.246323,
+    94.275871,
+    null,
+    95.755653
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu Pp",
+    "1000",
+    "(I1)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.555069,
+    47.515404,
+    89.294533,
+    3.511772,
+    95.763229
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şuru: g Şurup",
+    "600 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.398331,
+    26.085045,
+    94.779816,
+    null,
+    96.334564
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    91.623543,
+    91.23671,
+    94.892937,
+    null,
+    96.108902
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

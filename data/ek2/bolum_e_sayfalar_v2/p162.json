@@ -1,0 +1,320 @@
+{
+ "sayfa": 162,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/I veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.623466,
+    91.531128,
+    96.168976,
+    30.150558,
+    96.023178,
+    90.730453
+   ]
+  },
+  {
+   "hucreler": [
+    "07.2",
+    "afif firicii urur",
+    "ri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "07.2",
+    "Hafif fırıncılık ürür",
+    "ri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.096657,
+    90.050499,
+    0,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    72.919914,
+    96.058159,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.191467,
+    6.219666,
+    87.838425,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(25) (76)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(25) (76)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    39.572113,
+    91.679985,
+    96.969742,
+    92.25885,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    89.840912,
+    90.397095,
+    86.044922,
+    null,
+    96.213501
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(lii)",
+    "Anatto norbiksin",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.023506,
+    96.969681,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "25",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "25",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.661461,
+    91.597267,
+    96.605484,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "(0) (2)",
+    "sadece 0,65'den fazla su aktivitesine sahip ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "(0) (2)",
+    "sadece 0,65'den fazla su aktivitesine sahip ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.132118,
+    92.419685,
+    57.930637,
+    0,
+    91.757317
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece kuru bisküviler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece kuru bisküviler"
+   ],
+   "min_guven": [
+    null,
+    92.764038,
+    83.809654,
+    96.93541,
+    93.087143,
+    95.158844
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "iVoNile acit : — Propiyonik asit — propiyonatlar",
+    "2000",
+    "(0) (6)",
+    "sadece 0,65'den fazla su aktivitesine sahip hazır ambalajlı hafif firıncilik ürünleri (unlu şekerlemeler dâhil)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 280-283 i",
+    "iVoNile acit : — Propiyonik asit — propiyonatlar",
+    "2 000",
+    "(0) (6)",
+    "sadece 0,65'den fazla su aktivitesine sahip hazır ambalajlı hafif firıncilik ürünleri (unlu şekerlemeler dâhil)"
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    77.418571,
+    55.653358,
+    61.286499
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(0)",
+    "sadece kek karışımları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(0)",
+    "sadece kek karışımları"
+   ],
+   "min_guven": [
+    null,
+    93.097641,
+    90.070587,
+    96.574211,
+    52.74221,
+    96.25634
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

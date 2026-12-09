@@ -1,0 +1,398 @@
+{
+ "sayfa": 82,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mirtar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.033241,
+    92.648109,
+    95.878342,
+    0,
+    96.137589,
+    89.790596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 944",
+    "Propan",
+    "uantum satis",
+    "",
+    "sadece tavalar için püskürtülebilir/sprey bitkisel yağ (sadece endüstriyel kullanımlar için) ve püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 944",
+    "Propan",
+    "guantum satis",
+    "",
+    "sadece tavalar için püskürtülebilir/sprey bitkisel yağ (sadece endüstriyel kullanımlar için) ve püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "min_guven": [
+    null,
+    93.006271,
+    95.855225,
+    75.824783,
+    null,
+    91.553589
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyabi",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyabi",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.53632,
+    85.051651,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P205s cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P205s cinsinden",
+    "ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.920982,
+    88.429741,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.41114,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit c",
+    "isinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit c",
+    "sinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.668575,
+    33.471687,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "03.",
+    "eiebiir buar ve",
+    "idurma",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "03.",
+    "Yenilebilir buzlar ve D.",
+    "idurma",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.143417,
+    18.489616,
+    77.6278,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    46.755619,
+    96.233223,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(75)",
+    "sade dondurma hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "(75)",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    23.862709,
+    63.677628,
+    86.465157,
+    96.312866,
+    96.281662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup i",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(25)",
+    "sade dondurma hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(25)",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    91.796593,
+    90.843559,
+    96.541588,
+    95.226463,
+    96.251831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "rup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    32.092422,
+    91.610794,
+    90.294266,
+    null,
+    95.703888
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "",
+    "sade dondurma hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    72.070114,
+    91.975906,
+    96.333534,
+    null,
+    96.41526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "40",
+    "",
+    "sade dondurma hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "40",
+    "",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    90.087456,
+    91.930893,
+    96.756767,
+    null,
+    95.820068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit —fosfatlar—di-,tri-ve polifosfatlar",
+    "1.000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit —fosfatlar—di-,tri-ve polifosfatlar",
+    "1.000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.340057,
+    46.311398,
+    65.856171,
+    51.936325,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-I, 2-diol aljinat",
+    "3000",
+    "",
+    "sadece su bazlı yenilebilir buzlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-I, 2-diol aljinat",
+    "3000",
+    "",
+    "sadece su bazlı yenilebilir buzlar"
+   ],
+   "min_guven": [
+    null,
+    91.778526,
+    39.649269,
+    77.019089,
+    null,
+    96.472054
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

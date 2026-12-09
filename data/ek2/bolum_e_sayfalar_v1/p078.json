@@ -1,0 +1,314 @@
+{
+ "sayfa": 78,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    1.135727,
+    91.02536,
+    95.851959,
+    56.858269,
+    96.526741,
+    91.414261
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    "sadece balık yağı ve deniz yosunu yağı; lard / eritilmiş domuz yağı, sığır, kanatlı, koyun ve domuz yağı; ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar, TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zevtinvağları. brina vağı ve rafine prina vağı haric"
+   ],
+   "min_guven": [
+    null,
+    91.411331,
+    96.44072,
+    96.673805,
+    80.384987,
+    86.575752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "BOR KARLA LA . Yağ asitlerinin mono- ve diglişeritleri",
+    "10 000",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyabları haric"
+   ],
+   "min_guven": [
+    null,
+    91.540886,
+    0,
+    88.827774,
+    null,
+    48.715431
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E472c",
+    "Yağ asitlerinin mono- ve diglişeritlerinin sitrik asit esterleri",
+    "dg uantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar TGK Zeytinyağı ve Pirina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    44.909935,
+    56.446251,
+    3.90448,
+    null,
+    88.71257
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    "sadece kızartma amaçlı katı ve sıvı yağlar"
+   ],
+   "min_guven": [
+    null,
+    92.561028,
+    91.932709,
+    96.243515,
+    null,
+    95.851273
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya |",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.194271,
+    25.693062,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(410): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.627151,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit",
+    "sinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    87.360512,
+    15.552353,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2",
+    "Ağırlıklı olarak yağ-içir",
+    "Je-su tipi katı ve sıvı yağ emülsiyonları",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.930023,
+    89.977997,
+    82.945534,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.1",
+    "Tereyağı, konsantre ter",
+    "yağı, sıvı tereyağı ve sade yağ",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    85.659904,
+    96.255051,
+    96.194603,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "koyun ve keçi sütünden elde edilen tereyağı hariç"
+   ],
+   "min_guven": [
+    null,
+    90.966202,
+    91.611374,
+    90.23362,
+    null,
+    96.505516
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "min_guven": [
+    null,
+    92.817337,
+    91.99939,
+    89.528534,
+    null,
+    91.872116
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Hein asit — fosfatlar —di., tri- ve —",
+    "> 699",
+    "4)",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "min_guven": [
+    null,
+    91.321945,
+    0,
+    75.817139,
+    30.666992,
+    91.839691
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bi",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    89.960449,
+    96.084953,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    18.064461,
+    96.036018,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.2 il",
+    "Türk Gıda Kodeksi Sü Sıvı emülsiyonlar",
+    "'ülebilir Yağlar/Margarin ve Yoğun Ya",
+    ";lar Tebliği'nde tanımlanan sürü!",
+    ":bilir yağlar dâhil",
+    "mak üzere diğer katı ve sıvı yağ emülsiyonları,"
+   ],
+   "min_guven": [
+    6.153297,
+    91.345161,
+    19.435089,
+    22.174751,
+    87.761726,
+    76.001778
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    79.855881,
+    96.471268,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

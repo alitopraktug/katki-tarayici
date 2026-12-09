@@ -1,0 +1,278 @@
+{
+ "sayfa": 77,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mia, (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istişnalar"
+   ],
+   "min_guven": [
+    96.314903,
+    91.963089,
+    96.094398,
+    4.554436,
+    93.276993,
+    27.251747
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304",
+    "e SoLAŞ vr ; Askorbik asidin yağ asidi esterleri",
+    ", guantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    93.145233,
+    0,
+    12.260971,
+    null,
+    92.385735
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 306",
+    ", Tokoferolce zengin ekstrakt",
+    ". guantum satis",
+    "",
+    "TOK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    92.415016,
+    28.740326,
+    0,
+    null,
+    28.961319
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 307",
+    "Alfa-tokoferol",
+    ", guantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    92.82666,
+    89.953094,
+    18.818748,
+    null,
+    92.302444
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 307",
+    "Alfa-tokoferol",
+    "200",
+    "",
+    "sadece rafine zeytinyağı ve riviera zeytinyağı; prina yağı ve rafine prina yağı dâhil"
+   ],
+   "min_guven": [
+    null,
+    92.873726,
+    90.144775,
+    96.856911,
+    null,
+    92.118103
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 308",
+    "Gama-tokoferol",
+    ". guantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    93.167892,
+    89.88913,
+    11.930382,
+    null,
+    90.418343
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 309",
+    "Delta-tokoferol",
+    "dg uantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    70.50209,
+    91.504356,
+    0,
+    null,
+    88.649788
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 310-320",
+    "Propil gallat, TBHO ve BHA PU 8:",
+    "200",
+    "(1) (41)",
+    "sadece ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar (prina yağı hariç) ve lard / eritilmiş domuz yağı, balık yağı, sığır, kanatlı ve koyun yağı"
+   ],
+   "min_guven": [
+    null,
+    54.074333,
+    53.218262,
+    96.546036,
+    0,
+    87.436539
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 321",
+    "NB KAL LE . Bütillendirilmiş hidroksitoluen (BHT)",
+    "100",
+    "(41)",
+    "sadece ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar (prina yağı hariç) ve lard / eritilmiş domuz yağı, balık yağı, sığır, kanatlı ve koyun yağı"
+   ],
+   "min_guven": [
+    null,
+    29.748779,
+    5.284508,
+    96.75708,
+    95.878845,
+    71.397034
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler ves.",
+    "30-000",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    92.803177,
+    15.0737,
+    55.66341,
+    null,
+    75.853882
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis 4",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları haric"
+   ],
+   "min_guven": [
+    null,
+    80.383049,
+    96.931931,
+    19.726448,
+    null,
+    29.868889
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "uantum satis 7",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    90.150436,
+    92.25634,
+    55.742249,
+    null,
+    81.625755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potas sitratlar yum",
+    "Ki uantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları haric"
+   ],
+   "min_guven": [
+    null,
+    91.50824,
+    83.093971,
+    45.279011,
+    null,
+    68.025459
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "; $ Kalsiyum sitratlar",
+    "- guantum satis",
+    "",
+    "TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    93.107742,
+    0,
+    0,
+    null,
+    88.006393
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Kani Bibi traktl iberiye ekstraktları",
+    "30",
+    "(4D (46)",
+    "sadece ısıl işlem görmemiş gıda ürünlerinde kullanılan, bitkisel sıvı yağlar (zetinyağları hariç) ve çoklu doymamış Gi İn Arl : yağ asiti içeriği toplam yağ asitlerinin *615'inden (ağırlıkça (w/w)) daha fazla olan katı yağlar"
+   ],
+   "min_guven": [
+    null,
+    92.958359,
+    13.408539,
+    95.995087,
+    66.9524,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,37 @@
+Gıda katkı Gıda katkı maddesinin Taşıyıcı olarak
+maddesinin | Gıda katkı maddesinin adı Maksimum miktar eklenebileceği besin aşıyıcı Olarak
+hea kullanılabilir mi?
+E kodu öğesi
+Fosforik asit — fosfatlar — di-,| Besin öğesi
+E338-E452 | tri- ve polifosfatlar preparatlarında,40 000 Tüm besin öğeleri
+(Bölüm 6 — Tablo 6) mg/kg P>0s cinsinden
+E 350 Sodyum malatlar Tüm besin öğeleri
+p331 Tüm besin öğeleri
+E 352 Kalsiyum malatlar Tüm besin öğeleri
+F380 Tüm besin öğeleri
+Beta-karoten ve likopen
+preparatlarında 1 000
+me/kg,
+KALI Beta-karoten ve likopen
+E 392 Biberiye ekstraktları Son üründe 5 mg/kg, preparatlarında
+karnosik asit ve
+karnosolun toplamı
+cinsinden
+Aljinik asit — aljinatlar . MR :
+E 400 — E 404 (Bölüm 6 — Tablo 7) Tüm besin öğeleri Evet
+F406 Tüm besin öğeleri Evet
+B407 Tüm besin öğeleri Pyet
+E 407a İşlenmiş eucheuma deniz Tüm besin öğeleri Evet
+yosunu
+E410 ans bean gum/ Eao yannda Tüm besin öğeleri Evet
+E413 Tragacanth / Kitre gamı Tüm besin öğeleri Evet
+E414 Akasya gamı (Gam arabik) Tüm besin öğeleri Evet
+pd Tüm besin öğeleri Bye
+BA Tüm besin öğeleri Pyet
+E418 Jellan gam Tüm besin öğeleri Evet
+E 420 Sorbitol guantum satis Tüm besin öğeleri Evet, sadece taşıyıcı
+olarak
+: . Nk : Evet, sadece taşıyıcı
+E421 Mannitol guantum satis Tüm besin öğeleri
+olarak
+F422 Tüm besin öğeleri Evet

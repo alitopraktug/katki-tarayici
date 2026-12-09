@@ -1,0 +1,350 @@
+{
+ "sayfa": 274,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Marsa aka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.145584,
+    91.354225,
+    95.679253,
+    0,
+    96.449509,
+    90.886627
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(1)",
+    "sadece gazlı içkiler"
+   ],
+   "min_guven": [
+    null,
+    91.001205,
+    91.725937,
+    96.660904,
+    96.034286,
+    96.241943
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 473-474",
+    "yağ Gelişeriler sukroz esterleri —",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    68.309998,
+    0,
+    58.181339,
+    57.467785,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10 .",
+    "",
+    "cidre bouch& hariç"
+   ],
+   "min_guven": [
+    null,
+    92.321243,
+    91.051178,
+    41.484074,
+    null,
+    66.168594
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.885368,
+    91.418442,
+    96.60881,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "600",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    21.938179,
+    96.349007,
+    96.432495,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Bale beda EE Bolasyun ve",
+    "80",
+    "(52)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.425522,
+    0,
+    96.529343,
+    94.018288,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "S0",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.149284,
+    91.08828,
+    62.912136,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "20",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.563248,
+    91.682137,
+    96.841194,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.964005,
+    96.975731,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.889595,
+    91.454758,
+    96.68644,
+    46.644012,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.246109,
+    91.700516,
+    95.565536,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 999",
+    "Kuilaya ekstraktı",
+    "200",
+    "(45)",
+    "cidre bouch& hariç"
+   ],
+   "min_guven": [
+    null,
+    91.699455,
+    90.144623,
+    96.424301,
+    96.210411,
+    61.649281
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): — Katkı maddeleri tek başına veya bi",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.872849,
+    59.032269,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "ıiktarlar serbest asit a",
+    "arak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.257568,
+    91.936707,
+    0,
+    96.337318
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SOz içeriği dikkate alınmaz.",
+    "caynaklardan gelecek toplam",
+    "miktar olarak SO2> cin",
+    "inden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.556557,
+    89.500938,
+    53.846573,
+    78.839928
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05ş cinsinden",
+    "fade edilir.",
+    ">",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    7.173203,
+    96.073364,
+    37.520042,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri",
+    "eya (b) Aspartam eşdeğeri <",
+    "arak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.794388,
+    8.172562,
+    96.546745,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için mz kullanım miktarlarına göre belirle",
+    "<simum kullanım miktarı, bu ir.",
+    "un ana bileşenleri ola",
+    "| Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    55.897236,
+    96.403519,
+    64.689735
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,278 @@
+{
+ "sayfa": 253,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı | Maksimum mitar (mg/l Dipnatlar | Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı | Maksimum mitar (mg/l Dipnatlar | Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.76593,
+    92.091774,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam | 8 |"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam | 8 |"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.264496,
+    66.340088
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    64.806633
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    49.454659
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    48.950378
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    81.751007
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve asesülfam-K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve asesülfam-K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    58.077927
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950 'nin miktarları, Aspartam- asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950 'nin miktarları, Aspartam- asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    74.462135
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5D): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(5D): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    48.37862
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    56.662674
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    16.441208
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E104,E 110, E 124 ve Grup İİİ” teki renklendiricilerin toplam miktarı, Grup II için belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E104,E 110, E 124 ve Grup İİİ” teki renklendiricilerin toplam miktarı, Grup II için belirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    51.89053
+   ]
+  },
+  {
+   "hucreler": [
+    "13.4",
+    "Gluten intolerans",
+    "| bireylere uygun gıdalar"
+   ],
+   "hucreler_ham": [
+    "13.4",
+    "Gluten intolerans",
+    "| bireylere uygun gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.929085,
+    85.700928,
+    94.976845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Bu kategoride bulı",
+    "1an ürünler, ilgili gıda kategorilerinde izin verilen katkı maddelerini de içerebilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "Bu kategoride bulı",
+    "1an ürünler, ilgili gıda kategorilerinde izin verilen katkı maddelerini de içerebilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    52.532623,
+    76.317505
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | | kuru makarna dahil"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | | kuru makarna dahil"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    58.939552
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

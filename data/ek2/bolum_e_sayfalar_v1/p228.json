@@ -1,0 +1,242 @@
+{
+ "sayfa": 228,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Bee nazi (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.166756,
+    92.048882,
+    94.672752,
+    7.069466,
+    96.238846,
+    89.976616
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup Il",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda : . .",
+    "500",
+    "(65)",
+    ",; . . a at pickle sos, relish sos, chutney sos ve piccalilli sos dâhil; domates bazlı soslar hariç"
+   ],
+   "min_guven": [
+    null,
+    35.931847,
+    33.195641,
+    95.511337,
+    96.4842,
+    21.064384
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.159393,
+    91.711655,
+    89.187157,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "inAIŞ Kinolin sarısı",
+    "20",
+    "(64)",
+    "pickle sos, relish sos, chutney sos ve piccalilli sos dâhil; domates bazlı soslar hariç"
+   ],
+   "min_guven": [
+    null,
+    93.22187,
+    0,
+    96.508316,
+    96.644562,
+    89.652718
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "30",
+    "(64)",
+    "sadece pickle sos ve piccalilli sos"
+   ],
+   "min_guven": [
+    null,
+    92.014885,
+    88.888641,
+    96.926674,
+    96.617012,
+    90.744522
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    ". E 160b(i)",
+    "Let Anatto biksin",
+    "30",
+    "(94)",
+    "pickle sos, relish sos, chutney sos ve piccalilli sos dâhil; domates bazlı soslar hariç"
+   ],
+   "min_guven": [
+    null,
+    24.957237,
+    14.510147,
+    96.945297,
+    96.125305,
+    91.39473
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "& E 160blii)",
+    "Loş Anatto norbiksin",
+    "30",
+    "(94)",
+    "pickle sos, relish sos, chutney sos ve piccalilli sos dâhil; domates bazlı soslar hariç"
+   ],
+   "min_guven": [
+    null,
+    0,
+    49.384071,
+    96.907196,
+    96.587761,
+    90.432098
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "50",
+    "",
+    "domates bazlı soslar hariç"
+   ],
+   "min_guven": [
+    null,
+    92.157104,
+    91.435432,
+    96.881935,
+    null,
+    26.829323
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1) (2)",
+    "sadece 460 veya daha fazla yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    92.94014,
+    91.477928,
+    87.625427,
+    36.746181,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "(1)(2)",
+    "sadece 460'tan daha az yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    93.263901,
+    91.937103,
+    66.424774,
+    47.09375,
+    36.521263
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1000",
+    "(1) (2)",
+    "sadece 60 veya daha fazla yağ içeren emülsifiye edilmiş soslar, emülsifiye edilmemiş soslar"
+   ],
+   "min_guven": [
+    null,
+    89.386681,
+    90.557533,
+    92.494362,
+    0,
+    33.788437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik be caller asyum sorbat; Benzoik",
+    "2 000",
+    "(1)(2)",
+    "sadece 460'tan daha az yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    92.466248,
+    12.82917,
+    56.909199,
+    59.148361,
+    30.192856
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece Ve60'tan daha az yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    91.381798,
+    91.780891,
+    78.936958,
+    35.17276,
+    37.150608
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

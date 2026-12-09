@@ -1,0 +1,19 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+06 Tahıllar ve tahıl ürünleri
+06.1 Bütün veya kırık tahıl veya tahıl gevreği
+sadece sago (hint irmiği/bazı hurma ağaçlarının özünden
+E 220-228 Kükürt dioksit — sülfitler 30 (3) çıkarılan ve pirinç gibi kullanılan nişastalı bir madde) ve
+öğütülmüş arpa/frenk arpası
+(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO> cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir
+SO: içeriği dikkate alınmaz.
+06.2 Unlar ve diğer öğütülmüş ürünler ve nişastalar
+06.2.1 Unlar
+Fosforik asit — fosfatlar — di-, tri- .
+E 338-452 ve polifosfatlar 2500 (1)(4) buğday unu hariç
+E 338-452 be nolifoefatlar fosfatlar — di-, tri- 20 000 (1)(4) sadece kendiliğinden kabaran un
+E 450 (ix) Magnezyum dihidrojen difosfat 15 000 (4) (81) sadece kendiliğinden kabaran un
+P320 sein OP sunsun OP | buğday Ni hariç
+(DD): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(4): Maksimum miktar P>035 cinsinden ifade edilir.
+(81): Fosfatların toplam miktarı, E 338-452 için belirlenen maksimum miktarı geçemez.

@@ -1,0 +1,224 @@
+{
+ "sayfa": 289,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar er"
+   ],
+   "hucreler_ham": [
+    ". Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar er"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    23.897392,
+    91.558144,
+    94.830803,
+    53.995434,
+    0,
+    18.310928
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "180",
+    "(61)",
+    "sadece 4615'ten az alkol içeren alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "180",
+    "(61)",
+    "sadece 4615'ten az alkol içeren alkollü içkiler"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.229568,
+    90.690094,
+    96.76963,
+    96.746819,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "100",
+    "(61)",
+    "sadece 15'ten az alkol içeren alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "100",
+    "(61)",
+    "sadece 15'ten az alkol içeren alkollü içkiler"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    48.94735,
+    91.675079,
+    96.42057,
+    96.299355,
+    37.873592
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "",
+    "sadece Ye15'ten az alkol içeren alkollü içkiler ve nalewka na winie owocowym, aromatyzowana nalewka na winie 0Owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winle z soku winogronowego, napöj winny oOwocowy lub miodowy, aromatyzowany napöj winny owocowy lub mMiodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "",
+    "sadece Ye15'ten az alkol içeren alkollü içkiler ve nalewka na winie owocowym, aromatyzowana nalewka na winie 0Owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winle z soku winogronowego, napöj winny oOwocowy lub miodowy, aromatyzowany napöj winny owocowy lub mMiodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.601776,
+    91.394302,
+    96.653954,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "170",
+    "(61)",
+    "sadece 9415'ten az alkol içeren alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "170",
+    "(61)",
+    "sadece 9415'ten az alkol içeren alkollü içkiler"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.920204,
+    84.702766,
+    96.526978,
+    96.532303,
+    90.86528
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "10",
+    "",
+    "sadece 15'ten az alkol içeren alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bfii)",
+    "Anatto norbiksin",
+    "10",
+    "",
+    "sadece 15'ten az alkol içeren alkollü içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    62.448524,
+    91.304062,
+    85.445885,
+    null,
+    22.905205
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.480225,
+    92.884338,
+    96.998688,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    "sadece 9615'ten az alkol içeren alkollü içkiler ve nafewka na winie 0Owocowym, aromatyzowana nalewka na winie Owocowym, nalewka na winie z soku winogronowego, âaromatyzowana nalewka na winie z soku winogronowego, napöj winny Owocowy lub miodowy, aromatyzowany napöj winny owocowy lub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino öwocowe niskoalkoholowe'"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    "sadece 9615'ten az alkol içeren alkollü içkiler ve nafewka na winie 0Owocowym, aromatyzowana nalewka na winie Owocowym, nalewka na winie z soku winogronowego, âaromatyzowana nalewka na winie z soku winogronowego, napöj winny Owocowy lub miodowy, aromatyzowany napöj winny owocowy lub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino öwocowe niskoalkoholowe'"
+   ],
+   "dipnot_wl": "(1) (2)",
+   "min_guven": [
+    null,
+    91.476418,
+    92.136436,
+    96.819351,
+    70.547379,
+    7.659874
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

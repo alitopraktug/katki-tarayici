@@ -1,0 +1,372 @@
+{
+ "sayfa": 158,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "; Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar :",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "; Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar :",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    0,
+    88.919922,
+    95.878998,
+    30.948952,
+    13.324623,
+    36.221867
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)",
+    "sadece ön pişirme yapılmış tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)",
+    "sadece ön pişirme yapılmış tahıllar"
+   ],
+   "min_guven": [
+    null,
+    93.136955,
+    66.595276,
+    96.896713,
+    94.108604,
+    96.024094
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "min_guven": [
+    null,
+    91.3937,
+    63.322071,
+    50.236698,
+    null,
+    95.591499
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "uantum satis",
+    "",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "uanfüm Satis 7",
+    "",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "min_guven": [
+    null,
+    66.714706,
+    91.590363,
+    12.731789,
+    null,
+    96.376526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "4 000",
+    "(2)",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "4 000",
+    "(2)",
+    "sadece yarı pişmiş pirinç"
+   ],
+   "min_guven": [
+    null,
+    92.743019,
+    83.524033,
+    86.092789,
+    96.528603,
+    95.902206
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyi",
+    "sittit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyi",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.004684,
+    50.022743,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele",
+    "1 tam iin ii",
+    "1 miktarlar serbest asi",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele",
+    "1 toplamı için geçerlidir ve",
+    "1 miktarlar serbest asi",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.008041,
+    81.90522,
+    83.364296,
+    47.925282
+   ]
+  },
+  {
+   "hucreler": [
+    "07",
+    "iricii reri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "07",
+    "Fırıncılık ürünleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.917107,
+    95.577286,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "07.1",
+    "Ede ve ee e",
+    "tleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "OZ7.1",
+    "Ekmek ve ekmek çe",
+    "tleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    14.886971,
+    24.391151,
+    56.555866,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    "kategori 7.1.1 ve 7.1.2 kapsamındaki ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    "kategori 7.1.1 ve 7.1.2 kapsamındaki ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    32.079224,
+    96.053726,
+    null,
+    null,
+    93.175789
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece malt ekmeği"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece malt ekmeği"
+   ],
+   "min_guven": [
+    null,
+    87.646805,
+    92.070213,
+    88.097023,
+    null,
+    96.043076
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "He acit Sorbik asit potasyum sorbat",
+    "2000",
+    ". DO)",
+    "sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği, kısmen pişirilmiş perakende satış için amaçlanan hazır ambalajlı fırıncılık ürünleri ve perakende satış için amaçlanan enerjisi azaltılmış ekmek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E-200.202 i",
+    "He acit Sorbik asit potasyum sorbat",
+    "2 000",
+    ". DO)",
+    "sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği, kısmen pişirilmiş perakende satış için amaçlanan hazır ambalajlı fırıncılık ürünleri ve perakende satış için amaçlanan enerjisi azaltılmış ekmek"
+   ],
+   "min_guven": [
+    null,
+    0,
+    35.43502,
+    59.627693,
+    16.639748,
+    46.038593
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — propiyonatlar",
+    "3 000",
+    "1) (6)",
+    "sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — propiyonatlar",
+    "3 000",
+    "1) (6)",
+    "sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği"
+   ],
+   "min_guven": [
+    null,
+    93.197952,
+    92.032516,
+    69.929886,
+    9.192764,
+    91.734993
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — propiyonatlar",
+    "2000",
+    "1)(6)",
+    "sadece enerjisi azaltılmış ekmek, kısmen pişirilmiş hazır ambalajlı ekmek, hazır ambalajlı sandviç ekmeği, tortilla ve hazır ambalajlı polsebrad, boller ve dansk flutes"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 280-283",
+    "Propiyonik asit — propiyonatlar",
+    "2 000",
+    "1)(6)",
+    "sadece enerjisi azaltılmış ekmek, kısmen pişirilmiş hazır ambalajlı ekmek, hazır ambalajlı sandviç ekmeği, tortilla ve hazır ambalajlı polsebrad, boller ve dansk flutes"
+   ],
+   "min_guven": [
+    null,
+    92.653717,
+    91.620049,
+    66.922134,
+    84.034035,
+    69.195465
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

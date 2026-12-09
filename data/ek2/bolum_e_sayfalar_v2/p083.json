@@ -1,0 +1,424 @@
+{
+ "sayfa": 83,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.219597,
+    90.434105,
+    95.423233,
+    49.118629,
+    96.315247,
+    87.056068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.327232,
+    92.41375,
+    66.796463,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.387596,
+    92.481781,
+    88.774277,
+    94.430489,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "©",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "©",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.772552,
+    75.192001,
+    85.376045,
+    32.105682,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "3 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "3 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.916298,
+    87.878448,
+    86.688698,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "500",
+    "(1D)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "500",
+    "(1D)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.191498,
+    91.94342,
+    95.308418,
+    37.908401,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece dondurma içeren hazır ambalajlı külah/gofret"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece dondurma içeren hazır ambalajlı külah/gofret"
+   ],
+   "min_guven": [
+    null,
+    93.250526,
+    96.216705,
+    81.807404,
+    null,
+    92.290283
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.56884,
+    91.600304,
+    96.553612,
+    null,
+    96.189377
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    88.893112,
+    96.782005,
+    96.572052,
+    null,
+    96.050888
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalan ve sodyum, potasyum ve",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalan ve sodyum, potasyum ve",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.338768,
+    0,
+    96.222885,
+    96.526978,
+    96.008064
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "320",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "320",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.654907,
+    90.720589,
+    96.899994,
+    null,
+    95.405258
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.101067,
+    90.358391,
+    95.157967,
+    null,
+    96.357262
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.033966,
+    91.930786,
+    92.238861,
+    null,
+    96.275085
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    85.217491,
+    90.266632,
+    96.939339,
+    93.970009,
+    96.278885
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E961",
+    "Neotam",
+    "26",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "26",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.705147,
+    92.032791,
+    96.934052,
+    null,
+    96.224228
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "800",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "800",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.267921,
+    91.441025,
+    96.92791,
+    82.319351,
+    95.011971
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,413 @@
+{
+ "sayfa": 296,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "are (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    37.717934,
+    91.362938,
+    96.073097,
+    22.629272,
+    95.782547,
+    91.403061
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.142006,
+    87.34993,
+    92.10038,
+    null,
+    96.256416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.138428,
+    32.541565,
+    91.431778,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "20",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "20",
+    "(1) (60)",
+    ""
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    88.575974,
+    92.575607,
+    96.798615,
+    29.896278,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "18",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "18",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.113083,
+    91.026306,
+    96.605942,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.235466,
+    79.861053,
+    96.766632,
+    null,
+    96.275185
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)b (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)b (49) (50)",
+    ""
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    93.107529,
+    80.261765,
+    96.039421,
+    89.337463,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "5",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "5",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.07193,
+    90.801865,
+    96.333183,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "sititt uianiaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    31.109932,
+    42.856796,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tami iin ii",
+    "miktarlar serbest asi",
+    "-insinden ifade edilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir veb",
+    "miktarlar serbest asi",
+    "-insinden ifade edilir"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    95.767754,
+    87.672325,
+    93.179367,
+    55.43079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO2 içeriği dikkate alınmaz.",
+    "1 anaaan s ti",
+    "n miktar olarak SO> (|",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO2 içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek toplı",
+    "n miktar olarak SO> (|",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "2",
+   "min_guven": [
+    null,
+    null,
+    60.300526,
+    40.147026,
+    12.777405,
+    75.670731
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    56.229244,
+    75.355179,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5): E 214-219: p-hidroksibenzoatlar",
+    ",, masimum 300m,",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(5): E 214-219: p-hidroksibenzoatlar",
+    "PHB), maksimum 300mg/k;",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    15.3283,
+    86.613914,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Limitler (a) Asesülfam K eşdeğe",
+    "i a satam a",
+    "larak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Limitler (a) Asesülfam K eşdeğe",
+    "| veya (b) Aspartam eşdeğer",
+    "larak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    43.574047,
+    69.746262,
+    53.560635,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    69.77964,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

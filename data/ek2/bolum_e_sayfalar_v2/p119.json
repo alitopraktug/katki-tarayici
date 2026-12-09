@@ -1,0 +1,502 @@
+{
+ "sayfa": 119,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "b! (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.362976,
+    90.629066,
+    93.814819,
+    3.21479,
+    96.557388,
+    89.125816
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 422",
+    "Gliserol",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 422",
+    "Gliserol",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.331169,
+    95.190666,
+    69.705772,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.599579,
+    91.647118,
+    88.77787,
+    null,
+    95.946274
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 442",
+    "Amonyum fosfatitler",
+    "10 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 442",
+    "Amonyum fosfatitler",
+    "10 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.565483,
+    90.403114,
+    90.753395,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47i",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E47İ",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.308044,
+    71.562126,
+    84.620567,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "bir ka varnirerğle esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E472c",
+    "bir ka varnirerğle esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.640961,
+    0,
+    90.161804,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 476",
+    "Poligliserol polirisinoleat",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E476",
+    "Poligliserol polirisinoleat",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.247902,
+    90.401146,
+    90.746971,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.90921,
+    87.698326,
+    93.521271,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500 - 504",
+    "Karbonatlar",
+    "70000",
+    "©)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500 - 504",
+    "Karbonatlar",
+    "70 000",
+    "©)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.632462,
+    91.662018,
+    76.743683,
+    65.870071,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 524-528",
+    "Hidroksitler",
+    "70 000",
+    "(*)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 524-528",
+    "Hidroksitler",
+    "70 000",
+    "(*)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    16.198975,
+    91.391663,
+    92.075958,
+    85.05851,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 530",
+    "Magnezyum oksit",
+    "70 000",
+    "(©)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 530",
+    "Magnezyum oksit",
+    "70 000",
+    "(©)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.650642,
+    95.403709,
+    91.386055,
+    60.256912,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E901",
+    "Balmumu, beyaz ve sarı",
+    "gudântum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.200043,
+    95.861832,
+    50.016426,
+    null,
+    95.934906
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.002136,
+    88.225853,
+    89.465286,
+    null,
+    96.423141
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    90.215256,
+    92.033302,
+    96.539543,
+    null,
+    71.229156
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantüm satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.238083,
+    89.35495,
+    80.78064,
+    null,
+    96.348175
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.872704,
+    90.831451,
+    95.714195,
+    null,
+    96.280563
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95i",
+    "Aspartam",
+    "2000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9Sİ",
+    "Aspartam",
+    "2000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    58.388443,
+    96.412163,
+    96.504784,
+    null,
+    96.005905
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "kalsin ye sodyum, potasyum ve",
+    "500",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "kalsin ye sodyum, potasyum ve",
+    "500",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.118225,
+    0.401611,
+    96.520958,
+    96.629929,
+    95.434128
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.274284,
+    90.35038,
+    95.997231,
+    null,
+    96.201042
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

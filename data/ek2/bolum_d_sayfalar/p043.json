@@ -1,0 +1,206 @@
+{
+ "sayfa": 43,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.330826,
+    96.322311
+   ]
+  },
+  {
+   "hucreler": [
+    "0.",
+    "Tüm gıda kategorileri (özellikle belirtilmedikçe, bebek ve küçük çocuklar için gıdalar hariç)"
+   ],
+   "hucreler_ham": [
+    "o :",
+    "Tüm gıda kategorileri (özellikle belirtilmedikçe, bebek ve küçük çocuklar için gıdalar hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    10.654388,
+    64.528336
+   ]
+  },
+  {
+   "hucreler": [
+    "01.",
+    "Süt ürünleri ve analogları"
+   ],
+   "hucreler_ham": [
+    "01.",
+    "Süt ürünleri ve analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.286621,
+    93.006248
+   ]
+  },
+  {
+   "hucreler": [
+    "01.1",
+    "Aromalandırılmamış pastorize ve sterilize (UHT dâhil) süt"
+   ],
+   "hucreler_ham": [
+    "01.1",
+    "Aromalandırılmamış pastorize ve sterilize (UHT dâhil) süt"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.489601,
+    89.991669
+   ]
+  },
+  {
+   "hucreler": [
+    "01.2",
+    "Aromalandırılmamış fermente süt ürünleri, fermantasyondan sonra ısıl işlem görmemiş doğal aromalandırılmamış yayık altı dâhil (sterilize yayık altı hariç)"
+   ],
+   "hucreler_ham": [
+    "01.2 ”",
+    "Aromalandırılmamış fermente süt ürünleri, fermantasyondan sonra ısıl işlem görmemiş doğal aromalandırılmamış yayık altı dâhil (sterilize yayık altı hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    0,
+    89.184387
+   ]
+  },
+  {
+   "hucreler": [
+    "01.3",
+    "Fermantasyondan sonra ısıl işlem görmüş, aromalandırılmamış fermente süt ürünleri"
+   ],
+   "hucreler_ham": [
+    "01.3",
+    "Fermantasyondan sonra ısıl işlem görmüş, aromalandırılmamış fermente süt ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.144356,
+    89.188354
+   ]
+  },
+  {
+   "hucreler": [
+    "1.4",
+    "Aromalandırılmış fermente süt ürünleri, ısıl işlem görmüş ürünler dâhil"
+   ],
+   "hucreler_ham": [
+    "01.4",
+    "Aromalandırılmış fermente süt ürünleri, ısıl işlem görmüş ürünler dâhil"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    56.207256,
+    90.269653
+   ]
+  },
+  {
+   "hucreler": [
+    "01.5",
+    "Türk Gıda Kodeksi Koyulaştırılmış Süt ve Süttozu Tebliği'nde tanımlanan koyulaştırılmış süt ve süttozu"
+   ],
+   "hucreler_ham": [
+    "01.5",
+    "Türk Gıda Kodeksi Koyulaştırılmış Süt ve Süttozu Tebliği'nde tanımlanan koyulaştırılmış süt ve süttozu"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.898087,
+    71.874138
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6",
+    "Krema ve toz krema"
+   ],
+   "hucreler_ham": [
+    "01.6",
+    "Krema ve toz krema"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.477737,
+    96.315094
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.1",
+    "Aromalandırılmamış pastörize krema (yağı azaltılmış kremalar hariç)"
+   ],
+   "hucreler_ham": [
+    "01.6.1",
+    "Aromalandırılmamış pastörize krema (yağı azaltılmış kremalar hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.269363,
+    87.272713
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.2",
+    "Aromalandırılmamış, fermentasyonu devam eden krema ürünleri ve 9420'den az yağ içeren ikame ürünler"
+   ],
+   "hucreler_ham": [
+    "01.6.2 0",
+    "Aromalandırılmamış, fermentasyonu devam eden krema ürünleri ve 9420'den az yağ içeren ikame ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    38.18766,
+    51.646442
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.3",
+    "Diğer kremalar"
+   ],
+   "hucreler_ham": [
+    "01.6.3",
+    "Diğer kremalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.106796,
+    95.955986
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7",
+    "Peynir ve peynir ürünleri"
+   ],
+   "hucreler_ham": [
+    "01.7",
+    "Peynir ve peynir ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.688629,
+    95.762726
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "BÖLÜM D",
+  "GIDA KATEGORİLI Rİ"
+ ],
+ "tablo_alti": []
+}

@@ -1,0 +1,424 @@
+{
+ "sayfa": 311,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mana /ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.17749,
+    91.911682,
+    94.89399,
+    0,
+    96.281815,
+    90.051933
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bolifoofular — fosfatlar — di., tri- ve",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Bolifoofular — fosfatlar — di., tri- ve",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.234497,
+    0,
+    86.171478,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "400",
+    "(46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "400",
+    "(46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.505875,
+    96.478333,
+    96.54171,
+    96.858681,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.675125,
+    73.665932,
+    68.016266,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 416",
+    "Karaya gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    21.569252,
+    96.716522,
+    87.876007,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.992836,
+    91.520065,
+    88.977364,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Sakroşliseiler CZ esterleri —",
+    "uantum satis",
+    "©",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Sakroşliseiler CZ esterleri —",
+    "güuantum satis",
+    "©",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.382988,
+    0,
+    34.966354,
+    32.469238,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.115128,
+    91.859879,
+    79.15567,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "uantum satis",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "guantum satis",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.59626,
+    91.741821,
+    80.107491,
+    73.611938,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.074692,
+    91.704109,
+    45.587929,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.708237,
+    91.269287,
+    96.064507,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sâdece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sâdece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    93.210777,
+    91.491028,
+    85.267891,
+    null,
+    91.898285
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "600",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "600",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    72.201645,
+    95.922081,
+    96.434212,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9I",
+    "Aspartam",
+    "5 500",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9sI",
+    "Aspartam",
+    "5 500",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    71.219879,
+    79.208313,
+    94.614029,
+    null,
+    95.953003
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Sizlamik asit ve sodyum ve kalsiyum",
+    "400",
+    "61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Sizlamik asit ve sodyum ve kalsiyum",
+    "400",
+    "61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.315353,
+    0,
+    96.524948,
+    77.662491,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "1250",
+    "(51)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "1250",
+    "(51)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.639572,
+    64.112579,
+    88.552544,
+    92.106445,
+    96.359329
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

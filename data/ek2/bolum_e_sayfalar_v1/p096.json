@@ -1,0 +1,296 @@
+{
+ "sayfa": 96,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum aka) (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.971436,
+    92.482224,
+    90.935326,
+    5.585678,
+    96.164787,
+    89.737732
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 133",
+    "Brilliant Blue FCF",
+    "20",
+    "",
+    "Sa bala al Heneen eğe Presi ve bahçe bezelyesi (teneke"
+   ],
+   "min_guven": [
+    null,
+    56.284218,
+    91.722946,
+    96.969643,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 142",
+    "Green S",
+    "10",
+    "",
+    "Sadece a Boneeraley esi ve bahçe bezelyesi (teneke"
+   ],
+   "min_guven": [
+    null,
+    52.551823,
+    73.534119,
+    96.782188,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 127",
+    "Eritrosin",
+    "200",
+    "",
+    "sadece kokteyl kirazlar ve kiraz şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    93.270164,
+    91.134125,
+    96.928856,
+    null,
+    96.217094
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 127",
+    "Eritrosin",
+    "150",
+    "",
+    "sadece kokteyl ve şurup halinde bigarro kirazlar"
+   ],
+   "min_guven": [
+    null,
+    93.188583,
+    90.675369,
+    96.188774,
+    null,
+    92.792053
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece beyaz sebzeler, baklagiller ve işlenmiş mantarlar dâhil"
+   ],
+   "min_guven": [
+    null,
+    93.21756,
+    91.756218,
+    55.174492,
+    95.856911,
+    94.102905
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "250",
+    "(3)",
+    "sadece şişelenmiş, dilimlenmiş limon"
+   ],
+   "min_guven": [
+    null,
+    93.235664,
+    92.111252,
+    96.643707,
+    95.388451,
+    96.218613
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "sadece şişelenmiş whiteheart kirazlar; vakum paketlenmiş"
+   ],
+   "min_guven": [
+    null,
+    81.439789,
+    92.916336,
+    96.905182,
+    50.315468,
+    61.700787
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.143127,
+    96.07106,
+    89.204208,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 261",
+    "Potasyum asetatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    8.661819,
+    91.714027,
+    89.236725,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.254997,
+    90.897141,
+    81.527588,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 263 |",
+    "Kalsiyum asetat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.37455,
+    96.017853,
+    90.55423,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.519073,
+    96.268509,
+    88.622391,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.258118,
+    95.736488,
+    86.894112,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.657845,
+    96.279663,
+    83.546593,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guanlum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.035973,
+    89.225815,
+    59.810543,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

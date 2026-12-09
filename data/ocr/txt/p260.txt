@@ -1,0 +1,7 @@
+Kategori numarası Sınırlamalar/istisnalar
+sadece peyniraltı suyu proteini içeren sporcu içecekleri
+sadece çikolata ve malt içeren süt bazlı içecekler
+sadece evde hazırlama amaçlı içecek tozları
+Bser  İsasinikasi 3 || sadece evde hazırlama amaçlı içecek tozları
+— eze
+EE sadece enerji içecekleri ve meyve suyu içeren içecekler

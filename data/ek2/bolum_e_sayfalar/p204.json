@@ -1,0 +1,386 @@
+{
+ "sayfa": 204,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 a m8",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Masa Ke) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.450317,
+    92.390945,
+    95.734108,
+    3.978333,
+    95.580589,
+    92.09314
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "(68)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 123",
+    "Amarant",
+    "30",
+    "(68)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": "(68)",
+   "min_guven": [
+    null,
+    93.202629,
+    91.894341,
+    96.560707,
+    96.740944,
+    96.179199
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.321213,
+    87.077263,
+    96.688332,
+    96.283218,
+    96.291267
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    77.554008,
+    92.697334,
+    96.956047,
+    null,
+    89.860542
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Ba Eat potasyum sorbat;",
+    "2 000",
+    "0)0)",
+    "sadece balık yumurtası ürünlerini içeren yarı korunmuş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Ba Eat potasyum sorbat;",
+    "2000",
+    "0)0)",
+    "sadece balık yumurtası ürünlerini içeren yarı korunmuş balık"
+   ],
+   "dipnot_wl": "(0)2)",
+   "min_guven": [
+    null,
+    78.896675,
+    0,
+    69.071426,
+    0,
+    62.630299
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 284",
+    "Borik asit",
+    "4 000",
+    "(54)",
+    "sadece Mersin balığı yumurtası (Havyar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 284",
+    "Borik asit",
+    "4 000",
+    "(54)",
+    "sadece Mersin balığı yumurtası (Havyar)"
+   ],
+   "dipnot_wl": "(59)",
+   "min_guven": [
+    null,
+    93.252716,
+    96.378761,
+    82.679161,
+    96.760025,
+    96.026474
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 285",
+    "Sodyum tetraborat (boraks)",
+    "4 000",
+    "(54)",
+    "sadece Mersin balığı yumurtası (Havyar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 285",
+    "Sodyum tetraborat (boraks)",
+    "4 000",
+    "(54)",
+    "sadece Mersin balığı yumurtası (Havyar)"
+   ],
+   "dipnot_wl": "(54)",
+   "min_guven": [
+    null,
+    93.203911,
+    92.596069,
+    86.080849,
+    96.678864,
+    96.190773
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "dipnot_wl": "(9)",
+   "min_guven": [
+    null,
+    91.411987,
+    90.532227,
+    85.124481,
+    96.296577,
+    95.387344
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 316",
+    "Sodyum eritorbat",
+    "500",
+    "(0)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 316",
+    "Sodyum eritorbat",
+    "1500",
+    "(0)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    91.715408,
+    90.129501,
+    82.834221,
+    80.558052,
+    95.779785
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): — Katkı maddeleri tek başına veya |",
+    "tit uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): — Katkı maddeleri tek başına veya |",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    0,
+    65.082176,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri:",
+    "tami iin ii i",
+    "miktarlar serbest asit 0",
+    "rak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri:",
+    "toplamı için geçerlidir ve bı",
+    "miktarlar serbest asit 0",
+    "rak ifade edilir."
+   ],
+   "dipnot_wl": "0",
+   "min_guven": [
+    null,
+    null,
+    40.615555,
+    94.464752,
+    65.965012,
+    96.154022
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "O: E315 ve E316 tek başına veya b",
+    "it uaniaii, masimi",
+    "n miktar eritorbik asit",
+    "nsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "O: E315 ve E316 tek başına veya b",
+    "likte kullanılabilir, maksimı",
+    "n miktar eritorbik asit",
+    "nsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    10.27948,
+    50.100746,
+    92.229431,
+    88.413109
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(54): Borik asit cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(54): Borik asit cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    89.4338,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİT'1",
+    "i nniiiin tam",
+    "riktarı, Grup Il için be",
+    "rtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİT'1",
+    "ci renklendiricilerin toplam",
+    "riktarı, Grup Il için be",
+    "rtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    24.073563,
+    31.171501,
+    25.854134,
+    92.799446
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

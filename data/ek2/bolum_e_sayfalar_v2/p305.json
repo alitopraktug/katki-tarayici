@@ -1,0 +1,372 @@
+{
+ "sayfa": 305,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.552643,
+    91.948471,
+    95.220573,
+    34.596489,
+    96.464897,
+    90.850029
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.13372,
+    91.229095,
+    83.921547,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "35",
+    "(61) (69)",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "35",
+    "(61) (69)",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    93.225571,
+    90.948502,
+    96.306892,
+    95.04586,
+    92.251144
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61) (69)",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61) (69)",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    90.875763,
+    91.739708,
+    96.62925,
+    95.486092,
+    91.079613
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.216179,
+    91.571999,
+    96.845818,
+    94.836769,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "35",
+    "(61) (69)",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "35",
+    "(61) (69)",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    93.237076,
+    21.335907,
+    96.793999,
+    95.642342,
+    91.73555
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "; Ponceau 4R, Koşineal Red A",
+    "10",
+    "(61)(69)",
+    ". a : . ve sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "; Ponceau 4R, Koşineal Red A",
+    "10",
+    "(61)(69)",
+    ". a : . ve sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    89.66835,
+    63.283329,
+    66.417603,
+    85.463135,
+    15.241554
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    75.017776,
+    91.117737,
+    96.923286,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    ", ; , , Sorbik asit — sorbatlar; Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece Â ve D vitamini kompleksleri ve A vitamini preparatlarını içeren takviye edici gıdalar ve kurutulmuş formdaki takviye edici gıdalar, çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    ", ; , , Sorbik asit — sorbatlar; Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece Â ve D vitamini kompleksleri ve A vitamini preparatlarını içeren takviye edici gıdalar ve kurutulmuş formdaki takviye edici gıdalar, çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    93.068153,
+    0,
+    74.889832,
+    58.99815,
+    69.174843
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-321",
+    "Propil gallate, TBHO, BHA ve BUT",
+    "400",
+    "a)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EF 310-321",
+    "Propil gallate, TBHO, BHA ve BUT",
+    "400",
+    "a)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    46.207737,
+    43.676758,
+    95.85553,
+    32.367317,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    ", guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.532234,
+    90.895958,
+    47.435394,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "400",
+    "(46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "400",
+    "(46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    66.893127,
+    96.461349,
+    96.838715,
+    96.709305,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.732689,
+    77.93364,
+    58.498344,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gam",
+    ", guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.572052,
+    96.440346,
+    42.404243,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,143 @@
+{
+ "sayfa": 54,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.340744,
+    95.098076
+   ]
+  },
+  {
+   "hucreler": [
+    "15.",
+    "Tüketime hazır atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "15.",
+    "Tüketime hazır atıştırmalıklar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.832108,
+    95.089813
+   ]
+  },
+  {
+   "hucreler": [
+    "15.1",
+    "Patates-, tahıl-, un- veya nişasta-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "15.1",
+    "Patates-, tahıl-, un- veya nişasta-bazlı atıştırmalıklar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.717995,
+    87.004654
+   ]
+  },
+  {
+   "hucreler": [
+    "15.2",
+    "İşlenmiş sert kabuklu meyveler"
+   ],
+   "hucreler_ham": [
+    "15.2",
+    "İşlenmiş sert kabuklu meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.58725,
+    96.068466
+   ]
+  },
+  {
+   "hucreler": [
+    "16",
+    "Tatlılar; kategori 1, 3 ve 4 kapsamında yer alan ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "16",
+    "Tatlılar; kategori 1, 3 ve 4 kapsamında yer alan ürünler hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.865425,
+    64.860847
+   ]
+  },
+  {
+   "hucreler": [
+    "17.",
+    ". .. Takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "17.",
+    ". .. Takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.988655,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "17.1",
+    "Katı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "17.1",
+    "Katı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.143303,
+    88.737038
+   ]
+  },
+  {
+   "hucreler": [
+    "17.2",
+    "| Sıvı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "17.2",
+    "| Sıvı formdaki takviye edici gıdalar, bebek ve küçük çocuklar için kullanılan takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.417068,
+    40.805248
+   ]
+  },
+  {
+   "hucreler": [
+    "18.",
+    "Kategori 1 — 17 kapsamı dışında kalan işlenmiş gıdalar, bebek ve küçük çocuklar için olan gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "18 :",
+    "Kategori 1 — 17 kapsamı dışında kalan işlenmiş gıdalar, bebek ve küçük çocuklar için olan gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    0,
+    92.676109
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

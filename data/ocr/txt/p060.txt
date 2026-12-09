@@ -1,0 +1,27 @@
+i
+. | Maksimum miktar . Ns
+Kategori numarası! E-kodu Adı (mg/l veya mg/kg) Sınırlamalar/istisnalar
+|
+E 961 | Neotam a | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+E 969 | Advantam 6 | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+
+|
+
+|
+
+| (1): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+
+| (2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir.
+(4): — Maksimum miktar P>Os cinsinden ifade edilir.
+(11): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir.
+(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum
+
+kullanım miktarlarına göre belirlenir.
+(50): Hem E9SI hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz.
+(51): Maksimum kullanım miktarları serbest asit cinsinden ifade edilir.
+(52): Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.
+(60):  Steviol eşdeğerleri olarak ifade edilir.
+(6D): E 104, E 110, E 124 ve Grup İlİ'teki renklendiricilerin toplam miktarı, Grup Ili için belirtilen maksimum miktarı geçemez.
+(74): Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 15 mg/kg'dır.
+(94): E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak
+belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez.

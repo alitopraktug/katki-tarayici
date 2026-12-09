@@ -1,0 +1,413 @@
+{
+ "sayfa": 181,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.628685,
+    91.821571,
+    75.582062,
+    0,
+    96.133041,
+    89.256866
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "1500",
+    "",
+    "Kavurma, döner ve kanatlı döner, ısıl işlem görmüş sucuk hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "1500",
+    "",
+    "Kavurma, döner ve kanatlı döner, ısıl işlem görmüş sucuk hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.155739,
+    91.659767,
+    96.305954,
+    null,
+    96.097755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri— sukrogliseritler",
+    "5 000",
+    "(1) (41)",
+    "kavurma hariç fole gras, foie gras entier, blocs de foiegras, Libamâj, libamâj | | NR . egöszben, libamdj tömbben hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri— sukrogliseritler",
+    "5 000",
+    "(1) (41)",
+    "kavurma hariç fole gras, foie gras entier, blocs de foiegras, Libamâj, libamâj | | NR . egöszben, libamdj tömbben hariç"
+   ],
+   "dipnot_wl": "()4)",
+   "min_guven": [
+    null,
+    91.579033,
+    90.889702,
+    75.723724,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "4 000",
+    "(a)",
+    "sadece kıyma şeklinde ve küp şeklinde doğranmış teneke ambalajdaki et ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "4000",
+    "(a)",
+    "sadece kıyma şeklinde ve küp şeklinde doğranmış teneke ambalajdaki et ürünleri"
+   ],
+   "dipnot_wl": "()",
+   "min_guven": [
+    null,
+    93.173706,
+    91.793571,
+    72.023514,
+    53.512695,
+    91.807419
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "uantum satis",
+    "",
+    "sadece sosislerin yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    "sadece sosislerin yüzey uygulamalarında"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.019646,
+    95.939415,
+    90.766121,
+    null,
+    91.258995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak, fode gras, foie gras entier, blocsde foie gras, Libamâj, libamâj egeszben, libamdj tömbben hariç kavurma hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak, fode gras, foie gras entier, blocsde foie gras, Libamâj, libamâj egeszben, libamdj tömbben hariç kavurma hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.584915,
+    92.769386,
+    96.047539,
+    null,
+    17.262787
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Katkı maddeleri tek başına vey:",
+    "sittit uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Katkı maddeleri tek başına vey:",
+    "»irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    29.532265,
+    74.364441,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tami iin ii",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve |",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    64.160187,
+    56.89576,
+    91.860634,
+    86.663727
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P20s cinsind",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P20s cinsind",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    72.550308,
+    76.276276,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): Üretim sırasında eklenebilecek :",
+    "asimum mita, a2 t",
+    "a NaNOş cinsinden ife",
+    "e edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(7): Üretim sırasında eklenebilecek :",
+    "aksimum miktar, NaNO> ve",
+    "a NaNOş cinsinden ife",
+    "e edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    47.369331,
+    70.917984,
+    25.862167,
+    95.942619
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(8): 1 mg/dm”'lik yüzeyde (5 mm'li",
+    "init uunmaaa",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(8): 1 mg/dm”'lik yüzeyde (5 mm'li",
+    "derinlikte bulunmayacak)",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    78.358002,
+    96.177986,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(9): E 315 ve E 316 tek başına veya",
+    "iit uianaii, masin",
+    "tm miktar eritorbik asi",
+    "cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(9): E 315 ve E 316 tek başına veya",
+    "irlikte kullanılabilir, maksin",
+    "tm miktar eritorbik asi",
+    "cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    72.73922,
+    72.73922,
+    70.211258,
+    94.493347
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): — Maksimum miktar yağ üzerindi",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(13): — Maksimum miktar yağ üzerindi",
+    "| ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    49.899975,
+    67.169922,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(40): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    55.318012,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46). Toplam karnosol ve karnosik a:",
+    "t insinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46). Toplam karnosol ve karnosik a:",
+    "t cinsinden",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.744843,
+    87.680008,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

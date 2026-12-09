@@ -1,0 +1,359 @@
+{
+ "sayfa": 251,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.764236,
+    92.627281,
+    94.740196,
+    46.106995,
+    96.835541,
+    90.386963
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(88): Sadece ısıl işlem görmüş sıvı gıd maksimum miktar 3mg/kg'dır. D",
+    "ana 120 atmini asit, aminum aa ua",
+    "armin adlı renklendirir lamaz.",
+    "den hazırlanan alüminyum laklardan gelen alüminyum için"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(88): Sadece ısıl işlem görmüş sıvı gıd maksimum miktar 3mg/kg'dır. D",
+    "arda; E 120 Karminik asit, şer alüminyum laklar kullar",
+    "armin adlı renklendirir lamaz.",
+    "den hazırlanan alüminyum laklardan gelen alüminyum için"
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    76.627487,
+    36.652485,
+    41.392159,
+    74.22834
+   ]
+  },
+  {
+   "hucreler": [
+    "13.3",
+    "r Gida de ii dieia erir i vere aa",
+    "i Bebek ve Küçük Çocuklara Yönelik Gıc alan gıdalar 1 öğün yerine geçen gıdalar",
+    "a i uut iti ni",
+    "olü İçin Diyetin Yerin.",
+    "Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü"
+   ],
+   "hucreler_ham": [
+    "13.3",
+    "Türk Gıda Kodek için diyetin yerir Kilo verme ama,",
+    "i Bebek ve Küçük Çocuklara Yönelik Gıc alan gıdalar 1 öğün yerine geçen gıdalar",
+    "lar ile Vücut Ağırlığı Kom",
+    "olü İçin Diyetin Yerin.",
+    "Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü"
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    96.725388,
+    70.808243,
+    59.864822,
+    66.252869,
+    80.190277,
+    67.64917
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    42.715321,
+    96.408104,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "gudcantum Satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    52.425041,
+    81.844513,
+    29.4991,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "s0",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    81.422226,
+    91.202354,
+    63.996181,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.273849,
+    91.325287,
+    84.739761,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.272079,
+    91.967087,
+    96.874168,
+    96.674622,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    90.229904,
+    91.791649,
+    96.767914,
+    96.863823,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    89.777946,
+    92.273178,
+    96.868423,
+    96.275139,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.54924,
+    92.364326,
+    96.995773,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1500",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1500 :",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    93.031616,
+    90.246964,
+    9.952759,
+    85.500969,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    ""
+   ],
+   "dipnot_wl": "(1)(49)",
+   "min_guven": [
+    null,
+    93.182907,
+    90.75061,
+    92.034691,
+    53.072533,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

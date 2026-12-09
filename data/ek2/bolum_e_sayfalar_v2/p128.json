@@ -1,0 +1,268 @@
+{
+ "sayfa": 128,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/I veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    61.286865,
+    91.843964,
+    95.819405,
+    0,
+    96.250458,
+    89.670952
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao bazlı ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.544685,
+    92.148499,
+    95.591965,
+    null,
+    95.405441
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "800 000",
+    "",
+    "sadece şeker ilavesiz çiğnenebilir şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "800 000",
+    "",
+    "sadece şeker ilavesiz çiğnenebilir şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.079414,
+    91.055779,
+    94.840416,
+    null,
+    91.289955
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "990 000",
+    "",
+    "sadece şeker ilavesiz sert şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "990 000",
+    "",
+    "sadece şeker ilavesiz sert şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.177078,
+    90.722115,
+    90.283096,
+    null,
+    95.684402
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.235947,
+    90.967865,
+    96.74511,
+    null,
+    96.26503
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.961052,
+    90.615799,
+    96.814621,
+    null,
+    96.319511
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "15",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "15",
+    "",
+    "sadece enerjisi azaltılmış tablet formundaki şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.123688,
+    92.111839,
+    96.715919,
+    null,
+    95.681206
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakaö-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakaö-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    82.243057,
+    87.44149,
+    78.692978,
+    null,
+    50.480076
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9Sİ",
+    "Aspartam",
+    "1.000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    32.26503,
+    96.601997,
+    69.32312,
+    null,
+    90.158394
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "500",
+    "(51)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "500",
+    "(51)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    76.929253,
+    90.874222,
+    96.888237,
+    69.261635,
+    90.79525
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

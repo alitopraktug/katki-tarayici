@@ -1,0 +1,197 @@
+{
+ "sayfa": 140,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-bdu",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    93.541611,
+    91.648987,
+    93.691383,
+    66.111549,
+    96.466164,
+    89.53215
+   ]
+  },
+  {
+   "hucreler": [
+    "05.4",
+    "eeer, apaa",
+    "ve dolgular, kategori 4.2.4 kapsamı",
+    "a aan m ai",
+    "Igular hariç",
+    ""
+   ],
+   "hucreler_ham": [
+    "05.4",
+    "Süslemeler, kaplamalı",
+    "ve dolgular, kategori 4.2.4 kapsamı",
+    "İa yer alan meyve bazlı d",
+    "Igular hariç",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    94.234734,
+    15.497833,
+    68.820053,
+    83.602417,
+    59.644157,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    84.535583,
+    96.225929,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(73)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup TI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(73)",
+    ""
+   ],
+   "dipnot_wl": "(73)",
+   "min_guven": [
+    null,
+    86.039696,
+    48.114895,
+    83.527115,
+    94.718636,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(73)",
+    "sadece süslemeler, kaplamalar ve soslar; > Kap : dolgular hari Bular hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup NI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(73)",
+    "sadece süslemeler, kaplamalar ve soslar; > Kap : dolgular hari Bular hariç"
+   ],
+   "dipnot_wl": "(23)",
+   "min_guven": [
+    null,
+    65.667007,
+    87.264069,
+    95.923721,
+    84.408554,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "(25) (73)",
+    "sadece dolgular"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HE",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "(25) (73)",
+    "sadece dolgular"
+   ],
+   "dipnot_wl": "(25) (73)",
+   "min_guven": [
+    null,
+    59.467033,
+    92.168373,
+    96.463364,
+    0,
+    96.54834
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece süslemeler, kaplamalar ve şeker ilavesiz dolgular"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece süslemeler, kaplamalar ve şeker ilavesiz dolgular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.097549,
+    90.956848,
+    90.320236,
+    null,
+    96.180801
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

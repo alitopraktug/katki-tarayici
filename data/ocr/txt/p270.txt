@@ -1,0 +1,20 @@
+Kategori numarası E-kodu Adı Maksimum miktar (me/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum
+kullanım miktarlarına göre belirlenir.
+(50): — Hem E9Sİ hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla
+olamaz.
+(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.
+(60): — Steviol eşdeğerleri olarak ifade edilir.
+14.22 Türk Gıda Kodeksi — Şarap Tebliği'nde tanımlanan şarap ve diğer ürünler / Alkolsüz şarap benzeri ürünler
+E 200-202 Sorbik asit — potasyum sorbat (1)(2) sadece alkolsüz ürünler
+E 210-213 Benzoik asit — benzoatlar (1) (2) sadece alkolsüz ürünler
+F 220228 | Kükürtdioksit — sülfüler sadece alkolsüz ürünler
+EB 242 Dimnetil dikarbonat (24) sadece alkolsüz ürünler
+E 150a-d Karameller uantum satis sadece belli bölgelerde üretilen likör şarapları, kalite likör
+d şarapları
+E 200-202 Sorbik asit — potasyum sorbat (1)(2)
+E 300 Askorbik asit » | sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm
+şırası
+Sitrik asit sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm
+E 330 şırası

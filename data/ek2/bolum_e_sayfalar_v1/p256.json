@@ -1,0 +1,260 @@
+{
+ "sayfa": 256,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.116302,
+    91.015251,
+    96.253441,
+    65.574974,
+    95.907967,
+    91.428818
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "250",
+    "(1)(2)",
+    "sadece İsveç'e ait geleneksel meyve şurupları, (E 210-213 benzoik asit — benzoatlar ile birlikte kullanılırsa uygulanacak maksimum miktar)"
+   ],
+   "min_guven": [
+    null,
+    91.106361,
+    90.538605,
+    96.58593,
+    1.609665,
+    88.67836
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "300",
+    "(1) (2)",
+    "sadece İsveç'e ait ve Finlandiya'ya ait geleneksel meyve şurupları"
+   ],
+   "min_guven": [
+    null,
+    93.129448,
+    89.317986,
+    96.421288,
+    0,
+    96.113098
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "150",
+    "(1)(2)",
+    "sadece İsveç'e ait ve Finlandiya'ya ait geleneksel meyve şurupları"
+   ],
+   "min_guven": [
+    null,
+    90.202255,
+    91.319611,
+    96.794479,
+    13.848991,
+    95.887894
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.248016,
+    96.653175,
+    91.283867,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satis",
+    "",
+    "sadece İsveç'e ait ve Finlandiya'ya ait geleneksel meyve şurupları"
+   ],
+   "min_guven": [
+    null,
+    93.283142,
+    96.523575,
+    82.912094,
+    null,
+    96.182327
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.655342,
+    95.406219,
+    88.562042,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.250244,
+    96.492409,
+    87.362572,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "3 000",
+    "",
+    "sadece ananas ve çarkıfelek meyvesi nektarı"
+   ],
+   "min_guven": [
+    null,
+    90.971436,
+    91.263016,
+    84.207031,
+    null,
+    96.147209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    ", guantum satiş",
+    "",
+    "sadece İsveç'e ait ve Finlandiya'ya ait, turunçgillerden elde edilen geleneksel meyve şurupları"
+   ],
+   "min_guven": [
+    null,
+    92.167336,
+    91.821335,
+    42.920441,
+    null,
+    91.252083
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Aseşülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.135849,
+    72.956047,
+    96.629646,
+    null,
+    96.083229
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "600",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    83.045647,
+    96.268173,
+    95.74511,
+    null,
+    96.124245
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum —",
+    "»5.",
+    "(51)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.15905,
+    58.270058,
+    0,
+    72.333923,
+    96.832329
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsiyam zlar potasyum ve",
+    "80",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.698418,
+    0,
+    95.771576,
+    96.299759,
+    95.802124
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

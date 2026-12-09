@@ -1,0 +1,164 @@
+{
+ "sayfa": 195,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.375923,
+    91.488625,
+    96.407112,
+    50.23468,
+    96.185051,
+    91.12149
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    83.163849,
+    96.198807,
+    96.371407,
+    96.330551,
+    96.033684
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    21.684006,
+    95.90255,
+    79.249344,
+    null,
+    95.860596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    92.039413,
+    91.872673,
+    78.550804,
+    null,
+    95.340736
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    45.579163,
+    90.509995,
+    96.592789,
+    96.435852,
+    96.080025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(i)",
+    "Anatto biksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    38.935097,
+    92.20903,
+    96.986252,
+    96.15686,
+    91.47921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160blii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    70.790932,
+    91.92028,
+    96.927536,
+    96.655403,
+    96.146805
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "160b(ii)",
+    "Anatto norbiksin",
+    "30",
+    "(94)",
+    "sadece surimi ve benzeri ürünler ve somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    56.881081,
+    91.329117,
+    96.98423,
+    96.6856,
+    91.402298
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "EE E 160c Paprika ekstraktı, kapsantin, kapsorubir guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 160e Beta-apo-8'-karotenal (C 30) 100 (35) sadece balık ezmesi ve kabuklu ezmesi",
+  "E 161b Lutein 100 (35) sadece balık ezmesi ve kabuklu ezmesi",
+  "E 162 Pancar kökü kırmızısı, betanin guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 163 Antosiyaninler guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 170 Kalsiyum karbonat guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 172 Demir oksitler ve hidroksitler guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 100 Kurkumin 250 (36) sadece ön pişirme yapılmış kabuklular",
+  "E 101 Riboflavinler guantum satis sadece ön pişirme yapılmış kabuklular",
+  "E 102 Tartrazin 250 (36) sadece ön pişirme yapılmış kabuklular",
+  "E 120 Karminik asit, Karmin 250 (36) sadece ön pişirme yapılmış kabuklular"
+ ]
+}

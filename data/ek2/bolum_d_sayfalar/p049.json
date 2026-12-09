@@ -1,0 +1,218 @@
+{
+ "sayfa": 49,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.398895,
+    96.561195
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.1",
+    "Daldırma yöntemi ile kürlenmiş geleneksel ürünler (Nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren bir kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)"
+   ],
+   "hucreler_ham": [
+    "08.3.4.1 Be",
+    "Daldırma yöntemi ile kürlenmiş geleneksel ürünler (Nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren bir kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    39.975845,
+    89.819595
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.2",
+    "Geleneksel kuru kürlenmiş ürünler (Kuru kürleme işlemi; nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren kür karışımının et yüzeyine kuru olarak uygulanmasının ardından, stabilizasyon/olgunlaştırma periyodu ile devam eder)"
+   ],
+   "hucreler_ham": [
+    "08.3.4.2",
+    "Geleneksel kuru kürlenmiş ürünler (Kuru kürleme işlemi; nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren kür karışımının et yüzeyine kuru olarak uygulanmasının ardından, stabilizasyon/olgunlaştırma periyodu ile devam eder)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.861809,
+    91.388695
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.3",
+    "Diğer geleneksel kürlenmiş ürünler (Daldırma ve kuru kürleme işlemlerinin birlikte uygulandığı veya nitrit ve/veya nitratın bileşik bir ürün içerisinde yer aldığı veya kürleme çözeltisinin pişirme öncesinde ürünün içine enjekte edildiği ürünler)"
+   ],
+   "hucreler_ham": [
+    "08.3.4.3",
+    "Diğer geleneksel kürlenmiş ürünler (Daldırma ve kuru kürleme işlemlerinin birlikte uygulandığı veya nitrit ve/veya nitratın bileşik bir ürün içerisinde yer aldığı veya kürleme çözeltisinin pişirme öncesinde ürünün içine enjekte edildiği ürünler)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.089371,
+    90.916916
+   ]
+  },
+  {
+   "hucreler": [
+    "09.",
+    "Balık ve su ürünleri"
+   ],
+   "hucreler_ham": [
+    "09.",
+    "Balık ve su ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.402939,
+    96.383995
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1",
+    "İşlenmemiş balık ve su ürünleri"
+   ],
+   "hucreler_ham": [
+    "09.1",
+    "İşlenmemiş balık ve su ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.335831,
+    96.480522
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1.1",
+    "İşlenmemiş balık"
+   ],
+   "hucreler_ham": [
+    "09.1.1",
+    "İşlenmemiş balık"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.807571,
+    95.834824
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1.2",
+    "İşlenmemiş yumuşakçalar ve kabuklular"
+   ],
+   "hucreler_ham": [
+    "09.1.2",
+    "İşlenmemiş yumuşakçalar ve kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.907082,
+    95.467125
+   ]
+  },
+  {
+   "hucreler": [
+    "09.2",
+    "İşlenmiş balık ve işlenmiş su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "hucreler_ham": [
+    "09.2",
+    "İşlenmiş balık ve işlenmiş su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.987274,
+    95.769875
+   ]
+  },
+  {
+   "hucreler": [
+    "09.3",
+    "Balık yumurtası"
+   ],
+   "hucreler_ham": [
+    "09.3 :",
+    "Balık yumurtası"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    27.189438,
+    95.962852
+   ]
+  },
+  {
+   "hucreler": [
+    "10.",
+    "Yumurta ve yumurta ürünleri"
+   ],
+   "hucreler_ham": [
+    "10.",
+    "Yumurta ve yumurta ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.067757,
+    96.271378
+   ]
+  },
+  {
+   "hucreler": [
+    "10.1",
+    "İşlenmemiş yumurta"
+   ],
+   "hucreler_ham": [
+    "10.1",
+    "İşlenmemiş yumurta"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.143959,
+    94.933998
+   ]
+  },
+  {
+   "hucreler": [
+    "10.2",
+    "İşlenmiş yumurta ve yumurta ürünleri"
+   ],
+   "hucreler_ham": [
+    "10.2",
+    "İşlenmiş yumurta ve yumurta ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.718819,
+    96.254425
+   ]
+  },
+  {
+   "hucreler": [
+    "11.",
+    "Şekerler, şuruplar, bal ve sofralık tatlandırıcılar"
+   ],
+   "hucreler_ham": [
+    "11.",
+    "Şekerler, şuruplar, bal ve sofralık tatlandırıcılar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    45.646286,
+    96.099861
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

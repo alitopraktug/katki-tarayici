@@ -1,0 +1,152 @@
+{
+ "sayfa": 186,
+ "sutun_sayisi": 5,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu | Adı |",
+    "Maksimum Than (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.916138,
+    61.778988,
+    0,
+    96.324928,
+    90.035141
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| | Easter E 249-250 | Nitritler |",
+    "1715",
+    "(39)",
+    "sadece Entremeada, entrecosto, chispe, öorelheira e cabeca (salgados), toucinho fumado ve benzeri ürünler: Daldırma ile kürleme 3 — 5 gün arasındadır. Ürün ısıl işlem görmemiş ve yüksek su aktivitesine sahiptir."
+   ],
+   "min_guven": [
+    null,
+    7.849495,
+    62.259159,
+    89.798851,
+    49.18412
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252 Nitratlar . ”",
+    "250",
+    "(39) (59)",
+    "sadece Entremeada, entrecosto, chispe, öorelheira e cabeca (salgados), toucinho fumado ve benzeri ürünler: Daldırma ile kürleme 3 — 5 gün arasındadır. Ürün ısıl işlem görmemiş ve yüksek su aktivitesine sahiptir."
+   ],
+   "min_guven": [
+    null,
+    0,
+    96.204552,
+    81.534958,
+    64.563461
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| E 249-250 | Nitritler | |",
+    "50",
+    "(39)",
+    ". sadece cured tongue (kürlenmiş dil): Daldırma ile kürleme en az 4 gündür ve ön pişirme yapılır."
+   ],
+   "min_guven": [
+    null,
+    49.986191,
+    96.102303,
+    96.827736,
+    7.514267
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252 | Nitratlar | 1",
+    "10",
+    "(39) (59)",
+    "sadece cured tongue (kürlenmiş dil): Daldırma ile kürleme en az 4 gündür ve ön pişirme yapılır."
+   ],
+   "min_guven": [
+    null,
+    89.899139,
+    96.906166,
+    96.122612,
+    88.360374
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "! E 249.250 | Nitritler ART i |",
+    "1s0",
+    "©)",
+    "sadece kylmâsavustettu poronliha/kallrökt renkött: Ete kürleme çözeltisi enjekte edilmesinin ardından, daldırma ile kürlenir. Kürleme süresi 14 —21 gün arasında olup, daldırma ile kürlemenin akabinde 4 — 5 hafta soğuk tütsüde olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    0,
+    35.948196,
+    47.032883,
+    34.175224
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| | | Tiratlar E 251-252 Nitratl: |",
+    "300",
+    "Nü :",
+    "sadece Aylmâsavustettu poronliha/kallrökt renkött: Ete kürleme çözeltisi enjekte edilmesinin ardından, daldırma ile kürlenir. Kürleme süresi 14 —21 gün arasında olup, daldırma ile kürlemenin akabinde 4 — 5 hafta soğuk tütsüde olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    0,
+    94.868279,
+    7.878487,
+    66.31752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| ARR E 249-250 | Nitritl > Nitritler | |",
+    "150",
+    "0)",
+    "sadece bacon, filet de bacon ve benzeri ürünler:5 — 7 “C'de 4 — 5 ün daldırma ile kürlenir, 22 *C'de 24 — 40 saat olgunlaştırılır, 20 — B > gunlaştırılır, 25 *C'de 24 saat muhtemel tütsülenir ve 12 — 14 “C'de 3 — 6 hafta depolanır."
+   ],
+   "min_guven": [
+    null,
+    29.872673,
+    96.121208,
+    24.372345,
+    35.337944
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| E 251-252 | Nitratl Nötratlar | |",
+    "250",
+    "(740) 59)",
+    "sadece bacon, filet de bacon ve benzeri ürünler:5 — 7 “Ode 4—5 gün daldırma ile kürlenir, 22 “C'de 24 — 40 saat olgunlaştırılır, 20 — 25 “C'de 24 saat muhtemel tütsülenir ve 12 — 14 *C'de 3 — 6 hafta depolanır."
+   ],
+   "min_guven": [
+    null,
+    39.292412,
+    94.468391,
+    51.208321,
+    31.835526
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

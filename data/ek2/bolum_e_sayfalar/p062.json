@@ -1,0 +1,494 @@
+{
+ "sayfa": 62,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m71 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Gaal veya mba",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.133461,
+    91.60247,
+    95.485565,
+    0,
+    96.19799,
+    88.908165
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.06749,
+    95.917061,
+    89.895233,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "e kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    37.143333,
+    94.798965,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsinden ifa",
+    "2 ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsinden ifa",
+    "2 edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    42.432411,
+    56.593555,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    95.776108,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit cin:",
+    "nn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit cin:",
+    "nden",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    87.503403,
+    96.121567,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6",
+    "reda ve rea",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.6",
+    "Krema ve toz krema",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.622269,
+    95.581558,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.1",
+    "raadriai",
+    "astörize krema (yağı azaltılmış kremalar |",
+    "ii",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.6.1",
+    "Aromalandırılmamış",
+    "astörize krema (yağı azaltılmış kremalar |",
+    "1riç)",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.812721,
+    84.293106,
+    51.705757,
+    2.17205,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 401",
+    "Sodyum aljinat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.643753,
+    91.278412,
+    91.334763,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.166977,
+    91.669167,
+    91.347382,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.871712,
+    90.988602,
+    90.971283,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.231873,
+    75.694923,
+    84.539253,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.101952,
+    90.269104,
+    80.508224,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.2",
+    "raardiria",
+    "'ermentasyonu devam eden krema ürünle",
+    "020n a a i",
+    "'en ikame ürünler",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.6.2",
+    "Aromalandırılmamış",
+    "'ermentasyonu devam eden krema ürünle",
+    "ve 020'den az yağ iç",
+    "'en ikame ürünler",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    91.542809,
+    86.025864,
+    61.229599,
+    58.521988,
+    89.438232,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 406",
+    "Agar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 406",
+    "Agar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.248184,
+    94.262451,
+    89.005875,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.166245,
+    90.457733,
+    86.069504,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "guantuüm satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.051834,
+    90.685913,
+    51.011292,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 412",
+    "Guar gam",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    29.248093,
+    92.161392,
+    84.924248,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

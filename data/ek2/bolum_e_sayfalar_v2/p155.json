@@ -1,0 +1,424 @@
+{
+ "sayfa": 155,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita ma71 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Marsan aa) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    0,
+    92.340591,
+    92.268524,
+    1.60202,
+    96.563927,
+    89.381386
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.5",
+    "gu aara",
+    "olguları (ravioli ve benzeri)",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.4.5",
+    "Dolgu makarnanın",
+    "olguları (ravioli ve benzeri)",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.245331,
+    95.555695,
+    91.828888,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.983776,
+    95.688164,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.189018,
+    87.00663,
+    96.833549,
+    63.120995,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "250",
+    "(41) (46)",
+    "sadece dolgulu kuru makarnanın dolgularında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "250",
+    "(41) (46)",
+    "sadece dolgulu kuru makarnanın dolgularında"
+   ],
+   "min_guven": [
+    null,
+    92.588348,
+    96.515625,
+    96.439308,
+    84.714241,
+    91.887054
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: Katkı maddeleri tek başına w",
+    "a iit utaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D: Katkı maddeleri tek başına w",
+    "a birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.432686,
+    96.056953,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu madde",
+    "in tami iin nii",
+    "bu miktarlar serbest a",
+    "t cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu madde",
+    "rin toplamı için geçerlidir v",
+    "bu miktarlar serbest a",
+    "t cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    75.324783,
+    85.533714,
+    92.743927,
+    93.192261
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    34.389191,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik",
+    "sit insinn.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik",
+    "sit cinsinden.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.930611,
+    93.660248,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.5",
+    "de",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.5",
+    "Noodle",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.535461,
+    95.57637,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    67.701126,
+    95.50766,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum salis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    55.875069,
+    41.617157,
+    84.559998,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.884842,
+    91.900597,
+    95.952637,
+    96.322037,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.270641,
+    91.433487,
+    96.310104,
+    96.405998,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bolifyelilm — fosfatlar — di-, tri- ve",
+    "2000",
+    "0)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 338-452",
+    "Bolifyelilm — fosfatlar — di-, tri- ve",
+    "2.000",
+    "0)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    50.464367,
+    0,
+    55.55497,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "2 000",
+    "(4) (80)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "2 000",
+    "(4) (80)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.379013,
+    74.529747,
+    61.583248,
+    72.838165,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

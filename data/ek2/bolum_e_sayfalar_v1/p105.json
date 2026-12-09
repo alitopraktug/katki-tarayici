@@ -1,0 +1,332 @@
+{
+ "sayfa": 105,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "; Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    48.981392,
+    91.953697,
+    93.80899,
+    60.394096,
+    96.350471,
+    87.518913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edili",
+    ".",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.051739,
+    91.073074,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İlİ'tek",
+    "renklendiricilerin toplam mikta",
+    "1, Grup ll için belirt",
+    "len maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    28.358467,
+    90.722473,
+    16.68663,
+    96.086578
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4.2",
+    "Komposto, kategori 1!",
+    "kapsamında yer alan ürünler hariç",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    86.258224,
+    61.950581,
+    96.384354,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.83168,
+    96.315277,
+    87.654259,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askarbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.199471,
+    89.624786,
+    71.228088,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.120255,
+    91.475746,
+    89.446136,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.001427,
+    96.402908,
+    83.40406,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    24.903061,
+    91.748184,
+    58.193993,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.004982,
+    91.698952,
+    25.599144,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.448204,
+    92.285973,
+    74.538559,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum Satis",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "min_guven": [
+    null,
+    90.290001,
+    92.387215,
+    72.778618,
+    null,
+    91.199684
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satiş",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "min_guven": [
+    null,
+    93.21608,
+    96.609322,
+    90.26445,
+    null,
+    91.646988
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5",
+    "Reçel, jöle ve marmel:",
+    "tlar ve benzer ürünler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.791306,
+    88.853638,
+    63.411823,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.1",
+    "“Türk Gıda Kodeksi R: ekstra jöle",
+    "çel, Jöle, Marmelat ve Tatlandırılmış Kesta,",
+    "e Püresi Tebliği” nde tanımlar",
+    "ın ekstra reçel, eksi",
+    "“a geleneksel reçel, geleneksel reçel, geleneksel marmelat ve"
+   ],
+   "min_guven": [
+    92.132103,
+    7.043167,
+    80.1604,
+    90.67334,
+    45.839569,
+    93.189178
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    88.397049,
+    92.290207,
+    88.460197,
+    null,
+    95.862358
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; > Vince Benzoik asit — benzoatlar",
+    "1000",
+    "DE)",
+    "sadece düşük şekerli ve benzeri düşük kalorili ürünler veya şekersiz ürünler, mermeladas"
+   ],
+   "min_guven": [
+    null,
+    91.225319,
+    31.293671,
+    96.163086,
+    93.98217,
+    91.831558
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(D)(2)",
+    "sadece düşük şekerli ve benzeri düşük kalorili veya şekersiz ürünler, mermeladas"
+   ],
+   "min_guven": [
+    null,
+    91.208305,
+    91.951492,
+    96.254471,
+    48.561737,
+    90.303322
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

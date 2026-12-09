@@ -1,0 +1,440 @@
+{
+ "sayfa": 224,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita mi aa ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan akar (mefi",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.356445,
+    92.840515,
+    96.493546,
+    17.001724,
+    96.264389,
+    89.881836
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "500",
+    "(3)",
+    "sadece Dijon hardalı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "500",
+    "(3)",
+    "sadece Dijon hardalı"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.248474,
+    91.584122,
+    96.929169,
+    87.725357,
+    96.30703
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    ""
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    93.277962,
+    96.206856,
+    96.155563,
+    94.79026,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.281555,
+    92.778519,
+    96.535934,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 951",
+    "Aspartam",
+    "350",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.141113,
+    96.004829,
+    94.475685,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "140",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "140",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.150627,
+    91.699921,
+    96.706108,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.013069,
+    90.256836,
+    96.90731,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "120",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "120",
+    "(1) (60)",
+    ""
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    85.106171,
+    91.723907,
+    96.970116,
+    22.85453,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.181122,
+    92.02507,
+    96.90287,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(LD)b (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(LD)b (49) (50)",
+    ""
+   ],
+   "dipnot_wl": "() (49) (50)",
+   "min_guven": [
+    null,
+    93.276215,
+    91.513214,
+    94.597763,
+    41.758442,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.260139,
+    91.856606,
+    96.967468,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): — Katkı maddeleri tek başına veya bi",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(0): — Katkı maddeleri tek başına veya bi",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    30.05011,
+    46.151596,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    "aami iin ii t",
+    "1 miktarlar serbest asit c",
+    "isinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    ">»plamı için geçerlidir vet",
+    "1 miktarlar serbest asit c",
+    "isinden ifade edilir."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    63.669926,
+    23.491966,
+    80.668961,
+    94.85965
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "anaatan t",
+    "m miktar olarak SO> cir",
+    "inden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    ":aynaklardan gelecek topl",
+    "m miktar olarak SO> cir",
+    "inden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    30.331055,
+    72.919922,
+    83.504433,
+    36.041222
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğer",
+    "sa satam t",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğer",
+    "eya (b) Aspartam eşdeğe",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    58.037041,
+    4.796036,
+    96.250427,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    87.24855,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

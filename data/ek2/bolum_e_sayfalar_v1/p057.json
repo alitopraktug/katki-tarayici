@@ -1,0 +1,260 @@
+{
+ "sayfa": 57,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/ veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.073601,
+    90.954102,
+    95.680695,
+    51.045918,
+    96.291656,
+    86.950485
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    "DR sadece sterilize ve UHT süt"
+   ],
+   "min_guven": [
+    null,
+    90.042931,
+    91.728935,
+    81.917992,
+    66.892349,
+    14.920181
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlik",
+    "e kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.51815,
+    46.480808,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifac",
+    "> edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.492676,
+    63.127209,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.2",
+    "Fermantasyondan sonı",
+    "ı ısıl işlem görmemiş aromalandırılmamış fi",
+    "rmente süt ürünleri, dı",
+    "Şal aromalandırılma",
+    "nış yayıkaltı dâhil (sterilize yayıkaltı hariç)"
+   ],
+   "min_guven": [
+    96.251801,
+    77.228271,
+    82.464127,
+    78.26619,
+    84.561157,
+    92.005493
+   ]
+  },
+  {
+   "hucreler": [
+    "01.3",
+    "Fermantasyondan sonı",
+    "ısıl işlem görmüş aromalandırılmamış ferr",
+    "ente süt ürünleri",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.874474,
+    86.572357,
+    22.779991,
+    95.444427,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    68.554443,
+    95.799026,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E200— 202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1) (2)",
+    "sadece pıhtılaştırılmış süt (geleneksel ürünler hariç)"
+   ],
+   "min_guven": [
+    null,
+    80.178772,
+    91.2715,
+    70.48317,
+    0,
+    88.660545
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birliki",
+    ": kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    92.825417,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topl",
+    "mı için geçerlidir ve bu",
+    "niktarlar serbest asit a",
+    "arak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    54.643997,
+    93.286087,
+    91.720695,
+    96.491066
+   ]
+  },
+  {
+   "hucreler": [
+    "01.4",
+    "Aromalandırılmış fern",
+    ":nte süt ürünleri, ısıl işlem görmüş ürünler |",
+    "âhil",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.780769,
+    90.804581,
+    57.018326,
+    90.516747,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.955833,
+    96.363968,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grpli",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    ". guanlum satis",
+    "(74)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    3.257133,
+    69.35994,
+    1.717682,
+    94.316399,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup NI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(74)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.110046,
+    92.648499,
+    96.878265,
+    60.135151,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

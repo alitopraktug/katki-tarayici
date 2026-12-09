@@ -1,0 +1,237 @@
+{
+ "sayfa": 63,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "miki (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.091209,
+    90.895844,
+    94.087051,
+    0,
+    74.559708,
+    84.678566
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    87.398186,
+    88.417709,
+    58.871845,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.163429,
+    92.438911,
+    72.227669,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.361626,
+    96.035492,
+    89.731598,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.222435,
+    88.385956,
+    80.256699,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    82.636124,
+    59.208027,
+    83.535355,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1404",
+    "Okside edilmiş nişasta",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.612366,
+    90.767929,
+    88.60247,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1410",
+    "Mononişasta fosfat",
+    "guanlum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.084908,
+    91.453125,
+    80.989197,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Ei412",
+    "Dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    79.828514,
+    92.014297,
+    75.938606,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1413",
+    "Fosfatlandırılmış dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.175529,
+    83.325333,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1414 E 1420",
+    "Asetillendirilmiş dinişasta fosfat Asetillendirilmiş nişasta",
+    "guantum satis guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.32914,
+    91.361221,
+    80.232208,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1422",
+    "Asetillendirilmiş dinişasta adipat",
+    "guanlum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.257797,
+    91.634438,
+    60.484699,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 1440 Hidroksi propil nişasta guantum satis",
+  "E 1442 Hidroksi propil dinişasta fosfat guantum satis",
+  "E 1450 Nişasta sodyum oktenil suksinat guantum satis",
+  "Asetillendirilmiş okside edilmiş",
+  "E 1451 nişasta guantum satis",
+  "01.6.3 Diğer kremalar",
+  "———— ———— ———————-———— — 0 — ———",
+  "Grup! Katkı maddeleri",
+  "Ovuantum satis prensibine göre kullanımına",
+  "Grup ll izin verilen gida renklendiricileri guantüm satis sadece aromalandırılmış kremalar",
+  "Birlikte kullanımlarında maksimum miktar",
+  "Grup Ili belirlenmiş oları 150 gıda renklendiricileri sadece aromalandırılmış kremalar"
+ ]
+}

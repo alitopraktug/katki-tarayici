@@ -1,0 +1,138 @@
+{
+ "sayfa": 250,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "",
+    "E 961 E 962 E 969 E 1201",
+    "Neotam Aspartam-Asesülfam tuzu Adyvantam Polivinilpirolidon (VD): Katkı maddeleri tek başına veya",
+    "32 450 10 guantum satis irlikte kullanılabilir.",
+    "(1 1)a (49) (50)",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalarda |"
+   ],
+   "min_guven": [
+    null,
+    71.052704,
+    35.247566,
+    59.256763,
+    31.154243,
+    54.740868
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri (4): Maksimum miktar P>05s cinsinde (11): — Limitler (a) Asesülfam K eşdeğe",
+    "1 toplamı için geçerlidir ve | ı ifade edilir. i veya (b) Aspartam eşdeğe",
+    "u miktarlar serbest asit i olarak ifade edilir.",
+    "larak ifade edilir. E"
+   ],
+   "min_guven": [
+    null,
+    null,
+    35.717323,
+    58.974476,
+    86.471298,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içinrt kullanım miktarlarına göre belir! (50): Hem E 951 hem de E 950'nin m",
+    "aksimum kullanım miktarı, nir. starları, Aspartam- Asesülfi",
+    "sunun ana bileşenleri o: n tuzunun tek başına vı",
+    "ın Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.111,
+    0,
+    65.79425,
+    89.774605
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları «",
+    ":rbest asit cinsinden ifade e!",
+    "ilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.749786,
+    5.521103,
+    92.40947,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları :",
+    ":rbest imid cinsinden ifade |",
+    "dilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    37.760754,
+    92.273262,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "lilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.084789,
+    80.30822,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): E 104, E 110, E 124 ve Grup İİ",
+    "eki renklendiricilerin toplar",
+    "ı miktarı, Grup HI için |",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    27.509346,
+    90.259117,
+    41.89098,
+    92.631554
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "Kategori numarası E-kodu Adı Maksim milan (me/l Dipnotlar Sınırlamalar/istisnalar",
+  "E 960a — 960d Steviol glikozitler 330 (1) (60)",
+  "|"
+ ],
+ "tablo_alti": []
+}

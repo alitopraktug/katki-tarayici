@@ -1,0 +1,413 @@
+{
+ "sayfa": 157,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan Takan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.898239,
+    91.535812,
+    95.007652,
+    5.392319,
+    96.512054,
+    89.523643
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Polifasfa asit — fosfatlar — di-, tri- ve",
+    "12 000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Polifasfa asit — fosfatlar — di-, tri- ve",
+    "— |, 400",
+    "(1)(4)",
+    ""
+   ],
+   "dipnot_wl": "(1)(4)",
+   "min_guven": [
+    null,
+    76.824463,
+    0,
+    36.676971,
+    80.104797,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "12 000",
+    "(4) (81)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "12 000",
+    "(4) (81)",
+    ""
+   ],
+   "dipnot_wl": "(4) (81)",
+   "min_guven": [
+    null,
+    88.605064,
+    93.036118,
+    91.903305,
+    57.283379,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.722351,
+    91.06546,
+    96.547462,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına vey",
+    "siit utaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına vey",
+    "»irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.937149,
+    64.742142,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele",
+    "1 tami iin ii",
+    "u miktarlar serbest as:",
+    ":insinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele",
+    "1 toplamı için geçerlidir ve",
+    "u miktarlar serbest as:",
+    ":insinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    60.149265,
+    75.537582,
+    56.594814,
+    46.518623
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsin",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsin",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    37.683731,
+    81.448196,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6D): E104, E 110, E 124 ve Grup ll",
+    "i niniiiin ts",
+    "miktarı, Grup Il içir",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(6D): E104, E 110, E 124 ve Grup ll",
+    "eki renklendiricilerin tople",
+    "miktarı, Grup Il içir",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    43.415077,
+    75.24472,
+    6.867737,
+    47.091133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E",
+    "452 iin aiitnn masii",
+    "1m miktarı geçemez.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E",
+    "3-452 için belirlenen maksii",
+    "1m miktarı geçemez.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    27.970993,
+    27.970993,
+    87.324646,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E I60b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "ii natt nisin isin a natta ni",
+    "ikte eklendiğinde; dal —ı için ayrı ayrı belirler",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E I60b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "— Ob(ii) (Anatto norbiksin)b biksin veya Anatto norbik",
+    "ikte eklendiğinde; dal —ı için ayrı ayrı belirler",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": ") (",
+   "min_guven": [
+    null,
+    null,
+    32.224747,
+    28.480026,
+    28.818108,
+    81.704971
+   ]
+  },
+  {
+   "hucreler": [
+    "06.7",
+    "piire api",
+    "eya işlenmiş tahıllar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.7",
+    "Ön pişirme yapılmı",
+    "eya işlenmiş tahıllar",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.507744,
+    89.217117,
+    32.572472,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.963333,
+    96.053314,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Irup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "İrup TI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "şuantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    54.176888,
+    71.312363,
+    13.023918,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "3 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "1)(2)",
+    "sadece polenta"
+   ],
+   "hucreler_ham": [
+    "",
+    "5 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "1)(2)",
+    "sadece polenta"
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    50.539383,
+    81.358795,
+    93.394814,
+    68.187363,
+    91.096283
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "3 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1)(2)",
+    "sadece Semmelknödelteig"
+   ],
+   "hucreler_ham": [
+    "",
+    "3 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1)(2)",
+    "sadece Semmelknödelteig"
+   ],
+   "dipnot_wl": "1) (2)",
+   "min_guven": [
+    null,
+    75.824722,
+    66.474434,
+    95.809471,
+    76.427101,
+    71.676018
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,332 @@
+{
+ "sayfa": 219,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Ke eunzi (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.57621,
+    92.067734,
+    96.33548,
+    0,
+    96.189888,
+    87.116203
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): — Katkı maddeleri tek başına veya b",
+    "it uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): — Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    26.440117,
+    88.604477,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    45.083199,
+    82.236183,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(38): Alüminyum cinsinden ifade edilir",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(38): Alüminyum cinsinden ifade edilir",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    64.71225,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(57): Maksimum miktar susuz potasyur",
+    "ttsianit insinn ii",
+    "le edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(57): Maksimum miktar susuz potasyur",
+    "ferrosiyanür cinsinden if.",
+    "le edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    70.550613,
+    55.705727,
+    96.349968,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(92): Kuru madde üzerinden ifade edili",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(92): Kuru madde üzerinden ifade edili",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    82.426331,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.1.2",
+    "ux iareeri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.12",
+    "Tuz ikameleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    23.989731,
+    54.236702,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    56.955994,
+    96.316399,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E338-452",
+    "Bolifosfatler — fosfatlar — dir, tri- ve",
+    "10 000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Bolifosfatler — fosfatlar — dir, tri- ve",
+    "100909",
+    "(1)(4)",
+    ""
+   ],
+   "dipnot_wl": "(1)(4)",
+   "min_guven": [
+    null,
+    88.561539,
+    0,
+    50.892128,
+    27.554001,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 534",
+    "Demir tartarat",
+    "110",
+    "(92)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 534",
+    "Demir tartarat",
+    "110",
+    "(92)",
+    ""
+   ],
+   "dipnot_wl": "(92)",
+   "min_guven": [
+    null,
+    93.20282,
+    92.06012,
+    96.786331,
+    96.691895,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 535-538",
+    "Ferrosiyanürler",
+    "20",
+    "(1)(57)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 535-538",
+    "Ferrosiyanürler",
+    "20",
+    "(1)(57)",
+    ""
+   ],
+   "dipnot_wl": "()67)",
+   "min_guven": [
+    null,
+    91.732361,
+    91.167114,
+    96.03109,
+    15.092148,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "20 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "20 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.187187,
+    92.02578,
+    68.672226,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

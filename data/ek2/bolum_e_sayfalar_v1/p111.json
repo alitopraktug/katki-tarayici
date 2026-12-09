@@ -1,0 +1,242 @@
+{
+ "sayfa": 111,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mp/l veya mg/kg)",
+    "Dipnotlar .",
+    "bn, Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    51.933929,
+    91.82914,
+    95.802139,
+    23.690041,
+    8.722137,
+    8.821686
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    92.542152,
+    91.949974,
+    96.940964,
+    96.751457,
+    95.453209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    92.369171,
+    91.018745,
+    96.469093,
+    null,
+    96.137871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.222404,
+    90.321709,
+    96.821579,
+    null,
+    94.445374
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece meyve jölesi, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.214134,
+    88.144066,
+    93.615463,
+    null,
+    96.129158
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    88.528702,
+    91.651276,
+    96.549599,
+    91.090515,
+    96.151123
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.195793,
+    90.760521,
+    96.750038,
+    null,
+    95.554352
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    35.867126,
+    91.285904,
+    96.861298,
+    null,
+    96.115891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1-000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.227402,
+    91.430481,
+    59.973953,
+    50.487526,
+    96.196136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "500 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.600479,
+    91.165497,
+    85.191345,
+    null,
+    96.318932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.125648,
+    84.739006,
+    96.026047,
+    null,
+    94.167862
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına vey",
+    "| birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    29.882118,
+    81.737335,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeli",
+    "“in toplamı için geçerlidir.",
+    "e bu miktarlar serbest",
+    "sit cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.196136,
+    62.727512,
+    96.040901,
+    95.356789
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

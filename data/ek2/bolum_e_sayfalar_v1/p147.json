@@ -1,0 +1,278 @@
+{
+ "sayfa": 147,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Barr (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.429741,
+    91.157166,
+    96.471237,
+    17.713303,
+    96.638657,
+    89.809753
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "65",
+    "",
+    "kurutulmuş meyve bazlı ürünler A YO"
+   ],
+   "min_guven": [
+    null,
+    43.467094,
+    74.405975,
+    72.025505,
+    null,
+    11.11821
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11D)a (49) (50)",
+    "Hrm bin Ya azl ten a şeker ilavesiz kakao veya"
+   ],
+   "min_guven": [
+    null,
+    92.978493,
+    69.454491,
+    96.196022,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.00927,
+    91.038872,
+    96.996124,
+    null,
+    96.04303
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.374397,
+    91.862709,
+    96.579224,
+    null,
+    96.421448
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9S51",
+    "Aspartam",
+    "350",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    36.074829,
+    96.194344,
+    96.876022,
+    null,
+    96.635338
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalin ve sody um, potasyum ve",
+    "160",
+    "(52)",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.955719,
+    33.145546,
+    96.588875,
+    96.758621,
+    96.313293
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "450",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.557449,
+    90.771736,
+    96.623344,
+    null,
+    96.395668
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "S0",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.891953,
+    90.840424,
+    67.042091,
+    null,
+    96.29541
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.884216,
+    92.059067,
+    95.952675,
+    null,
+    96.194344
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece soslar, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.063538,
+    90.698929,
+    96.977592,
+    null,
+    91.308929
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(11)b (49) (50)",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    93.267555,
+    90.346809,
+    96.260529,
+    77.900787,
+    96.310356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    92.754814,
+    91.279121,
+    96.658401,
+    null,
+    96.143105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    63.296932,
+    85.956787,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "niktarlar serbest asit c",
+    "ısinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.271324,
+    92.379372,
+    91.950966,
+    91.950966
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

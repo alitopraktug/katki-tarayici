@@ -1,0 +1,260 @@
+{
+ "sayfa": 230,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan Taa) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    89.246277,
+    91.196358,
+    96.124458,
+    5.822388,
+    95.89386,
+    91.911972
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    93.145813,
+    90.700836,
+    71.160515,
+    65.386383,
+    96.490982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.077484,
+    92.086258,
+    96.562431,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9Sİ",
+    "Aspartam",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    23.304054,
+    96.335213,
+    95.636795,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "450",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.041054,
+    90.229797,
+    96.734749,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.672592,
+    89.413475,
+    96.619003,
+    null,
+    95.815132
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.656952,
+    92.515869,
+    96.203499,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "120",
+    "(1) (60)",
+    "soya sosu hariç (fermente edilmiş veya fermente edilmemiş)"
+   ],
+   "min_guven": [
+    null,
+    87.900124,
+    91.731598,
+    96.925308,
+    93.679375,
+    96.102409
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "175",
+    "(1) (60)",
+    "sadece soya sosu (fermente edilmiş veya fermente edilmemiş)"
+   ],
+   "min_guven": [
+    null,
+    89.533813,
+    90.927956,
+    96.41629,
+    94.637032,
+    95.036072
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.050453,
+    90.023384,
+    96.689041,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.945671,
+    91.40831,
+    96.908562,
+    null,
+    95.998375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(TI)b (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.902138,
+    92.169441,
+    96.108749,
+    44.896221,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.651375,
+    89.010048,
+    96.507973,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bir!",
+    "kte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.776443,
+    92.735435,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

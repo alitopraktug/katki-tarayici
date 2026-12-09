@@ -1,0 +1,386 @@
+{
+ "sayfa": 57,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m7 a m s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/ veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.073601,
+    90.954102,
+    95.680695,
+    86.208534,
+    96.291656,
+    86.950485
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    "DR sadece sterilize ve UHT süt"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    "DR sadece sterilize ve UHT süt"
+   ],
+   "dipnot_wl": "(0)(4)",
+   "min_guven": [
+    null,
+    90.042931,
+    91.728935,
+    81.917992,
+    66.892349,
+    14.920181
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli!",
+    "uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli!",
+    ": kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    56.567951,
+    51.622967,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifa",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifa",
+    ": edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    31.169441,
+    70.023956,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.2",
+    "eraaada g",
+    "| ısıl işlem görmemiş aromalandırılmamış f",
+    "mnt st uni,",
+    "al aromalandırılma",
+    "11ş yayıkaltı dâhil (sterilize yayıkaltı hariç)"
+   ],
+   "hucreler_ham": [
+    "01.2",
+    "Fermantasyondan son",
+    "| ısıl işlem görmemiş aromalandırılmamış f",
+    "-mente süt ürünleri, d-",
+    "al aromalandırılma",
+    "11ş yayıkaltı dâhil (sterilize yayıkaltı hariç)"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.251801,
+    91.583038,
+    48.263962,
+    0,
+    20.292938,
+    64.958389
+   ]
+  },
+  {
+   "hucreler": [
+    "01.3",
+    "eraarda e",
+    "ısıl işlem görmüş aromalandırılmamış feri",
+    "nt st uni",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.3",
+    "Fermantasyondan son:",
+    "ısıl işlem görmüş aromalandırılmamış feri",
+    "ente süt ürünleri",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.874474,
+    89.457298,
+    70.992554,
+    94.990509,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    68.554443,
+    95.799026,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200 - 202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1) (2)",
+    "sadece pıhtılaştırılmış süt (geleneksel ürünler hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E200— 202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1) (2)",
+    "sadece pıhtılaştırılmış süt (geleneksel ürünler hariç)"
+   ],
+   "dipnot_wl": "2)",
+   "min_guven": [
+    null,
+    80.178772,
+    91.2715,
+    70.48317,
+    0,
+    88.660545
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlik",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlik",
+    "kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    0,
+    67.709534,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topl",
+    "mi iin ii u",
+    "1iktarlar serbest asit c",
+    "ırak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topl",
+    "mı için geçerlidir ve bu",
+    "1iktarlar serbest asit c",
+    "ırak ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    54.577198,
+    91.957771,
+    27.37603,
+    84.083405
+   ]
+  },
+  {
+   "hucreler": [
+    "01.4",
+    "raardIr fer",
+    "nte süt ürünleri, ısıl işlem görmüş ürünler",
+    "i",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.4",
+    "Aromalandırılmış fern",
+    "nte süt ürünleri, ısıl işlem görmüş ürünler",
+    "âhil",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.780769,
+    88.214951,
+    23.563072,
+    40.634735,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    60.955833,
+    96.363968,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(74)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grpli",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    ". guanlum satis",
+    "(74)",
+    ""
+   ],
+   "dipnot_wl": "(74)",
+   "min_guven": [
+    null,
+    3.257133,
+    69.35994,
+    1.717682,
+    94.316399,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(74)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup NI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(74)",
+    ""
+   ],
+   "dipnot_wl": "(74)",
+   "min_guven": [
+    null,
+    70.110046,
+    92.648499,
+    96.878265,
+    60.135151,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

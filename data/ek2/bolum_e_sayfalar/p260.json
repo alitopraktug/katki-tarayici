@@ -1,0 +1,359 @@
+{
+ "sayfa": 260,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksinan ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.131706,
+    91.799782,
+    94.707176,
+    0,
+    96.383942,
+    90.588867
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Tolnefatlar — fosfatlar — di-, tri- ve —",
+    "4 000",
+    "(1)(4)",
+    "sadece peyniraltı suyu proteini içeren sporcu içecekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Tolnefatlar — fosfatlar — di-, tri- ve —",
+    "/ 000",
+    "(1)(4)",
+    "sadece peyniraltı suyu proteini içeren sporcu içecekleri"
+   ],
+   "dipnot_wl": "((4)",
+   "min_guven": [
+    null,
+    91.905731,
+    0,
+    40.78825,
+    50.28809,
+    96.07
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "er asit — fosfatlar — di., tri- ve —",
+    "20 000",
+    "(1) (4)",
+    "sadece bitkisel protein içecekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "er asit — fosfatlar — di., tri- ve —",
+    "30 9009",
+    "(1) (4)",
+    "sadece bitkisel protein içecekleri"
+   ],
+   "dipnot_wl": "(4)",
+   "min_guven": [
+    null,
+    92.883774,
+    29.553307,
+    33.703629,
+    2.796799,
+    95.993713
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "golifefa asit — fosfatlar —di., tri- ve —",
+    "2 000",
+    "1) (4)",
+    "sadece çikolata ve malt içeren süt bazlı içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "golifefa asit — fosfatlar —di., tri- ve —",
+    "> 9g",
+    "1) (4)",
+    "sadece çikolata ve malt içeren süt bazlı içecekler"
+   ],
+   "dipnot_wl": "(4)",
+   "min_guven": [
+    null,
+    92.171989,
+    0,
+    0,
+    0,
+    96.123703
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "10 000",
+    "(0)",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "10 000",
+    "(0)",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    93.22876,
+    90.787521,
+    91.049362,
+    76.113861,
+    95.878151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "3 000",
+    "",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "3 000",
+    "",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.855431,
+    92.715347,
+    84.840103,
+    null,
+    96.235062
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "300",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "300",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.146545,
+    85.776337,
+    95.568932,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 423",
+    "Gam arabille modifiye edilmiş oktenil",
+    "1000",
+    "",
+    "sadece enerji içecekleri ve meyve suyu içeren içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 423",
+    "Gam arabille modifiye edilmiş oktenil",
+    "1000",
+    "",
+    "sadece enerji içecekleri ve meyve suyu içeren içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.254539,
+    52.387714,
+    79.711029,
+    null,
+    95.794762
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(1)",
+    "sadece gazlı içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(1)",
+    "sadece gazlı içecekler"
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    93.028473,
+    91.860352,
+    96.396698,
+    50.273304,
+    95.832558
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 444",
+    "Sukroz asetat izobütirat",
+    "300",
+    "",
+    "sadece bulanık içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 444",
+    "Sukroz asetat izobütirat",
+    "300",
+    "",
+    "sadece bulanık içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.157379,
+    91.558052,
+    96.98101,
+    null,
+    96.27562
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "sadece bulanık içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "sadece bulanık içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.097008,
+    90.424911,
+    96.559509,
+    null,
+    95.852432
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 459",
+    "Beta-siklodekstrin",
+    "500",
+    "",
+    "sadece aromalandırılmış instant toz içecekler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 459",
+    "Beta-siklodekstrin",
+    "500",
+    "",
+    "sadece aromalandırılmış instant toz içecekler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.403183,
+    90.621773,
+    95.899551,
+    null,
+    90.966827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "yağ yakal sukroz esterleri —",
+    "5000",
+    "a)",
+    "ieeceb anason bazlı Keten süt bazlı içecekler, hindistan cevizi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473474",
+    "yağ yakal sukroz esterleri —",
+    "5000",
+    "a)",
+    "ieeceb anason bazlı Keten süt bazlı içecekler, hindistan cevizi"
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    76.197113,
+    0,
+    69.850014,
+    56.323273,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

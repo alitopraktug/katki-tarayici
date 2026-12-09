@@ -1,0 +1,294 @@
+{
+ "sayfa": 201,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.855881,
+    91.080322,
+    95.10302,
+    51.674953,
+    96.446037,
+    88.281387
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "120",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "120",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    92.256165,
+    90.537048,
+    96.594376,
+    null,
+    91.361168
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.239204,
+    91.259201,
+    96.929749,
+    null,
+    91.11557
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    90.770546,
+    92.353676,
+    96.977089,
+    80.448059,
+    90.940453
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E961",
+    "Neotam",
+    "10",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "10",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    91.872986,
+    90.638466,
+    96.15242,
+    null,
+    90.39933
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "200",
+    "(1D)a",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "200",
+    "(1D)a",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.214996,
+    91.361519,
+    96.808472,
+    32.798485,
+    82.854591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "3",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "3",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.153412,
+    91.184731,
+    97.01825,
+    null,
+    91.841225
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    "sadece teneke ambalajdaki kabuklu su ürünleri; surimi ve benzeri ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    "sadece teneke ambalajdaki kabuklu su ürünleri; surimi ve benzeri ürünler"
+   ],
+   "min_guven": [
+    null,
+    90.4953,
+    91.601151,
+    76.812881,
+    3.832886,
+    92.085831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(DG)",
+    "sadece balık ve kabuklu ezmesi ve işlenmiş dondurulmuş ve derin dondurulmuş yumuşakçalar ve kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452 İ",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(DG)",
+    "sadece balık ve kabuklu ezmesi ve işlenmiş dondurulmuş ve derin dondurulmuş yumuşakçalar ve kabuklular"
+   ],
+   "min_guven": [
+    null,
+    8.087143,
+    91.30864,
+    82.512299,
+    50.685822,
+    95.263443
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "asetat (Ka alsiyu m TBcayam EDTAŞ",
+    "75",
+    "",
+    "sadece teneke ve şişe ambalajdaki balık, yumuşakça ve kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "asetat (Ka alsiyu m TBcayam EDTAŞ",
+    "75",
+    "",
+    "sadece teneke ve şişe ambalajdaki balık, yumuşakça ve kabuklular"
+   ],
+   "min_guven": [
+    null,
+    92.849373,
+    0,
+    94.530853,
+    null,
+    91.548897
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya |",
+    "tit uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya |",
+    "Tlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.750317,
+    53.148087,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

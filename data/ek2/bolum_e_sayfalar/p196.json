@@ -1,0 +1,413 @@
+{
+ "sayfa": 196,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numara:",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numara:",
+    "E-kodu",
+    "Adı",
+    "Maks maka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    94.626785,
+    91.856331,
+    95.139168,
+    0,
+    96.284874,
+    90.570831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    93.070297,
+    80.01815,
+    96.772636,
+    96.586594,
+    96.278244
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    91.38472,
+    92.592621,
+    96.850754,
+    96.909462,
+    96.200821
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.158646,
+    91.964561,
+    91.419136,
+    null,
+    96.176811
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "bone ilerin ve klorofilinlerin bakır",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E141",
+    "bone ilerin ve klorofilinlerin bakır",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.214989,
+    0,
+    90.013489,
+    null,
+    96.117966
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 142",
+    "Green S",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 142",
+    "Green S",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    91.843124,
+    90.959999,
+    95.834602,
+    96.93924,
+    95.971672
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.280693,
+    90.961945,
+    89.343437,
+    null,
+    95.834824
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E151",
+    "Brilliant Black PN",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    89.246071,
+    96.220421,
+    96.77507,
+    96.994514,
+    96.09552
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.055763,
+    96.266495,
+    85.253227,
+    null,
+    95.915405
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 155",
+    "Brown HT",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 155",
+    "Brown HT",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.208885,
+    96.165779,
+    70.932327,
+    null,
+    94.764221
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.238899,
+    90.872513,
+    81.795349,
+    null,
+    95.911942
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubir",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubir",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.955383,
+    55.266117,
+    40.956909,
+    null,
+    92.485397
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    68.518272,
+    56.790928,
+    96.832451,
+    90.074585,
+    84.004517
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 161b",
+    "Lutein",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": "(36)",
+   "min_guven": [
+    null,
+    90.780609,
+    90.572983,
+    96.728996,
+    96.559753,
+    87.50396
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "zuantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.96077,
+    92.39064,
+    28.028107,
+    null,
+    89.87677
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,180 @@
+{
+ "sayfa": 275,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "; Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar :",
+    "eti Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    20.294456,
+    91.41993,
+    92.734558,
+    83.523682,
+    64.591576,
+    40.700066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mik",
+    "ırları, Aspartam- Asesülfam",
+    "uzunun tek başına ve)",
+    "1 E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.840759,
+    82.166924,
+    71.529129,
+    79.016304
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se:",
+    "vest imid cinsinden ifade edil",
+    "r.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    70.573853,
+    28.824524,
+    92.906586,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mik",
+    "ar. Kalıntı tespit edilememek",
+    "edir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    95.584023,
+    44.349121,
+    96.265823,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplanı",
+    ".",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.082939,
+    89.260338,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(64): E 104, E 110 ve Grup İİ'teki renk",
+    "zndiricilerin toplam miktarı,",
+    "irup Il'te belirtilen n",
+    "aksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.490883,
+    37.505707,
+    37.948959,
+    47.566528
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.4",
+    "Meyve şarabı ve",
+    "aade wine",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    89.771034,
+    93.117355,
+    38.029842,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    79.841316,
+    95.811913,
+    null,
+    null,
+    91.11705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "min_guven": [
+    null,
+    50.293869,
+    41.30722,
+    89.210045,
+    null,
+    83.989624
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "Birlikte kullanımlarında Grup maksimum II",
+  "Pp miktar belirlenmiş olan gıda 200 wino owocowe markowe hariç",
+  "renklendiricileri",
+  "E 104 Kinolin sarısı 20 (6D)",
+  "E 110",
+  "Sunset Yellow FCF / Orange Yellow S 10 (61)",
+  "E 124 Ponceau AR, Koşineal Red A 1 (61)",
+  "E 160d Likopen 10 wino owocowe markowe hariç",
+  "E 200-202 Sorbik asit — potasyum sorbat 200 (01)(2)"
+ ]
+}

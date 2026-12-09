@@ -1,0 +1,206 @@
+{
+ "sayfa": 185,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.14595,
+    92.011581,
+    95.227417,
+    16.29998,
+    96.230896,
+    90.076767
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(62): — E 104 ve Grup Hİ'teki renklend",
+    "ricilerin toplam miktarı, Gr",
+    ">» H'te belirtilen maksi",
+    "num miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.268635,
+    81.699028,
+    5.280487,
+    94.607788
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(78): — E 120 karminik asit, karmin adl alüminyum laklar kullanılamaz",
+    "renklendiriciden hazırlanan",
+    "alüminyum laklardan g",
+    "den alüminyum için maksimum miktar I0mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.485947,
+    91.839706,
+    88.824799,
+    65.036041
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(89): — Son üründe taşınma yoluyla gel",
+    "n miktar 250mg/kg'ı geçem",
+    ":z.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.759254,
+    76.832115,
+    85.267693,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anati",
+    "50b(ii) (Anatto norbiksin) b » biksin veya Anatto norbiks",
+    "“likte eklendiğinde; dat n için ayrı ayrı belirler",
+    "1 yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.823048,
+    29.863861,
+    70.430824,
+    95.134941
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4",
+    "Nitrit ve Nitratla",
+    "la ilgili özel hükümler içeren gelenekse",
+    "kürlenmiş et ürünleri",
+    "",
+    ""
+   ],
+   "min_guven": [
+    87.939629,
+    91.061859,
+    91.636665,
+    92.260178,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.1",
+    "Daldırma yöntem",
+    "ile kürlenmiş geleneksel ürünler (Nitr",
+    "- ve/veya nitrat, tuz ve diğe",
+    "* bileşenleri içeren bir",
+    "kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)"
+   ],
+   "min_guven": [
+    89.940689,
+    90.972168,
+    91.129677,
+    69.637527,
+    93.074814,
+    91.805435
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 249.250 i",
+    "Nütritler senn",
+    "115",
+    "(39)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "min_guven": [
+    null,
+    0,
+    6.983864,
+    75.721298,
+    86.8265,
+    90.924538
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "min_guven": [
+    null,
+    81.160301,
+    92.238297,
+    96.59874,
+    94.328537,
+    91.201454
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "100",
+    "(39)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "min_guven": [
+    null,
+    91.172508,
+    91.453232,
+    96.852409,
+    96.556793,
+    90.906631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 251-252",
+    "Nitratl: Hratlar",
+    "250",
+    "69) 69)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "min_guven": [
+    null,
+    39.997383,
+    9.201057,
+    96.478699,
+    64.268051,
+    91.670677
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

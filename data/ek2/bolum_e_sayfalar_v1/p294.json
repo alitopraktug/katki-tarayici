@@ -1,0 +1,206 @@
+{
+ "sayfa": 294,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.465591,
+    90.542503,
+    95.682236,
+    44.881294,
+    96.349541,
+    90.372871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup Il",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(71)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.165192,
+    50.532894,
+    90.068436,
+    90.377571,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "(71)",
+    "ekstrüde edilmiş veya şişirilmiş/genişletilmiş tuzlu/baharatlı/ çeşnili atıştırmalık ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    77.616936,
+    90.615616,
+    92.762871,
+    91.234528,
+    90.568726
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(ÇAN",
+    "sadece ekstrüde edilmiş veya şişirilmiş/genişletilmiş tuzlu/baharatlı atıştırmalık ürünler"
+   ],
+   "min_guven": [
+    null,
+    73.813705,
+    91.969788,
+    96.672668,
+    19.669609,
+    89.828094
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    71.959396,
+    89.726875,
+    96.40435,
+    96.734802,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    89.344452,
+    96.358063,
+    96.853203,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.600487,
+    92.109512,
+    96.479668,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202; 214-219",
+    "Sorbik asit — potasyum sorbat; p-hidroksibenzoatlar",
+    "1000",
+    "D2)6)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.567604,
+    82.354843,
+    81.484772,
+    59.74625,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece tahil-ve patates-bazlı atıştırmalıklar"
+   ],
+   "min_guven": [
+    null,
+    93.13768,
+    91.299828,
+    96.489929,
+    88.230919,
+    79.263321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)",
+    "sadece tahil-bazlı atıştırmalık gidalar"
+   ],
+   "min_guven": [
+    null,
+    92.12542,
+    82.092972,
+    96.973785,
+    79.808563,
+    88.814972
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-,tri-ve polifosfatlar",
+    "5 000",
+    "(D(G4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.134254,
+    89.974754,
+    83.05423,
+    49.96954,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

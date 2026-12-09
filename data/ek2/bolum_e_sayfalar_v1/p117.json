@@ -1,0 +1,368 @@
+{
+ "sayfa": 117,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Meksa an Tia) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    66.888367,
+    91.726059,
+    96.421883,
+    1.172409,
+    96.633904,
+    91.145767
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade",
+    ":dilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.034439,
+    82.605148,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat!",
+    "SO0b(ii) (Anatto norbiksin) | biksin veya Anatto norbil",
+    "rirlikte eklendiğinde; d sin için ayrı ayrı belirli",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak imiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.72924,
+    3.186798,
+    32.60807,
+    57.061295
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.4",
+    "Sert kabuklu meyveler",
+    "1 ezmeleri ve sürülebilir ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    85.224686,
+    96.130486,
+    92.180107,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    54.952374,
+    96.465279,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(DG)",
+    "sadece işlenmiş sert kabuklu meyveler"
+   ],
+   "min_guven": [
+    null,
+    92.758621,
+    90.267136,
+    96.755035,
+    73.115448,
+    95.840271
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(49) (46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.026199,
+    96.372856,
+    96.344582,
+    70.18541,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(): Katkı maddeleri tek başına vey:",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.313713,
+    95.886757,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinc",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    17.442459,
+    87.383301,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    23.584854,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik a:",
+    "t cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.803101,
+    92.856155,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.6",
+    "İşlenmiş patates ürünk",
+    "'i",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.249329,
+    88.824539,
+    83.081055,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.462318,
+    96.332726,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumit",
+    "guantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "min_guven": [
+    null,
+    93.036285,
+    58.174137,
+    75.216507,
+    null,
+    91.372879
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "min_guven": [
+    null,
+    91.331978,
+    91.462219,
+    84.129318,
+    null,
+    91.87841
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum sülis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "min_guven": [
+    null,
+    86.831001,
+    91.533768,
+    17.937859,
+    null,
+    92.072762
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "min_guven": [
+    null,
+    80.943802,
+    91.666664,
+    96.933014,
+    95.867157,
+    92.367294
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "min_guven": [
+    null,
+    22.922119,
+    91.977028,
+    96.959885,
+    96.465103,
+    88.807785
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "(1)(2)",
+    "Salata Dalates hamuru ve önckızartma işlemi yapılmış"
+   ],
+   "min_guven": [
+    null,
+    87.989151,
+    92.448914,
+    59.145973,
+    73.741714,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "400",
+    "(3)",
+    "sadece kurutulmuş (dehidrate) patates ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.239822,
+    91.913109,
+    96.634293,
+    95.355492,
+    92.903137
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,22 @@
+E - kodu Adı
+E 622 Monopotasyum glutamat
+E 623 Kalsiyum diglutamat
+E 624 Monoamonyum glutamat
+E 625 Magnezyum diglutamat
+E 626 Guanilik asit
+E 627 Disodyum guanilat
+E 628 Dipotasyum guanilat
+E 629 Kalsiyum guanilat
+E 630 İnosinik asit
+E 631 Disodyum inosinat
+E 632 Dipotasyum inosinat
+E 633 Kalsiyum inosinat
+E 634 Kalsiyum 5'-ribonükleotitler
+E 635 Disodyum 5'-ribonükleotitler
+E 640 Glisin ve glisinin sodyum tuzu
+E 641 L-lösin
+E 650 Çinko asetat
+E 900 Dimetil polisiloksan
+E 901 Balmumu, beyaz ve sarı
+E 902 Kandelila mumu
+E 903 Karnauba mumu

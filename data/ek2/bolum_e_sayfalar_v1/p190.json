@@ -1,0 +1,224 @@
+{
+ "sayfa": 190,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "TA Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    60.90258,
+    91.82827,
+    95.508423,
+    22.83107,
+    27.144417,
+    21.486809
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "10",
+    "(39) (59)",
+    "sadece fellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme yapılır."
+   ],
+   "min_guven": [
+    null,
+    89.664955,
+    93.209183,
+    96.700005,
+    79.881409,
+    59.503662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Bası.252",
+    "Nitratlar :",
+    "300",
+    "(40)(7)",
+    "sadece rohwürste (salami ve kantwurst): Ürün en az 4 haftalık olgunlaşma periyoduna sahiptir ve su/protein oranı 1,7'den azdır."
+   ],
+   "min_guven": [
+    null,
+    79.760315,
+    0,
+    95.706406,
+    74.275085,
+    90.591614
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar .",
+    "250",
+    "(40) (7) (59)",
+    "sadece Salchichon y chorizo traducionales de larga curacion ve benzeri ürünler: Olgunlaşma periyodu en az 30 gündür."
+   ],
+   "min_guven": [
+    null,
+    93.128624,
+    19.142059,
+    96.762283,
+    65.741188,
+    80.014778
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250 i",
+    "Nitritler a",
+    "80",
+    "O)",
+    "sadece vysodina, selskj salâm, turisticki trvanlivy salam, poliğan, herkules, loveckij salâm, dunjaskâ klobâsa, paprikâs ve benzeri ürünler: Kurutulmuş ürün 70 “C'ye kadar pişirilir ve bunu 8 — 12 günlük kurutma ve tütsüleme işlemi takip eder. Fermente ürün 3 aşamadan oluşan ve 14 — 30 gün arasında değişen fermentasyon işlemine tabii tutulur ve ardından tütsülenir."
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    53.185028,
+    41.115974,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "(40) (7) (59)",
+    "sadece saucissons sec ve benzeri ürünler: Nitrit ilave edilmeyen çiğ fermente kurutulmuş sosis. Ürün 18 — 22 “C aralığındaki veya daha düşük sıcaklıklarda (10 — 12*C) fermentasyona tabi tutulur ve sonra en az 3 hafta olgunlaşma periyodu olur. Ürünün su/protein oranı 1,7'den azdır."
+   ],
+   "min_guven": [
+    null,
+    92.117531,
+    91.485329,
+    91.175949,
+    92.595757,
+    29.186943
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek m:",
+    "<simum miktar, NaNO> vey",
+    "NaNO3 cinsinden ifad",
+    "edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.264431,
+    85.275772,
+    23.219429,
+    96.032616
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(39): Maksimum kalıntı miktarı, üretim",
+    "»rosesinin sonundaki kalıntı",
+    "seviyesi, NaNO> veya |",
+    "aNOs cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.305168,
+    20.673096,
+    73.404724,
+    40.620857
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.506203,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin de",
+    "al olarak nitrata dönüşmesi",
+    "2edeniyle bazı ısıl işler",
+    "uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    89.506248,
+    78.493385,
+    0,
+    96.177551
+   ]
+  },
+  {
+   "hucreler": [
+    "09",
+    "Balık ve su ürünle",
+    "'i",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.440346,
+    89.410751,
+    90.20948,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1",
+    "İşlenmemiş balık *",
+    "e su ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.792007,
+    24.823196,
+    89.081352,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

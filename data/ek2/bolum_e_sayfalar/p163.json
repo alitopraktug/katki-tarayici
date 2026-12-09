@@ -1,0 +1,332 @@
+{
+ "sayfa": 163,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan kap (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.047684,
+    90.836205,
+    93.598335,
+    0,
+    96.387283,
+    90.227859
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifeailar — fosfatlar — di-, tri- ve",
+    "20 000",
+    "(1) (4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolifeailar — fosfatlar — di-, tri- ve",
+    "20 000",
+    "(1) (4)",
+    ""
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    88.274551,
+    0,
+    83.357964,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "15 000",
+    "(4) (81)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "15 000",
+    "(4) (81)",
+    ""
+   ],
+   "dipnot_wl": "(4) 81)",
+   "min_guven": [
+    null,
+    92.054344,
+    91.617554,
+    89.711914,
+    96.085045,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    92.707581,
+    96.502274,
+    96.773575,
+    95.81926,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1I, 2-diol aljinat",
+    "2000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1I, 2-diol aljinat",
+    "2000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.44635,
+    0,
+    82.000755,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "3 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "3 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "()",
+   "min_guven": [
+    null,
+    91.558609,
+    78.504959,
+    89.242477,
+    52.294052,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Kalaoaliseritler sukroz esterleri —",
+    "10 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Kalaoaliseritler sukroz esterleri —",
+    "10 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    34.071648,
+    0,
+    92.808464,
+    47.483387,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "10 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "10 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.49955,
+    90.628967,
+    71.271133,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    35.528572,
+    41.940235,
+    72.537491,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "1)",
+    ""
+   ],
+   "dipnot_wl": "1)",
+   "min_guven": [
+    null,
+    89.721306,
+    90.56073,
+    88.188766,
+    90.681717,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E483",
+    "Stearil tartarat",
+    "4 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "4 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.075546,
+    91.150909,
+    72.992645,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "10 000",
+    "D)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "10 000",
+    "D)",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    92.446289,
+    92.714523,
+    90.892601,
+    14.874756,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

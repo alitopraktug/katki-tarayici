@@ -1,0 +1,296 @@
+{
+ "sayfa": 313,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksim icar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.778572,
+    92.207199,
+    95.181488,
+    10.400459,
+    95.735321,
+    87.376175
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.134933,
+    91.931793,
+    96.437996,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "55",
+    "",
+    "sadece şurup formundaki takviye edici gidalar"
+   ],
+   "min_guven": [
+    null,
+    88.91291,
+    92.769348,
+    96.780762,
+    null,
+    78.877998
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1210",
+    "Karbamer",
+    "30 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.264618,
+    91.16716,
+    85.734734,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya |",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    76.58963,
+    92.361595,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerii",
+    "toplamı için geçerlidir ve bu",
+    "miktarlar serbest asit",
+    ":insinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    68.391266,
+    96.505371,
+    93.188393,
+    69.561142
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D: Limitler (a) Asesülfam K eşdeğe",
+    "i veya (b) Aspartam eşdeğeri",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.496613,
+    90.316078,
+    96.289757,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asi",
+    "cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.948929,
+    96.139572,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu içinr kullanım miktarlarına göre belirl",
+    "aksimum kullanım miktarı, £ nir.",
+    "ınun ana bileşenleri o",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.731289,
+    6.645889,
+    59.006042,
+    77.341461
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin m",
+    "ctarları, Aspartam- Asesülfar",
+    "tuzunun tek başına v",
+    ":ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.636749,
+    45.339832,
+    93.125923,
+    49.023521
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Maksimum kullanım miktarları s:",
+    "rbest asit cinsinden ifade edi:",
+    "r.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.168015,
+    55.360798,
+    91.797653,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları s:",
+    "rbest imid cinsinden ifade ed",
+    "lir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    24.656746,
+    91.978233,
+    95.957397,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade cı",
+    "ilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.904198,
+    92.500717,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İNİ\"",
+    "iki renklendiricilerin toplam",
+    "riktarı, Grup HI için t",
+    "2lirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    43.983265,
+    46.969418,
+    49.002182
+   ]
+  },
+  {
+   "hucreler": [
+    "18.",
+    "Kategori 1 17 k: —",
+    "psamı dışında kalan işlenmiş gıdalar, be",
+    "yek ve küçük çocuklar için",
+    "lan gıdalar hariç",
+    ""
+   ],
+   "min_guven": [
+    96.273216,
+    71.350914,
+    91.328423,
+    64.193619,
+    94.723335,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.724663,
+    96.073097,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

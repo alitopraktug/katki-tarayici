@@ -1,0 +1,26 @@
+{
+  "kaynak": "TGK Gıda Katkı Maddeleri Yönetmeliği EK-VI (RG 13.10.2023, 32338 Mük.), ekler PDF s.348-349; dayanak Madde 20/2",
+  "baslik": "Ülkemizde üretilen bazı ürünler ve bu ürünlerde kullanılması yasaklanan gıda katkı maddeleri",
+  "dogrulama": "s.348 goruntu_ile_karsilastirildi_claude_2026-12-09; s.349 yalnizca_ocr (metin temiz okundu, görüntüyle karşılaştırılmadı)",
+  "uzman_kontrolu": false,
+  "yuruluk_notu": "Geçici Madde 2/1-c: sucuk, baklava, helvalar, tahin, köme/pestil/bastık/cevizli sucuk ve kaymak için uyum tarihi 1/4/2024.",
+  "yasaklar": [
+    { "gida": "Sucuk", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }, { "tur": "fonksiyonel_sinif", "ad": "Emülgatörler" }], "sayfa": 348 },
+    { "gida": "Isıl işlem görmüş sucuk", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }], "sayfa": 348 },
+    { "gida": "Pastırma", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler", "istisna": "yenilebilir dış kaplamaları hariç" }], "sayfa": 348 },
+    { "gida": "Döner", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "kod_araligi", "e_kodu": "E 249-250", "ad": "Nitritler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }], "sayfa": 348 },
+    { "gida": "Kanatlı döner", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "kod_araligi", "e_kodu": "E 249-250", "ad": "Nitritler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }], "sayfa": 348 },
+    { "gida": "Köfte", "yasak": [{ "tur": "kod_araligi", "e_kodu": "E 620-625", "ad": "Glutamik asit—glutamatlar" }, { "tur": "kod_araligi", "e_kodu": "E 626-635", "ad": "Ribonükleotitler" }, { "tur": "kod_araligi", "e_kodu": "E 249-250", "ad": "Nitritler" }, { "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }], "sayfa": 348 },
+    { "gida": "Kavurma", "yasak": [{ "tur": "tumu" }], "sayfa": 348 },
+    { "gida": "Pekmez", "yasak": [{ "tur": "tumu" }], "sayfa": 348 },
+    { "gida": "Tarhana", "yasak": [{ "tur": "tumu" }], "sayfa": 348 },
+    { "gida": "Çiğ köfte ve etsiz çiğ köfte ve mezeler (haydari, arnavut ciğeri, bakla fava, şakşuka, humus ve benzeri)", "yasak": [{ "tur": "tumu", "istisna": "sitrik asit hariç" }], "sayfa": 348 },
+    { "gida": "Pide ve bazlama", "yasak": [{ "tur": "tumu", "istisna": "Hazır ambalajlı bazlamalarda Propiyonik asit — propiyonatlar hariç" }], "sayfa": 348 },
+    { "gida": "Türk Gıda Kodeksi Krema ve Kaymak Tebliği'nde yer alan kaymak", "yasak": [{ "tur": "tumu" }], "sayfa": 348 },
+    { "gida": "Peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler", "yasak": [{ "tur": "fonksiyonel_sinif", "ad": "Renklendiriciler" }], "sayfa": 349 },
+    { "gida": "Tahin", "yasak": [{ "tur": "tumu" }], "sayfa": 349 },
+    { "gida": "Köme, pestil, bastık, cevizli sucuk ve benzeri ürünler", "yasak": [{ "tur": "tumu" }], "sayfa": 349 },
+    { "gida": "Baklava", "yasak": [{ "tur": "tumu" }], "sayfa": 349 }
+  ],
+  "chatgpt_ile_fark": "ChatGPT'nin Bakanlık açıklamasından aktardığı 'çiğ döner: kıvam artırıcı/su tutucu', 'fermente sucuk: emülgatör', 'E 427: döner/sucuk' yasakları EK-VI tablosunda bu biçimde YOK. Bunlar EK-II Bölüm E kısıtlarında olabilir; doğrulanmalı."
+}

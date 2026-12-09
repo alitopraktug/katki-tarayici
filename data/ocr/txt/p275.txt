@@ -1,0 +1,29 @@
+; Maksimum miktar (mg/l : eti
+Kategori numarası E-kodu Adı veya me/kg) Dipnotlar Sınırlamalar/istisnalar
+(50): Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz.
+(52): Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.
+(24): Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir.
+(45): Susuz ekstrakt cinsinden hesaplanır.
+(64): E 104, E 110 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup Ill'te belirtilen maksimum miktarı geçemez.
+14.2.4 Meyve şarabı ve made wine
+Grup II Çuantum satis prensibine göre
+Pp kullanımına izin verilen gıda guantum satis wino owocowe markowe hariç
+
+renklendiricileri
+
+Grup II Birlikte kullanımlarında maksimum
+
+Pp miktar belirlenmiş olan gıda 200 wino owocowe markowe hariç
+
+renklendiricileri
+
+” (6D)
+
+E 110
+Sunset Yellow FCF / Orange Yellow S (61)
+
+E 124 Ponceau AR, Koşineal Red A | (61)
+
+E1d0d “zütepen hi | ina gwocowe markowe hariç
+
+E 200-202 Sorbik asit — potasyum sorbat (1)(2)

@@ -1,0 +1,332 @@
+{
+ "sayfa": 238,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numara!",
+    "E-du",
+    "Adı",
+    "asimum mitat m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numara!",
+    "E-kodu",
+    "Adı",
+    "Maksan miktar (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    92.699417,
+    92.001602,
+    96.243042,
+    13.692856,
+    96.728226,
+    90.251663
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(77 E407,E410 ve E412 kodlu giç miktar, gıdaya eklenen diğer kat",
+    "ati mainin i 1 mainin mitai a",
+    "fazlası bir gıdaya ilave « Tr oransal olarak azaltılı:",
+    "ilirse, bu katkı maddelerinin herbiri için izin verilen maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(77 E407,E410 ve E412 kodlu giç miktar, gıdaya eklenen diğer kat",
+    "katkı maddelerinin birde | maddelerinin miktarı kar",
+    "fazlası bir gıdaya ilave « Tr oransal olarak azaltılı:",
+    "ilirse, bu katkı maddelerinin herbiri için izin verilen maksimum"
+   ],
+   "dipnot_wl": "(",
+   "min_guven": [
+    null,
+    null,
+    19.568497,
+    29.563522,
+    46.804169,
+    90.532494
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(43): E331 ve E 332 kodlu gida katkı Yerini Alan Gıdalar Yönetmeliği, Gıdaları Tebliği'nde belirlenen Tt",
+    "atinin ut ia u ia si a taaia uumu aa, t",
+    "leksi Bebek ve Küçük Ç ormülleri ve Devam Fo < başına veya birlikte kı",
+    "suklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin nülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek (anılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(43): E331 ve E 332 kodlu gida katkı Yerini Alan Gıdalar Yönetmeliği, Gıdaları Tebliği'nde belirlenen Tt",
+    "taddelerinin Türk Gıda K Türk Gıda Kodeksi Bebek ktarlarla uyumlu olarak, t",
+    "leksi Bebek ve Küçük Ç ormülleri ve Devam Fo < başına veya birlikte kı",
+    "suklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin nülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek (anılmasına izin verilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    49.630486,
+    0,
+    50.7323,
+    22.019676
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(44): Türk Gıda Kodeksi Bebek ve Küç Kodeksi Bebek Formülleri ve De uyumlu olarak kullanılır.",
+    "t auaa ni ia n mti iii",
+    "ır ile Vücut Ağırlığı Kor il irk Gıda Kodeksi Bebek",
+    "rolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda te Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(44): Türk Gıda Kodeksi Bebek ve Küç Kodeksi Bebek Formülleri ve De uyumlu olarak kullanılır.",
+    "k& Çocuklara Yönelik Gıda 1m Formülleri Tebliği ve",
+    "ır ile Vücut Ağırlığı Kor il irk Gıda Kodeksi Bebek",
+    "rolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda te Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    39.863312,
+    31.229866,
+    27.327263,
+    68.605415
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.3",
+    "ebe ve c (",
+    "cuk Ek Gıdaları",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "13.1.3 .",
+    "Bebek ve Küçük (",
+    "cuk Ek Gıdaları",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    27.043724,
+    78.801643,
+    95.949715,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat .",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat .",
+    ", guantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.227791,
+    13.268341,
+    63.009178,
+    null,
+    85.953239
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "Ki uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.808159,
+    96.562202,
+    35.101624,
+    null,
+    66.639908
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 261",
+    "Potasyum asetatlar yu",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahil bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E261",
+    "Potasyum asetatlar yu",
+    "ki uantum satis",
+    "",
+    "sadece işlenmiş tahil bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.699837,
+    38.03513,
+    18.822701,
+    null,
+    88.441994
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "uantum satis T",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.868553,
+    92.125175,
+    22.671059,
+    null,
+    92.963654
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "uantum satis g",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.112267,
+    90.586685,
+    0,
+    null,
+    92.148773
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gidalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "gd uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gidalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.027428,
+    96.64032,
+    51.155132,
+    null,
+    27.757309
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asi alik asit",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 296",
+    "Malik asi alik asit",
+    ", guantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.019379,
+    86.850601,
+    16.398048,
+    null,
+    81.509033
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

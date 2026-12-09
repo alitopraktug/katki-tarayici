@@ -1,0 +1,440 @@
+{
+ "sayfa": 223,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/ veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.124695,
+    89.246399,
+    93.007713,
+    47.233879,
+    96.379539,
+    91.265427
+   ]
+  },
+  {
+   "hucreler": [
+    "12.3",
+    "ireer ve exrei",
+    "er aci < asetik asit (hacmen 44-30 oranında s",
+    "i sitimi",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.3",
+    "ş Sirkeler ve seyreli",
+    "er aci < asetik asit (hacmen 44-30 oranında s",
+    "Ri mi ile seyreltilmiş)",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.583565,
+    0,
+    8.073502,
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    50.89077,
+    96.366165,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.661766,
+    92.18885,
+    60.856438,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "170",
+    "(3)",
+    "sadece fermente sirke"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "170",
+    "(3)",
+    "sadece fermente sirke"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    93.018478,
+    92.129669,
+    96.589798,
+    96.930161,
+    96.261276
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tün SO: içeriği dikkate alınmaz.",
+    "anaanan t",
+    "m miktar olarak SO2 ci",
+    "inden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tün SO: içeriği dikkate alınmaz.",
+    "caynaklardan gelecek top",
+    "m miktar olarak SO2 ci",
+    "inden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    59.852886,
+    56.872261,
+    29.639702,
+    18.945381
+   ]
+  },
+  {
+   "hucreler": [
+    "12.4",
+    "arda",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.4",
+    "Hardal",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.9515,
+    96.054291,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    84.279343,
+    96.292099,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum s",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    43.424515,
+    54.988182,
+    15.151947,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.290375,
+    91.994736,
+    96.83181,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    82.465782,
+    91.571205,
+    84.546097,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.718109,
+    92.761635,
+    94.258965,
+    95.634117,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "50",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "50",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    30.847069,
+    57.427277,
+    43.034302,
+    96.386513,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "35",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "35",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(60)",
+   "min_guven": [
+    null,
+    26.921928,
+    73.02063,
+    96.244781,
+    88.478546,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 200213 i",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(2)",
+    ""
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    2.51796,
+    89.651993,
+    83.309021,
+    19.746361,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "250",
+    "(3)",
+    "Dijon hardalı hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "250",
+    "(3)",
+    "Dijon hardalı hariç"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    92.745674,
+    91.891525,
+    96.898842,
+    89.107132,
+    96.076195
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

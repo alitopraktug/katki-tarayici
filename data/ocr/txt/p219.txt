@@ -1,0 +1,9 @@
+(D): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(4): — Maksimum miktar P>05 cinsinden ifade edilir.
+(38): Alüminyum cinsinden ifade edilir.
+(57): Maksimum miktar susuz potasyum ferrosiyanür cinsinden ifade edilir.
+(92): Kuru madde üzerinden ifade edilir.
+12.12 Tuz ikameleri
+!
+e EA
+even amaa enn hr |

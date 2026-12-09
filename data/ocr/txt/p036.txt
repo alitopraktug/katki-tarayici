@@ -1,0 +1,16 @@
+(e) E 214 — 219: p-hidroksibenzoatlar (PHB)
+E - kodu Adı
+E 214 Btil-p-hidroksibenzoat
+E 215 Sodyum etil p-hidroksibenzoat
+E 218 Metil p-hidroksibenzoat
+E 219 Sodyum metil p-hidroksibenzoat
+(©) FE 220 — 228: Kükürt dioksit — sülfitler
+E - kodu Adı
+E 220 Kükürt dioksit
+E 221 Sodyum sülfit
+E 222 Sodyum hidrojen sülfit
+E 223 Sodyum metabisülfit
+E 224 Potasyum metabisülfit
+E 226 Kalsiyum sülfit
+E 227 Kalsiyum hidrojen sülfit
+E 228 Potasyum hidrojen sülfit

@@ -1,0 +1,305 @@
+{
+ "sayfa": 101,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mia (mg/i veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.480019,
+    92.145157,
+    95.186798,
+    19.350449,
+    96.69352,
+    91.337715
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 153",
+    "Bitkisel karbon",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.66864,
+    96.562523,
+    76.666946,
+    null,
+    95.849625
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum Satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.86319,
+    91.184975,
+    73.838638,
+    null,
+    93.771187
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.983864,
+    92.250381,
+    82.662354,
+    null,
+    95.467575
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1606",
+    "Paprika ekstraktı, kapsantin, kapsorubin —",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1606",
+    "Paprika ekstraktı, kapsantin, kapsorubin —",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    80.935081,
+    76.305405,
+    76.305405,
+    null,
+    95.830734
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.489647,
+    91.586685,
+    82.297577,
+    null,
+    94.99353
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytinler hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytinler hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.082016,
+    92.596222,
+    60.086212,
+    null,
+    96.128151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    80.546158,
+    88.563828,
+    96.244682,
+    null,
+    91.04657
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.137917,
+    92.685074,
+    84.868202,
+    null,
+    91.241768
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    39.496658,
+    91.003372,
+    83.949203,
+    null,
+    95.793503
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum Satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.129898,
+    91.423279,
+    86.329185,
+    null,
+    93.395798
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

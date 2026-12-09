@@ -1,0 +1,20 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/İ Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve
+E 962 Aspartam - Asesülfam tuzu (11)b (49) (50) enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı
+sürülebilir ürünler
+E 964 Poliglisitol şurup 500 000 | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+sadece enerjisi azaltılmış veya şeker ilavesiz kurutulmuş
+E 969 Advantam 10 m meyve bazlı sürülebilir ürünler
+(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir.
+(3): — Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO>2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir
+SO> içeriği dikkate alınmaz.
+(1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir.
+(3D): E 120, E 142, E 160d ve E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar
+(32): E 400-404, E 406, E 407, E 410, E 412, E 415 ve E 418 kodlu katkı maddelerinin tek başına veya birlikte kullanılabileceği maksimum miktar
+(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum
+kullanım miktarlarına göre belirlenir.
+(50): Hem E 951 hem de E 950'nin miktarları, Aspartam - Aşesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz.
+(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir.
+(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.

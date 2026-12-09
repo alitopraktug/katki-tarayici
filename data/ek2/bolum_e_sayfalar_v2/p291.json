@@ -1,0 +1,268 @@
+{
+ "sayfa": 291,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/| veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    69.240395,
+    90.664841,
+    96.071457,
+    0,
+    96.217308,
+    91.414085
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "100",
+    "",
+    "sadece fermente üzüm şırası bazlı içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "100",
+    "",
+    "sadece fermente üzüm şırası bazlı içkiler"
+   ],
+   "min_guven": [
+    null,
+    92.882965,
+    77.334305,
+    96.702286,
+    null,
+    94.561073
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(1)",
+    "sadece gazlı içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(1)",
+    "sadece gazlı içkiler"
+   ],
+   "min_guven": [
+    null,
+    90.088943,
+    90.812035,
+    96.796524,
+    57.673996,
+    95.944992
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 444",
+    "Sukroz asetat izobütirat",
+    "300",
+    "",
+    "ikiler 9015'ten az alkol içeren aromalandırılmış bulanık alkollü AS ; Ni"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 444",
+    "Sukroz asetat izobütirat",
+    "300",
+    "",
+    "ikiler 9015'ten az alkol içeren aromalandırılmış bulanık alkollü AS ; Ni"
+   ],
+   "min_guven": [
+    null,
+    29.949081,
+    90.224556,
+    96.959198,
+    null,
+    3.39415
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "ikiler 9615'ten az alkol içeren aromalandırılmış bulanık alkollü"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "ikiler 9615'ten az alkol içeren aromalandırılmış bulanık alkollü"
+   ],
+   "min_guven": [
+    null,
+    93.119095,
+    90.891006,
+    96.852524,
+    null,
+    20.113922
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "()",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "()",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.443001,
+    89.580406,
+    73.932251,
+    57.43219,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "8 000",
+    "(1)",
+    "sadece 9415'ten az alkol içeren aromalandırılmış içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "8 000",
+    "(1)",
+    "sadece 9415'ten az alkol içeren aromalandırılmış içkiler"
+   ],
+   "min_guven": [
+    null,
+    86.986961,
+    90.768623,
+    89.628799,
+    62.584568,
+    65.485641
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.800056,
+    90.820053,
+    96.393761,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "600",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E9S5I",
+    "Aspartam",
+    "600",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    17.972031,
+    96.082733,
+    96.545052,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "80",
+    "62)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "80",
+    "62)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.693321,
+    72.979568,
+    89.385612,
+    95.654854,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

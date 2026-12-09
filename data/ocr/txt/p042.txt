@@ -1,0 +1,17 @@
+(r) E 626 — 635: Ribonükleotitler
+E - kodu Adı
+E 626 Guanilik asit
+E 627 Disodyum guanilat
+E 628 Dipotasyum guanilat
+E 629 Kalsiyum guanilat
+E 630 İnosinik asit
+E 631 Disodyum inosinat
+E 632 Dipotasyum inosinat
+E 633 Kalsiyum inosinat
+E 634 Kalsiyum 5'-ribonükleotitler
+E 635 Disodyum 5'-ribonükleotitler
+(s) E 960a — 960d: Steviol glikozitler
+E - kodu Adı
+E 960a Steviadan steviol glikozitler
+E 960c Enzimatik olarak üretilen steviol glikozitler
+E 960d Glukosile steviol glikozitler

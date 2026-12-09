@@ -1,0 +1,8 @@
+Kategori numarası Sınırlamalar/istisnalar
+sadece balık yumurtası ürünlerini içeren yarı korunmuş balık
+sadece korunmuş ve yarı korunmuş balık ürünleri
+(DD): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir.
+O: E315 ve E316 tek başına veya birlikte kullanılabilir, maksimum miktar eritorbik asit cinsinden ifade edilir.
+(54): Borik asit cinsinden ifade edilir.
+(61): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez.

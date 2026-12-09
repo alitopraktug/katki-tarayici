@@ -1,0 +1,218 @@
+{
+ "sayfa": 47,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.292969,
+    95.779243
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2.1",
+    "Unlar"
+   ],
+   "hucreler_ham": [
+    "06.2.1",
+    "Unlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.069473,
+    95.273979
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2.2",
+    "Nişastalar"
+   ],
+   "hucreler_ham": [
+    "06.2.2",
+    "Nişastalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.789261,
+    91.557724
+   ]
+  },
+  {
+   "hucreler": [
+    "06.3",
+    "Kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "06.3",
+    "Kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.754761,
+    96.327492
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4",
+    "Makarna"
+   ],
+   "hucreler_ham": [
+    "06.4",
+    "Makarna"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.533752,
+    95.955299
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.1",
+    "Taze makarna"
+   ],
+   "hucreler_ham": [
+    "06.4.1",
+    "Taze makarna"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.147385,
+    95.719109
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.2",
+    "Kuru makarna"
+   ],
+   "hucreler_ham": [
+    "06.4.2",
+    "Kuru makarna"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.814995,
+    95.549728
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.3",
+    "Taze ön pişirilme yapılmış makarna"
+   ],
+   "hucreler_ham": [
+    "06.4.3",
+    "Taze ön pişirilme yapılmış makarna"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.4011,
+    96.098419
+   ]
+  },
+  {
+   "hucreler": [
+    "064.4",
+    "Patates Gnocchi /Patates niyokki"
+   ],
+   "hucreler_ham": [
+    "06.4.4",
+    "Patates Gnocchi /Patates niyokki"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.288239,
+    91.610405
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.5",
+    "Dolgu makarnanın dolguları (ravioli ve benzeri)"
+   ],
+   "hucreler_ham": [
+    "06.4.5",
+    "Dolgu makarnanın dolguları (ravioli ve benzeri)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.884972,
+    90.941994
+   ]
+  },
+  {
+   "hucreler": [
+    "06.5",
+    "Noodle"
+   ],
+   "hucreler_ham": [
+    "06.5",
+    "Noodle"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.610657,
+    96.076218
+   ]
+  },
+  {
+   "hucreler": [
+    "06.6",
+    "Yağ, un ve yumurta karışımı yarı-akışkan hamur (Batters)"
+   ],
+   "hucreler_ham": [
+    "06.6",
+    "Yağ, un ve yumurta karışımı yarı-akışkan hamur (Batters)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.521942,
+    91.824692
+   ]
+  },
+  {
+   "hucreler": [
+    "06.7",
+    "Ön pişirme yapılmış veya işlenmiş tahıllar"
+   ],
+   "hucreler_ham": [
+    "06.7",
+    "Ön pişirme yapılmış veya işlenmiş tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.835854,
+    96.094269
+   ]
+  },
+  {
+   "hucreler": [
+    "07.",
+    "Fırıncılık ürünleri"
+   ],
+   "hucreler_ham": [
+    "07.",
+    "Fırıncılık ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.224602,
+    89.754173
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

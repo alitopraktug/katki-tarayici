@@ -1,0 +1,170 @@
+{
+ "sayfa": 272,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Bane nz (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    90.442131,
+    91.346046,
+    95.21344,
+    0,
+    96.353424,
+    91.122742
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 — 228",
+    "re Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece kırmizı şarap (şeker oranı 5g/L'den çok olanlar) ,"
+   ],
+   "min_guven": [
+    null,
+    90.294151,
+    6.349091,
+    96.026405,
+    null,
+    55.963001
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "",
+    "sadece kırmızı şarap (şeker oranı 5g/L'den az olanlar)"
+   ],
+   "min_guven": [
+    null,
+    56.783772,
+    92.0326,
+    96.710175,
+    null,
+    82.766052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 — 228",
+    "Kükürt dioksit — sülfitler LELE ALALSR",
+    "250",
+    "",
+    ", sadece beyaz ve roze şarap (şeker oranı Sg/L'den çok olanlar)"
+   ],
+   "min_guven": [
+    null,
+    76.67495,
+    0,
+    96.591888,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 — 228",
+    "Ri atra NN Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece beyaz ve roze şarap (şeker oranı 5g/L'den az olanlar) >"
+   ],
+   "min_guven": [
+    null,
+    83.097092,
+    0,
+    96.7854,
+    null,
+    35.266426
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "235",
+    "",
+    "sadece köpüklü şarap"
+   ],
+   "min_guven": [
+    null,
+    0,
+    88.309372,
+    96.697479,
+    null,
+    95.842155
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E220—228 2",
+    "Kükürt dioksit — sülfitler MALAR KLRA R",
+    "200",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den çok olanlar)"
+   ],
+   "min_guven": [
+    null,
+    69.710716,
+    0,
+    96.785393,
+    null,
+    78.820801
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228 E 1105",
+    "Kükürt dioksit — sülfitler Hin leci Hlemtet x Lisozim KALI",
+    "150 500",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den az olanlar) sadece şaraplar"
+   ],
+   "min_guven": [
+    null,
+    23.986664,
+    0,
+    96.745811,
+    null,
+    11.218719
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birl (2): Maksimum miktar, bu maddelerin tc",
+    "«te kullanılabilir. ilamı için geçerlidir ve bu m",
+    "<tarlar serbest asit cir",
+    "sinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.071106,
+    49.799004,
+    31.866898,
+    90.232712
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

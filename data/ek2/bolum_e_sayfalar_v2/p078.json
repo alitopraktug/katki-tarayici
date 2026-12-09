@@ -1,0 +1,450 @@
+{
+ "sayfa": 78,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m71 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.255432,
+    91.02536,
+    95.851959,
+    56.858269,
+    96.526741,
+    91.414261
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    "sadece balık yağı ve deniz yosunu yağı; lard / eritilmiş domuz yağı, sığır, kanatlı, koyun ve domuz yağı; ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar, TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zevtinvağları nrina vağı ve rafine nrina vağı haric"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    "sadece balık yağı ve deniz yosunu yağı; lard / eritilmiş domuz yağı, sığır, kanatlı, koyun ve domuz yağı; ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar, TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zevtinvağları nrina vağı ve rafine nrina vağı haric"
+   ],
+   "min_guven": [
+    null,
+    91.411331,
+    96.44072,
+    96.673805,
+    80.384987,
+    36.278603
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "lerini İGlicaniilari Yağ asitlerinin mono- ve diglişeritleri",
+    "10 000",
+    "",
+    "TUK Zeytinyağı ve Prina Yağı Tebtiği'nde tanımlanan zevtinvabları haric"
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "lerini İGlicaniilari Yağ asitlerinin mono- ve diglişeritleri",
+    "10 000",
+    "",
+    "TUK Zeytinyağı ve Prina Yağı Tebtiği'nde tanımlanan zevtinvabları haric"
+   ],
+   "min_guven": [
+    null,
+    91.540886,
+    0,
+    88.827774,
+    null,
+    8.582001
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri",
+    "uantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar TGK Zeytinyağı ve Pirina Yağı Tebliği'nde tanımlanan zevtinvağları haric"
+   ],
+   "hucreler_ham": [
+    "",
+    "E472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri",
+    "antum satiş gu",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar TGK Zeytinyağı ve Pirina Yağı Tebliği'nde tanımlanan zevtinvağları haric"
+   ],
+   "min_guven": [
+    null,
+    44.909935,
+    79.464088,
+    0,
+    null,
+    85.132095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    "sadece kızartma amaçlı katı ve sıvı yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    "sadece kızartma amaçlı katı ve sıvı yağlar"
+   ],
+   "min_guven": [
+    null,
+    92.561028,
+    91.932709,
+    96.243515,
+    null,
+    89.891502
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "titt uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.283855,
+    72.809128,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(410): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(410): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.627151,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit",
+    "nsinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit",
+    ":insinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    87.637108,
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2",
+    "rii ara a-icir",
+    "le-su tipi katı ve sıvı yağ emülsiyonları",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "02.2",
+    "Ağırlıklı olarak yağ-içir",
+    "le-su tipi katı ve sıvı yağ emülsiyonları",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.930023,
+    22.504669,
+    90.97554,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.1",
+    "erexai, aare er",
+    "yağı, sıvı tereyağı ve sade yağ",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "02.2.1",
+    "Tereyağı, konsantre ter",
+    "yağı, sıvı tereyağı ve sade yağ",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    85.659904,
+    96.334457,
+    96.133247,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "<oyun ve keçi sütünden elde edilen tereyağı hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "<oyun ve keçi sütünden elde edilen tereyağı hariç"
+   ],
+   "min_guven": [
+    null,
+    90.966202,
+    91.611374,
+    90.23362,
+    null,
+    65.7444
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "min_guven": [
+    null,
+    92.817337,
+    91.99939,
+    89.528534,
+    null,
+    91.059158
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bolifofa ke fosfatlar — di-, tri- ve —",
+    "2 000",
+    "(1) (4)",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Bolifofa ke fosfatlar — di-, tri- ve —",
+    "> (40",
+    "(1) (4)",
+    "sadece ekşitilmiş kremadan üretilmiş tereyağı"
+   ],
+   "min_guven": [
+    null,
+    93.010864,
+    0,
+    35.216919,
+    29.18206,
+    90.06147
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veyab.",
+    "it uianiaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veyab.",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    45.129227,
+    86.131447,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinden",
+    "“ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    21.750481,
+    42.342113,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.2",
+    "r Gida adei i ivi eiiaiar",
+    "ülebilir Yağlar/Margarin ve Yoğun Y:",
+    "a iiin tanimanan su",
+    "bilir yağlar dâhil",
+    "lmak üzere diğer katı ve sıvı yağ emülsiyonları,"
+   ],
+   "hucreler_ham": [
+    "02.2.2 il",
+    "Türk Gıda Kodeksi Si Sıvı emülsiyonlar",
+    "ülebilir Yağlar/Margarin ve Yoğun Y:",
+    "lar Tebliği'nde tanımlanan sürü",
+    "bilir yağlar dâhil",
+    "lmak üzere diğer katı ve sıvı yağ emülsiyonları,"
+   ],
+   "min_guven": [
+    6.153297,
+    91.345161,
+    88.3489,
+    95.257675,
+    92.350998,
+    40.011501
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    79.855881,
+    96.471268,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

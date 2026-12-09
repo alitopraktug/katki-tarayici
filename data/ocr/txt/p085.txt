@@ -1,0 +1,18 @@
+ıı (75): Alüminyum laklardan gelen alüminyum için maksimum miktar 30 me/kg dır.
+04 Meyve ve sebzeler
+04.1 İşlenmemiş meyve ve sebzeler
+04.1.1 Bütün haldeki taze meyve ve sebzeler
+sadece turunçgiller, kavun, karpuz ve narların
+işaretlenmeleri amacıyla kontrast geliştirici olarak.
+Kullanım amacı:
+E172 Demir oksitler ve hidroksitler — mevzuata göre zorunlu olan bilgilerin tamamının veya
+bir kısmının verilmesi.
+— isteğe bağlı bilgilendirme kapsamında üretim metodu,
+PLU (price look-up) - kod, OR (guick response) - kod,
+barkod ve/veya ticari adı gibi bilgilerin sağlanması.
+E 200 — 202 Sorbik asit — potasyum sorbat 20 sadece soyulmamış taze turunçgil meyvesinin yüzey
+uygulamaları
+E 220-228 Kükürt dioksit—sülfitler 10 6) sadece sofralık üzüm, tane liçi (yenilebilir kısmında tespit
+edilen) ve yabanmersini (Vaccinium corymbosum)
+E 220-228 Kükürt dioksit —sülfitler 6 la | sadece vakum paketlenmiş tatlı mısır
+E 445 Ağaç reçinesinin gliserol esterleri a sadece turunçgil meyvesinin yüzey uygulamaları

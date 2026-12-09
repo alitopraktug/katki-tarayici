@@ -1,0 +1,224 @@
+{
+ "sayfa": 71,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "| Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.163734,
+    92.659744,
+    95.685272,
+    34.542702,
+    95.818657,
+    77.588615
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.764618,
+    92.915382,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu mik",
+    "ırlar serbest asit cii",
+    "sinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.142464,
+    92.174141,
+    10.223305,
+    95.837608
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>205 cinsinden",
+    "fade edilir,",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    54.724747,
+    77.019104,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29). — Bu madde bazı peynir çeşitlerinde",
+    "fermentasyon işlemi sonucunda :",
+    "oğal olarak buluna",
+    "ilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    11.843269,
+    79.029007,
+    72.419388,
+    88.323624
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(33): E 100, E 102, E 120, E 122, E 16(",
+    ": ve E 161b kodlu renklendiricik",
+    "in tek başına veya",
+    "irlikte kullanılabileceği maksimum miktar"
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.946579,
+    79.836075,
+    92.777649,
+    67.606842
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin adlır alüminyum laklar kullanılamaz.",
+    "nklendiriciden hazırlanan alümir",
+    "rum laklardan gele",
+    "alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    67.876289,
+    91.027924,
+    85.850082,
+    92.809883
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 16! belirlenir, fakat bu miktar Anatto",
+    "(ii) (Anatto norbiksin) birlikte « iksin veya Anatto norbiksin için",
+    "lendiğinde; daha ) yrı ayrı belirlenmi",
+    "iksek olan bireysel maksimum miktar, toplam miktar olarak maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.134991,
+    41.937061,
+    11.184967,
+    91.117065
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.6",
+    "Peynir ürünleri (kategot",
+    "16 kapsamındaki ürünler hariç)",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.708038,
+    53.45742,
+    95.961197,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    66.016083,
+    96.468903,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Skaler ayan işle b ra",
+    "guantum satis",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler"
+   ],
+   "min_guven": [
+    null,
+    79.99379,
+    4.787384,
+    86.521385,
+    null,
+    90.23262
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II E 1105 E 120",
+    "belirlenmiş lan yaa Taksan aiktar Lisozim Karminik asit, Karmin",
+    "100 guantum satis 125",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler sadece olgunlaştırılmış ürünler sadece red marbled ürünler"
+   ],
+   "min_guven": [
+    null,
+    32.527489,
+    0,
+    90.874962,
+    null,
+    84.135788
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

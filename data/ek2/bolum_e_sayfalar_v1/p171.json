@@ -1,0 +1,134 @@
+{
+ "sayfa": 171,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.936066,
+    90.667107,
+    94.456467,
+    39.703835,
+    96.259949,
+    91.779022
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece gehaki; karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmıs et karısımları"
+   ],
+   "min_guven": [
+    null,
+    57.504803,
+    79.482849,
+    44.239006,
+    null,
+    49.379616
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "sadece gehakt; eklendiği hazırlanmıs et karısımları"
+   ],
+   "min_guven": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    61.702084
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "sadece gehakt; eklendiği hazırlanmıs et karısımları"
+   ],
+   "min_guven": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    32.18335
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar '",
+    "5 000",
+    "(04)",
+    "sadece kahvaltılık sosisler (breakfast sausages): Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır; Finnish grey salted Cristmas ham, etin içine karıştırılan sebze ve/veya tahıl içeriği en az 64 olan burger etleri (Burger meat), Kasseler, Brüte, Surfleisch, toorvorst, Sa$lökk, ahjupraad, Bild klobâsa, Vinnâ ktobâsa, Svdteöni klobâsa ve Syrovâ klobdsa ve gıda işletmecisi tarafından pişirilerek yaprak döner ya da kıyma döner veya bunların karışımı şeklinde son tüketiciye sunulan sıvı çeşnilerle muamele edilmiş koyun, kuzu, dana ve/veya sığır etinden üretilmiş dondurulmuş döner veya sıvı çeşnilerle muamele edilmiş/muamele edilmemiş kanatlı etinden üretilmiş dondurulmuş döner"
+   ],
+   "min_guven": [
+    null,
+    76.284927,
+    5.721725,
+    91.048172,
+    22.429123,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    87.235977,
+    91.226036,
+    76.31459,
+    null,
+    89.549118
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "guahtum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    92.815887,
+    91.984093,
+    60.72364,
+    null,
+    90.903992
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

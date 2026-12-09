@@ -1,0 +1,278 @@
+{
+ "sayfa": 263,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/",
+    "Dipnotlar",
+    "| Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.187057,
+    91.616501,
+    94.705734,
+    39.933716,
+    96.330063,
+    91.920761
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları sı",
+    "best asit cinsinden ifade edi",
+    "ir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    71.005524,
+    43.768806,
+    96.74897,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları sı",
+    "best imid cinsinden ifade e",
+    "lir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.773602,
+    0,
+    95.266846,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mi",
+    "tar. Kalıntı tespit edilemem",
+    "ktedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    82.707886,
+    85.958908,
+    85.958908,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiri",
+    "ilerin miktarı 50 mg/kg vey:",
+    "50 mg/l yi geçemez.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.38858,
+    91.684853,
+    92.012756,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplar",
+    "r.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.976967,
+    93.073647,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "lir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    26.237946,
+    96.071327,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): EB 104, E 110, E 124 ve Grup NP't",
+    "ki renklendiricilerin toplam",
+    "niktarı, Grup IN için '",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    91.061913,
+    48.558674,
+    92.462708
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(74): Tüm alüminyum laklardan gelen :",
+    "lüminyum için maksimum n",
+    "iktar 1 5mg/kg'dır.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    75.493286,
+    87.913589,
+    73.321465,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "1414",
+    "Kahve, çay, bitk ürünlerin karışı",
+    "el ve meyve infüzyonları, hindiba; çay, ları ve hazır/instant karışımları",
+    "itkisel ve meyve infüzyonl",
+    "rı ve hindiba ekstra",
+    "tları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu"
+   ],
+   "min_guven": [
+    73.807472,
+    59.419025,
+    91.539673,
+    0,
+    93.286697,
+    62.44574
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.4.1",
+    "Kahve, kahve ek",
+    "traktları",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    52.054825,
+    92.081299,
+    92.081299,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.165733,
+    96.028259,
+    84.899635,
+    null,
+    95.645233
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.252373,
+    91.959114,
+    66.628868,
+    null,
+    95.395081
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak."
+   ],
+   "min_guven": [
+    null,
+    91.173096,
+    91.679626,
+    96.737801,
+    null,
+    92.705383
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.93663,
+    91.87175,
+    37.946621,
+    null,
+    96.279442
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

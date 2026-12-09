@@ -1,0 +1,212 @@
+{
+ "sayfa": 231,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Maksimum miktar (mg/! . NR Adı | veya mg/kg) Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    3.533554,
+    92.328972,
+    33.793198
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.879902
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05s cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.44606
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.341888
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.155304
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    41.973896
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E9S1 hem de E 950”nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    70.573784
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    78.616447
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): Maksimum miktar yağ üzerinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.335625
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.339127
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    23.142319
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(64): E 104, E 110 ve Grup Hİ'teki renklendiricilerin toplam miktarı, Grup Il'te belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.995308
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(65). E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklarından gelen alüminyum için maksimum miktar 10 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.63995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.705441
+   ]
+  },
+  {
+   "hucreler": [
+    "12.7",
+    "Salatalar ve sandv",
+    "ç arasına sürülebilir tuzlu / baharatlı soslar"
+   ],
+   "min_guven": [
+    96.510666,
+    92.590309,
+    93.224617
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | |"
+   ],
+   "min_guven": [
+    null,
+    51.835007,
+    88.274902
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup TI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda guantum satis renklendiricileri"
+   ],
+   "min_guven": [
+    null,
+    66.706161,
+    80.933144
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

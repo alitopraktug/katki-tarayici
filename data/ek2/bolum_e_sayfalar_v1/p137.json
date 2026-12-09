@@ -1,0 +1,123 @@
+{
+ "sayfa": 137,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu E 903",
+    "Adı Karnauba mumu",
+    "Maks arka) (me/ 1200",
+    "Dipnotlar (47)",
+    "Sınırlamalar/istisnalar sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    96.102425,
+    91.532204,
+    92.124107,
+    0,
+    95.986221,
+    91.331413
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.334427,
+    91.175003,
+    50.443909,
+    null,
+    95.666672
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    92.898178,
+    95.31855,
+    90.129074,
+    null,
+    95.879303
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Bs07 i",
+    "Hidrojenize poli-1-deken",
+    "2 000",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    0,
+    44.061855,
+    69.002106,
+    null,
+    96.342133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 927b E 950",
+    "Karbamid Asesülfam K E",
+    "30 000 800",
+    "(12)",
+    "sadece şeker ilavesiz ürünler sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    88.629967,
+    0,
+    73.269829,
+    96.753044,
+    91.636353
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam Bi",
+    "2 500",
+    "(12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    27.411736,
+    0,
+    70.109184,
+    96.878632,
+    87.360916
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 955 Sukraloz 1200 (12) sadece şeker veya poliol ilaveli ürünler, arama artırıcı olarak",
+  "E 957 Taumatin 10 (12) sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak",
+  "E 959 Neohesperidin DC 150 (12) sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak",
+  "————MLM— —— —— MB —— —— ————— —.. —m— MAR",
+  "E 969 Advantam 200 sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak",
+  "E 950 Asesülfam K 2 000 sadece şeker ilavesiz ürünler"
+ ]
+}

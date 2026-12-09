@@ -1,0 +1,176 @@
+{
+ "sayfa": 166,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Baksa aa T/ka) (meg/fi Dipnotlar | Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.232536,
+    91.145981,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO: içeriği dikkate alınmaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.351547
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>O5ş cinsinden ifade edilir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6): — Propiyonik asit ve tuzları, İyi Üretim Uygulamalarını/GMP takiben gerçekleşen fermentasyon işlemi sonucu bazı fermente ürünlerde bulunabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.729828
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.051861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l'yi geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.871933
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(38): Alüminyum cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.826309
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Yağ üzerinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    81.314316
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.209953
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.809074
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.272629
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.871704
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.116978
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.36861
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

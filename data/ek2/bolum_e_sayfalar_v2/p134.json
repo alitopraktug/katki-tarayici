@@ -1,0 +1,212 @@
+{
+ "sayfa": 134,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı | Malan (me/ Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı | Malan (me/ Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.850113,
+    91.801842,
+    5.612915
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E9S1 hem de E 950'nin miktarları, Aspartam- Asestilfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E9S1 hem de E 950'nin miktarları, Aspartam- Asestilfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    46.915264
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.575073
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.771606
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiricilerin miktarı S0 mg/kg veya 50 mg/l yi geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiricilerin miktarı S0 mg/kg veya 50 mg/l yi geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    41.534649
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(38): — Alüminyum cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(38): — Alüminyum cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.182373
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.026123
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    20.294182
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 70 mg/kg'dır. Bu hükme istisna olarak, sadece mikro şekerlemeler için maksimum miktar 40 mg/kg'dır."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 70 mg/kg'dır. Bu hükme istisna olarak, sadece mikro şekerlemeler için maksimum miktar 40 mg/kg'dır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.711586
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(ü) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(ü) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    19.454605
+   ]
+  },
+  {
+   "hucreler": [
+    "05.3",
+    "Sakız",
+    ""
+   ],
+   "hucreler_ham": [
+    "05.3",
+    "Sakız",
+    ""
+   ],
+   "min_guven": [
+    96.260918,
+    96.108627,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | |"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | |"
+   ],
+   "min_guven": [
+    null,
+    71.937012,
+    64.013748
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

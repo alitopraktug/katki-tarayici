@@ -1,0 +1,188 @@
+{
+ "sayfa": 167,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mari aya me/ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.404816,
+    90.645706,
+    95.919838,
+    0,
+    71.502457,
+    91.51017
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(76): E 120 karminik asit, karmin ac alüminyum laklar kullanılama",
+    "lı renklendiriciden hazırlana .",
+    "alüminyum laklarında",
+    "1 gelen alüminyum için maksimum miktar 5mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.716896,
+    88.192841,
+    91.517868,
+    72.591995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E 3",
+    "8-452 için belirlenen maksi:",
+    "num miktarı geçemez.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.564426,
+    64.75869,
+    50.175838,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08",
+    "Et",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.82505,
+    96.959358,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.1",
+    "Hayvansal Gıdalar .",
+    "'in Özel Hijyen Kuralları Yönetmeliği |",
+    "apsamında tanımlanan çiğ",
+    "et (hazırlanmış et kar",
+    "şımları hariç)"
+   ],
+   "min_guven": [
+    96.347023,
+    53.225266,
+    89.45816,
+    92.634674,
+    91.693436,
+    91.693436
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AĞ",
+    "guanlum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "min_guven": [
+    null,
+    93.1605,
+    74.449402,
+    82.999207,
+    null,
+    96.183159
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "guantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "min_guven": [
+    null,
+    91.731689,
+    92.372375,
+    76.724899,
+    null,
+    95.958397
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 155",
+    "Brown HT",
+    "guantum satis",
+    "",
+    "sadece sağlık işaretlemesi amacıyla"
+   ],
+   "min_guven": [
+    null,
+    91.768196,
+    96.262375,
+    88.458862,
+    null,
+    96.216652
+   ]
+  },
+  {
+   "hucreler": [
+    "08.2",
+    "Hayvansal Gıdalar ,",
+    "in Özel Hijyen Kuralları Yönetmeliği |",
+    "ıpsamında tanımlanan ha:",
+    "ırlanmış et karışımlar",
+    ""
+   ],
+   "min_guven": [
+    94.579269,
+    35.597412,
+    82.778931,
+    20.224251,
+    86.424553,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece merguez tipi ürünler, salsicha fresca, butifarra fresca, Tonganiza fresca ve chorizo fresco"
+   ],
+   "min_guven": [
+    null,
+    93.062706,
+    91.748177,
+    96.970337,
+    null,
+    43.698082
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

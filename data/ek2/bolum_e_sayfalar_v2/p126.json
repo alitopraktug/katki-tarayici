@@ -1,0 +1,268 @@
+{
+ "sayfa": 126,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "nen (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.443817,
+    92.468132,
+    94.832085,
+    0,
+    96.325165,
+    90.284058
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    89.491936,
+    91.053276,
+    83.208672,
+    null,
+    95.266541
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 520-523",
+    "Alüminyum sülfatlar",
+    "200",
+    "(1) (38)",
+    "sadece kiraz şekerlemeleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 520-523",
+    "Alüminyum sülfatlar",
+    "200",
+    "(1) (38)",
+    "sadece kiraz şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    92.498772,
+    92.610222,
+    96.886902,
+    24.448257,
+    96.392754
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "uantum satis",
+    "(1)",
+    "sadece yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "(1)",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    92.954956,
+    91.227951,
+    90.357681,
+    22.547462,
+    96.384689
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.486259,
+    91.817047,
+    96.621246,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    90.971611,
+    96.235168,
+    85.403641,
+    null,
+    96.186058
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.159119,
+    91.354439,
+    47.894356,
+    null,
+    96.349136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.226265,
+    92.046669,
+    96.647659,
+    null,
+    96.247917
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.325081,
+    91.298843,
+    90.182716,
+    null,
+    95.35334
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.236885,
+    71.499359,
+    88.823906,
+    null,
+    96.32692
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

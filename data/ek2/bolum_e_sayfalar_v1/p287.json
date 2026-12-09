@@ -1,0 +1,260 @@
+{
+ "sayfa": 287,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı .",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.410118,
+    90.741898,
+    70.0961,
+    50.526768,
+    84.489014,
+    90.561142
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    57.452015,
+    96.206688,
+    null,
+    null,
+    91.116776
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Guantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    82.445992,
+    2.136429,
+    73.48439,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(87)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    27.249382,
+    91.998711,
+    96.886276,
+    96.897079,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.129433,
+    84.252029,
+    62.868065,
+    92.689194,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "s0",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.241592,
+    62.70591,
+    65.470734,
+    95.058342,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "50",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.844078,
+    18.247147,
+    96.526787,
+    96.648102,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.393822,
+    91.910721,
+    96.492645,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1) (2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.839676,
+    91.914848,
+    95.790665,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.332283,
+    92.382034,
+    95.931534,
+    96.641266,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.326363,
+    91.373688,
+    96.84304,
+    96.394478,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1.000",
+    "(14)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.357658,
+    91.653198,
+    60.079327,
+    18.026764,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "$ 000",
+    "(DD)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.755508,
+    89.255058,
+    71.184288,
+    23.798019,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(Di: Katkı maddeleri tek başina veya",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    7.336166,
+    51.177006,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

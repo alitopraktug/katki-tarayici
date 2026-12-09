@@ -1,0 +1,424 @@
+{
+ "sayfa": 76,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m8",
+    "Dipnotlar",
+    "Sinırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sinırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.436241,
+    89.326828,
+    94.874367,
+    32.164879,
+    96.550301,
+    90.460579
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E501",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.662857,
+    91.995819,
+    88.931664,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 503",
+    "Amonyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 503",
+    "Amonyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.182838,
+    91.912827,
+    89.003242,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.433189,
+    91.104156,
+    83.124084,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.119385,
+    95.823174,
+    53.650459,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 525",
+    "Potasyum hidroksit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 525",
+    "Potasyum hidroksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.195427,
+    96.21862,
+    81.29361,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 526",
+    "Kalsiyum hidroksit",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 526",
+    "Kalsiyum hidroksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.021156,
+    96.435875,
+    85.034332,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 527",
+    "Amonyum hidroksit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 527",
+    "Amonyum hidroksit",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.195236,
+    94.15567,
+    56.703697,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 528",
+    "Magnezyum hidroksit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 528",
+    "Magnezyum hidroksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.279114,
+    95.942688,
+    79.951889,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02",
+    "ai vaar ve ivi aI",
+    "ve katı ve sıvı yağ emülsiyonları",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "02",
+    "Katı yağlar ve sıvı yağlı",
+    "ve katı ve sıvı yağ emülsiyonları",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.639832,
+    59.975628,
+    90.280869,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.1",
+    "ee ara uu ai",
+    "e sıvı yağlar (sade yağ hariç)",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "02.1",
+    "Temel olarak susuz katı",
+    "e sıvı yağlar (sade yağ hariç)",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.536278,
+    95.1203,
+    74.442734,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "uantum satis",
+    "",
+    "sadece katı yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guantum satis",
+    "",
+    "sadece katı yağlar"
+   ],
+   "min_guven": [
+    null,
+    93.178207,
+    91.37458,
+    89.483833,
+    null,
+    96.148865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece katı yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece katı yağlar"
+   ],
+   "min_guven": [
+    null,
+    92.519234,
+    91.39653,
+    84.899261,
+    null,
+    96.349495
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "sadece katı yağlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "sadece katı yağlar"
+   ],
+   "min_guven": [
+    null,
+    78.711304,
+    89.800461,
+    96.790848,
+    null,
+    96.1371
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zevtinvağları harir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zevtinvağları harir"
+   ],
+   "min_guven": [
+    null,
+    92.969322,
+    96.573341,
+    82.295067,
+    null,
+    44.632362
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar İGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    "sadece pişirme ve/veya kızartma amaçlı veya sos/gravy (genellikle et suları ile hazırlanan sos) hazırlama amaçlı yağlar İGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan zeytinyağları hariç"
+   ],
+   "min_guven": [
+    null,
+    92.815002,
+    95.564972,
+    73.44841,
+    null,
+    52.025394
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

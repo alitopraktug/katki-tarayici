@@ -1,0 +1,260 @@
+{
+ "sayfa": 66,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas ia (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.51918,
+    92.981987,
+    88.662689,
+    3.016907,
+    95.604156,
+    88.701843
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    ", E 160b(i)",
+    "ve: Anatto biksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve ved ve green pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    54.890182,
+    19.016075,
+    96.139366,
+    94.52961,
+    57.123375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "DR E 160bdii)",
+    "ve; Anatto norbiksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red ve green pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    8.823051,
+    23.491699,
+    96.029587,
+    96.622963,
+    49.947628
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "50",
+    "",
+    "sadece red Leicester peynir"
+   ],
+   "min_guven": [
+    null,
+    61.618057,
+    91.170364,
+    96.630028,
+    null,
+    95.991913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(lii)",
+    "Anatto norbiksin",
+    "35",
+    "",
+    "sadece Mimolette peynir"
+   ],
+   "min_guven": [
+    null,
+    25.468407,
+    90.586304,
+    96.817711,
+    null,
+    90.547363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin * ,",
+    "di uantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    63.588379,
+    0,
+    19.085068,
+    null,
+    91.047569
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece red marbled peynir"
+   ],
+   "min_guven": [
+    null,
+    90.560677,
+    92.573143,
+    88.39566,
+    null,
+    91.436371
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.186241,
+    96.243668,
+    78.343506,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "il E 200-202",
+    "Lei Sorbik asit — potasyum sorbat",
+    "1000",
+    "(D(2)",
+    "sadece hazır ambalajlı kesilmiş ve dilimlenmiş peynir; katmanlı peynir ve çeşitli gıda bileşenleri ilave edilmiş peynirler"
+   ],
+   "min_guven": [
+    null,
+    33.098465,
+    0,
+    47.735237,
+    40.392551,
+    96.236359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış peynirlerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    91.798447,
+    90.924919,
+    89.37458,
+    null,
+    91.702629
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "(29)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.938904,
+    90.735245,
+    96.284157,
+    96.743874,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 235",
+    "Natamisin",
+    "(Smra'lik dizede bulunmamalı)",
+    "",
+    "sadece kesilmemiş/dilimlenmemiş sert, yarı-sert ve yarı-yumuşak kabuklu peynirlerin dış yüzey uygulamaları için"
+   ],
+   "min_guven": [
+    null,
+    88.211594,
+    91.213249,
+    0,
+    null,
+    91.657845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 239",
+    "Hekzametilen tetramin",
+    "25 mg/kg kalıntı miktari, formaldehit cinsinden",
+    "R",
+    "sadece Provolone peynir"
+   ],
+   "min_guven": [
+    null,
+    91.532959,
+    91.943527,
+    82.285034,
+    0,
+    91.450836
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "(30)",
+    "sadece sert, yarı«sert ve yarı-yumuşak peynirler"
+   ],
+   "min_guven": [
+    null,
+    90.5177,
+    92.076912,
+    96.876389,
+    96.868721,
+    45.144661
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,20 @@
+BÖLÜM D
+GIDA KATEGORİLERİ
+Kategori numarası Kategori Adı
+o Tüm gıda kategorileri (özellikle belirtilmedikçe, bebek ve küçük çocuklar için
+: gıdalar hariç)
+01. Süt ürünleri ve analogları
+01.1 Aromalandırılmamış pastorize ve sterilize (UHT dâhil) süt
+01.2 Aromalandırılmamış fermente süt ürünleri, fermantasyondan sonra ısıl işlem görmemiş
+” doğal aromalandırılmamış yayık altı dâhil (sterilize yayık altı hariç)
+01.3 Fermantasyondan sonra ısıl işlem görmüş, aromalandırılmamış fermente süt ürünleri
+OL.A4 Aromalandırılmış fermente süt ürünleri, ısıl işlem görmüş ürünler dâhil
+Türk Gıda Kodeksi Koyulaştırılmış Süt ve Süttozu Tebliği'nde tanımlanan
+01.5
+koyulaştırılmış süt ve süttozu
+01.6 Krema ve toz krema
+01.6.1 Aromalandırılmamış pastörize krema (yağı azaltılmış kremalar hariç)
+01.6.2 Aromalandırılmamış, fermentasyonu devam eden krema ürünleri ve 9420'den az yağ
+0 içeren ikame ürünler
+01.6.3 Diğer kremalar
+01.7 Peynir ve peynir ürünleri

@@ -1,0 +1,20 @@
+{
+  "kaynak": "TGK Gıda Katkı Maddeleri Yönetmeliği EK-V (RG 13.10.2023, 32338 Mük.), ekler PDF s.347; dayanak Madde 24",
+  "dogrulama": "goruntu_ile_karsilastirildi_claude_2026-12-09",
+  "uzman_kontrolu": false,
+  "baslik": "Aşağıdaki renklendiricileri içeren gıdaların etiketlerinde yer alması gereken ilave bilgi",
+  "renklendiriciler": [
+    { "e_kodu": "E 110", "ad_ek5": "Sunset yellow" },
+    { "e_kodu": "E 104", "ad_ek5": "Kinolin sarısı" },
+    { "e_kodu": "E 122", "ad_ek5": "Karmosin" },
+    { "e_kodu": "E 129", "ad_ek5": "Allura red" },
+    { "e_kodu": "E 102", "ad_ek5": "Tartrazin" },
+    { "e_kodu": "E 124", "ad_ek5": "Ponzo 4R" }
+  ],
+  "etiket_bilgisi": "'Renklendirici(ler)nin adı veya E kodu': çocukların aktivite ve dikkatleri üzerine olumsuz etkileri bulunabilir.",
+  "istisnalar": [
+    "(a) renklendirici(ler)in, et ve et ürünlerinin sağlık veya diğer amaçlarla işaretlemelerinde ya da yumurta kabuklarının süsleme amacıyla renklendirilmesinde ve damgalanmasında kullanılan gıdalar hariç",
+    "(b) hacmen %1,2'den fazla alkol içeren içecekler hariç"
+  ],
+  "not": "Bu uyarı maddenin yasak olduğu anlamına gelmez; izinli kullanımda etikette bulunması zorunlu bilgidir."
+}

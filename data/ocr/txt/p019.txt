@@ -1,0 +1,50 @@
+E- kodu Adı
+
+E 472c Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri
+
+E 472d Yağ asitlerinin mono- ve digliseritlerinin tartarik asit esterleri
+
+E 472€ Yağ asitlerinin mono- ve digliseritlerinin mono- ve diasetil tartarik asit
+
+esterleri
+
+E 472f hee asitlerinin mono- ve digliseritlerinin tartarik ve asetik asit
+arışımlarının esterleri
+
+E 473 Yağ asitlerinin sukroz esterleri
+
+E 474 Sukrogliseritler
+
+E 475 Yağ asitlerinin poligliserol esterleri
+
+E 476 Poligliserol polirisinoleat
+
+E 477 Yağ asitlerinin propan-1,2-diol esterleri
+
+E 479b Yağ asitlerinin mono- ve digliseritleri ile reaksiyona girmiş, ısıl işlemle
+
+okside edilmiş soya fasulyesi yağı
+
+E481 Sodyum stearol-2-laktilat
+
+E 482 Kalsiyum stearol-2-laktilat
+
+E 483 Stearil tartarat
+
+E 491 Sorbitan monostearat
+
+E 492 Sorbitan tristearat
+
+E 493 Sorbitan monolaurat
+
+E 494 Sorbitan monooleat
+
+E 495 Sorbitan monopalmitat
+
+E 499 Stigmasterol yönünden zengin bitki sterolleri
+
+E 500 Sodyum karbonatlar
+
+E 501 Potasyum karbonatlar
+
+E 503 Amonyum karbonatlar

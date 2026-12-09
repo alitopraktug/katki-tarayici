@@ -1,0 +1,56 @@
+{
+ "sayfa": 309,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu E 1521",
+    "Adı Masa aa) (mg/l Dipnotlar Sınırlamalar/istisnalar Polietilen glikol asr || sadece kapsül ve tablet formundaki takviye edici gıdalar (D: Katkı maddeleri tek başına veya birlikte kullanılabilir. A — (2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir. A —— (1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir. A —————— (46): — Toplam karnosol ve karnosik asit cinsinden |"
+   ],
+   "min_guven": [
+    96.265526,
+    90.514412,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49); Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir. A —8 (50): — Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    13.847427
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir. — aa ——————— —————————— ——— —— (52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir. A — (60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): — E 104, E 110, E 124 ve Grup İlİ'teki renklendiricilerin toplam miktarı, Grup HI için belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    1.891083
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

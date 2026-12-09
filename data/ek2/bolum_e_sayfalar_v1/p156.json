@@ -1,0 +1,278 @@
+{
+ "sayfa": 156,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/| veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.114288,
+    90.902031,
+    94.796471,
+    21.84494,
+    96.197998,
+    90.174644
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına ve",
+    "ra birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.938698,
+    90.434113,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsi",
+    "den ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.628284,
+    96.514893,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): — Fosfatların toplam miktarı, E",
+    "138-452 için belirlenen mak.",
+    "mum miktarı geçemez",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.458748,
+    71.497253,
+    94.992691,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve | belirlenir, fakat bu miktar Ar",
+    "160b(ii) (Anatto norbiksin) tto biksin veya Anatto norb",
+    ">irlikte eklendiğinde; < <sin için ayrı ayrı belir.",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    26.160286,
+    74.035149,
+    26.608444,
+    75.046692
+   ]
+  },
+  {
+   "hucreler": [
+    "06.6",
+    "Yağ, un ve yumurt:",
+    "karışımı yarı-akışkan hamur",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.341064,
+    92.230644,
+    91.35379,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeteri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    57.422142,
+    87.883148,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.39241,
+    78.573334,
+    77.8815,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    51.372299,
+    91.204712,
+    95.959023,
+    null,
+    95.435532
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.894775,
+    91.966141,
+    96.870537,
+    92.728539,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "35",
+    "(60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.979988,
+    90.730789,
+    94.789948,
+    44.168987,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "55",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.1157,
+    48.266838,
+    96.703209,
+    95.698898,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(0)",
+    "Anatto biksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.01738,
+    96.55999,
+    96.094711,
+    96.127151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    0.840103,
+    91.224304,
+    91.43792,
+    96.288177,
+    95.739494
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d E 200-203",
+    "Likopen Sorbik asit — sorbatlar",
+    "30 2 000",
+    "(1)(2)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    89.615585,
+    90.323174,
+    82.378944,
+    70.924431,
+    95.137932
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

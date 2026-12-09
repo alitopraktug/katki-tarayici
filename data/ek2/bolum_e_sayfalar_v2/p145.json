@@ -1,0 +1,372 @@
+{
+ "sayfa": 145,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m7 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksim miktar (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.583504,
+    92.340538,
+    95.527336,
+    25.472763,
+    96.78994,
+    89.953331
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "300",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "500",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    89.509079,
+    92.315155,
+    58.041481,
+    93.62838,
+    96.247055
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 95S",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    3.742371,
+    90.899429,
+    82.651672,
+    null,
+    96.289848
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "NET Neohesperidin DC",
+    "150",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "NET Neohesperidin DC",
+    "150",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.248444,
+    20.217552,
+    96.453247,
+    null,
+    95.849228
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam r",
+    "65",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam r",
+    "65",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    91.119156,
+    50.872849,
+    96.75663,
+    null,
+    95.778839
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler, aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    0,
+    42.846184,
+    92.663261,
+    null,
+    96.13282
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu in N",
+    "1000",
+    "; (Da (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu in N",
+    "1000",
+    "; (Da (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.967735,
+    14.060074,
+    87.178421,
+    63.499283,
+    96.342987
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.215118,
+    91.731392,
+    96.738129,
+    null,
+    95.71357
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "500",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.96125,
+    92.397964,
+    96.316849,
+    null,
+    95.861359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    45.887337,
+    96.313431,
+    89.862968,
+    null,
+    95.906052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "kalsin ye sodyum, potasyum ve",
+    "500",
+    "'52)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "kalsin ye sodyum, potasyum ve",
+    "500",
+    "'52)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.80043,
+    0,
+    91.899826,
+    85.751373,
+    96.600479
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.636101,
+    90.413765,
+    81.1064,
+    null,
+    96.179321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.175575,
+    90.342682,
+    96.9384,
+    null,
+    96.295441
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.219376,
+    91.899559,
+    96.84034,
+    null,
+    96.391968
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

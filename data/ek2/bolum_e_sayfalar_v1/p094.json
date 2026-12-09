@@ -1,0 +1,296 @@
+{
+ "sayfa": 94,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adi",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.023552,
+    91.399147,
+    94.401306,
+    16.395836,
+    96.042068,
+    89.758095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "se Neohesperidin DC",
+    "100",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.257141,
+    34.344032,
+    94.24894,
+    null,
+    86.719421
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "gedece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi"
+   ],
+   "min_guven": [
+    null,
+    91.678177,
+    93.130501,
+    96.91301,
+    82.736176,
+    47.460396
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "10",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.198624,
+    91.358932,
+    96.806633,
+    null,
+    91.962601
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "200",
+    "(11)a (49) (50)",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    88.166336,
+    91.908249,
+    96.528458,
+    34.862839,
+    92.449677
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "3",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    92.074684,
+    82.060715,
+    96.844017,
+    null,
+    92.231735
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "«te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    76.080696,
+    48.089161,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin to;",
+    "lamı için geçerlidir ve bu miktar",
+    "ar serbest asit olara!",
+    "ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    45.673706,
+    45.00362,
+    20.775787,
+    96.446396
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm ke SOz içeriği dikkate alınmaz",
+    "maklardan gelecek toplam mikt:",
+    "* olarak SO2 cinsind",
+    "n verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.929779,
+    28.015762,
+    42.121307,
+    89.975899
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri ve",
+    "ya (b) Aspartam eşdeğeri olarak",
+    "fade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.114647,
+    58.750076,
+    85.886978,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(34): E 120, E 122, E 129, E 131 ve E 133",
+    "<odlu renklendiricilerin tek başır",
+    "3 veya birlikte kulla",
+    "ilabileceği maksimum miktar"
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.848869,
+    9.201851,
+    74.915718,
+    21.677078
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için maks kullanım miktarlarına göre belirlenir.",
+    "mum kullanım miktarı, bunun ar",
+    "1 bileşenleri olan A:",
+    "yartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.340416,
+    96.286064,
+    65.280327,
+    58.37212
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin miktar",
+    "arı, Aspartam- Asesülfam tuzunı",
+    "1 tek başına veya E",
+    "51 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.208237,
+    79.695747,
+    86.3218,
+    9.529861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları serbe",
+    ":t imid cinsinden ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.522034,
+    70.84639,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(56): Fe cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    94.930412,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.069794,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

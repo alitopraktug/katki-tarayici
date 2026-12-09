@@ -1,0 +1,102 @@
+{
+ "sayfa": 194,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar :",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    0,
+    92.448753,
+    95.218414,
+    65.73793,
+    11.335602,
+    28.101151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    93.166374,
+    91.885498,
+    96.909821,
+    96.86673,
+    96.222275
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S —",
+    "200",
+    "(63)",
+    "sadece Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    92.197868,
+    6.777412,
+    96.988495,
+    96.898796,
+    33.878906
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120 E 122",
+    "Karminik asit, Karmin Azorubin, Karmosin",
+    "100 100",
+    "(35) (85) (35)",
+    "sadece balık ezmesi ve kabuklu ezmesi sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    65.828949,
+    91.701576,
+    96.590057,
+    81.340164,
+    95.989517
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124 E 140",
+    "Ponceau AR, Koşineal Red A Klorofiller, Klorofilinler",
+    "200 guantum satis",
+    "(63)",
+    "sadece Theragra chalcogramma, Pollachius virens ve Clupea arengüs bazlı somon ikameleri sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    91.224976,
+    34.505852,
+    65.278656,
+    96.728706,
+    53.136299
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E141 Ku ela lerin ve klorofilinlerin bakır guantum satis sadece balık ezmesi ve kabuklu ezmesi",
+  "E 142 Green S 100 (35) sadece balık ezmesi ve kabuklu ezmesi",
+  "E 150a-d Karameller guantum satis sadece balık ezmesi ve kabuklu ezmesi"
+ ]
+}

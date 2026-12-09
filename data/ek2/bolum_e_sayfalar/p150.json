@@ -1,0 +1,413 @@
+{
+ "sayfa": 150,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ", Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar ;",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ", Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ;",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    61.866489,
+    92.115135,
+    95.931671,
+    73.364258,
+    30.34095,
+    15.209686
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2.2",
+    "iaaar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.2.2",
+    "Nişastalar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.293045,
+    90.867813,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    65.353851,
+    96.053093,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler eset ATALAR NN",
+    "50",
+    "6)",
+    "bebek formülleri, devam formülleri ve işlenmiş tahıl bazlı gıdalar ve tahıl bazlı olmayan ek gıdalardaki nişastalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler eset ATALAR NN",
+    "50",
+    "6)",
+    "bebek formülleri, devam formülleri ve işlenmiş tahıl bazlı gıdalar ve tahıl bazlı olmayan ek gıdalardaki nişastalar hariç"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    91.781265,
+    0.848633,
+    92.858971,
+    85.383186,
+    90.035507
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür içeriği dikkate alınmaz.",
+    "anaaan a tis",
+    "1 miktar olarak SO2 ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek tople",
+    "1 miktar olarak SO2 ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "dipnot_wl": "1 02",
+   "min_guven": [
+    null,
+    null,
+    41.229916,
+    83.163681,
+    85.381081,
+    75.188736
+   ]
+  },
+  {
+   "hucreler": [
+    "06.3",
+    "abvai abiar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.3",
+    "Kahvaltılık tahıllar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.431061,
+    94.89296,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    64.45797,
+    96.250351,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "sadece kahvaltılık tahıllar (ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş, şişirilmiş/kabartılmış ve/veya meyve ile aramalandırılmış kahvaltılık tahıllar hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup TI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "sadece kahvaltılık tahıllar (ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş, şişirilmiş/kabartılmış ve/veya meyve ile aramalandırılmış kahvaltılık tahıllar hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    46.151558,
+    51.757278,
+    81.739372,
+    null,
+    90.317024
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller .",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar veya tahıl bazlı ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller .",
+    ", guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar veya tahıl bazlı ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    94.567123,
+    5.512306,
+    28.156273,
+    null,
+    84.12735
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": "(53)",
+   "min_guven": [
+    null,
+    93.162903,
+    92.56971,
+    96.816757,
+    96.53904,
+    90.485901
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "uantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "guantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    73.843109,
+    90.167,
+    83.223,
+    null,
+    91.708023
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.739151,
+    92.330956,
+    89.725021,
+    null,
+    90.893341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "20",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.377708,
+    91.348213,
+    96.957695,
+    null,
+    91.353844
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubir.",
+    "auantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubir.",
+    "guantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.424026,
+    60.868568,
+    89.645798,
+    null,
+    73.79158
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E162",
+    "Pancar kökü kırmızısı, betanin",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": "(53)",
+   "min_guven": [
+    null,
+    89.076492,
+    92.487053,
+    96.747375,
+    96.559326,
+    90.701363
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

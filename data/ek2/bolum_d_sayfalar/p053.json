@@ -1,0 +1,233 @@
+{
+ "sayfa": 53,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.886086,
+    95.681473
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.4.1",
+    "Kahve, kahve ekstraktları"
+   ],
+   "hucreler_ham": [
+    "14.1.4.1",
+    "Kahve, kahve ekstraktları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    80.452713,
+    95.694557
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.4.2",
+    "Diğerleri"
+   ],
+   "hucreler_ham": [
+    "14.1.4.2",
+    "Diğerleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.272415,
+    96.057701
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2",
+    "Alkollü içkiler, alkolsüz ve düşük alkollü benzer ürünler dâhil"
+   ],
+   "hucreler_ham": [
+    "14.2",
+    "Alkollü içkiler, alkolsüz ve düşük alkollü benzer ürünler dâhil"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.178162,
+    96.3311
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.1",
+    "Bira ve malt içecekleri"
+   ],
+   "hucreler_ham": [
+    "14.2.1",
+    "Bira ve malt içecekleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.327827,
+    96.474373
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.2",
+    "Zürk Gıda Kodeksi — Şarap Tebliği'nde tanımlanan şarap ve diğer ürünler Alkolsüz şarap benzeri ürünler"
+   ],
+   "hucreler_ham": [
+    "1422",
+    "Zürk Gıda Kodeksi — Şarap Tebliği'nde tanımlanan şarap ve diğer ürünler Alkolsüz şarap benzeri ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.181747,
+    84.364334
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.3",
+    "Elma şarabı ve armut şarabı"
+   ],
+   "hucreler_ham": [
+    "14.2.3",
+    "Elma şarabı ve armut şarabı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.124466,
+    95.567986
+   ]
+  },
+  {
+   "hucreler": [
+    "14.24",
+    "Meyve şarabı ve made wine"
+   ],
+   "hucreler_ham": [
+    "14.24",
+    "Meyve şarabı ve made wine"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    10.787621,
+    96.22348
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.5",
+    "Bal likörü (Mead)"
+   ],
+   "hucreler_ham": [
+    "14.2.5",
+    "Bal likörü (Mead)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.28434,
+    95.152306
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.6",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde tanımlanan distile alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "14.2.6",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde tanımlanan distile alkollü içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.263023,
+    95.079445
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7",
+    "Türk Gıda Kodeksi Aromatize Şarap, Aromatize Şarap Bazlı İçki ve Aromatize Şarap Kokteyli Tebliği 'nde tanımlanan aromatize şarap ürünleri"
+   ],
+   "hucreler_ham": [
+    "142.7",
+    "Türk Gıda Kodeksi Aromatize Şarap, Aromatize Şarap Bazlı İçki ve Aromatize Şarap Kokteyli Tebliği 'nde tanımlanan aromatize şarap ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    78.583344,
+    80.57547
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7.1",
+    "Aromatize şaraplar"
+   ],
+   "hucreler_ham": [
+    "14.2.7.1",
+    "Aromatize şaraplar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.699165,
+    91.650459
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7.2",
+    "Aromatize şarap bazlı içkiler"
+   ],
+   "hucreler_ham": [
+    "14.2.7.2",
+    "Aromatize şarap bazlı içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.319633,
+    91.874908
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7.3",
+    "Aromatize şarap kokteylleri"
+   ],
+   "hucreler_ham": [
+    "14.2.7.3",
+    "Aromatize şarap kokteylleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.860901,
+    90.875046
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.8",
+    "9615'ten az alkol içeren distile alkollü içkiler dâhil diğer alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "14.2.8",
+    "9615'ten az alkol içeren distile alkollü içkiler dâhil diğer alkollü içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.697159,
+    61.14566
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

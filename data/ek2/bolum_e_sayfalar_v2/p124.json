@@ -1,0 +1,242 @@
+{
+ "sayfa": 124,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mitat m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.328423,
+    87.703537,
+    94.161987,
+    1.27552,
+    96.432938,
+    54.797382
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E174",
+    "Gümüş",
+    "uantum satis",
+    "",
+    "sadece şekerlemelerin dış kaplamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 174",
+    "Gümüş",
+    "guantum satis",
+    "",
+    "sadece şekerlemelerin dış kaplamaları"
+   ],
+   "min_guven": [
+    null,
+    8.929527,
+    96.315025,
+    81.403748,
+    null,
+    91.355553
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 175",
+    "Altın",
+    "uantum satis",
+    "",
+    "sadece şekerlemelerin dış kaplamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 175",
+    "Altın",
+    "guantum satis",
+    "",
+    "sadece şekerlemelerin dış kaplamaları"
+   ],
+   "min_guven": [
+    null,
+    93.005836,
+    94.3591,
+    90.98069,
+    null,
+    91.37149
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219",
+    "Sorbik asit — potasyum sorbat; Benzoil asit — benzoatlar; p-hidroksibenzoatlar",
+    "1500",
+    "(12) 65)",
+    "üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyve ve sebzeler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-219 i",
+    "Sorbik asit — potasyum sorbat; Benzoil asit — benzoatlar; p-hidroksibenzoatlar",
+    "1 500",
+    "(12) 65)",
+    "üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyve ve sebzeler hariç"
+   ],
+   "min_guven": [
+    null,
+    10.117371,
+    88.396164,
+    75.781967,
+    9.755966,
+    95.767822
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(DE)",
+    "sadece üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyve ve sebzeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(DE)",
+    "sadece üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyve ve sebzeler"
+   ],
+   "min_guven": [
+    null,
+    53.601871,
+    90.252274,
+    81.971939,
+    60.185333,
+    96.240921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "6)",
+    "sadece üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyveler, sebzeler, melekotu ve turunçgil kabuğu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "6)",
+    "sadece üzeri şekerle kaplanmış, kristalize edilmiş veya parlatılmış meyveler, sebzeler, melekotu ve turunçgil kabuğu"
+   ],
+   "min_guven": [
+    null,
+    79.508644,
+    91.219696,
+    96.553947,
+    89.339828,
+    92.761871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "8)",
+    "sadece glukoz şurubu bazlı şekerlemeler (sadece glukoz şurubundan taşınabilir)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "8)",
+    "sadece glukoz şurubu bazlı şekerlemeler (sadece glukoz şurubundan taşınabilir)"
+   ],
+   "min_guven": [
+    null,
+    92.42498,
+    92.186012,
+    93.326447,
+    51.123817,
+    91.868256
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "1000",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "1000",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    93.012032,
+    92.235062,
+    90.155907,
+    null,
+    95.07209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "DA)",
+    "sadece şeker bazlı şekerlemeler, meyve şekerlemeleri hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "DA)",
+    "sadece şeker bazlı şekerlemeler, meyve şekerlemeleri hariç"
+   ],
+   "min_guven": [
+    null,
+    92.668671,
+    88.667534,
+    84.21817,
+    17.43634,
+    96.164368
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

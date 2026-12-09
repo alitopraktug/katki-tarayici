@@ -1,0 +1,398 @@
+{
+ "sayfa": 214,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Kn (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.391663,
+    91.071465,
+    95.831192,
+    31.614502,
+    96.275513,
+    91.53891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 468",
+    "Çapraz bağlı sodyum karboksi metil",
+    "50 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 468",
+    "Çapraz bağlı sodyum karboksi metil",
+    "50 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.964035,
+    78.685127,
+    60.889198,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.227852,
+    92.138367,
+    87.59877,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.96479,
+    91.350677,
+    87.398323,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.830551,
+    91.782227,
+    80.241287,
+    60.296513,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    55.517433,
+    90.257401,
+    85.787659,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 576",
+    "Sodyum glukonat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 576",
+    "Sodyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.264511,
+    96.396317,
+    90.975616,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 577",
+    "Potasyum glukonat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 577",
+    "Potasyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.149887,
+    96.194527,
+    44.973049,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 578",
+    "Kalsiyum glukonat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 578",
+    "Kalsiyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.989052,
+    96.385765,
+    89.660782,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 640",
+    "Glisin ve glisinin sodyum tuzu",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 640",
+    "Glisin ve glisinin sodyum tuzu",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.165253,
+    92.684372,
+    88.530334,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.7976,
+    91.340721,
+    82.817139,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1200",
+    "Polidekstroz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1200",
+    "Polidekstroz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.207993,
+    91.450821,
+    90.349815,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1521",
+    "Polietilen glikol",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1521",
+    "Polietilen glikol",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.137154,
+    96.405685,
+    81.169128,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya",
+    "tit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    5.14827,
+    24.744904,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade «",
+    "ii,",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade «",
+    "ilir,",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.277874,
+    66.271439,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,424 @@
+{
+ "sayfa": 89,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınıtlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Mahstamım Hilar (mg/l veya",
+    "Dipnotlar",
+    "Sınıtlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.16172,
+    91.281395,
+    94.555328,
+    0,
+    96.738693,
+    81.927177
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonat",
+    "uantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501",
+    "Potasyum karbonat",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.079773,
+    96.254974,
+    87.874313,
+    null,
+    95.58934
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tün bir SO> içeriği dikkate alınmaz.",
+    "anaaan tam m",
+    "tar olarak SO> cins",
+    "ıden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tün bir SO> içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek toplam m",
+    "tar olarak SO> cins",
+    "ıden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.064087,
+    91.965652,
+    25.638794,
+    70.020782
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(82): — Sadece parlatıcı olarak E 302 ile 1",
+    "tit utaniaii u uum",
+    "a son üründe E 302",
+    "1in maksimum miktarı 800 mg/kg olmalıdır."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(82): — Sadece parlatıcı olarak E 302 ile 1",
+    "rlikte kulfanılabilir ve bu durum",
+    "a son üründe E 302",
+    "1in maksimum miktarı 800 mg/kg olmalıdır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    16.868668,
+    79.882484,
+    91.308594,
+    70.136093
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.3",
+    "duruu exve vi",
+    "iebzeler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.1.3",
+    "Dondurulmuş meyve we",
+    "iebzeler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.899338,
+    73.404373,
+    86.386559,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "s0",
+    "(3)",
+    "sadece beyaz sebzeler (mantar ve beyaz bakliyat dâhil)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "50",
+    "(3)",
+    "sadece beyaz sebzeler (mantar ve beyaz bakliyat dâhil)"
+   ],
+   "min_guven": [
+    null,
+    93.116913,
+    89.837173,
+    90.733963,
+    96.957588,
+    93.056877
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "100",
+    "(3)",
+    "sadece dondurulmuş ve derin dondurulmuş patates"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "100",
+    "(3)",
+    "sadece dondurulmuş ve derin dondurulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.188599,
+    91.389,
+    96.519745,
+    96.434967,
+    95.255363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.050369,
+    96.403023,
+    86.901718,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.806244,
+    91.384827,
+    86.033539,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.72599,
+    91.427399,
+    73.583023,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.213081,
+    96.570381,
+    86.839661,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.585991,
+    91.618576,
+    73.206375,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.259354,
+    92.344231,
+    88.581955,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.983635,
+    91.253334,
+    90.731506,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm ! bir SO2 içeriği dikkate alınmaz.",
+    "naaan tam mi",
+    "T olarak SO> cinsin",
+    "en verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm ! bir SO2 içeriği dikkate alınmaz.",
+    "ynaklardan gelecek toplam mik",
+    "T olarak SO> cinsin",
+    "en verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.028145,
+    90.230095,
+    83.506332,
+    26.803375
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2",
+    "ei exve ve ebi",
+    "er",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2",
+    "İşlenmiş meyve ve sebzi",
+    "er",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.071449,
+    76.787498,
+    94.511887,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

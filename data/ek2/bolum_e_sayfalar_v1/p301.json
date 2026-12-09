@@ -1,0 +1,278 @@
+{
+ "sayfa": 301,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Tia (me/!",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.03997,
+    91.08358,
+    95.775536,
+    0,
+    95.488205,
+    87.838394
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — Potasyum sorbat; Benzoik",
+    "300",
+    "(D)(2)",
+    "sadece ısıl işlem görmemiş süt bazlı tatlılar"
+   ],
+   "min_guven": [
+    null,
+    89.346245,
+    6.155434,
+    96.392288,
+    23.965073,
+    95.711174
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(D (2)",
+    "sadece frugitgrod ve rote Grütze"
+   ],
+   "min_guven": [
+    null,
+    93.249382,
+    92.575142,
+    96.485229,
+    80.161362,
+    19.498489
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "3",
+    "",
+    "sadece irmik ve tapyoka pudingleri ve benzeri ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.833359,
+    91.545822,
+    97.001312,
+    null,
+    91.856773
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit —propiyonatlar",
+    "1000",
+    "(1) (6)",
+    "sadece Christmas pudding"
+   ],
+   "min_guven": [
+    null,
+    93.081062,
+    46.760559,
+    63.610722,
+    0,
+    91.893898
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "4000",
+    "",
+    "Ka kanlar en meyve ile aromalandırılmış tatlılar, kuru"
+   ],
+   "min_guven": [
+    null,
+    35.69577,
+    91.881355,
+    77.818764,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifoefatlar — fosfatlar — di-,tri-ve",
+    "3000",
+    "(1)4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.26619,
+    0,
+    84.322083,
+    16.436386,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "lerinin fosfatlar — — di-,tri-ve",
+    "7 000",
+    "(1)(4)",
+    "sadece kuru toz tatlı karışımları"
+   ],
+   "min_guven": [
+    null,
+    92.006866,
+    30.488823,
+    72.220284,
+    81.781578,
+    96.46946
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "1000",
+    "(1)",
+    "sadece kuru toz tatlı karışımları"
+   ],
+   "min_guven": [
+    null,
+    93.230278,
+    91.959229,
+    85.258301,
+    78.043037,
+    95.935593
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "6 000",
+    "(1)",
+    "sadece jel benzeri tatlılar"
+   ],
+   "min_guven": [
+    null,
+    93.041145,
+    91.342484,
+    94.014153,
+    77.155869,
+    96.437714
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "1 000",
+    "(1)",
+    "sadece meyve ile aromalandırılmış tatlılar"
+   ],
+   "min_guven": [
+    null,
+    93.000153,
+    69.631676,
+    53.609543,
+    40.690044,
+    90.886223
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 363",
+    "Şükşinik asit",
+    "6 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.955521,
+    74.801277,
+    95.488358,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gam",
+    "6 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.37101,
+    96.510727,
+    95.713676,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    "sadece süt bazlı tatlılar ve benzeri ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.025482,
+    91.893867,
+    79.958565,
+    null,
+    95.872406
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "3 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.918549,
+    92.77948,
+    77.097839,
+    84.792435,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

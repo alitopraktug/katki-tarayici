@@ -1,0 +1,158 @@
+{
+ "sayfa": 210,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "",
+    "E 955 E 957",
+    "Sukraloz Taumatin",
+    "guantum satis guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.236336,
+    89.865074,
+    89.791611,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959 E 960a — 960d E 961",
+    "Neohesperidin DC Steviol glikozitler Neotam",
+    "guantum satis guantum satis guantum satis",
+    "(1) (60)",
+    "i"
+   ],
+   "min_guven": [
+    null,
+    90.063545,
+    67.414528,
+    75.453522,
+    78.439316,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.869774,
+    91.717758,
+    66.858673,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219 E 330",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar; p-hidroksibenzoatlar Sitrik asit",
+    "500 guantum satis",
+    "(0)(2)",
+    "sadece su içeriği 0675'ten fazla olan ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.642479,
+    90.453964,
+    78.640236,
+    39.1604,
+    25.510193
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.432335,
+    92.023956,
+    83.093132,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum salis",
+    "",
+    "|"
+   ],
+   "min_guven": [
+    null,
+    92.706696,
+    91.623459,
+    75.123344,
+    null,
+    31.847191
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.399818,
+    91.047508,
+    83.989227,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.08268,
+    91.934555,
+    71.02964,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "Kategori numarası E-kodu Adı Maksimum milan (mg/l Dipnotlar Sınırlamalar/istisnalar",
+  "E 951 Aspartam guantum satis",
+  "e —— — A",
+  "E 952 Şiklamik asit ve sodyum ve kalsiyum guantum satis",
+  "E 954 Kalin ve sodyum, potasyum ve guantum satis"
+ ],
+ "tablo_alti": []
+}

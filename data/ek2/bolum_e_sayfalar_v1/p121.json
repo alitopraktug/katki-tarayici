@@ -1,0 +1,134 @@
+{
+ "sayfa": 121,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktat (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    93.304779,
+    92.55069,
+    93.890892,
+    48.317223,
+    96.466942,
+    91.215775
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se",
+    "best imid cinsinden ifade e",
+    "|ilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    96.340385,
+    62.084061,
+    55.655346,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade ed",
+    "ir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.950378,
+    92.335701,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "05.2",
+    "Diğer şekerlemeler, ne",
+    "es tazeleyici minik şekerlemeler dâhil",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.788925,
+    96.572716,
+    95.631546,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 400, E 401, E 402, E 403, E 404, E 406, E 407, E 407a, E 410, E 412, E 413, E 414, E415, E417,E418, E 425 ve E 440 kodlu maddeler; bu Yönetmelik kapsamında, yarı sert mini-şekil veya mini-kapsül içinde bulunan ve tek bir ısırıkla mini-şekil veya mini-kapsül üzerine uygulanan basınç ile şekerlemeyi ağza dağıtarak yenilen, sıkı kıvamlı jelatinli şekerlemeler olarak tanımlanan jelatinli mini-şekilli şekerlemelerde kullanılamaz. E 410, E 412, E 415 ve E 417 kodlu gıda katkı maddeleri yenilmesi sırasında tekrar sulandırılacak olan kurutulmuş gıdaların üretiminde kullanılamaz. E 425 jelatinli şekerlemelerde kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    54.723495,
+    96.217499,
+    null,
+    null,
+    37.689747
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(72)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    45.843967,
+    83.466652,
+    87.713028,
+    96.766159,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "(25) (72)",
+    "meyve ve sebze şekerlemeleri hariç"
+   ],
+   "min_guven": [
+    null,
+    95.553795,
+    89.968643,
+    96.686813,
+    96.037941,
+    96.362892
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

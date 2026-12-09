@@ -1,0 +1,346 @@
+{
+ "sayfa": 229,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maks akan (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.025307,
+    91.715012,
+    95.250664,
+    0,
+    96.402718,
+    90.708389
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(01)(2)",
+    "sadece Ye60 veya daha fazla yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(01)(2)",
+    "sadece Ye60 veya daha fazla yağ içeren emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    93.219292,
+    92.199615,
+    96.326859,
+    25.802452,
+    23.952187
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)(13)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)(13)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.577003,
+    52.27264,
+    95.872253,
+    60.338181,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Ballfna fallar — fosfatlar — di-, tri- ve",
+    "5 000",
+    "1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 338-452",
+    "Ballfna fallar — fosfatlar — di-, tri- ve",
+    "5000",
+    "1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    38.722069,
+    0,
+    82.556,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "alsiy Kalı yan dlacdyum BDTA)",
+    "715",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "alsiy Kalı yan dlacdyum BDTA)",
+    "75",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    92.030464,
+    0,
+    94.60524,
+    null,
+    95.715698
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(41) (46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.782661,
+    96.373192,
+    96.738945,
+    92.542435,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.133736,
+    91.407425,
+    76.04744,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "8 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "8 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.451073,
+    82.716499,
+    69.969833,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gum",
+    "10 000",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gum",
+    "10 000",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    90.355255,
+    96.687111,
+    89.849136,
+    null,
+    96.453171
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 423",
+    "çan arabikle modifiye edilmiş öktenil",
+    "10 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 423",
+    "çan arabikle modifiye edilmiş öktenil",
+    "10 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.903343,
+    28.290718,
+    94.749443,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    92.275986,
+    92.958778,
+    84.869141,
+    82.351997,
+    96.36705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Kasas CZ caterleri —",
+    "10 000",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Kasas CZ caterleri —",
+    "10 000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.706123,
+    0,
+    78.806839,
+    28.343788,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E476",
+    "Poligliserol polirisinoleat",
+    "4 000",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E476",
+    "Poligliserol polirisinoleat",
+    "4 000",
+    "",
+    "sadece emülsifiye edilmiş soslar"
+   ],
+   "min_guven": [
+    null,
+    87.727478,
+    91.542618,
+    87.792854,
+    null,
+    96.011734
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

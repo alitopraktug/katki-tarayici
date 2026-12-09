@@ -1,0 +1,23 @@
+E - kodu Adı
+E 504 Magnezyum karbonatlar
+E 507 Hidroklorik asit
+E 508 Potasyum klorür
+E 509 Kalsiyum klarür
+ESI1 Magnezyum klorür
+E 512 Kalay klorür
+E513 Sülfürik asit
+E 514 Sodyum sülfatlar
+E 515 Potasyum sülfatlar
+E 516 Kalsiyum sülfat
+E 517 Amonyum sülfat
+E 520 Alüminyum sülfat
+E 521 Alüminyum sodyum sülfat
+E 522 Alüminyum potasyum sülfat
+E 523 Alüminyum amonyum sülfat
+E 524 Sodyum hidroksit
+E 525 Potasyum hidroksit
+E 526 Kalsiyum hidroksit
+E 527 Amonyum hidroksit
+E 528 Magnezyum hidroksit
+E 529 Kalsiyum oksit
+E 530 Magnezyum oksit

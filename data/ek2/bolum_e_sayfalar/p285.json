@@ -1,0 +1,359 @@
+{
+ "sayfa": 285,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mas a mp/ke) (mer",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.448303,
+    91.61805,
+    95.945175,
+    9.99324,
+    96.343719,
+    91.928841
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 101",
+    "Riboflavinler",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": "(28)",
+   "min_guven": [
+    null,
+    0,
+    90.760674,
+    96.81356,
+    96.538506,
+    85.648254
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(28)",
+    "sadece bifter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(28)",
+    "sadece bifter soda"
+   ],
+   "dipnot_wl": "(28)",
+   "min_guven": [
+    null,
+    93.209755,
+    91.645103,
+    96.239098,
+    96.26252,
+    81.476585
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.175072,
+    92.587189,
+    96.920387,
+    null,
+    91.33918
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    43.270348,
+    92.714653,
+    95.902008,
+    null,
+    59.117096
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(28) (87)",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(28) (87)",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": "(28) (87)",
+   "min_guven": [
+    null,
+    90.528015,
+    89.750366,
+    96.76236,
+    93.770302,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": "(28)",
+   "min_guven": [
+    null,
+    91.503845,
+    90.674713,
+    96.278015,
+    96.826675,
+    85.854271
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 123",
+    "Amarant",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 123",
+    "Amarant",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": "(28)",
+   "min_guven": [
+    null,
+    91.243088,
+    90.498077,
+    96.866005,
+    96.235855,
+    86.767883
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "50",
+    "",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.08316,
+    90.744049,
+    96.62326,
+    null,
+    56.935726
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AĞ",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AĞ",
+    "100",
+    "(28)",
+    "sadece bitter soda"
+   ],
+   "dipnot_wl": "(28)",
+   "min_guven": [
+    null,
+    93.195969,
+    91.294365,
+    96.91481,
+    96.663429,
+    53.272919
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sangria, clarea, zurra hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sangria, clarea, zurra hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.234566,
+    92.396996,
+    86.279129,
+    null,
+    46.625084
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "((2)",
+   "min_guven": [
+    null,
+    92.55294,
+    91.827797,
+    96.769745,
+    58.462887,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    90.75412,
+    92.063263,
+    96.270622,
+    96.817871,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

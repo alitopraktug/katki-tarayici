@@ -1,0 +1,350 @@
+{
+ "sayfa": 255,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maks ra marker (mp/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.212593,
+    92.736511,
+    95.211845,
+    12.865997,
+    96.52459,
+    91.31749
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "2000",
+    "D (2)",
+    "sadece sakramental kullanımlar için fermente edilmemiş üzüm suyu"
+   ],
+   "min_guven": [
+    null,
+    77.674919,
+    91.966583,
+    68.096039,
+    70.44986,
+    91.964432
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1)(2)",
+    "sadece Sod ...saft ve sodet saft ..."
+   ],
+   "min_guven": [
+    null,
+    93.12381,
+    92.537605,
+    96.621689,
+    79.897095,
+    83.835953
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece şalgam suyu"
+   ],
+   "min_guven": [
+    null,
+    92.684837,
+    91.604927,
+    96.946419,
+    34.763916,
+    95.473602
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "2 000",
+    "(3)",
+    "sadece ev yapımı şarap için konsantre Üzüm suyu"
+   ],
+   "min_guven": [
+    null,
+    92.536194,
+    91.80249,
+    65.817619,
+    96.902023,
+    94.90638
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "MERE Kükürt dioksit — sülfitler",
+    "50",
+    "6)",
+    "sadece hazır yemek üreticileri tarafından toplu tüketim için hazırlanan portakal, greyfurt, elma ve ananas suları"
+   ],
+   "min_guven": [
+    null,
+    92.797348,
+    14.038536,
+    96.306793,
+    69.984398,
+    95.998299
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "350",
+    "(3)",
+    "sadece misket limonu suyu ve limon suyu"
+   ],
+   "min_guven": [
+    null,
+    92.781799,
+    91.557495,
+    96.672318,
+    96.912292,
+    95.914841
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "70",
+    "6)",
+    "sadece sakramental kullanımlar ıçın termente edilmemiş üzüm"
+   ],
+   "min_guven": [
+    null,
+    89.220512,
+    92.4869,
+    96.563026,
+    82.02256,
+    88.991058
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "3 000",
+    "",
+    "sadece ananas suyu"
+   ],
+   "min_guven": [
+    null,
+    93.072296,
+    86.175011,
+    89.988144,
+    null,
+    96.471199
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.175941,
+    96.301369,
+    90.656967,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "3 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.73082,
+    96.697739,
+    90.064896,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "güuantum satis",
+    "",
+    "sadece üzüm suyu"
+   ],
+   "min_guven": [
+    null,
+    93.229584,
+    91.875549,
+    2.497902,
+    null,
+    95.761459
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "3 000",
+    "",
+    "sadece ananas ve çarkıfelek meyvesi suyu"
+   ],
+   "min_guven": [
+    null,
+    92.992043,
+    91.833504,
+    80.685974,
+    null,
+    95.967537
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    "sadece ananas suyu ve Sad saft ve sedet saft"
+   ],
+   "min_guven": [
+    null,
+    92.738632,
+    91.408424,
+    96.335747,
+    null,
+    75.348129
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): — Katkı maddeleri tek başına veya bi",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    45.924278,
+    95.727043,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "niktarlar serbest asit <",
+    "arak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    23.022018,
+    91.935577,
+    42.664303,
+    96.512733
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO: içeriği dikkate alınmaz.",
+    "<aynaklardan gelecek toplar",
+    "ı miktar olarak SO>2 ciı",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.368748,
+    86.323318,
+    21.881187,
+    91.032684
+   ]
+  },
+  {
+   "hucreler": [
+    "141.2 vo”",
+    "Türk Gıda Kodek. Sebze nektarları\"",
+    "i Meyve Suyu ve Benzeri Ürünler Tebliği e benzeri ürünler",
+    "nde tanımlanan meyve nel",
+    "tarları ve benzeri ür",
+    "nler,"
+   ],
+   "min_guven": [
+    12.735504,
+    10.873108,
+    84.929039,
+    91.235046,
+    92.676193,
+    92.207687
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece sebze nektarları, E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    64.821342,
+    95.315636,
+    null,
+    null,
+    90.421722
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

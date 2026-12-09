@@ -1,0 +1,23 @@
+E - kodu Adı
+E 1204 Pullulan
+E 1205 Bazik metakrilat kopolimeri
+E 1206 Nötr metakrilat kopolimeri
+E 1207 Anyonik metakrilat kopolimeri
+E 1208 Polivinilpirolidon-vinil asetat kopolimeri
+E 1209 Polivinil alkol-polietilen glikol-aşı/fı-kopolimer
+E 1210 Karbomer
+E 1404 Okside edilmiş nişasta
+E 1410 Mononişasta fosfat
+E 1412 Dinişasta fosfat
+E 1413 Fosfatlandırılmış dinişasta fosfat
+E 1414 Asetillendirilmiş dinişasta fosfat
+E 1420 Asetillendirilmiş nişasta
+E 1422 Asetillendirilmiş dinişasta adipat
+E 1440 Hidroksi propil nişasta
+E 1442 Hidroksi propil dinişasta fosfat
+E 1450 Nişasta sodyum oktenil suksinat
+E 1451 Asetillendirilmiş okside edilmiş nişasta
+E 1452 Nişasta alüminyum oktenil suksinat
+E 1505 Trietil sitrat
+E 1517 Gliseril diasetat (diasetin)
+E 1518 Gliseril triasetat (triasetin)

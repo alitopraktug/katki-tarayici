@@ -1,0 +1,413 @@
+{
+ "sayfa": 273,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.827881,
+    91.880775,
+    96.543808,
+    64.157684,
+    96.469765,
+    91.419304
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tün SO2 içeriği dikkate alınmaz.",
+    "anaaan ta",
+    "miktar olarak SO> ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tün SO2 içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek toplar",
+    "miktar olarak SO> ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    58.890999,
+    95.697998,
+    60.617252,
+    35.925888
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen mi",
+    "ta. aint tsit immi",
+    "tedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen mi",
+    "tar. Kalıntı tespit edilememe",
+    "tedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    42.976631,
+    92.381599,
+    96.652214,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.3",
+    "Eia garabi ve a",
+    "mut şarabı",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.3",
+    "Elma şarabı ve a",
+    "mut şarabı",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.771057,
+    74.524422,
+    93.613945,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    50.303368,
+    95.239975,
+    null,
+    null,
+    90.861794
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ovuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "auantum satis",
+    "",
+    "cidre bouche hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ovuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "cidre bouche hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    64.276718,
+    19.445312,
+    86.415024,
+    null,
+    86.659477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "cidre bouch&â hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "cidre bouch&â hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    33.007874,
+    91.699028,
+    96.817474,
+    null,
+    47.164349
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısi",
+    "25",
+    "(64)",
+    "cidre bouchâ hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısi",
+    "25",
+    "(64)",
+    "cidre bouchâ hariç"
+   ],
+   "dipnot_wl": "(64)",
+   "min_guven": [
+    null,
+    91.660866,
+    91.997726,
+    96.806259,
+    96.445618,
+    38.676571
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(64)",
+    "cidre bouche hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(64)",
+    "cidre bouche hariç"
+   ],
+   "dipnot_wl": "(64)",
+   "min_guven": [
+    null,
+    90.106255,
+    89.648544,
+    96.826134,
+    96.618584,
+    23.097038
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece cidre bouchi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum sâtis",
+    "",
+    "sadece cidre bouchi"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.769035,
+    91.818855,
+    84.035576,
+    null,
+    26.852646
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    88.39447,
+    92.507378,
+    96.503708,
+    71.167618,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "200",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "200",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "3)",
+   "min_guven": [
+    null,
+    91.953636,
+    91.543716,
+    96.757866,
+    96.031906,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "dipnot_wl": "(24)",
+   "min_guven": [
+    null,
+    91.330505,
+    91.63311,
+    96.751274,
+    95.888191,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "01)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "01)(4)",
+    ""
+   ],
+   "dipnot_wl": "(1)(4)",
+   "min_guven": [
+    null,
+    92.671059,
+    70.852448,
+    64.801041,
+    43.422554,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "100",
+    "",
+    "cidre bouche hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "100",
+    "",
+    "cidre bouche hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.25618,
+    82.877052,
+    96.70829,
+    null,
+    67.557266
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,278 @@
+{
+ "sayfa": 82,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum mirtar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    92.65934,
+    92.648109,
+    95.878342,
+    0,
+    96.137589,
+    89.790596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 944",
+    "Propan",
+    "guantum satis",
+    "",
+    "sadece tavalar için püskürtülebilir/sprey bitkisel yağ (sadece endüstriyel kullanımlar için) ve püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "min_guven": [
+    null,
+    93.006271,
+    95.855225,
+    75.824783,
+    null,
+    92.133926
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bil",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.583885,
+    92.087845,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P205 cinsinden i",
+    "ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.453964,
+    96.359383,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.41114,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit c",
+    "ısinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    87.832443,
+    29.816795,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "03.",
+    "Yenilebilir buzlar ve Dı",
+    "ıdurma",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.143417,
+    86.065727,
+    65.018921,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    62.112255,
+    96.233223,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup JI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "(75)",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    0,
+    63.677628,
+    86.465157,
+    96.312866,
+    96.281662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "(25)",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    93.582817,
+    90.843559,
+    96.704086,
+    96.154823,
+    96.251831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.922394,
+    91.610794,
+    90.294266,
+    null,
+    96.250282
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160blii)",
+    "Anatto norbiksin",
+    "20",
+    "",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    18.717697,
+    91.975906,
+    96.333534,
+    null,
+    96.41526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "40",
+    "",
+    "sade dondurma hariç"
+   ],
+   "min_guven": [
+    null,
+    91.653992,
+    91.930893,
+    96.756767,
+    null,
+    95.820068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit —fosfatlar—di-,tri-ve polifosfatlar",
+    "1.000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.919876,
+    46.311398,
+    65.856171,
+    51.936325,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-I, 2-diol aljinat",
+    "3000",
+    "",
+    "sadece su bazlı yenilebilir buzlar"
+   ],
+   "min_guven": [
+    null,
+    92.267426,
+    39.649269,
+    77.019089,
+    null,
+    96.472054
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

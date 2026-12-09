@@ -1,0 +1,296 @@
+{
+ "sayfa": 89,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Mahstamım Hilar (mg/l veya",
+    "Dipnotlar",
+    "Sınıtlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.196404,
+    91.353661,
+    96.144806,
+    0,
+    96.251442,
+    76.451546
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonat",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.079773,
+    96.254974,
+    87.874313,
+    null,
+    95.613907
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür bir SO> içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek toplam m'",
+    "<tar olarak SO> cins",
+    "den verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.566971,
+    91.443558,
+    90.271179,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(82): — Sadece parlatıcı olarak E 302 ilet",
+    "rlikte kulfanılabilir ve bu durum",
+    "a son üründe E 302",
+    "nin maksimum miktarı 800 mg/kg olmalıdır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    76.297966,
+    79.349228,
+    92.248962,
+    93.450035
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.3",
+    "Dondurulmuş meyve ve",
+    "sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.899338,
+    95.873116,
+    96.17865,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "50",
+    "(3)",
+    "sadece beyaz sebzeler (mantar ve beyaz bakliyat dâhil)"
+   ],
+   "min_guven": [
+    null,
+    93.230125,
+    91.799446,
+    83.252808,
+    96.504372,
+    96.277534
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "100",
+    "(3)",
+    "sadece dondurulmuş ve derin dondurulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    92.973145,
+    91.457497,
+    96.41082,
+    96.434967,
+    96.056931
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.050369,
+    96.403023,
+    86.901718,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.806244,
+    91.384827,
+    86.033539,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.72599,
+    91.427399,
+    73.583023,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.213081,
+    96.570381,
+    86.839661,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.585991,
+    91.618576,
+    73.206375,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.259354,
+    92.344231,
+    88.581955,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.983635,
+    91.253334,
+    90.731506,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm k bir SO2 içeriği dikkate alınmaz.",
+    "ıynaklardan gelecek toplam miki",
+    "ır olarak SO> cinsin",
+    "en verilmiştir; 10 me/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.494366,
+    80.114288,
+    83.951538,
+    79.59108
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2",
+    "İşlenmiş meyve ve sebzı",
+    "er",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.053322,
+    23.615265,
+    96.832336,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

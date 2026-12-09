@@ -1,0 +1,216 @@
+{
+ "sayfa": 221,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar .",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ": Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    59.622803,
+    92.728859,
+    95.941154,
+    64.934013,
+    0.011795,
+    15.391006
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(70)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "(70)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "min_guven": [
+    null,
+    52.258831,
+    12.751389,
+    75.512108,
+    96.338097,
+    90.64431
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(70)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(70)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "min_guven": [
+    null,
+    89.772827,
+    90.883347,
+    96.224716,
+    96.739189,
+    90.505226
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    "sadece çeşniler, örneğin köri, tandoori"
+   ],
+   "min_guven": [
+    null,
+    93.179901,
+    92.45797,
+    96.883591,
+    96.722443,
+    91.964607
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "50",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.198158,
+    91.783569,
+    70.485252,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1000",
+    "DE)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1000",
+    "DE)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    56.974888,
+    91.346283,
+    83.031189,
+    19.277122,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "6G)",
+    "sadece turunçgil suyu bazlı çeşniler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "6G)",
+    "sadece turunçgil suyu bazlı çeşniler"
+   ],
+   "min_guven": [
+    null,
+    92.345139,
+    90.944466,
+    96.876656,
+    68.739471,
+    90.57579
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "200",
+    "(1) (13)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "200",
+    "(1) (13)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.206009,
+    91.560539,
+    95.979065,
+    0,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

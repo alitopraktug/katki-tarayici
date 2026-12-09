@@ -1,0 +1,413 @@
+{
+ "sayfa": 93,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a mas",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.421776,
+    91.059143,
+    94.658875,
+    38.436127,
+    96.122063,
+    87.637131
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.217201,
+    91.306244,
+    83.523598,
+    null,
+    96.063675
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.179031,
+    91.261703,
+    88.143867,
+    null,
+    95.962364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "2 000",
+    "(1)(2)",
+    "De ; sadece sebzeler (zeytin hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213 i",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "2 000",
+    "(1)(2)",
+    "De ; sadece sebzeler (zeytin hariç)"
+   ],
+   "dipnot_wl": "2)",
+   "min_guven": [
+    null,
+    0,
+    91.217926,
+    84.459656,
+    78.557396,
+    14.251823
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    91.638405,
+    90.157013,
+    90.368454,
+    76.673737,
+    95.763138
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1) (2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1) (2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "dipnot_wl": "((2)",
+   "min_guven": [
+    null,
+    93.10701,
+    91.503754,
+    96.841324,
+    0,
+    96.323013
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(0) (2)",
+    ". , sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(0) (2)",
+    ". , sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "dipnot_wl": "(0) (2)",
+   "min_guven": [
+    null,
+    92.959396,
+    91.400307,
+    79.544594,
+    37.636414,
+    43.035896
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "salamura içindeki zeytin ve dolmalık biber hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "salamura içindeki zeytin ve dolmalık biber hariç"
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    93.106293,
+    92.498924,
+    96.591232,
+    96.790993,
+    96.383179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "500",
+    "(3)",
+    "sadece salamura içindeki dolmalık biber"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "500",
+    "(3)",
+    "sadece salamura içindeki dolmalık biber"
+   ],
+   "dipnot_wl": "(8)",
+   "min_guven": [
+    null,
+    93.004974,
+    92.58847,
+    95.909683,
+    96.519707,
+    95.850067
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 579",
+    "Ferro glukonat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 579",
+    "Ferro glukonat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler"
+   ],
+   "dipnot_wl": "(56)",
+   "min_guven": [
+    null,
+    93.233948,
+    96.370056,
+    96.889885,
+    96.945297,
+    90.582771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 585",
+    "Ferro laktat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler ve İsveç karaciğer patelerinde bir gıda bileşeni olarak kullanılan Alhatrellus avinus mantarı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 585",
+    "Ferro laktat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler ve İsveç karaciğer patelerinde bir gıda bileşeni olarak kullanılan Alhatrellus avinus mantarı"
+   ],
+   "dipnot_wl": "(56)",
+   "min_guven": [
+    null,
+    93.206108,
+    96.489906,
+    96.627914,
+    96.193947,
+    37.232948
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "200",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "200",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.945938,
+    91.172691,
+    96.69574,
+    null,
+    91.90976
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "300",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi Ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9si",
+    "Aspartam",
+    "300",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi Ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    34.396606,
+    96.355469,
+    96.589211,
+    null,
+    91.642937
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları :",
+    "160",
+    "(52)",
+    "sadece meyve ve sebzelerin korunarak hazırlarımış tatlı-ekşi Arnnlari ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları :",
+    "160",
+    "(52)",
+    "sadece meyve ve sebzelerin korunarak hazırlarımış tatlı-ekşi Arnnlari ürünleri"
+   ],
+   "dipnot_wl": "52)",
+   "min_guven": [
+    null,
+    93.222755,
+    0,
+    96.724258,
+    96.645424,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "180",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "180",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.464256,
+    91.010139,
+    96.832825,
+    null,
+    92.091301
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

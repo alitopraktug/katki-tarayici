@@ -1,0 +1,386 @@
+{
+ "sayfa": 59,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Hatem (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.582642,
+    83.852051,
+    96.667091,
+    17.683655,
+    96.347298,
+    89.98996
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan -1,2-diol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan -1,2-diol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    39.496666,
+    90.866508,
+    93.115585,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.113945,
+    91.542435,
+    87.945045,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.114471,
+    92.47271,
+    85.627747,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "| 5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.22126,
+    92.553711,
+    48.628242,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesulfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesulfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.37294,
+    90.571457,
+    96.771301,
+    null,
+    96.00843
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.028793,
+    96.557137,
+    91.374084,
+    null,
+    96.330536
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "250",
+    "(5D)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "— 250",
+    "(5D)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "51)",
+   "min_guven": [
+    null,
+    93.251152,
+    91.324989,
+    66.097939,
+    63.024616,
+    96.148529
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Şakkarin ve sodyum, potasyum ve kalsiyum",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Şakkarin ve sodyum, potasyum ve kalsiyum",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    89.769394,
+    47.593719,
+    96.460075,
+    96.958641,
+    96.183258
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.083237,
+    91.064713,
+    96.73877,
+    null,
+    96.34333
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.568649,
+    92.429817,
+    96.873787,
+    null,
+    96.204514
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.106453,
+    90.354042,
+    95.607048,
+    null,
+    96.242325
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    85.858643,
+    90.891876,
+    96.136337,
+    72.268036,
+    96.29052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350.",
+    "(1 Da (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350.",
+    "(1 Da (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(1 (49) (50)",
+   "min_guven": [
+    null,
+    93.208839,
+    91.312866,
+    65.742416,
+    0,
+    96.425636
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,216 @@
+{
+ "sayfa": 200,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-adu",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.95562,
+    92.330505,
+    94.219238,
+    38.824081,
+    96.304253,
+    88.708115
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "hari Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği Yol0'dan fazla olan balık ve su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "hari Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği Yol0'dan fazla olan balık ve su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "min_guven": [
+    null,
+    92.85627,
+    28.364326,
+    96.511032,
+    83.966743,
+    8.085365
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450",
+    "Difosfatlar",
+    "000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 018 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 450",
+    "Difosfatlar",
+    "$ 000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 018 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "min_guven": [
+    null,
+    91.276581,
+    92.946785,
+    51.650101,
+    93.748344,
+    66.239212
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E45I",
+    "Triphosphates",
+    "5 000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 018 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E4SI",
+    "Triphosphates",
+    "5 000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 018 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "min_guven": [
+    null,
+    34.406731,
+    90.927376,
+    87.673218,
+    94.06163,
+    69.107323
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 452",
+    "Polyphosphates",
+    "5 000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 618 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 452",
+    "Polyphosphates",
+    "5 000",
+    "(4) (79)",
+    "sadece tuz içeriği en az 618 olan salamura ve/veya enjeksiyon yoluyla ön tuzlama ve takiben kuru tuzlama yapılmış Gadidae familyasının tuzlanmış balıkları"
+   ],
+   "min_guven": [
+    null,
+    90.584938,
+    90.707939,
+    73.821083,
+    92.553398,
+    62.493477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "200",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "200",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.089943,
+    91.297668,
+    96.860641,
+    null,
+    87.959099
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "300",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "300",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    40.61351,
+    96.084175,
+    96.645653,
+    null,
+    26.564064
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve > kalsiyum tuzları",
+    "160",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve > kalsiyum tuzları",
+    "160",
+    "",
+    "sadece balıkların ve balık, yumuşakça ve kabukluların marinatlarının korunarak ve yarı korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    92.947784,
+    23.958252,
+    96.769302,
+    null,
+    19.2146
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

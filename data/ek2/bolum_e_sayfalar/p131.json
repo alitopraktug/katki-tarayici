@@ -1,0 +1,305 @@
+{
+ "sayfa": 131,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg, veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.458786,
+    90.454765,
+    96.282898,
+    78.90947,
+    95.454422,
+    91.029015
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    68.073593,
+    96.193626,
+    76.041199,
+    null,
+    96.271416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "500",
+    "(52)",
+    ". . sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "500",
+    "(52)",
+    ". . sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    93.232346,
+    92.560249,
+    96.271202,
+    96.93721,
+    7.079689
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.590836,
+    91.444702,
+    82.717049,
+    null,
+    96.438622
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.25296,
+    90.55751,
+    77.998917,
+    null,
+    96.581917
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.266434,
+    91.671013,
+    96.76004,
+    null,
+    96.415016
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    ": ibni Steviol glikozitler",
+    "350",
+    ", (1) (60)",
+    "sadece şeker ilavesiz şekerlemeler sadece enerjisi azaltılmış sert şekerlemeler (şekerlemeler ve lolipoplar) sadece enerjisi azaltılmış yumuşak şekerlemeler (çiğnenebilir şekerlemeler, meyve sakızı ve köpük şeker ürünleri / marshmallow) sadece enerjisi azaltılmış meyan şekeri/meyan kökü şekeri sadece enerjisi azaltılmış nuga sadece enerjsi azaltılmış marzipan/badem ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d 2",
+    ": ibni Steviol glikozitler",
+    "350",
+    ", (1) (60)",
+    "sadece şeker ilavesiz şekerlemeler sadece enerjisi azaltılmış sert şekerlemeler (şekerlemeler ve lolipoplar) sadece enerjisi azaltılmış yumuşak şekerlemeler (çiğnenebilir şekerlemeler, meyve sakızı ve köpük şeker ürünleri / marshmallow) sadece enerjisi azaltılmış meyan şekeri/meyan kökü şekeri sadece enerjisi azaltılmış nuga sadece enerjsi azaltılmış marzipan/badem ezmesi"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    35.585617,
+    12.151802,
+    90.780968,
+    46.34269,
+    88.408333
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.94091,
+    91.261436,
+    96.984154,
+    null,
+    96.115532
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "ID)a (49) (50)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "ID)a (49) (50)",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": "11) (49) (50)",
+   "min_guven": [
+    null,
+    93.153404,
+    80.386429,
+    95.971916,
+    27.31694,
+    96.343544
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece şeker ilavesiz şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.39138,
+    92.67157,
+    96.548019,
+    null,
+    96.06604
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2500",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 500",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.631989,
+    91.811577,
+    68.850212,
+    null,
+    96.015533
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

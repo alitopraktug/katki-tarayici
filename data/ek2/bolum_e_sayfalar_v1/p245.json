@@ -1,0 +1,98 @@
+{
+ "sayfa": 245,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numarası 13.1.4.1",
+    "E-kodu Yenidoğan için 13.1.1 ve 13.1.2",
+    "Adı zel tıbbi amaçlı diyet gıdalar ve yenidoğ umaralı kategorilerde izin verilen katkı mz",
+    "Maksimum miktar (mg/l veya me/kg) nm için özel formüller İdeleri kullanılabilir.",
+    "Dipnotlar ;",
+    "Sınırlamalar/istisnalar ri"
+   ],
+   "min_guven": [
+    26.796158,
+    72.877762,
+    82.538857,
+    50.030685,
+    45.79739,
+    53.032066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170 E 304(i) E331 E 332 E 333 E 338 E 339 E 340 E341 E401 E 405",
+    "Kalsiyum karbonat L-askorbil palmitat Sodyum sitratlar Potasyum sitratlar Kalsiyum sitratlar Fosforik asit Sodyum fosfatlar Potasyum fosfatlar Kalsiyum fosfatlar Sodyum aljinat Propan-1, 2-diol aljinat",
+    "gudantum satis 100 guantum satis guantum satis guantum satis 1000 1000 1000 1 000 1000 200",
+    "(1)(4) (1) (4) (20) (1) (4) (20) (1)(4) (20)",
+    "sadece pH ayarlaması için 4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip özel gıda ürünlerinde 12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya doğuştan gelen metabolizma bozukluklukları oları küçük çocuklar için amaçlanan özel diyetlerde"
+   ],
+   "min_guven": [
+    null,
+    88.168861,
+    83.593735,
+    34.515213,
+    2.102196,
+    72.752411
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "10.000",
+    "",
+    "Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması için amaçlanan ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    90.249519,
+    73.797852,
+    57.067703,
+    null,
+    89.603027
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya aminoasit içeren sıvı formüle sahip ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    27.049355,
+    88.984528,
+    59.960144,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Ed5",
+    "Ksantan gam",
+    "1200",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu olan, protein malabsorbsiyonu olan veya doğuştan metabolizma bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    24.897934,
+    92.820534,
+    95.351898,
+    null,
+    74.875717
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

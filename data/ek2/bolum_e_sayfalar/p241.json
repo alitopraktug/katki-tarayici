@@ -1,0 +1,467 @@
+{
+ "sayfa": 241,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.24601,
+    90.908722,
+    89.35437,
+    0,
+    96.520721,
+    90.776245
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 401",
+    "Sodyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "dipnot_wl": "(23)",
+   "min_guven": [
+    null,
+    92.08934,
+    90.964989,
+    96.113083,
+    96.292183,
+    91.755898
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "dipnot_wl": "(23)",
+   "min_guven": [
+    null,
+    89.000114,
+    92.504166,
+    96.712479,
+    96.760277,
+    91.783348
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 404",
+    "Kalsiyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 404",
+    "Kalsiyum aljinat",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "dipnot_wl": "(23)",
+   "min_guven": [
+    null,
+    92.418648,
+    92.159554,
+    96.632919,
+    96.637192,
+    92.761856
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gami",
+    "10 000",
+    "21)",
+    "adalar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gami",
+    "10 000",
+    "21)",
+    "adalar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek"
+   ],
+   "dipnot_wl": "(2",
+   "min_guven": [
+    null,
+    74.924469,
+    77.968628,
+    91.806015,
+    64.856514,
+    24.424004
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "21)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 412",
+    "Guar gam",
+    "10 000",
+    "21)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    2.654793,
+    92.756142,
+    86.71553,
+    76.617058,
+    92.307137
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "10 000",
+    "21)",
+    "salar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "10 000",
+    "21)",
+    "salar işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    62.704514,
+    93.254242,
+    87.975342,
+    89.481857,
+    5.470535
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "10 000",
+    "(21)",
+    "Bideler tahıl bazlı ek gidalar ve tahil bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "10 000",
+    "(21)",
+    "Bideler tahıl bazlı ek gidalar ve tahil bazlı olmayan ek"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    63.540386,
+    92.944092,
+    88.627151,
+    94.094177,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektin",
+    "10 000",
+    "(21)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektin",
+    "10 000",
+    "(21)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    85.716927,
+    96.145882,
+    95.963226,
+    76.384666,
+    70.7509
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    87.634109,
+    90.156853,
+    89.576241,
+    93.333992,
+    89.743477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    87.647461,
+    92.207466,
+    87.823296,
+    93.624641,
+    90.940895
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gidalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    86.476974,
+    92.71804,
+    91.481293,
+    95.246796,
+    94.448364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    91.799721,
+    89.934265,
+    95.427521,
+    96.615601,
+    94.497108
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektin",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektin",
+    "20 000",
+    "(21)",
+    "sadece glutensiz işlenmiş tahıl bazlı ek gıdalar"
+   ],
+   "dipnot_wl": "(21)",
+   "min_guven": [
+    null,
+    93.07531,
+    96.653046,
+    87.32653,
+    86.340942,
+    96.046432
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450",
+    "Difosfatlar",
+    "5 000",
+    "(4) (42)",
+    "sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 450",
+    "Difosfatlar",
+    "5 000",
+    "(4) (42)",
+    "sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "dipnot_wl": "(4) (42)",
+   "min_guven": [
+    null,
+    93.059746,
+    92.615982,
+    84.284546,
+    94.365593,
+    90.93988
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "KA LiLİ SER i Yağ asitlerinin mono- ve digliseritleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "KA LiLİ SER i Yağ asitlerinin mono- ve digliseritleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gıdalar"
+   ],
+   "dipnot_wl": "(22)",
+   "min_guven": [
+    null,
+    84.680611,
+    0,
+    94.742561,
+    96.269501,
+    81.325256
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahil bazlı olmayan ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E472a",
+    "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahil bazlı olmayan ek gıdalar"
+   ],
+   "dipnot_wl": "(22)",
+   "min_guven": [
+    null,
+    43.882133,
+    90.834183,
+    87.981857,
+    95.786758,
+    58.670647
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,413 @@
+{
+ "sayfa": 257,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Bar mlm (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.231651,
+    91.208595,
+    95.237808,
+    3.697624,
+    95.919289,
+    90.830864
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "300",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "300",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.227661,
+    91.639557,
+    96.382706,
+    null,
+    96.087677
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "30",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.198502,
+    90.919212,
+    96.900864,
+    null,
+    96.104935
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    91.073715,
+    90.581421,
+    96.599747,
+    89.632858,
+    96.296021
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.215103,
+    89.444298,
+    96.891457,
+    null,
+    96.069901
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1 D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1 D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(1 ) (49) (50)",
+   "min_guven": [
+    null,
+    93.20269,
+    90.744308,
+    96.904488,
+    12.285698,
+    96.423477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.038048,
+    90.799767,
+    96.91172,
+    null,
+    96.18251
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya |",
+    "tit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya |",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    39.985115,
+    90.834053,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri",
+    "tami iin ii i",
+    "niktarlar serbest asit",
+    "insinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeleri",
+    "toplamı için geçerlidir ve bı",
+    "niktarlar serbest asit",
+    "insinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    16.014473,
+    68.728233,
+    91.716759,
+    91.886436
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(119): Limitler (a) Asesütlifam K eşdeğer",
+    "a sattam i",
+    "larak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(119): Limitler (a) Asesütlifam K eşdeğer",
+    "veya (b) Aspartam eşdeğeri",
+    "larak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    38.941174,
+    96.028259,
+    78.855499,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirli",
+    "simum uanm mita, i.",
+    "nun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirli",
+    "ksimum kullanım miktarı, b vir.",
+    "nun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "0",
+   "min_guven": [
+    null,
+    null,
+    34.623192,
+    65.849777,
+    69.667023,
+    28.286453
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950*nin mil",
+    "atat, satam ssan",
+    "tuzunun tek başına v",
+    "va E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950*nin mil",
+    "atları, Aspartam- Asesülfan",
+    "tuzunun tek başına v",
+    "va E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    0,
+    74.079208,
+    92.836655,
+    80.028854
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları sı",
+    "st asit insinn ita i",
+    "Tr.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları sı",
+    "best asit cinsinden ifade edi",
+    "Tr.",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    87.133743,
+    96.017143,
+    60.683102,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se",
+    "st imi insinn ia",
+    "ir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se",
+    "best imid cinsinden ifade ed",
+    "ir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    72.420135,
+    92.163246,
+    94.880714,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade &",
+    "i.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade &",
+    "lir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    14.543037,
+    96.065422,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

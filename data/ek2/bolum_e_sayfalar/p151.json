@@ -1,0 +1,305 @@
+{
+ "sayfa": 151,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Makslr miz) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.454567,
+    90.468262,
+    79.863853,
+    31.951874,
+    96.617867,
+    90.301666
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": "(53)",
+   "min_guven": [
+    null,
+    92.958481,
+    91.733696,
+    96.233406,
+    96.873657,
+    90.679131
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece ön pişirme yapılmış tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece ön pişirme yapılmış tahıllar"
+   ],
+   "dipnot_wl": "(1) (13)",
+   "min_guven": [
+    null,
+    91.880676,
+    89.688133,
+    96.797607,
+    37.783272,
+    95.989372
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri-ve polifosfatlar",
+    "5000",
+    "(1)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri-ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    ""
+   ],
+   "dipnot_wl": "(1) (4)",
+   "min_guven": [
+    null,
+    93.228699,
+    90.030029,
+    77.832893,
+    44.853523,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "10 000",
+    "",
+    "sadece granola tipi kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "10 000",
+    "",
+    "sadece granola tipi kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    24.598221,
+    92.657143,
+    90.119179,
+    null,
+    96.089493
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    91.429955,
+    83.984688,
+    83.390427,
+    39.60714,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asestilfam K. x",
+    "1200",
+    "",
+    "sadece en az 020 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 3950",
+    "Asestilfam K. x",
+    "1200",
+    "",
+    "sadece en az 020 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    24.630745,
+    0,
+    96.498131,
+    null,
+    3.466179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece en az V020 kepek içeren ve 9415'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9S1",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece en az V020 kepek içeren ve 9415'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    52.005825,
+    88.44223,
+    92.726997,
+    null,
+    23.977478
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "100",
+    "(52)",
+    "sadece en az “020 kepek içeren ve 9415'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "100",
+    "(52)",
+    "sadece en az “020 kepek içeren ve 9415'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    91.317123,
+    92.705597,
+    96.962883,
+    94.782074,
+    39.176865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece en az 020 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "BDS",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece en az 020 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    91.323418,
+    96.971939,
+    null,
+    22.870018
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "çi RET Neohesperidin DC",
+    "50",
+    "",
+    "sadece en az 9620 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "çi RET Neohesperidin DC",
+    "50",
+    "",
+    "sadece en az 9620 kepek içeren ve 4015'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.03685,
+    17.171715,
+    94.172768,
+    null,
+    52.838821
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

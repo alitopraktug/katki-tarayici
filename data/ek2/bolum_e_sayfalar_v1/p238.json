@@ -1,0 +1,109 @@
+{
+ "sayfa": 238,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan miktar (mg/l",
+    "Dipnotlar",
+    "| Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    85.832298,
+    92.001602,
+    96.243042,
+    13.692856,
+    96.728226,
+    58.415112
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "7) E407,E410 ve E412 kodlu gid. 8 miktar, gıdaya eklenen diğer kat",
+    "katkı maddelerinin birder 1 maddelerinin miktarı kac",
+    "fazlası bir gıdaya ilave € ır oransal olarak azaltılır",
+    "lilirse, bu katkı maddelerinin herbiri için izin verilen maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    35.473045,
+    85.874138,
+    13.503983,
+    91.068398
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(43): E331 ve E 332 kodlu gida katkı Yerini Alan Gıdalar Yönetmeliği, Gıdaları Tebliği'nde belirlenen n",
+    "naddelerinin Türk Gıda Kı Türk Gıda Kodeksi Bebek ktarlarla uyumlu olarak, t",
+    "deksi Bebek ve Küçük Çı “ormülleri ve Devam Fo. k başına veya birlikte ku",
+    "cuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin nülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek lanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    71.340775,
+    0.993317,
+    42.570324,
+    88.685501
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(44): Türk Gıda Kodeksi Bebek ve Küç Kodeksi Bebek Formülleri ve Dex uyumlu olarak kullanılır.",
+    "k Çocuklara Yönelik Gıda ım Formülleri Tebliği ve *",
+    "1r ile Vücut Ağırlığı Kor il ürk Gıda Kodeksi Bebek",
+    "rolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda ve Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla"
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.733822,
+    23.255699,
+    27.327263,
+    95.557678
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.3 .",
+    "Bebek ve Küçük Ç E 170 E 260",
+    "ıcuk Ek Gıdaları Kalsiyum karbonat . Asetik asit",
+    ", guantum satis uantum satis d",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    27.043724,
+    84.360435,
+    13.268341,
+    36.28495,
+    null,
+    66.639908
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 261 Potasyum asetatlar sadece işlenmiş tahil bazlı ek ve tahıl bazlı ek uantum satis gıdalar olmayan",
+  "yu ki gidalar, sadece pH ayarlaması için",
+  "E 262 Sodyum asetatlar sadece işlenmiş tahıl bazlı ek uantum satis gıdalar ve tahıl bazlı olmayan ek",
+  "T gidalar, sadece pH ayarlaması için",
+  "E 263 Kalsiyum asetat sadece ek tahıl bazlı uantum satis işlenmiş tahıl bazlı gıdalar ve olmayan ek",
+  "g gıdalar, sadece pH ayarlaması için",
+  "E270 Laktik asit sadece bazlı ve tahıl ek uantum satis işlenmiş tahıl ek gidalar bazlı olmayan",
+  "gd gidalar, sadece pH ayarlaması için, L(4)-formu sadece",
+  "E 296 lik asi sadece tahıl bazlı ek , işlenmiş gıdalar ve tahıl bazlı olmayan ek",
+  "Malik asit guantum satis gidalar, sadece pH ayarlaması için, L(4)-formu sadece"
+ ]
+}

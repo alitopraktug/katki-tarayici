@@ -1,0 +1,263 @@
+{
+ "sayfa": 155,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "| | Marsan aa) (mg/l",
+    "| Dipnotlar",
+    "| Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    0,
+    92.340591,
+    92.268524,
+    1.60202,
+    88.091003,
+    69.171112
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.5",
+    "Dolgu makarnanın",
+    "olguları (ravioli ve benzeri)",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.245331,
+    95.161491,
+    91.037399,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.983776,
+    95.688164,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.189018,
+    87.00663,
+    96.833549,
+    63.120995,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "250",
+    "(41) (46)",
+    "sadece dolgulu kuru makarnanın dolgularında"
+   ],
+   "min_guven": [
+    null,
+    92.588348,
+    96.515625,
+    96.439308,
+    84.714241,
+    91.887054
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: Katkı maddeleri tek başına ve",
+    "ra birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.432686,
+    68.743439,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu madde!",
+    "rin toplamı için geçerlidir v",
+    "bu miktarlar serbest a:",
+    "t cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.450317,
+    84.28801,
+    93.27446,
+    93.10778
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    34.389191,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik",
+    "sit cinsinden.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.16008,
+    73.488846,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.5",
+    "Noodle",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.535461,
+    95.57637,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    67.701126,
+    95.50766,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "i",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri N",
+    "guantum salis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    0,
+    55.875069,
+    47.628704,
+    84.559998,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.884842,
+    91.900597,
+    95.952637,
+    96.322037,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    72.47995,
+    91.433487,
+    96.310104,
+    96.405998,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "EB 338-452 Bolifyelilm — fosfatlar — di-, tri- ve 2.000 0)(4)",
+  "E 450 (ix) Magnezyum dihidrojen difosfat 2 000 (4) (80)"
+ ]
+}

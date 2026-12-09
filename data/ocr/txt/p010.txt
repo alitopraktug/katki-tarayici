@@ -1,0 +1,20 @@
+E - kodu Adı
+E 150a Sade karamel(')
+E 150b Kostik sülfit karamel
+E 150c Amonyak karamel
+E 150d Amonyum sülfit karamel
+E151 Brilliant Black PN
+E 153 Bitkisel karbon
+E 155 Brown HT
+E 160a Karotenler
+E 160b(i) Anatto biksin
+E 160blii) Anatto norbiksin
+E 160c Paprika ekstraktı, kapsantin, kapsorubin
+E 160d Likopen
+E 160e Beta-apo-8'-karotenal (C 30)
+E 161b Lutein
+E 16lg Kantaksantin (*)
+E 162 Pancar kökü kırmızısı, betanin
+E 163 Antosiyaninler
+E 170 Kalsiyum karbonat
+E 172 Demir oksitler ve hidroksitler

@@ -1,0 +1,359 @@
+{
+ "sayfa": 133,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mar aa mefta) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.70031,
+    91.44838,
+    95.531288,
+    0.272598,
+    96.373322,
+    89.595627
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1000",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.568016,
+    91.909004,
+    81.293381,
+    null,
+    91.198906
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    ". BALE Steviol glikozitler",
+    "670",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    ". BALE Steviol glikozitler",
+    "670",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    90.901764,
+    29.055695,
+    96.555756,
+    68.194138,
+    90.621796
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "65",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "65",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.234474,
+    91.201294,
+    96.565506,
+    null,
+    89.877098
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam van",
+    "20",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam van",
+    "20",
+    "",
+    "sadece şeker ilavesiz yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.963554,
+    90.710815,
+    95.932327,
+    null,
+    90.178978
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1204",
+    "Pullulan",
+    "uantum satis",
+    "",
+    "sadece film formunda nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1204",
+    "Pullulan",
+    "guantum satis",
+    "",
+    "sadece film formunda nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.272377,
+    89.731483,
+    88.297615,
+    null,
+    95.873825
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "ititt uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    74.011383,
+    81.914429,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "tami iin ii",
+    "bu miktarlar serbest a:",
+    "t cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "toplamı için geçerlidir v",
+    "bu miktarlar serbest a:",
+    "t cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    50.963055,
+    54.691025,
+    83.380814,
+    92.872513
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO: içeriği dikkate alınmaz.",
+    "1 anaaan t",
+    "lam miktar olarak SO;",
+    "sinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO: içeriği dikkate alınmaz.",
+    "| kaynaklardan gelecek tc",
+    "lam miktar olarak SO;",
+    "sinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "0",
+   "min_guven": [
+    null,
+    null,
+    19.757576,
+    81.886658,
+    73.678322,
+    77.688683
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Oş cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Oş cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    59.584496,
+    96.145287,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5) E214-219: p-hidroksibenzoatlar",
+    ",, masimum 300 m",
+    "kg",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(5) E214-219: p-hidroksibenzoatlar",
+    "PHB), maksimum 300 m",
+    "kg",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    71.841064,
+    0,
+    94.229309,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğe",
+    "a satam",
+    "Ti olarak ifade edilir,",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğe",
+    "veya (b) Aspartam eşdej",
+    "Ti olarak ifade edilir,",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    70.273193,
+    45.649548,
+    87.972778,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için! kullanım miktarlarına göre belir!",
+    "asimum uianim mita ni.",
+    "bunun ana bileşenler: ,",
+    "lan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için! kullanım miktarlarına göre belir!",
+    "aksimum kullanım mikta nir.",
+    "bunun ana bileşenler: ,",
+    "lan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    48.757099,
+    92.605392,
+    85.582336,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

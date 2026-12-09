@@ -1,0 +1,332 @@
+{
+ "sayfa": 154,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "nn (mg/l",
+    "Dipnatlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.499397,
+    91.400101,
+    87.364647,
+    13.549995,
+    91.690376,
+    91.862778
+   ]
+  },
+  {
+   "hucreler": [
+    "06.4.3",
+    "Taze ön pişirme yap",
+    "mış makarna",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    89.46431,
+    95.799126,
+    95.717705,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.115997,
+    96.23922,
+    87.664307,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askarbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.051567,
+    82.154793,
+    85.374207,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.962257,
+    91.46006,
+    89.922569,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.244637,
+    92.694695,
+    87.471664,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.130112,
+    96.539925,
+    36.400906,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.576019,
+    76.01178,
+    49.914814,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    78.806717,
+    89.96595,
+    75.7052,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.223633,
+    89.163048,
+    78.883163,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.44",
+    "Patates Gnocchi /Pa'",
+    "ites niyokki (fırınlanmış patates, yum",
+    "rta, un ve çeşitli soslarla y",
+    "pılan geleneksel bir İ",
+    "ılyanı yemeği)"
+   ],
+   "min_guven": [
+    20.296318,
+    81.456772,
+    27.130295,
+    85.093216,
+    87.535919,
+    34.375702
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    "taze soğutulmuş patates niyokki hariç"
+   ],
+   "min_guven": [
+    null,
+    75.945763,
+    95.937485,
+    null,
+    null,
+    92.332474
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200 — 202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.236473,
+    91.516838,
+    74.563438,
+    58.125145,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    "sadece soğutulmuş taze patates niyokki"
+   ],
+   "min_guven": [
+    null,
+    92.334709,
+    96.068039,
+    88.830048,
+    null,
+    90.473175
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "guantum Satis",
+    "",
+    "sadece soğutulmuş taze patates niyokki"
+   ],
+   "min_guven": [
+    null,
+    89.296097,
+    95.92337,
+    89.434464,
+    null,
+    92.482025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    "sadece soğutulmuş taze patates niyokki"
+   ],
+   "min_guven": [
+    null,
+    92.112442,
+    96.378761,
+    82.500587,
+    null,
+    90.584015
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "guantum satis",
+    "",
+    "sadece soğutulmuş taze patates niyokki"
+   ],
+   "min_guven": [
+    null,
+    91.967606,
+    83.838905,
+    82.451782,
+    null,
+    91.483597
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "— guantum satis",
+    "",
+    "sadece soğutulmuş taze patates niyokki"
+   ],
+   "min_guven": [
+    null,
+    84.25621,
+    70.741821,
+    58.280884,
+    null,
+    91.214485
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

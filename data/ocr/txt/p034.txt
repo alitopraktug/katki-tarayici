@@ -1,0 +1,19 @@
+(5) Birlikte kullanılabilen diğer katkı maddeleri
+(a) E 200 — 202: Sorbik asit — potasyum sorbat (SA)
+E - kodu Adı
+E 200 Sorbik asit
+E 202 Potasyum sorbat
+(b) EE 210—213: Benzoik asit — benzoatlar (BA)
+E - kodu Adı
+E 210 Benzoik asit
+E211 Sodyum benzoat
+E 212 Potasyum benzoat
+E 213 Kalsiyum benzoat
+(©) E200 — 213: Sorbik asit —sorbatlar; Benzoik asit — benzoatlar (SA*BA)
+E - kodu Adı
+E 200 Sorbik asit
+E 202 Potasyum sorbat
+E 210 Benzoik asit
+E211 Sodyum benzoat
+EF 212 Potasyum benzoat
+E213 Kalsiyum benzoat

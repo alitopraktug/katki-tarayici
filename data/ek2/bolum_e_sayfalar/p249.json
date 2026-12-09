@@ -1,0 +1,467 @@
+{
+ "sayfa": 249,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maks fke) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.183807,
+    92.432869,
+    96.340401,
+    0,
+    96.480293,
+    91.759834
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit - potasyum sorbat; Benzoik",
+    "1500",
+    "(1) (2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit - potasyum sorbat; Benzoik",
+    "1500",
+    "(1) (2)",
+    ""
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    86.278084,
+    60.360447,
+    78.733177,
+    3.837082,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Polifoefa asit — fosfatlar — di, tri- ve ——",
+    "5 000",
+    "04)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Polifoefa asit — fosfatlar — di, tri- ve ——",
+    "ç 909",
+    "04)",
+    ""
+   ],
+   "dipnot_wl": "04)",
+   "min_guven": [
+    null,
+    92.940193,
+    0,
+    11.829491,
+    55.979561,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1200",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1200",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.011589,
+    82.33345,
+    90.273743,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 406",
+    "Agar",
+    "uantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 406",
+    "Agar",
+    "guantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalarda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.225098,
+    95.961075,
+    72.762672,
+    null,
+    95.840103
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    92.636559,
+    92.211548,
+    81.622559,
+    53.736771,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Çağ gaiserile e TOZ esterleri—",
+    "5 000",
+    "(a)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "B473-474",
+    "Çağ gaiserile e TOZ esterleri—",
+    "5 000",
+    "(a)",
+    ""
+   ],
+   "dipnot_wl": "0)",
+   "min_guven": [
+    null,
+    89.546326,
+    0,
+    90.454773,
+    63.480122,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.763649,
+    92.246727,
+    87.894424,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "1 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "— 1 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.946213,
+    86.520943,
+    81.144493,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2000",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2.000",
+    "(0)",
+    ""
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    92.113876,
+    91.295654,
+    57.84721,
+    68.008759,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    91.853851,
+    91.052666,
+    91.264938,
+    45.0247,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "450",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "450",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.201698,
+    91.662292,
+    96.577919,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    46.104511,
+    96.00135,
+    92.237778,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "400",
+    "(s1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "400",
+    "(s1)",
+    ""
+   ],
+   "dipnot_wl": "51)",
+   "min_guven": [
+    null,
+    89.201103,
+    55.003666,
+    96.65258,
+    79.83902,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsin ye sodyum, potasyum ve",
+    "200",
+    "(52)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalsin ye sodyum, potasyum ve",
+    "200",
+    "(52)",
+    ""
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    93.285881,
+    36.070023,
+    96.870277,
+    96.80925,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.068192,
+    91.312431,
+    96.89782,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.967941,
+    92.480827,
+    96.921341,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

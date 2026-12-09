@@ -1,0 +1,206 @@
+{
+ "sayfa": 183,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Masa aa arkaj (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.324722,
+    92.459137,
+    95.36602,
+    0,
+    96.500778,
+    90.221748
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "guantum satis",
+    "(78)",
+    "sadece yenilebilir kılıflar"
+   ],
+   "min_guven": [
+    null,
+    95.734009,
+    89.811874,
+    50.22419,
+    87.986305,
+    96.39946
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin .",
+    ", guantum satis",
+    "",
+    "sadece pasturmas ürününün yenilebilir dış kaplamaları, pastırma ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    73.20208,
+    49.369637,
+    66.161484,
+    null,
+    90.327034
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis T",
+    "",
+    "sadece pasturmas ürününün yenilebilir dış kaplamaları pastırma ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    90.183441,
+    92.493362,
+    0,
+    null,
+    57.789185
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "5 120",
+    "KAL ae . Karminik aslı, Karmin",
+    ", guantum satis",
+    "(78)",
+    "sadece pasturmas ürününün yenilebilir dış kaplamaları, pastırma ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    45.30724,
+    0,
+    22.473648,
+    88.64682,
+    91.99501
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "50",
+    "(94)",
+    "pastırma ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    10.215073,
+    92.350746,
+    69.360687,
+    96.905457,
+    96.020256
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "50",
+    "(94)",
+    "pastırma ürününün yenilebilir diş kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    59.199089,
+    90.473724,
+    75.941986,
+    91.783958,
+    74.409378
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    "sadece süslemeler ve kaplamalar, pastırma ve pastfurmas ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    88.060699,
+    91.68441,
+    95.030983,
+    96.4384,
+    40.745827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S 8",
+    "35",
+    "(61)",
+    "sadece süslemeler ve kaplamalar, pastırma ve pasturmas ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    81.750206,
+    49.177757,
+    57.214821,
+    93.709717,
+    85.387444
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "B124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece süslemeler ve kaplamalar, pastırma ve pasfurmas ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    68.547668,
+    78.563492,
+    92.193245,
+    96.646309,
+    65.351097
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "500",
+    "",
+    "sadece süslemeler ve kaplamalar, pastırma ve pasturmas ürününün yenilebilir dış kaplamaları hariç"
+   ],
+   "min_guven": [
+    null,
+    88.750465,
+    91.868225,
+    96.276894,
+    null,
+    83.124855
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

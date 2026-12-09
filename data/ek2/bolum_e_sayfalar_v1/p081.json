@@ -1,0 +1,188 @@
+{
+ "sayfa": 81,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras!",
+    "E-kodu",
+    "Adı",
+    "Maksimum macar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    85.822861,
+    91.960373,
+    96.5952,
+    15.801437,
+    96.695999,
+    89.467422
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.944336,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit",
+    "sinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.446228,
+    64.04509,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "02.3",
+    "Tavalar için püskürtüle",
+    "rilir bitkisel yağ",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.832718,
+    92.500038,
+    28.649338,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.355064,
+    96.179474,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit— fosfatlar—di-,tri-ve polifosfatlar",
+    "30 000",
+    "A) 4)",
+    "sadece teneke fırın kapları için püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "min_guven": [
+    null,
+    74.71109,
+    67.398331,
+    68.792297,
+    33.091087,
+    64.028168
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    "sadece ısıl işlem görmüş gıdaların endüstriyel üretiminde kullanılan katı ve sıvı yağlar"
+   ],
+   "min_guven": [
+    null,
+    91.951607,
+    96.836594,
+    96.926704,
+    83.824539,
+    95.906219
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit —silikatlar",
+    "30 000",
+    "(1)",
+    "sadece teneke kaplarda kullanılan yağlama ürünleri"
+   ],
+   "min_guven": [
+    null,
+    91.946564,
+    0,
+    87.895042,
+    88.003792,
+    95.814499
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 943a",
+    "Bütan",
+    "guantum satiş",
+    "",
+    "sadece tavalar için püskürtülebilir/sprey bitkisel yağ (sadece endüstriyel kullanımlar için) ve püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "min_guven": [
+    null,
+    90.38649,
+    96.724159,
+    48.155247,
+    null,
+    91.263306
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 943b",
+    "İzobütan .",
+    "gücntum satis",
+    "",
+    "sadece tavalar için püskürtülebilir/sprey bitkisel yağ (sadece endüstriyel kullanımlar için) ve püskürtülebilir/sprey su bazlı yağ emülsiyonları"
+   ],
+   "min_guven": [
+    null,
+    91.856827,
+    0,
+    24.192902,
+    null,
+    90.490288
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,20 @@
+(©) EE 200 — 219: Sorbik asit— sorbatlar; Benzoik asit— benzoatlar; p-hidroksibenzoatlar (SA4-BA-PHB)
+E - kodu Adı
+E 200 Sorbik asit
+E 202 Potasyum sorbat
+E 210 Benzoik asit
+E211 Sodyum benzoat
+E 212 Potasyum benzoat
+E 213 Kalsiyum benzoat
+E 214 Etil-p-hidroksibenzoat
+E 215 Sodyum etil p-hidroksibenzoat
+E 218 Metil p-hidroksibenzoat
+E 219 Sodyum metil p-hidroksibenzoat
+(d) EE 200 — 202; 214 — 219: Sorbik asit — potasyum sorbat; p-hidroksibenzoatlar (SA-PHB)
+E - kodu Adı
+E 200 Sorbik asit
+E 202 Potasyum sorbat
+E 214 Btil-p-hidroksibenzoat
+E 215 Sodyum etil p-hidroksibenzoat
+E 218 Metil p-hidroksibenzoat
+E 219 Sodyum metil p-hidroksibenzoat

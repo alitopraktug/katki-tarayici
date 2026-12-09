@@ -1,0 +1,206 @@
+{
+ "sayfa": 178,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.55291,
+    91.877762,
+    95.284584,
+    52.372074,
+    95.828865,
+    91.560532
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.717476,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik as",
+    ": cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.4823,
+    92.888084,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): E 120 karminik asit, karmin adl laklar kullanılamaz.",
+    "renklendiriciden hazırlanan",
+    "lüminyum laklardan ge",
+    "en alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    72.889862,
+    91.739227,
+    92.044685,
+    89.244614
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 1 belirlenir, fakat bu miktar Anatt",
+    "iOb(ii) (Anatto norbiksin) bi biksin veya Anatto norbiks",
+    "ikte eklendiğinde; dahi 1 için ayrı ayrı belirleni",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.322609,
+    18.161713,
+    68.537285,
+    95.775589
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.2",
+    "Isıl işlem görmüş",
+    "t ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.445892,
+    90.288261,
+    90.288261,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "Kavurma hariç Jolie gras, foie gras entier, blocs de foie gras, Libamâj, libamâj egeszben, libamâj tömbben hariç"
+   ],
+   "min_guven": [
+    null,
+    58.96981,
+    95.549286,
+    null,
+    null,
+    34.811348
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    93.233994,
+    93.003433,
+    96.618729,
+    null,
+    91.761505
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(66)",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    93.137779,
+    91.18985,
+    96.352295,
+    96.869659,
+    90.801559
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "25",
+    "",
+    "sadece Zuncheon meat"
+   ],
+   "min_guven": [
+    null,
+    92.693451,
+    92.761169,
+    96.631104,
+    null,
+    12.064301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    82.767128,
+    90.715477,
+    80.081924,
+    null,
+    90.785965
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

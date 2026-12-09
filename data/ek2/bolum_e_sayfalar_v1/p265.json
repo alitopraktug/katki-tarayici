@@ -1,0 +1,206 @@
+{
+ "sayfa": 265,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Tia) (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.270203,
+    90.074677,
+    95.370232,
+    5.594933,
+    96.473099,
+    89.254562
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960-9603",
+    "Steviol glikozitler",
+    "30",
+    "(1) (60) (93)",
+    "Bile nfüaşon Recall a şeker ilavesiz kahve, çay ve"
+   ],
+   "min_guven": [
+    null,
+    0,
+    81.805618,
+    96.985275,
+    90.151978,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bi",
+    "'likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.449493,
+    74.569069,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "niktarlar serbest asit «",
+    "insinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.292953,
+    92.745178,
+    88.330643,
+    92.347549
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO: içeriği dikkate alınmaz.",
+    "caynaklardan gelecek toplan",
+    "miktar olarak SO2 cir",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.465588,
+    91.659149,
+    60.727623,
+    70.453873
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.525517,
+    95.98584,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğer",
+    "veya (b) Aspartam eşdeğeri",
+    ")»larak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.127518,
+    93.165916,
+    1.526993,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mil",
+    "tar. Kalıntı tespit edilememe",
+    "ctedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    63.216949,
+    92.262199,
+    88.858826,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade ed",
+    "lir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    41.964951,
+    96.035736,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(93): Maksimum miktar içime hazır üri uygulanır.",
+    "1lere (tenekedeki içecekler g",
+    "bi) ve bunların karışı",
+    "larına ve hazırlanıp tüketime hazır hale getirilmiş konsantrelere"
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.478333,
+    47.855797,
+    30.840927,
+    56.732666
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2",
+    "Alkollü içkiler, a",
+    "kolsüz ve düşük alkollü içkiler dâhil",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.702553,
+    93.252457,
+    92.3535,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

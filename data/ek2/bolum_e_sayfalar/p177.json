@@ -1,0 +1,413 @@
+{
+ "sayfa": 177,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m2",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.358566,
+    90.944214,
+    96.453186,
+    28.130196,
+    96.117882,
+    92.00853
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Dolifsefatlar — fosfatlar — di-, tri- ve",
+    "5 000",
+    "0)(4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Dolifsefatlar — fosfatlar — di-, tri- ve",
+    "5 000",
+    "0)(4)",
+    ""
+   ],
+   "dipnot_wl": "0)(4)",
+   "min_guven": [
+    null,
+    45.702858,
+    0,
+    60.650333,
+    79.990883,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(46)",
+    "sadece kurutulmuş sosisler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(46)",
+    "sadece kurutulmuş sosisler"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    93.169487,
+    96.204659,
+    96.396248,
+    96.925148,
+    91.223755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "Fina yağ içeriği “0610'dan fazla olmayan et; kurutulmuş sosisler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "Fina yağ içeriği “0610'dan fazla olmayan et; kurutulmuş sosisler"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    91.655075,
+    96.298851,
+    96.401726,
+    96.729561,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği '410'dan fazla olan et; kurutulmuş sosisler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği '410'dan fazla olan et; kurutulmuş sosisler hariç"
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    93.146004,
+    96.303078,
+    96.820755,
+    96.168793,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(46)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(46)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    92.55143,
+    96.195572,
+    96.817459,
+    96.687668,
+    96.445808
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "uantum satis",
+    "",
+    "sosislerin yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    "sosislerin yüzey uygulamalarında"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.439774,
+    95.951492,
+    90.231361,
+    null,
+    91.675201
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.400772,
+    89.311165,
+    57.235558,
+    null,
+    95.86776
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına vey:",
+    "sitit uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına vey:",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.766914,
+    40.838245,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 tam iin nii",
+    "| miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve |",
+    "| miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    53.371181,
+    85.748009,
+    90.418274,
+    92.633057
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsind",
+    "1 ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsind",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    15.884125,
+    54.79298,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek :",
+    "asimum mita, a t",
+    "a NaNO3z cinsinden ifa",
+    "> edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek :",
+    "aksimum miktar, NANO: ve",
+    "a NaNO3z cinsinden ifa",
+    "> edilir."
+   ],
+   "dipnot_wl": "3",
+   "min_guven": [
+    null,
+    null,
+    59.517342,
+    15.229256,
+    59.382053,
+    91.597107
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(8): 1 mg/dm?'lik yüzeyde (5 mm'li.",
+    "init uunmaaa",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(8): 1 mg/dm?'lik yüzeyde (5 mm'li.",
+    "derinlikte bulunmayacak)",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    2.481369,
+    96.508911,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(9): E 315 ve E 316 tek başına veya",
+    "iit uaniaii, masi",
+    "um miktar eritorbik as",
+    "cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(9): E 315 ve E 316 tek başına veya",
+    "irlikte kullanılabilir, maksi:",
+    "um miktar eritorbik as",
+    "cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    88.235367,
+    3.984947,
+    13.502197,
+    96.567932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): — Maksimum miktar yağ cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(13): — Maksimum miktar yağ cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    50.343132,
+    84.36248,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

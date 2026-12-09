@@ -1,0 +1,206 @@
+{
+ "sayfa": 73,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum kan (mg/l veya",
+    "Dila",
+    "Sınırlamalar/ istisnalar"
+   ],
+   "min_guven": [
+    96.460747,
+    90.911491,
+    94.958611,
+    3.832176,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum Satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.47657,
+    95.820793,
+    70.173599,
+    null,
+    91.559074
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit —silikatlar",
+    "10 000",
+    "1)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert"
+   ],
+   "min_guven": [
+    null,
+    93.136124,
+    89.359528,
+    76.605888,
+    23.08197,
+    72.4627
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.821442,
+    90.460388,
+    86.689667,
+    null,
+    72.364197
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya birl",
+    "kte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.994411,
+    92.251503,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tc",
+    "»lamı için geçerlidir ve bu miktar",
+    "ar serbest asit olar:",
+    "< ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.775639,
+    28.398247,
+    84.813377,
+    87.917923
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsinden if",
+    "de edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.266045,
+    96.533707,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde fe",
+    "'mentasyon işlemi sonucunda do;",
+    "al olarak bulunabil",
+    "*."
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.718285,
+    82.467682,
+    92.273354,
+    44.324184
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir :",
+    "İti suyunun uzaklaştırılmasının a:",
+    "dJundan eşdeğer mik",
+    "arda yerine eklenen suda"
+   ],
+   "min_guven": [
+    null,
+    null,
+    81.331696,
+    28.769363,
+    27.049652,
+    96.299194
+   ]
+  },
+  {
+   "hucreler": [
+    "01.8",
+    "Süt analogları, içecek be",
+    "razlatıcıları dâhil",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.777794,
+    69.873314,
+    68.514938,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    23.173256,
+    96.394562,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

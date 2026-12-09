@@ -1,0 +1,242 @@
+{
+ "sayfa": 129,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas aa me/ke) (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.183609,
+    83.548767,
+    95.508438,
+    0,
+    96.228447,
+    87.511414
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.957031,
+    91.804535,
+    96.984016,
+    95.738609,
+    82.354752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    64.899155,
+    89.91925,
+    96.618599,
+    null,
+    90.085617
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "ön Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "ön Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.817398,
+    27.424179,
+    93.135216,
+    null,
+    84.236389
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol elikozitler &",
+    "330",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol elikozitler &",
+    "330",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    79.949074,
+    61.943367,
+    96.394539,
+    84.408829,
+    91.104088
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    0,
+    32.763184,
+    84.074951,
+    null,
+    86.710983
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.429352,
+    91.927299,
+    94.496391,
+    15.64476,
+    70.113861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao-, süt-, kurutulmuş meyve- veya yağ - bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.613937,
+    91.013657,
+    96.945091,
+    null,
+    84.617615
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    79.702538,
+    83.014915,
+    95.545067,
+    null,
+    95.841614
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

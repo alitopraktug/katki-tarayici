@@ -1,0 +1,346 @@
+{
+ "sayfa": 180,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.338257,
+    89.577148,
+    95.205505,
+    55.559113,
+    96.436737,
+    88.502647
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "100",
+    "(7)(58) (59)",
+    "sadece sterilize et ürünleri (Fao>3,00)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "100",
+    "(7)(58) (59)",
+    "sadece sterilize et ürünleri (Fao>3,00)"
+   ],
+   "min_guven": [
+    null,
+    93.226944,
+    90.074181,
+    96.866051,
+    82.435722,
+    41.544422
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    "sadece Jolie gras, fole gras entier, blocs de foie gras/Libamâj, libamâj egöszben,libamâj tömbben"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    "sadece Jolie gras, fole gras entier, blocs de foie gras/Libamâj, libamâj egöszben,libamâj tömbben"
+   ],
+   "min_guven": [
+    null,
+    92.055428,
+    88.471275,
+    90.716904,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    "sadece foie gras, fole gras entier, blocs de foie gras/Libamâj, libamâj egeszben libamâj tömbben"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    ", guantum satis",
+    "",
+    "sadece foie gras, fole gras entier, blocs de foie gras/Libamâj, libamâj egeszben libamâj tömbben"
+   ],
+   "min_guven": [
+    null,
+    93.020714,
+    92.275757,
+    0,
+    null,
+    26.067513
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "500",
+    "6)",
+    "sadece kürlenmiş et ürünleri ve korunmuş et ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "500",
+    "6)",
+    "sadece kürlenmiş et ürünleri ve korunmuş et ürünleri"
+   ],
+   "min_guven": [
+    null,
+    90.264977,
+    91.680725,
+    96.454628,
+    86.405754,
+    91.567429
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E316",
+    "Sodyum eritorbat",
+    "500",
+    "(0)",
+    "sadece kürlenmiş et ürünleri ve korunmuş et ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E316",
+    "Sodyum eritorbat",
+    "500",
+    "(0)",
+    "sadece kürlenmiş et ürünleri ve korunmuş et ürünleri"
+   ],
+   "min_guven": [
+    null,
+    88.283188,
+    91.356476,
+    96.757767,
+    79.012909,
+    91.630066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "min_guven": [
+    null,
+    90.963173,
+    89.53788,
+    96.755424,
+    56.78241,
+    96.138824
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    "kavurma hariç foiegras, foie gras entier, blocs de foie gras, Libamâj, libamâj esöszben. lihamdi tömbhben haric"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    "kavurma hariç foiegras, foie gras entier, blocs de foie gras, Libamâj, libamâj esöszben. lihamdi tömbhben haric"
+   ],
+   "min_guven": [
+    null,
+    93.180496,
+    33.39267,
+    66.983536,
+    0,
+    15.679596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "Kalsiyum disodyum etilen diamin tetra asetat (Kalsiyum disodyum EDTA)",
+    "250",
+    "",
+    "sadece libamâj, libamâj egeszben libamâj tömbben , KAR ; ; ;"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "Kalsiyum disodyum etilen diamin tetra asetat (Kalsiyum disodyum EDTA)",
+    "| 250",
+    "",
+    "sadece libamâj, libamâj egeszben libamâj tömbben , KAR ; ; ;"
+   ],
+   "min_guven": [
+    null,
+    93.011803,
+    92.390915,
+    21.702087,
+    null,
+    18.31649
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "sadece yağ içeriği 10'dan fazla olmayan et; kurutulmuş sosisler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "sadece yağ içeriği 10'dan fazla olmayan et; kurutulmuş sosisler hariç"
+   ],
+   "min_guven": [
+    null,
+    93.122116,
+    96.424179,
+    96.724052,
+    96.935394,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği 0610'dan fazla olan et; kurutulmuş sosisler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(41) (46)",
+    "sadece yağ içeriği 0610'dan fazla olan et; kurutulmuş sosisler hariç"
+   ],
+   "min_guven": [
+    null,
+    93.222282,
+    95.875946,
+    94.163017,
+    88.437065,
+    14.881477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(46)",
+    "sadece kurutulmuş sosisler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "(46)",
+    "sadece kurutulmuş sosisler"
+   ],
+   "min_guven": [
+    null,
+    91.268341,
+    96.061668,
+    96.781769,
+    96.786186,
+    91.96067
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(46)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "150",
+    "(46)",
+    "sadece suyu uzaklaştırılmış et"
+   ],
+   "min_guven": [
+    null,
+    91.246078,
+    95.650116,
+    96.681076,
+    96.827118,
+    95.514778
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

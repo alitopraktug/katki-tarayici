@@ -1,0 +1,278 @@
+{
+ "sayfa": 56,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mitat m1 a m4s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "GaBi yara marka",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.252808,
+    92.405212,
+    96.291832,
+    0,
+    95.712532,
+    86.468231
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "ELK şal ns e Silikon dioksit — silikatlar",
+    "10 000",
+    "DE)",
+    "sadece kurutulmuş toz formdaki gıdalar, EK II Bölüm A Tablo 1'de listelenen gıdalar hariç (örneğin; üretim prosesi sırasında kurutulmuş gidalar ve bunların karışımları)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E551-553",
+    "ELK şal ns e Silikon dioksit — silikatlar",
+    "10 000",
+    "DE)",
+    "sadece kurutulmuş toz formdaki gıdalar, EK II Bölüm A Tablo 1'de listelenen gıdalar hariç (örneğin; üretim prosesi sırasında kurutulmuş gidalar ve bunların karışımları)"
+   ],
+   "dipnot_wl": "(1) (574)",
+   "min_guven": [
+    null,
+    59.543381,
+    0,
+    51.819855,
+    0,
+    71.62944
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 459",
+    "isi . Beta-siklodekstrin",
+    "uantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar (EK il Bölüm A Tablo 1'de listelenen gıdalar hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 459",
+    "isi . Beta-siklodekstrin",
+    ". guantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar (EK il Bölüm A Tablo 1'de listelenen gıdalar hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.55101,
+    0,
+    28.604553,
+    null,
+    83.046852
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "uş iakesit gili — Silikon dioksit — silikatlar",
+    "uantum satis",
+    "(1)",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar (EK II Bölüm A Tablo 1'de listelenen gıdalar hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "Ni E 551-553",
+    "uş iakesit gili — Silikon dioksit — silikatlar",
+    "Ri guantum satis",
+    "(1)",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar (EK II Bölüm A Tablo 1'de listelenen gıdalar hariç)"
+   ],
+   "dipnot_wl": "()",
+   "min_guven": [
+    null,
+    7.557289,
+    0,
+    4.887543,
+    87.40004,
+    56.559734
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "e kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    65.522461,
+    95.331413,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifa",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifa",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    55.085777,
+    54.539967,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(57*): EK Tİ'de yer alan 01'den 18'e kada maksimum miktar uygulanır.",
+    "umaaaniimi ia",
+    "tegorileri ve gidalar",
+    "in farklı bir maksimum miktar belirtilmedikçe burada verilen"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(57*): EK Tİ'de yer alan 01'den 18'e kada maksimum miktar uygulanır.",
+    "tumaralandırılmış gida!",
+    "tegorileri ve gidalar",
+    "in farklı bir maksimum miktar belirtilmedikçe burada verilen"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    25.885117,
+    0,
+    69.871651,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "01",
+    "f reri ve aag",
+    "rı",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01",
+    "Süt ürünleri ve analog",
+    "rı",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.869469,
+    96.059906,
+    88.526001,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "1",
+    "raadirai",
+    "störize ve sterilize (UHT dâhil) süt",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.1",
+    "Aromalandırılmamış ;",
+    "störize ve sterilize (UHT dâhil) süt",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    30.863136,
+    57.363937,
+    91.130859,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "4 000",
+    "",
+    "sadece UHT keçi sütü"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "4000",
+    "",
+    "sadece UHT keçi sütü"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.220932,
+    92.244514,
+    77.114586,
+    null,
+    92.832481
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,224 @@
+{
+ "sayfa": 164,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.599274,
+    91.072182,
+    95.572975,
+    7.628952,
+    96.060608,
+    91.714745
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 54",
+    "Sodyum alüminyum fosfat asidik Km NER",
+    "400",
+    "68)",
+    "sadece reçel veya sürülebilir jöle ile birarada tutulmuş kontrast renklerdeki dilimlerden üretilmiş ve aromalandırılmış şeker hamuru ile kaplanmış pandispanya keki ( maksimum miktar sadece ürünün kek kısmına uygulanır)"
+   ],
+   "min_guven": [
+    null,
+    7.766945,
+    17.101746,
+    96.901085,
+    75.088348,
+    90.691666
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece çikolata kaplı küçük hafif fırıncılık ürünlerinde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.057663,
+    96.215202,
+    88.888702,
+    null,
+    91.921242
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece çikolata kaplı küçük hafif fırıncılık ürünlerinde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.975876,
+    92.274963,
+    81.849915,
+    null,
+    80.604874
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece çikolata kaplı küçük hafif fırıncılık ürünlernide parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.110863,
+    90.114868,
+    96.747047,
+    null,
+    53.46384
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece çikolata kaplı küçük hafif fırıncılık ürünlerinde parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.760361,
+    91.119278,
+    90.946693,
+    null,
+    74.769272
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sadece dondurmalarda kullanılan şeker ilavesiz gofret, külah ve kornet"
+   ],
+   "min_guven": [
+    null,
+    93.01561,
+    91.715057,
+    80.649124,
+    null,
+    82.203743
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "S çarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "800",
+    "(52)",
+    "sadece dondurmalarda kullanılan şeker ilavesiz gofret, külah ve kornet"
+   ],
+   "min_guven": [
+    null,
+    93.065483,
+    43.758102,
+    96.325981,
+    96.856949,
+    56.283997
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800.",
+    "",
+    "sadece dondurmalarda kullanılan şeker ilavesiz gofret, külah ve kornet"
+   ],
+   "min_guven": [
+    null,
+    92.236641,
+    87.767227,
+    82.789032,
+    null,
+    78.670921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece dondurmalarda kullanılan şeker ilavesiz gofret, külah ve kornet"
+   ],
+   "min_guven": [
+    null,
+    91.754555,
+    91.836479,
+    96.805206,
+    null,
+    91.425064
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "60",
+    "",
+    "sadece dondurmalarda kullanılan şeker ilavesiz gofret, külah ve kornet"
+   ],
+   "min_guven": [
+    null,
+    92.110199,
+    71.805038,
+    96.905632,
+    null,
+    91.364861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    92.79039,
+    91.883247,
+    72.985886,
+    null,
+    52.749863
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

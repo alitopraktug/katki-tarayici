@@ -1,0 +1,260 @@
+{
+ "sayfa": 112,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar veya mg/kg)"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar veya mg/kg)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.19973,
+    92.137657,
+    16.441002
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): — Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(10): — Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    59.757534
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(31): E 120, E 142, E 160d ve E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(31): E 120, E 142, E 160d ve E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    90.395187
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(32): E 400-404, E 406, E 407, E 410, E 412, E 415 ve E 418 kodlu katkı maddelerinin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(32): E 400-404, E 406, E 407, E 410, E 412, E 415 ve E 418 kodlu katkı maddelerinin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    89.956184
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    66.770264
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E9Sİ hem de E 950'nin miktarları, Aspartam - Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E9Sİ hem de E 950'nin miktarları, Aspartam - Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    50.656181
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.267365
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    68.887146
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    90.93531
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    33.506973
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    71.219193
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.3",
+    "Diğer benzeri sürülebil",
+    "' meyve ve sebze ürünleri"
+   ],
+   "hucreler_ham": [
+    "04.2.5.3",
+    "Diğer benzeri sürülebil",
+    "' meyve ve sebze ürünleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.528252,
+    86.05394,
+    60.515015
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gida cröme de pruneâux hariç renklendiricileri"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gida cröme de pruneâux hariç renklendiricileri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.308159,
+    69.34581
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller | guantum satis | | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller | guantum satis | | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.461166,
+    54.494724
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

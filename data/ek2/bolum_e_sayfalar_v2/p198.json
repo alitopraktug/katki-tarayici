@@ -1,0 +1,346 @@
+{
+ "sayfa": 198,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/i veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    94.249115,
+    90.981598,
+    94.5438,
+    0,
+    96.024895,
+    89.184479
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b",
+    "Anatto, Biksin, Norbiksin",
+    "10",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b",
+    "Anatto, Biksin, Norbiksin",
+    "10",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    92.03907,
+    91.783707,
+    96.781113,
+    null,
+    96.205177
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubit",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubit",
+    "guanfum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    86.055191,
+    49.81517,
+    53.09407,
+    null,
+    96.301834
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    90.874023,
+    89.983887,
+    96.857651,
+    96.357986,
+    96.403702
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E172",
+    "Demir oksitler ve hidroksitler",
+    "uantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E172",
+    "Demir oksitler ve hidroksitler",
+    "guantum satis",
+    "",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    91.937843,
+    92.322617,
+    88.800095,
+    null,
+    95.981148
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "(37)",
+    "sadece tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    50.926556,
+    91.246735,
+    88.950951,
+    96.916451,
+    96.287025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "",
+    "sadece Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "",
+    "sadece Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    91.403969,
+    88.321899,
+    96.902802,
+    null,
+    90.143066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece balık ve kabuklu ezmesi, ön pişirme yapılmış kabuklular, surimi, tütsülenmiş balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece balık ve kabuklu ezmesi, ön pişirme yapılmış kabuklular, surimi, tütsülenmiş balık"
+   ],
+   "min_guven": [
+    null,
+    86.317719,
+    90.813324,
+    96.922737,
+    null,
+    92.741699
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "()(2)",
+    "jöle (aspic)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "()(2)",
+    "jöle (aspic)"
+   ],
+   "min_guven": [
+    null,
+    93.148445,
+    91.956993,
+    86.498001,
+    42.439022,
+    92.447113
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "200",
+    "(1)(2)",
+    "sadece tuzlanmış, kurutulmuş balık * Şb"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "200",
+    "(1)(2)",
+    "sadece tuzlanmış, kurutulmuş balık * Şb"
+   ],
+   "min_guven": [
+    null,
+    92.820183,
+    75.657196,
+    96.294281,
+    86.38472,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik potasyul > . asit — benzoatlar",
+    "2 000",
+    "(1) (2)",
+    "sadece yarı-korunmuş balık ve yarı-korunmuş su ürünleri, kabuklular, yumuşakçalar, surimi ve balık/kabuklu ezmesi dâhil; Hal pişmiş kabuklular ve yumuşakçalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik potasyul > . asit — benzoatlar",
+    "2 000",
+    "(1) (2)",
+    "sadece yarı-korunmuş balık ve yarı-korunmuş su ürünleri, kabuklular, yumuşakçalar, surimi ve balık/kabuklu ezmesi dâhil; Hal pişmiş kabuklular ve yumuşakçalar"
+   ],
+   "min_guven": [
+    null,
+    92.954445,
+    0,
+    63.610039,
+    0,
+    13.376266
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Barbik asit — - potasyum sorbat,",
+    "6 000",
+    "(1)(2)",
+    "sadece pişmiş Crangon crangon ve Crangon vulgaris"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Barbik asit — - potasyum sorbat,",
+    "6 000",
+    "(1)(2)",
+    "sadece pişmiş Crangon crangon ve Crangon vulgaris"
+   ],
+   "min_guven": [
+    null,
+    93.231438,
+    0,
+    95.85405,
+    40.345539,
+    90.613052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece pişmiş kabuklular ve yumuşakçalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece pişmiş kabuklular ve yumuşakçalar"
+   ],
+   "min_guven": [
+    null,
+    92.997002,
+    91.215195,
+    84.742287,
+    77.22242,
+    95.190651
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

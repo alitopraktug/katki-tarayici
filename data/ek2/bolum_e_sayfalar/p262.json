@@ -1,0 +1,386 @@
+{
+ "sayfa": 262,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya meg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    63.782761,
+    91.301041,
+    94.142006,
+    21.995445,
+    95.858749,
+    88.281967
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.893562,
+    90.496643,
+    96.720322,
+    null,
+    96.38662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.498459,
+    87.272018,
+    93.942398,
+    null,
+    95.985786
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1 D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1 D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": "(11 ) (49) (50)",
+   "min_guven": [
+    null,
+    93.187218,
+    91.486816,
+    96.543983,
+    47.178364,
+    96.347404
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 968",
+    "Eritritol",
+    "16 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler, sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 968",
+    "Eritritol",
+    "16 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler, sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.887268,
+    91.536026,
+    93.952126,
+    null,
+    95.768356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.176605,
+    89.970627,
+    96.050888,
+    null,
+    96.008179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 999",
+    "Kuilaya ekstraktı",
+    "200",
+    "(45)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 999",
+    "Kuilaya ekstraktı",
+    "200",
+    "(45)",
+    ""
+   ],
+   "dipnot_wl": "(45)",
+   "min_guven": [
+    null,
+    92.827217,
+    89.173347,
+    96.644836,
+    96.667374,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): — Katkı maddeleri tek başına veya t",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): — Katkı maddeleri tek başına veya t",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    0,
+    66.108017,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    "ami iin ii u",
+    "niktarlar serbest asit",
+    "nsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve bu",
+    "niktarlar serbest asit",
+    "nsinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    30.882576,
+    91.832855,
+    90.149658,
+    46.417809
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tür SO> içeriği dikkate alınmaz.",
+    "anaiaan a taia",
+    "miktar olarak SO2 ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tür SO> içeriği dikkate alınmaz.",
+    "<caynaklardan gelecek toplar",
+    "miktar olarak SO2 ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    46.310486,
+    53.118511,
+    38.711411,
+    64.517479
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    55.950783,
+    96.467293,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğer:",
+    "a satam si",
+    "larak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğer:",
+    "eya (b) Aspartam eşdeğeri",
+    "larak ifade edilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    56.243683,
+    33.22654,
+    95.510155,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirle",
+    "simum uanm mita, i.",
+    "tun ana bileşenleri ol",
+    "n Aspartam (E 951) ve Asesüilfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için m kullanım miktarlarına göre belirle",
+    "<simum kullanım miktarı, b ir.",
+    "tun ana bileşenleri ol",
+    "n Aspartam (E 951) ve Asesüilfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "0",
+   "min_guven": [
+    null,
+    null,
+    48.724426,
+    59.176029,
+    48.985619,
+    70.472084
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mik",
+    "aa, satam ssian",
+    "dzunun tek başına ve",
+    "'a E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mik",
+    "ırları, Aspartam- Asesülfar",
+    "dzunun tek başına ve",
+    "'a E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    69.276596,
+    49.100803,
+    43.962612,
+    90.103363
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

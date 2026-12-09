@@ -1,0 +1,359 @@
+{
+ "sayfa": 111,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mitat m4 a m",
+    "Dipnotlar .",
+    "o. Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ". Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/! veya mg/kg)",
+    "Dipnotlar .",
+    "o. Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    91.82914,
+    95.802139,
+    34.444054,
+    36.04044,
+    38.100029
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    92.542152,
+    91.949974,
+    96.940964,
+    96.751457,
+    95.453209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.369171,
+    91.018745,
+    96.469093,
+    null,
+    96.137871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.222404,
+    90.321709,
+    96.821579,
+    null,
+    94.445374
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece meyve jölesi, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece meyve jölesi, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.214134,
+    88.144066,
+    93.615463,
+    null,
+    96.129158
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    88.528702,
+    91.651276,
+    96.549599,
+    91.090515,
+    96.151123
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.195793,
+    90.760521,
+    96.750038,
+    null,
+    95.554352
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    35.867126,
+    91.285904,
+    96.861298,
+    null,
+    96.115891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1-000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    93.227402,
+    91.430481,
+    59.973953,
+    50.487526,
+    96.196136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "500 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "500 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.600479,
+    91.165497,
+    85.191345,
+    null,
+    96.318932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.125648,
+    84.739006,
+    96.026047,
+    null,
+    94.167862
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına ve»",
+    "iit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına ve»",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    29.882118,
+    42.116112,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddel",
+    "in tami iin tii",
+    "2 bu miktarlar serbest",
+    "sit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddel",
+    "in toplamı için geçerlidir.",
+    "2 bu miktarlar serbest",
+    "sit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": "3",
+   "min_guven": [
+    null,
+    null,
+    85.196136,
+    87.539436,
+    54.517044,
+    96.478409
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

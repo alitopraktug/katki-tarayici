@@ -1,0 +1,531 @@
+{
+  "surum": "0.2.0",
+  "olusturma_tarihi": "2026-12-09",
+  "aciklama": "Katkı maddesi bilgi tabanı. Yasal değerlendirme (Türk Gıda Kodeksi esas) ile sağlık değerlendirmesi (EFSA, DSÖ/IARC) birbirinden ayrıdır. Bir maddenin izinli olması her gıdada ve her miktarda kullanılabileceği anlamına gelmez. Kaynağı doğrulanmayan alanlar \"kaynak_yok\".",
+  "kanit_duzeyleri": {
+    "kanitlanmis_risk": "Resmi kurumlarca belirli bir grup ya da durum için etkisi kabul edilmiş, yasal uyarı zorunlu veya madde artık güvenli sayılmıyor.",
+    "arastiriliyor": "Resmi kurumlar sınırlar içinde izin veriyor ama bilgi boşluğu, sınıflandırma (ör. IARC 2B) veya yüksek tüketimde aşım endişesi var.",
+    "bilinen_sorun_yok": "Resmi değerlendirmede izin verilen düzeylerde güvenli bulunmuş, açık bir endişe kaydı yok.",
+    "bilgilendirme": "Belirli koşullarda bilinen hafif etki (ör. aşırı tüketimde ishal); zararlı sınıfında değildir."
+  },
+  "genel_kaynaklar": {
+    "tr_katki_yonetmeligi": {
+      "ad": "Türk Gıda Kodeksi Gıda Katkı Maddeleri Yönetmeliği (RG 13.10.2023, Sayı 32338 Mükerrer)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2023/10/20231013M1-1.htm",
+      "not": "Bakanlığın Ekim 2026 mevzuat listesinde değişiklik görünmüyor. Kullanılacak ekler: EK-I fonksiyonel sınıflar, EK-II izinli maddeler ve limitler, EK-III katkılarda kullanılan katkılar, EK-IV/EK-VI Türkiye'ye özel yasaklar, EK-V renklendirici uyarıları. Ek tabloları henüz çıkarılmadı."
+    },
+    "tr_e_kodu_aciklama": {
+      "ad": "Türk Tarım – Gıda katkı maddeleri ve E kodları",
+      "url": "https://www.turktarim.gov.tr/Haber/1297/tabaginizdaki-bilim-gida-katki-maddeleri-ve-e-kodlari-hakkinda-bilmemiz-gereken-her-sey"
+    },
+    "ab_1333_2008_ek_V": {
+      "ad": "AB Tüzüğü 1333/2008 Ek V – renklendirici uyarısı",
+      "url": "https://legislation.gov.uk/eur/2008/1333/annex/V/data.pdf"
+    },
+    "ab_1169_2011_ek_III": {
+      "ad": "AB Tüzüğü 1169/2011 Ek III – zorunlu ek etiket bilgileri",
+      "url": "https://www.legislation.gov.uk/eur/2011/1169/annex/III"
+    },
+    "ab_1169_2011_ek_II": {
+      "ad": "AB Tüzüğü 1169/2011 Ek II – alerjenler listesi",
+      "url": "https://www.legislation.gov.uk/eur/2011/1169/annex/II"
+    },
+    "tr_etiketleme_yonetmeligi": {
+      "ad": "Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği (RG 26.01.2017, 29960 Mükerrer; son değişiklik RG 06.04.2024, 32512)",
+      "url": "kaynak_yok",
+      "not": "EK-I: 14 alerjen grubu; EK-II: tatlandırıcı/aspartam/poliol uyarıları. URL eklenmeli."
+    },
+    "tr_spesifikasyon_yonetmeligi": {
+      "ad": "Gıda Katkı Maddelerinin Spesifikasyonları Hakkında Yönetmelik (değişiklik RG 18.01.2026, 33141)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/01/20260118-1.htm"
+    }
+  },
+  "gruplar": [
+    {
+      "id": "southampton_renklendiriciler",
+      "kodlar": [
+        {
+          "e_kodu": "E102",
+          "turkce_ad": "Tartrazin"
+        },
+        {
+          "e_kodu": "E104",
+          "turkce_ad": "Kinolin sarısı"
+        },
+        {
+          "e_kodu": "E110",
+          "turkce_ad": "Gün batımı sarısı FCF"
+        },
+        {
+          "e_kodu": "E122",
+          "turkce_ad": "Azorubin / Karmoisin"
+        },
+        {
+          "e_kodu": "E124",
+          "turkce_ad": "Ponso 4R"
+        },
+        {
+          "e_kodu": "E129",
+          "turkce_ad": "Allura kırmızısı AC"
+        }
+      ],
+      "islev": {
+        "deger": "Renklendirici",
+        "kaynak": "https://legislation.gov.uk/eur/2008/1333/annex/V/data.pdf"
+      },
+      "uyarilar": {
+        "cocuk": {
+          "deger": "Çocuklarda aktivite ve dikkat üzerinde olumsuz etkisi olabilir (yasal etiket uyarısı).",
+          "kaynak": "https://legislation.gov.uk/eur/2008/1333/annex/V/data.pdf"
+        },
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "kanitlanmis_risk",
+        "aciklama": "Bu renklendiricileri içeren ürünlerde 'çocuklarda aktivite ve dikkat üzerinde olumsuz etkisi olabilir' uyarısı AB'de yasal olarak zorunlu (20.07.2010'dan beri). EFSA, Southampton çalışmasında bazı çocuklarda küçük etkiler görüldüğünü ancak sonuçların tutarlı olmadığını belirtti.",
+        "kaynaklar": [
+          "https://legislation.gov.uk/eur/2008/1333/annex/V/data.pdf",
+          "https://www.efsa.europa.eu/en/press/news/080314"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kosullu_izinli",
+        "uyari_rengi": "turuncu",
+        "aciklama": "İzinli; etikette çocuklarda aktivite ve dikkat uyarısı zorunlu. Uyarı, yasak olduğu anlamına gelmez.",
+        "dayanak": "Gıda Katkı Maddeleri Yönetmeliği Madde 24 ve EK-V",
+        "kaynak": "https://www.resmigazete.gov.tr/eskiler/2023/10/20231013M1-1.htm"
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "titanyum_dioksit",
+      "kodlar": [
+        {
+          "e_kodu": "E171",
+          "turkce_ad": "Titanyum dioksit"
+        }
+      ],
+      "islev": {
+        "deger": "Renklendirici (beyazlatıcı)",
+        "kaynak": "https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-Longer-CONSIDERED-SAFE-WHEN-USED-Food-Additive"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "kanitlanmis_risk",
+        "aciklama": "EFSA (Mayıs 2021): genotoksisite endişesi dışlanamadığı için E171 artık gıda katkı maddesi olarak güvenli kabul edilmiyor; günlük kabul edilebilir alım (ADI) belirlenemedi. AB bu maddeyi gıdada yasakladı.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-Longer-CONSIDERED-SAFE-WHEN-USED-Food-Additive",
+          "https://pubmed.ncbi.nlm.nih.gov/33976718/",
+          "https://ec.europa.eu/newsroom/sante/items/732079/en"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "yasak",
+        "uyari_rengi": "kirmizi",
+        "yayim_tarihi": "2023-10-13",
+        "resmi_gazete_sayisi": "32338 (Mükerrer)",
+        "uretim_yasagi_baslangici": "2024-04-01",
+        "gecis_hukmu": "Geçici Madde 1/3: eski mevzuata uygun üretilmiş ürünler raf ömrü boyunca piyasada kalabilir.",
+        "kaynak": "https://www.resmigazete.gov.tr/eskiler/2023/10/20231013M1-1.htm"
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "aspartam",
+      "kodlar": [
+        {
+          "e_kodu": "E951",
+          "turkce_ad": "Aspartam"
+        }
+      ],
+      "islev": {
+        "deger": "Tatlandırıcı",
+        "kaynak": "https://www.efsa.europa.eu/en/press/news/131210"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": {
+          "deger": "EFSA: mevcut tüketimde fetüse risk yok; fenilketonürisi (PKU) olan kadınlar hariç.",
+          "kaynak": "https://www.efsa.europa.eu/en/press/news/131210"
+        },
+        "alerji": "kaynak_yok",
+        "fenilketonuri": {
+          "deger": "Fenilalanin kaynağıdır; PKU hastaları için etikette uyarı zorunlu.",
+          "kaynak": "https://www.legislation.gov.uk/eur/2011/1169/annex/III"
+        }
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "EFSA (2013) ve JECFA (2023): 40 mg/kg vücut ağırlığı/gün sınırında güvenli. IARC (2023) 'insanlar için muhtemel kanserojen' (Grup 2B) olarak sınıflandırdı; bu sınıf kanıtın gücünü gösterir, belirli bir tüketimdeki riski değil. Örnek: 70 kg yetişkin sınırı aşmak için günde 9–14 kutudan fazla diyet içecek içmeli.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/press/news/131210",
+          "https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released",
+          "https://www.iarc.who.int/wp-content/uploads/2023/07/Aspartame_PR.pdf"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kosullu_izinli",
+        "uyari_rengi": "turuncu",
+        "aciklama": "Etikette fenilalanin kaynağı uyarısı zorunlu.",
+        "dayanak": "Etiketleme Yönetmeliği EK-II",
+        "kaynak": "kaynak_yok"
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "nitritler",
+      "kodlar": [
+        {
+          "e_kodu": "E249",
+          "turkce_ad": "Potasyum nitrit"
+        },
+        {
+          "e_kodu": "E250",
+          "turkce_ad": "Sodyum nitrit"
+        }
+      ],
+      "islev": {
+        "deger": "Koruyucu (özellikle et ürünlerinde)",
+        "kaynak": "https://www.efsa.europa.eu/en/press/news/170615"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "EFSA (2017): izin verilen düzeylerde güvenli; güvenli düzey 0,07 mg/kg/gün. Eklenen nitritten oluşan nitrozaminler konusunda bilgi boşlukları olduğu belirtildi.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/press/news/170615",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009987"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kaynak_yok",
+        "uyari_rengi": "gri",
+        "not": "EK-II'den kullanım koşulları ve limitler eklenecek."
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "nitratlar",
+      "kodlar": [
+        {
+          "e_kodu": "E251",
+          "turkce_ad": "Sodyum nitrat"
+        },
+        {
+          "e_kodu": "E252",
+          "turkce_ad": "Potasyum nitrat"
+        }
+      ],
+      "islev": {
+        "deger": "Koruyucu",
+        "kaynak": "https://www.efsa.europa.eu/en/press/news/170615"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "bilinen_sorun_yok",
+        "aciklama": "EFSA (2017): izin verilen düzeylerde güvenli; ADI 3,7 mg/kg/gün. Katkı maddesinden gelen nitrat, besinlerdeki toplam nitratın %5'inden az; toplam diyetle sınır aşılabilir.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/press/news/170615"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kaynak_yok",
+        "uyari_rengi": "gri",
+        "not": "EK-II'den kullanım koşulları ve limitler eklenecek."
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "sulfitler",
+      "kodlar": [
+        {
+          "e_kodu": "E220",
+          "turkce_ad": "Kükürt dioksit"
+        },
+        {
+          "e_kodu": "E221",
+          "turkce_ad": "Sodyum sülfit"
+        },
+        {
+          "e_kodu": "E222",
+          "turkce_ad": "Sodyum hidrojen sülfit"
+        },
+        {
+          "e_kodu": "E223",
+          "turkce_ad": "Sodyum metabisülfit"
+        },
+        {
+          "e_kodu": "E224",
+          "turkce_ad": "Potasyum metabisülfit"
+        },
+        {
+          "e_kodu": "E226",
+          "turkce_ad": "Kalsiyum sülfit"
+        },
+        {
+          "e_kodu": "E227",
+          "turkce_ad": "Kalsiyum hidrojen sülfit"
+        },
+        {
+          "e_kodu": "E228",
+          "turkce_ad": "Potasyum hidrojen sülfit"
+        }
+      ],
+      "islev": {
+        "deger": "Koruyucu, antioksidan",
+        "kaynak": "https://www.efsa.europa.eu/en/news/sulfites-safety-concern-high-consumers-data-lacking"
+      },
+      "uyarilar": {
+        "cocuk": {
+          "deger": "Yüksek tüketen çocuklarda güvenli düzey %12,5'e kadar aşılabilir (EFSA).",
+          "kaynak": "https://www.efsa.europa.eu/en/news/sulfites-safety-concern-high-consumers-data-lacking"
+        },
+        "hamile": "kaynak_yok",
+        "alerji": {
+          "deger": "Sülfitler (10 mg/kg üzeri) etikette belirtilmesi zorunlu alerjenler arasında; duyarlı kişilerde aşırı duyarlılık görülebilir.",
+          "kaynak": "https://www.legislation.gov.uk/eur/2011/1169/annex/II"
+        }
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "EFSA: veri yetersiz olduğu için ADI kaldırıldı; yüksek tüketenlerde güvenli düzeyin çocuklarda %12,5'e, yetişkinlerde %60'a kadar aşılabileceği belirtildi. Aşırı duyarlılık/intolerans konusunda araştırma çağrısı yapıldı.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/news/sulfites-safety-concern-high-consumers-data-lacking"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kosullu_izinli",
+        "uyari_rengi": "turuncu",
+        "aciklama": "Kükürt dioksit ve sülfitler belirli eşiğin üzerinde bildirimi zorunlu 14 alerjen grubundan biri.",
+        "dayanak": "Etiketleme Yönetmeliği EK-I",
+        "kaynak": "kaynak_yok"
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "glutamatlar",
+      "kodlar": [
+        {
+          "e_kodu": "E620",
+          "turkce_ad": "Glutamik asit"
+        },
+        {
+          "e_kodu": "E621",
+          "turkce_ad": "Monosodyum glutamat (MSG)"
+        },
+        {
+          "e_kodu": "E622",
+          "turkce_ad": "Monopotasyum glutamat"
+        },
+        {
+          "e_kodu": "E623",
+          "turkce_ad": "Kalsiyum diglutamat"
+        },
+        {
+          "e_kodu": "E624",
+          "turkce_ad": "Monoamonyum glutamat"
+        },
+        {
+          "e_kodu": "E625",
+          "turkce_ad": "Magnezyum diglutamat"
+        }
+      ],
+      "islev": {
+        "deger": "Lezzet artırıcı",
+        "kaynak": "https://www.efsa.europa.eu/en/press/news/170712"
+      },
+      "uyarilar": {
+        "cocuk": {
+          "deger": "Orta düzeyde tüketen küçük çocuklarda güvenli sınır aşılabilir (EFSA).",
+          "kaynak": "https://www.efsa.europa.eu/en/press/news/170712"
+        },
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "EFSA (2017): grup ADI 30 mg/kg/gün belirlendi. Bu katkılardan zengin beslenenlerde ve orta düzeyde tüketen küçük çocuklarda bu sınırın aşılabileceği belirtildi; insanlarda baş ağrısıyla ilişkilendirilen doz 85,8 mg/kg/gün.",
+        "kaynaklar": [
+          "https://www.efsa.europa.eu/en/press/news/170712",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009848"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kaynak_yok",
+        "uyari_rengi": "gri",
+        "not": "EK-II'den kullanım koşulları ve limitler eklenecek."
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "polioller",
+      "kodlar": [
+        {
+          "e_kodu": "E420",
+          "turkce_ad": "Sorbitol"
+        },
+        {
+          "e_kodu": "E421",
+          "turkce_ad": "Mannitol"
+        },
+        {
+          "e_kodu": "E953",
+          "turkce_ad": "İzomalt"
+        },
+        {
+          "e_kodu": "E965",
+          "turkce_ad": "Maltitol"
+        },
+        {
+          "e_kodu": "E966",
+          "turkce_ad": "Laktitol"
+        },
+        {
+          "e_kodu": "E967",
+          "turkce_ad": "Ksilitol"
+        },
+        {
+          "e_kodu": "E968",
+          "turkce_ad": "Eritritol"
+        }
+      ],
+      "islev": {
+        "deger": "Tatlandırıcı (poliol)",
+        "kaynak": "https://www.legislation.gov.uk/eur/2011/1169/annex/III"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "not": "Bu gruptaki kodların poliol olduğu ve adları genel bilgiye dayanıyor; tek tek resmi listeden doğrulanmalı.",
+      "saglik": {
+        "deger": "bilgilendirme",
+        "aciklama": "Kapsam: sadece aşırı tüketimde ishal etkisi. %10'dan fazla eklenmiş poliol içeren ürünlerde 'aşırı tüketimi müshil etkisi yapabilir' uyarısı zorunlu. AB'ye göre günde 20 g'ın altında istenmeyen etki beklenmiyor.",
+        "kaynaklar": [
+          "https://www.legislation.gov.uk/eur/2011/1169/annex/III",
+          "https://eur-lex.europa.eu/eli/reg/2021/1175"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kosullu_izinli",
+        "uyari_rengi": "mavi",
+        "aciklama": "%10'dan fazla ilave poliol içeren ürünlerde laksatif etki uyarısı zorunlu.",
+        "dayanak": "Etiketleme Yönetmeliği EK-II",
+        "kaynak": "kaynak_yok"
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "bha",
+      "kodlar": [
+        {
+          "e_kodu": "E320",
+          "turkce_ad": "Bütillenmiş hidroksianisol (BHA)"
+        }
+      ],
+      "islev": {
+        "deger": "Antioksidan",
+        "kaynak": "https://inchem.org/documents/iarc/vol40/butylatedhydroxyanisole.html"
+      },
+      "uyarilar": {
+        "cocuk": "kaynak_yok",
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "IARC: Grup 2B (insanlar için muhtemel kanserojen), kemirgenlerdeki ön mide tümörlerine dayanarak. İnsanlarda kanserojenlik verisi yok.",
+        "kaynaklar": [
+          "https://inchem.org/documents/iarc/vol40/butylatedhydroxyanisole.html"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kaynak_yok",
+        "uyari_rengi": "gri",
+        "not": "EK-II'den kullanım koşulları ve limitler eklenecek."
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    },
+    {
+      "id": "karragenan",
+      "kodlar": [
+        {
+          "e_kodu": "E407",
+          "turkce_ad": "Karragenan"
+        },
+        {
+          "e_kodu": "E407a",
+          "turkce_ad": "İşlenmiş Eucheuma deniz yosunu"
+        }
+      ],
+      "islev": {
+        "deger": "Kıvam artırıcı, jelleştirici",
+        "kaynak": "https://pubmed.ncbi.nlm.nih.gov/32625873/"
+      },
+      "uyarilar": {
+        "cocuk": {
+          "deger": "16 haftalıktan küçük bebeklerde güvenliği EFSA tarafından ayrıca değerlendiriliyor.",
+          "kaynak": "https://www.efsa.europa.eu/en/consultations/call/181010-0"
+        },
+        "hamile": "kaynak_yok",
+        "alerji": "kaynak_yok"
+      },
+      "saglik": {
+        "deger": "arastiriliyor",
+        "aciklama": "EFSA (2018): grup ADI 75 mg/kg/gün korundu ama veri boşlukları nedeniyle 'geçici' sayıldı. 16 haftalıktan küçük bebeklerdeki kullanım ayrıca değerlendiriliyor; nihai görüş doğrulanamadı.",
+        "kaynaklar": [
+          "https://pubmed.ncbi.nlm.nih.gov/32625873/",
+          "https://www.efsa.europa.eu/en/consultations/call/181010-0"
+        ]
+      },
+      "yasal": {
+        "turkiye_durumu": "kaynak_yok",
+        "uyari_rengi": "gri",
+        "not": "EK-II'den kullanım koşulları ve limitler eklenecek."
+      },
+      "helal_durumu": "degerlendirilmedi",
+      "uzman_kontrolu": false,
+      "son_dogrulama": "2026-12-09"
+    }
+  ],
+  "eksik_kalanlar": "EK-II tablosundaki tüm izinli maddeler (300+), kullanım koşulları (gıda kategorisi, azami limit, birim), EK-IV/EK-VI ürün yasakları ve Etiketleme Yönetmeliği URL'si eklenecek.",
+  "renk_sistemi": {
+    "kirmizi": "Yasak / kritik uyarı: mevzuatta yasak kullanım ya da kullanıcının alerjeniyle eşleşme",
+    "turuncu": "Özel dikkat: belirli gruplara yönelik uyarılar, özel tüketim koşulları",
+    "mavi": "Bilgilendirme: aşırı tüketim uyarıları ve açıklamalar (ör. polioller)",
+    "yesil": "Mevzuatta izinli (koşullarıyla). Sağlıklı ürün garantisi değildir.",
+    "gri": "Bilgi yetersiz: kaynak doğrulanmamış"
+  }
+}

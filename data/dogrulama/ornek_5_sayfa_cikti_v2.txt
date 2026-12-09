@@ -1,0 +1,69 @@
+SAYFA 70 (14 satir)
+sira | kategori | e_kodu | ad | maks_limit | qs | dipnotlar | kisitlar | bizim_kontrol_isareti
+1 | 01.7.5 | E 120 | Karminik asit, Karmin | 100 |  | 33,66 | sadece aromalandırılmış işlenmiş peynir | 
+2 | 01.7.5 | E 122 | Azorubin, Karmosin | 100 |  | 33 | sadece aromalandırılmış işlenmiş peynir | 
+3 | 01.7.5 | E 160e | Beta-apo-8'-karotenal (C 30) | 100 |  | 33 | sadece aromalandırılmış işlenmiş peynir | 
+4 | 01.7.5 | E 161b | Lutein | 100 |  | 33 | sadece aromalandırılmış işlenmiş peynir | 
+5 | 01.7.5 | E 160d | Likopen | 5 |  |  | sadece aromalandırılmış işlenmiş peynir | 
+6 | 01.7.5 | E 160a | Karotenler |  | QS |  |  | 
+7 | 01.7.5 | E 160c | Paprika ekstraktı, kapsantin, kapsorubin |  | QS |  |  | 
+8 | 01.7.5 | E 160b(i) | Anatto biksin | 15 |  | 94 |  | 
+9 | 01.7.5 | E 160bdii) | Anatto norbiksin | 8 |  | 94 |  | e_kodu_bicim_bozuk
+10 | 01.7.5 | E 200-202 | Sorbik asit — potasyum sorbat | 2000 |  | 2 |  | 
+11 | 01.7.5 | E 234 | Nisin | 12.5 |  | 29 |  | 
+12 | 01.7.5 | E 338-452 | Kolifonfa bini — foflklar — db, Veb ve | 20000 |  | 4 |  | 
+13 | 01.7.5 | E 427 | Cassia gum / Sinameki gam | 2500 |  |  |  | 
+14 | 01.7.5 | E 551-553 | Silikon dioksit — silikatlar | 10000 |  | 1 |  | 
+
+SAYFA 101 (10 satir)
+sira | kategori | e_kodu | ad | maks_limit | qs | dipnotlar | kisitlar | bizim_kontrol_isareti
+1 | 04.2.4.1 | E 153 | Bitkisel karbon |  | QS |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+2 | 04.2.4.1 | E 160a | Karotenler |  | QS |  | sadece korunarak hazırlanmış kırmızı meyveler | 
+3 | 04.2.4.1 | E 160a | Karotenler |  | QS |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+4 | 04.2.4.1 | E 1606 | Paprika ekstraktı, kapsantin, kapsorubin — |  | QS |  | sadece korunarak hazırlanmış kırmızı meyveler | e_kodu_listede_yok
+5 | 04.2.4.1 | E 160c | Paprika ekstraktı, kapsantin, kapsorubin |  | QS |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+6 | 04.2.4.1 | E 162 | Pancar kökü kırmızısı, betanin |  | QS |  | sadece sebzeler (zeytinler hariç) | 
+7 | 04.2.4.1 | E 160e | Beta-apo-8'-karotenal (C 30) | 100 |  |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+8 | 04.2.4.1 | E 162 | Pancar kökü kırmızısı, betanin |  | QS |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+9 | 04.2.4.1 | E 163 | Antosiyaninler |  | QS |  | sadece korunarak hazırlanmış kırmızı meyveler | 
+10 | 04.2.4.1 | E 163 | Antosiyaninler |  | QS |  | sadece deniz yosunu bazlı balık yumurtası analogları | 
+
+SAYFA 158 (9 satir)
+sira | kategori | e_kodu | ad | maks_limit | qs | dipnotlar | kisitlar | bizim_kontrol_isareti
+1 | 06.7 | E 310-320 | Propil gallat, TBHO ve BHA | 200 |  | 1 | sadece ön pişirme yapılmış tahıllar | 
+2 | 06.7 | E471 | Yağ asitlerinin mono- ve digliseritleri |  | QS |  | sadece yarı pişmiş pirinç | 
+3 | 06.7 | E 472a | Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri |  | QS |  | sadece yarı pişmiş pirinç | 
+4 | 06.7 | E 481-482 | Stearol-2-laktilatlar | 4000 |  | 2 | sadece yarı pişmiş pirinç | 
+5 | 07.1 | Grup I | Katkı maddeleri |  |  |  | kategori 7.1.1 ve 7.1.2 kapsamındaki ürünler hariç | 
+6 | 07.1 | E 150a-d | Karameller |  | QS |  | sadece malt ekmeği | e_kodu_bicim_bozuk
+7 | 07.1 | E 200-202 | He acit Sorbik asit potasyum sorbat | 2000 |  |  | sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği, kısmen pişirilmiş perakende satış için amaçlanan hazır ambalajlı fırıncılık ürünleri ve perakende satış için amaçlanan enerjisi azaltılmış ekmek | 
+8 | 07.1 | E 280-283 | Propiyonik asit — propiyonatlar | 3000 |  | 1,6 | sadece hazır ambalajlı dilimli ekmek ve hazır ambalajlı çavdar ekmeği | 
+9 | 07.1 | E 280-283 | Propiyonik asit — propiyonatlar | 2000 |  | 1,6 | sadece enerjisi azaltılmış ekmek, kısmen pişirilmiş hazır ambalajlı ekmek, hazır ambalajlı sandviç ekmeği, tortilla ve hazır ambalajlı polsebrad, boller ve dansk flutes | 
+
+SAYFA 214 (13 satir)
+sira | kategori | e_kodu | ad | maks_limit | qs | dipnotlar | kisitlar | bizim_kontrol_isareti
+1 | 11.4.2 | E 468 | Çapraz bağlı sodyum karboksi metil | 50000 |  |  |  | 
+2 | 11.4.2 | E 500 | Sodyum karbonatlar |  | QS |  |  | 
+3 | 11.4.2 | E 501 | Potasyum karbonatlar |  | QS |  |  | 
+4 | 11.4.2 | E 551-553 | Silikon dioksit — silikatlar | 10000 |  | 0 |  | 
+5 | 11.4.2 | E 575 | Glukono-delta-lakton |  | QS |  |  | 
+6 | 11.4.2 | E 576 | Sodyum glukonat |  | QS |  |  | 
+7 | 11.4.2 | E 577 | Potasyum glukonat |  | QS |  |  | 
+8 | 11.4.2 | E 578 | Kalsiyum glukonat |  | QS |  |  | 
+9 | 11.4.2 | E 640 | Glisin ve glisinin sodyum tuzu |  | QS |  |  | 
+10 | 11.4.2 | E 969 | Advantam |  | QS |  |  | 
+11 | 11.4.2 | E 1200 | Polidekstroz |  | QS |  |  | 
+12 | 11.4.2 | E 1521 | Polietilen glikol |  | QS |  |  | e_kodu_listede_yok
+13 | 11.4.2 |  | (DD: — Katkı maddeleri tek başına veya |  |  |  |  | e_kodu_bicim_bozuk,limit_okunamadi
+
+SAYFA 270 (8 satir)
+sira | kategori | e_kodu | ad | maks_limit | qs | dipnotlar | kisitlar | bizim_kontrol_isareti
+1 | 14.2.2 | E 200-202 | Sorbik asit — potasyum sorbat | 200 |  | 1,2 | sadece alkolsüz ürünler | kategori_bolum_d_de_yok
+2 | 14.2.2 | E 210-213 | Benzoik asit — benzoatlar | 200 |  | 1,2 | sadece alkolsüz ürünler | kategori_bolum_d_de_yok
+3 | 14.2.2 | E 220-228 | Kükürt dioksit — sülfitler | 200 |  | 6 | sadece alkolsüz ürünler | kategori_bolum_d_de_yok
+4 | 14.2.2 | E 242 | Dimetil dikarbonat | 250 |  | 24 | sadece alkolsüz ürünler | kategori_bolum_d_de_yok
+5 | 14.2.2 | E 150a-d | Karameller |  | QS |  | sadece belli bölgelerde üretilen likör şarapları, kalite likör şarapları | e_kodu_bicim_bozuk,kategori_bolum_d_de_yok
+6 | 14.2.2 | E 200-202 | Sorbik asit — potasyum sorbat | 200 |  | 1,2 |  | kategori_bolum_d_de_yok
+7 | 14.2.2 | E 300 | Askorbik asit | 250 |  |  | sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası | e_kodu_listede_yok,kategori_bolum_d_de_yok
+8 | 14.2.2 | E 330 | Sitrik asit | 1000 |  |  | sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası | kategori_bolum_d_de_yok
+

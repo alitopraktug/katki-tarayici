@@ -1,0 +1,39 @@
+E - kodu Adı
+
+E 960a Steviadan steviol glikozitler
+
+E 960c Enzimatik olarak üretilen steviol glikozitler
+
+E 960d Glukosile steviol glikozitler
+
+E 961 Neotam
+
+E 962 Aspartam-Asesülfam tuzu
+
+E 964 Poliglisitol şurup
+
+E 965 Maltitoller
+
+E 966 Laktitol
+
+E 967 Ksilitol
+
+E 968 Eritritol
+
+E 969 Advantam
+
+3. Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri
+
+E- kodu Adı
+
+E 170 Kalsiyum karbonat
+
+E 172 Demir oksitler ve hidroksitler
+
+E 200 Sorbik asit
+
+E 202 Potasyum sorbat
+
+E 210 Benzoik asit (')
+
+E211 Sodyum benzoat (!)

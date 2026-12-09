@@ -1,0 +1,476 @@
+{
+ "sayfa": 92,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mirtar (me/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.345703,
+    89.222778,
+    96.51358,
+    0,
+    96.449341,
+    88.347725
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.228256,
+    91.213921,
+    96.839645,
+    96.916077,
+    95.866875
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.973816,
+    90.875748,
+    96.746323,
+    96.763931,
+    95.873856
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.134613,
+    89.906189,
+    96.708107,
+    96.93412,
+    96.294594
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 131",
+    "Patent Blue V",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 131",
+    "Patent Blue V",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.833939,
+    92.406006,
+    96.850601,
+    96.898048,
+    96.168411
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.215965,
+    92.115685,
+    96.855865,
+    96.913406,
+    96.089348
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum Satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    90.656784,
+    91.306839,
+    89.749802,
+    null,
+    91.684669
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "Klorofillerin ve klorofilinlerin bakır kompleksleri",
+    "auantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E141",
+    "Klorofillerin ve klorofilinlerin bakır kompleksleri",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    90.510323,
+    86.629036,
+    87.086189,
+    null,
+    96.037796
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    90.791512,
+    91.89975,
+    77.525421,
+    null,
+    96.055717
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    91.703842,
+    92.011078,
+    88.11412,
+    null,
+    96.39019
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    90.344124,
+    91.751038,
+    89.089188,
+    null,
+    96.122849
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.205963,
+    91.84639,
+    88.956444,
+    null,
+    95.964302
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum Satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.156677,
+    91.012642,
+    87.688057,
+    null,
+    96.163284
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.262253,
+    91.166199,
+    89.983879,
+    null,
+    95.632294
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.096092,
+    91.259125,
+    88.887856,
+    null,
+    88.392006
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "Komple lerin ve klerofilinlerin bakır",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E141",
+    "Komple lerin ve klerofilinlerin bakır",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    75.819748,
+    0,
+    89.760529,
+    null,
+    96.006287
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    91.893234,
+    84.529671,
+    89.065704,
+    null,
+    96.403587
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.408951,
+    92.24894,
+    89.986931,
+    null,
+    95.983383
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,12 @@
+: Maksimum miktar (mg/l : NR
+Kategori numarası E-kodu Adı veya mg/kg) Dipnotlar Sınırlamalar/istisnalar
+” zena fer ill HA
+sadece Theragra chalcogramma, Pollachius virens ve Clupea
+E 110 Sunset Yellow FCF/Orange Yellow S | 200 (63) harengus bazlı somon ikameleri
+E 120 Karminik asit, Karmin m (35) (85) sadece balık ezmesi ve kabuklu ezmesi
+N ll Hill
+E 124 Ponceau AR, Koşineal Red A 200 (63) sadece Theragra chalcogramma, Pollachius virens ve Clupea
+arengüs bazlı somon ikameleri
+E 140 Klorofiller, Klorofilinler amanda sadece balık ezmesi ve kabuklu ezmesi
+E141 Ku ela lerin ve klorofilinlerin bakır geen OL sadece balık ezmesi ve kabuklu ezmesi
+pie esas he © sadace balik ezmesi ve kabuklu ezmesi

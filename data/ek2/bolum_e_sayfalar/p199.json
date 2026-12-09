@@ -1,0 +1,386 @@
+{
+ "sayfa": 199,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnatlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/i veya me/kg)",
+    "Dipnatlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.556221,
+    91.552963,
+    95.622009,
+    0,
+    68.304443,
+    91.51236
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1 500",
+    "(1)(2)",
+    "sadece pişmiş salamura karides"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "IT 500",
+    "(1)(2)",
+    "sadece pişmiş salamura karides"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    92.758827,
+    91.17421,
+    51.074429,
+    88.765984,
+    95.838997
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3) (10)",
+    "sadece pişmiş kabuklular ve kafadanbacaklılar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3) (10)",
+    "sadece pişmiş kabuklular ve kafadanbacaklılar"
+   ],
+   "dipnot_wl": "(3) (10)",
+   "min_guven": [
+    null,
+    93.200165,
+    92.241943,
+    93.983177,
+    15.965988,
+    92.522179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "135",
+    "(3) (10)",
+    "sadece 80 adet/kg'a kadar Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "135",
+    "(3) (10)",
+    "sadece 80 adet/kg'a kadar Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "dipnot_wl": "(3) 010)",
+   "min_guven": [
+    null,
+    92.72979,
+    92.007996,
+    96.552437,
+    89.505928,
+    83.579361
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "180",
+    "(3) (10)",
+    "sadece 80-120 adet/kg arası Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "180",
+    "(3) (10)",
+    "sadece 80-120 adet/kg arası Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "dipnot_wl": "(3) (10)",
+   "min_guven": [
+    null,
+    93.040024,
+    92.195694,
+    95.838593,
+    25.984909,
+    82.711716
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece *Gadidae'türlerinin kurutulmuş tuzlanmış balıkları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece *Gadidae'türlerinin kurutulmuş tuzlanmış balıkları"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.23024,
+    91.334671,
+    96.345345,
+    95.803383,
+    59.943939
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "270",
+    "(3) (10)",
+    "sadece 120 adet/kg üzeri Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "270",
+    "(3) (10)",
+    "sadece 120 adet/kg üzeri Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "dipnot_wl": "(3) (010)",
+   "min_guven": [
+    null,
+    87.960922,
+    92.664459,
+    96.423058,
+    67.38942,
+    91.225945
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "500",
+    "",
+    "sadece salamura ringa balığı ve salamura çaça balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "500",
+    "",
+    "sadece salamura ringa balığı ve salamura çaça balığı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.131615,
+    91.36274,
+    96.874298,
+    null,
+    95.620605
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "dipnot_wl": "(96)",
+   "min_guven": [
+    null,
+    92.874626,
+    95.993462,
+    96.765854,
+    96.921196,
+    96.367599
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "dipnot_wl": "(96)",
+   "min_guven": [
+    null,
+    93.180603,
+    91.348412,
+    96.937996,
+    96.64843,
+    96.463539
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "dipnot_wl": "(6)",
+   "min_guven": [
+    null,
+    93.084351,
+    93.096291,
+    96.604042,
+    96.471863,
+    95.39048
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 315",
+    "Eritorbik asit",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    89.329842,
+    91.256294,
+    93.771027,
+    95.401215,
+    95.731262
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 316",
+    "Sodyum eritorbat",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 316",
+    "Sodyum eritorbat",
+    "1500",
+    "(9)",
+    "sadece korunmuş ve yarı korunmuş balık ürünleri"
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    27.951309,
+    91.95134,
+    91.132683,
+    96.048683,
+    96.046165
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "hari Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "sadece yağ içeriği 0610'dan fazla olmayan balık ve su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392 9",
+    "hari Biberiye ekstraktları",
+    "15",
+    "(46)",
+    "sadece yağ içeriği 0610'dan fazla olmayan balık ve su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    88.030411,
+    0,
+    84.897621,
+    96.608116,
+    3.814194
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,554 @@
+{
+ "sayfa": 97,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.301628,
+    92.111008,
+    95.836685,
+    24.889534,
+    96.349586,
+    88.250496
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.126427,
+    92.678246,
+    89.599503,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "guantum salis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.91481,
+    95.895378,
+    78.091011,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.932968,
+    95.484909,
+    79.804214,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.07132,
+    96.128464,
+    66.775978,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.144676,
+    96.510735,
+    86.810539,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.436569,
+    90.862572,
+    87.508904,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.336823,
+    92.16761,
+    73.281303,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.972839,
+    90.856087,
+    57.050354,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.24324,
+    59.281124,
+    87.774117,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.089851,
+    92.544998,
+    87.872803,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.255402,
+    92.013489,
+    86.314423,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 337",
+    "Sodyum potasyum tartarat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 337",
+    "Sodyum potasyum tartarat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.133179,
+    91.922852,
+    82.658257,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 385",
+    "Kalsiyana disodyum etiler dlamin tetra- asetat (Kalsiyum disodyum EDTA)",
+    "250",
+    "",
+    "sadece baklagiller, bakliyatlar, mantarlar ve enginarlar ' il"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 385",
+    "Kalsiyana disodyum etiler dlamin tetra- asetat (Kalsiyum disodyum EDTA)",
+    "250",
+    "",
+    "sadece baklagiller, bakliyatlar, mantarlar ve enginarlar ' il"
+   ],
+   "min_guven": [
+    null,
+    92.876579,
+    34.336319,
+    96.783699,
+    null,
+    17.630981
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "uantum satis",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "guantum satis",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "min_guven": [
+    null,
+    92.794586,
+    89.468971,
+    87.33091,
+    null,
+    94.925865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 412",
+    "Guar gam",
+    "uantm satis",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 412",
+    "Guar gam",
+    "guantüm satis",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "min_guven": [
+    null,
+    91.91806,
+    92.202614,
+    86.205994,
+    null,
+    95.682022
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "uantum satis",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "hucreler_ham": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "guantum satiş",
+    "",
+    "sadece sıvı içindeki kestane"
+   ],
+   "min_guven": [
+    null,
+    89.983139,
+    91.464355,
+    69.894821,
+    null,
+    93.980988
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.252617,
+    94.708206,
+    89.869225,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 512",
+    "Kalay klorür",
+    "25",
+    "(55)",
+    "sadece beyaz kuşkonmaz"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 512",
+    "Kalay klorür",
+    "25",
+    "(55)",
+    "sadece beyaz kuşkonmaz"
+   ],
+   "min_guven": [
+    null,
+    92.851723,
+    96.028633,
+    96.923065,
+    96.666687,
+    95.880638
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.084618,
+    89.617035,
+    87.826828,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E579",
+    "Ferro glukonat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E5S79",
+    "Ferro glukonat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler"
+   ],
+   "min_guven": [
+    null,
+    63.4133,
+    95.784904,
+    96.403069,
+    96.835121,
+    89.829567
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

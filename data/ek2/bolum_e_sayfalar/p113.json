@@ -1,0 +1,494 @@
+{
+ "sayfa": 113,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-adu",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.308037,
+    81.45472,
+    91.820961,
+    3.329666,
+    96.145821,
+    91.173286
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "uantum satis",
+    "",
+    "creme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guantum satis",
+    "",
+    "creme de pruneaux hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.139793,
+    90.935555,
+    89.390434,
+    null,
+    77.057877
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(3D)",
+    "cröme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(3D)",
+    "cröme de pruneaux hariç"
+   ],
+   "dipnot_wl": "60",
+   "min_guven": [
+    null,
+    93.193832,
+    92.691742,
+    96.903358,
+    75.461578,
+    49.154125
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 142",
+    "Green S",
+    "100",
+    "(31)",
+    "creme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 142",
+    "Green S",
+    "100",
+    "(31)",
+    "creme de pruneaux hariç"
+   ],
+   "dipnot_wl": "81)",
+   "min_guven": [
+    null,
+    93.086288,
+    86.962173,
+    96.688126,
+    96.12072,
+    62.038055
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "cr&me de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "cr&me de pruneaux hariç"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    23.425667,
+    91.442886,
+    96.877754,
+    96.815132,
+    19.112534
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "crâme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "crâme de pruneaux hariç"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    37.630901,
+    91.965736,
+    96.52034,
+    96.605377,
+    30.022049
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "(31)",
+    "cröme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "(31)",
+    "cröme de pruneaux hariç"
+   ],
+   "dipnot_wl": "(31)",
+   "min_guven": [
+    null,
+    92.293839,
+    91.721634,
+    96.699219,
+    95.262215,
+    22.829567
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(31)",
+    "crâme de pruneaux hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(31)",
+    "crâme de pruneaux hariç"
+   ],
+   "dipnot_wl": "(31)",
+   "min_guven": [
+    null,
+    90.417969,
+    91.077209,
+    96.868835,
+    94.850471,
+    35.814491
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzolil asit — benzoatlar",
+    "1000",
+    "d)2)",
+    "diğer meyve bazlı sürülebilir ürünler, mermeladas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzolil asit — benzoatlar",
+    "| ,,,",
+    "d)2)",
+    "diğer meyve bazlı sürülebilir ürünler, mermeladas"
+   ],
+   "dipnot_wl": "2)",
+   "min_guven": [
+    null,
+    93.213165,
+    30.830994,
+    42.395992,
+    0,
+    88.672371
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit potasyum sorbat; Benzoik —",
+    "1500",
+    "(1) (2)",
+    "sadece marmelada"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit potasyum sorbat; Benzoik —",
+    "| 500",
+    "(1) (2)",
+    "sadece marmelada"
+   ],
+   "dipnot_wl": "(2)",
+   "min_guven": [
+    null,
+    39.092518,
+    47.712692,
+    43.88398,
+    49.850975,
+    92.707695
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1)(2)",
+    "diğer meyve bazlı sürülebilir ürünler, mermeladas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1)(2)",
+    "diğer meyve bazlı sürülebilir ürünler, mermeladas"
+   ],
+   "dipnot_wl": "(0)(2)",
+   "min_guven": [
+    null,
+    90.552605,
+    92.798538,
+    96.473099,
+    89.642334,
+    91.363441
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece dulce de membrillo"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "1000",
+    "(1)(2)",
+    "sadece dulce de membrillo"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    93.131981,
+    91.960236,
+    80.321716,
+    87.607773,
+    89.218651
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    93.082214,
+    92.353134,
+    96.315727,
+    96.571045,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "untum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "gudğntum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.482666,
+    96.572556,
+    3.419159,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.392838,
+    96.543121,
+    83.970543,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.039124,
+    96.179192,
+    87.147026,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.471657,
+    96.278793,
+    90.386337,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.854805,
+    95.875847,
+    90.26664,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

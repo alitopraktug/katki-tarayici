@@ -1,0 +1,346 @@
+{
+ "sayfa": 144,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan Taka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.412094,
+    91.402908,
+    95.568771,
+    0,
+    96.458504,
+    81.571182
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    93.265427,
+    91.599289,
+    78.466057,
+    null,
+    96.041237
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.456055,
+    91.079041,
+    95.929634,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.999649,
+    76.84613,
+    90.251801,
+    null,
+    96.347908
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.140846,
+    92.319771,
+    89.125557,
+    null,
+    96.237503
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "500",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.060539,
+    92.939568,
+    96.536568,
+    null,
+    95.697739
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece çikolata ile kaplanmış küçük hafif fırıncılık ürünleri için parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece çikolata ile kaplanmış küçük hafif fırıncılık ürünleri için parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.011353,
+    92.026871,
+    96.919037,
+    null,
+    94.332474
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.183975,
+    91.107552,
+    86.89959,
+    null,
+    95.801537
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    92.985947,
+    95.964157,
+    91.55835,
+    null,
+    96.557487
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 907",
+    "Hidrojenize poli-I-deken",
+    "2000",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 907",
+    "Hidrojenize poli-I-deken",
+    "2000",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.829315,
+    17.181488,
+    73.605675,
+    null,
+    94.751526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    87.294479,
+    91.598038,
+    89.824402,
+    null,
+    93.574036
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam P",
+    "2 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam P",
+    "2000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    66.479919,
+    66.298805,
+    91.701973,
+    null,
+    95.191109
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "250",
+    "G1)",
+    "sadece teneke kutuda enerjisi azaltılmış veya şeker ilavesiz aromalandırılmış sprey krem şanti"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "250",
+    "G1)",
+    "sadece teneke kutuda enerjisi azaltılmış veya şeker ilavesiz aromalandırılmış sprey krem şanti"
+   ],
+   "min_guven": [
+    null,
+    68.302803,
+    90.644173,
+    96.769707,
+    52.13377,
+    91.129501
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

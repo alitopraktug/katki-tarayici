@@ -1,0 +1,320 @@
+{
+ "sayfa": 107,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimim miller (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.359558,
+    92.428474,
+    92.944534,
+    44.828968,
+    96.594223,
+    90.173355
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.266991,
+    91.280357,
+    96.900162,
+    null,
+    96.038979
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    89.997307,
+    92.219788,
+    96.336365,
+    53.689766,
+    95.975471
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.154907,
+    91.368904,
+    96.634209,
+    null,
+    96.164375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar, aroma"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar, aroma"
+   ],
+   "min_guven": [
+    null,
+    89.104126,
+    89.994377,
+    96.957642,
+    null,
+    75.505447
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "(11)b (49) (50)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.238716,
+    88.374878,
+    81.808418,
+    68.336227,
+    96.349754
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "500 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "500 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.236031,
+    91.726501,
+    94.116104,
+    null,
+    96.222542
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    93.185783,
+    92.49823,
+    95.601524,
+    null,
+    95.77536
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "t uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birli",
+    "te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.746002,
+    95.616966,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin to",
+    "iami iin ii u mita",
+    "ar serbest asit olara",
+    "ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin to",
+    "(amı için geçerlidir ve bu mikta",
+    "ar serbest asit olara",
+    "ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.434967,
+    36.874634,
+    96.180016,
+    95.64296
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri v",
+    "a satam i aa",
+    "ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri v",
+    "ya (b) Aspartam eşdeğeri olaral",
+    "ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.790394,
+    83.913803,
+    96.530304,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için mak kullanım miktarlarına göre belirleni:",
+    "mum uanm mitai, unun",
+    "1a bileşenleri olan A",
+    "partam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için mak kullanım miktarlarına göre belirleni:",
+    "mum kullanım miktarı, bunun ;",
+    "1a bileşenleri olan A",
+    "partam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    17.296249,
+    81.724457,
+    90.860107,
+    87.841316
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

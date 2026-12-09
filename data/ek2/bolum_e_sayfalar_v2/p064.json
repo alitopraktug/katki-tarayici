@@ -1,0 +1,424 @@
+{
+ "sayfa": 64,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-bdu",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.567245,
+    91.301712,
+    94.751877,
+    89.138084,
+    96.523964,
+    89.100861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "min_guven": [
+    null,
+    92.923759,
+    90.174232,
+    96.672447,
+    96.248581,
+    91.643448
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "5",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "5",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "min_guven": [
+    null,
+    92.064758,
+    91.322548,
+    94.386131,
+    96.275749,
+    91.47995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "5",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "5",
+    "(61)",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "min_guven": [
+    null,
+    11.264351,
+    90.71389,
+    90.946609,
+    96.207985,
+    91.753929
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "10",
+    "",
+    "sadece clotted cream"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 234",
+    "Nisin",
+    "10",
+    "",
+    "sadece clotted cream"
+   ],
+   "min_guven": [
+    null,
+    89.423668,
+    91.175819,
+    96.494797,
+    null,
+    89.284561
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1) (4)",
+    "sadece sterilize, pastörize, UHT krema ve çırpılmış krema on ,"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1) (4)",
+    "sadece sterilize, pastörize, UHT krema ve çırpılmış krema on ,"
+   ],
+   "min_guven": [
+    null,
+    93.039795,
+    91.613129,
+    85.225594,
+    12.728584,
+    21.540649
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ galiseriler estörlerim",
+    "5 000",
+    "(1)",
+    "sadece sterilize krema ve yağı azaltılmış sterilize krema"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ galiseriler estörlerim",
+    "5 000",
+    "(1)",
+    "sadece sterilize krema ve yağı azaltılmış sterilize krema"
+   ],
+   "min_guven": [
+    null,
+    91.80983,
+    0,
+    88.195099,
+    83.905457,
+    96.399895
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birli!",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birli!",
+    ": kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.264671,
+    92.162735,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinden ifa",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinden ifa",
+    "edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.352936,
+    47.961395,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup Hİ'teki",
+    "miniiitin tam",
+    "iktarı, Grup Il içir",
+    "kelirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup Hİ'teki",
+    "»nklendiricilerin toplam",
+    "iktarı, Grup Il içir",
+    "kelirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    11.950912,
+    44.481659,
+    11.299553,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7",
+    "eir ve peir ur",
+    "leri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7",
+    "Peynir ve peynir ürü",
+    "leri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.916252,
+    96.004082,
+    96.173759,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.1",
+    "guairIai 1",
+    "ynirler (kategori 16 kapsamındaki ürünler",
+    "ai",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7.1",
+    "Olgunlaştırılmamış |",
+    "ynirler (kategori 16 kapsamındaki ürünler",
+    "ariç)",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.703575,
+    91.63382,
+    87.02243,
+    87.02243,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece yumuşak taze peynirler, mozzarella hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece yumuşak taze peynirler, mozzarella hariç"
+   ],
+   "min_guven": [
+    null,
+    74.789551,
+    96.330238,
+    null,
+    null,
+    95.986252
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "d landırıl Igunlaştırıl! ir sadece aromalandırılmış olgunlaştırılmamış peynirler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup ll p",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "f ti guantum satis",
+    "",
+    "d landırıl Igunlaştırıl! ir sadece aromalandırılmış olgunlaştırılmamış peynirler"
+   ],
+   "min_guven": [
+    null,
+    52.07386,
+    62.815254,
+    0,
+    null,
+    48.462746
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar 1 belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış peynirler i"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup Hİ",
+    "Birlikte kullanımlarında maksimum miktar 1 belirlenmiş olan gıda renklendiricileri",
+    "150",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış peynirler i"
+   ],
+   "min_guven": [
+    null,
+    34.590912,
+    48.276463,
+    96.533134,
+    null,
+    40.261494
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1502)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1502)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.957321,
+    92.160896,
+    92.64045,
+    24.716408,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,424 @@
+{
+ "sayfa": 250,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m4 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksim milan (me/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.021027,
+    92.042854,
+    95.761009,
+    0,
+    96.497246,
+    89.827339
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "330",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "330",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.53614,
+    91.407669,
+    96.515167,
+    86.164543,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    71.052704,
+    90.472313,
+    96.988235,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "450",
+    "(1 1)a (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "450",
+    "(1 1)a (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.026482,
+    92.253166,
+    96.576141,
+    31.154243,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Adyvantam",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Adyvantam",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.099236,
+    35.247566,
+    96.552147,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1201",
+    "Polivinilpirolidon",
+    "uantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1201",
+    "Polivinilpirolidon",
+    "guantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalarda"
+   ],
+   "min_guven": [
+    null,
+    92.093163,
+    91.880234,
+    83.362473,
+    null,
+    95.491547
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(VD): Katkı maddeleri tek başına veya",
+    "itit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(VD): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.718967,
+    62.553719,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "tami iin tii",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "- toplamı için geçerlidir ve",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.649147,
+    39.946106,
+    59.628235,
+    95.993835
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsinde",
+    "- ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.055748,
+    22.262993,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): — Limitler (a) Asesülfam K eşdeğe",
+    "i a satam",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(11): — Limitler (a) Asesülfam K eşdeğe",
+    "| veya (b) Aspartam eşdeğe",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.84724,
+    87.260651,
+    96.40287,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için1 kullanım miktarlarına göre belir",
+    "asimum uianm mitai, mi.",
+    "yunun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için1 kullanım miktarlarına göre belir",
+    "aksimum kullanım miktarı, nir.",
+    "yunun ana bileşenleri o",
+    "n Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    10.849182,
+    91.934814,
+    13.630135,
+    73.704437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'ninm",
+    "taai, sattam ssi,",
+    "n tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'ninm",
+    "starları, Aspartam- Asesülfi",
+    "n tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    81.992912,
+    52.669327,
+    88.740944,
+    91.341904
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları :",
+    "ist asit insinn ia",
+    "ir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları :",
+    "rbest asit cinsinden ifade e",
+    "ir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.314857,
+    63.222233,
+    61.787819,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları:",
+    "itst imi insinn ia",
+    "lilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları:",
+    ":rbest imid cinsinden ifade",
+    "lilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    54.925301,
+    76.016983,
+    71.755013,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade «",
+    "ii,",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade «",
+    "|lilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.454502,
+    44.624367,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): E 104, E 110, E 124 ve Grup İİİ",
+    "i tnniiitin ta",
+    "miktarı, Grup HI için",
+    "2lirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): E 104, E 110, E 124 ve Grup İİİ",
+    "eki renklendiricilerin toplar",
+    "miktarı, Grup HI için",
+    "2lirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.796955,
+    78.385132,
+    71.596375,
+    77.894424
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

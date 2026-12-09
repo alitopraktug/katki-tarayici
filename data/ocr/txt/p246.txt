@@ -1,0 +1,37 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+m Doğuştan itibaren kullanılabilen, gastro-intestinal bozukluk
+
+E 440 Pektinler 16 000 | durumlarında kullanılan ürünlerde
+
+Sodyum karboksi metil selüloz, Selüloz 10 000 Doğuştan itibaren kullanılabilen, metabolik bozuklukların diyet
+
+gam yönetimine yönelik üretilen ürünlerde
+
+YER A KALALIRTASI Doğuştan itibaren kullanılabilen özel diyetlerde, özellikle
+
+E471 Yağ asitlerinin mono- ve digliseritleri ses | proteinden yoksun diyetler için
+
+Yağ asitlerinin mono- ve digliseritlerinin Doğuştan itibaren kullanılabilen, sadece toz formunda satılan
+E 472c GRU aci ; 7 500
+
+sitrik asit esterleri gıdalarda
+
+Yağ asitlerinin mono- ve digliseritlerinin Doğuştan itibaren kullanılabilen, sadece sıvı formda satılan
+E 472c TL ai . 9 000
+
+sitrik asit esterleri gıdalarda
+E 473 Yağ asitlerinin sukroz esterleri ize || sadece hidrolize protein, peptid veya aminoasit içeren ürünlerde
+E 500 Sodyum karbonatar MEZ
+E 501 Potasyum karbonatlar | gazanan satis | sadece kabartıcı olarak
+E 507 Hidroklorik asit ananın sasis | sadece kabartıcı olarak
+E 524 Sodyum hidroksit rantı sasi OP | sadece pH ayarlaması için
+E 525 Potasyum hidroksit antim satis | sadece pH ayarlaması için
+E 526 Kalsiyum hidroksit guantüm satis sadece pH ayarlaması için
+E 1450 Nişasta sodyum oktenil suksinat 20 000 sadece bebek formüllerinde ve devam formüllerinde
+
+(DD: Katkı maddeleri tek başına veya birlikte kullanılabilir.
+
+(4): Maksimum miktar P>05 cinsinden ifade edilir.
+
+(20): E339, E340 ve E 341 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir.

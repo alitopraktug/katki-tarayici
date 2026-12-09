@@ -1,0 +1,305 @@
+{
+ "sayfa": 132,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar .",
+    "NER Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/ veya me/kg)",
+    "Dipnotlar .",
+    "NER Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    91.394218,
+    95.366371,
+    33.32209,
+    27.729462,
+    26.185974
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E951",
+    "Aspartam",
+    "6 000",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "6 000",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    82.208099,
+    96.559097,
+    95.938622,
+    null,
+    96.088364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "3 000",
+    "(52)",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "3 000",
+    "(52)",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    92.99511,
+    92.810814,
+    88.75531,
+    96.894051,
+    96.483757
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "2 400",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "2400",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.309586,
+    91.499664,
+    79.782333,
+    null,
+    96.25705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "400",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "400",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.237663,
+    92.136604,
+    96.601486,
+    null,
+    96.042633
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "2000",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "2000",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    87.372696,
+    93.06179,
+    79.105835,
+    89.416092,
+    95.95652
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "200",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "200",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.149399,
+    87.640106,
+    92.159279,
+    null,
+    95.851433
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler ve yoğun aromalandırılmış boğaz pastilleri, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler ve yoğun aromalandırılmış boğaz pastilleri, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.283684,
+    90.145378,
+    96.953506,
+    null,
+    88.939819
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2 500",
+    "(11)a (49) (50)",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2 500",
+    "(11)a (49) (50)",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    93.153816,
+    91.878708,
+    84.273636,
+    85.446838,
+    96.303528
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "60",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "60",
+    "",
+    "sadece şeker ilavesiz nefes tazeleyici mikro şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.98233,
+    91.18866,
+    96.431557,
+    null,
+    94.997391
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95i",
+    "Aspartam",
+    "2000",
+    "",
+    "sadece şeker ilavesiz. yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E95İ",
+    "Aspartam",
+    "2000",
+    "",
+    "sadece şeker ilavesiz. yoğun aromalandırılmış ferahlatıcı boğaz pastilleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    24.492821,
+    96.71344,
+    60.022438,
+    null,
+    90.575638
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

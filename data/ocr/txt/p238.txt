@@ -1,0 +1,25 @@
+BE arneka ” HE
+(77 E407,E410 ve E 412 kodlu gida katkı maddelerinin birden fazlası bir gıdaya ilave edilirse, bu katkı maddelerinin herbiri için izin verilen maksimum
+miktar, gıdaya eklenen diğer katkı maddelerinin miktarı kadar oransal olarak azaltılır.
+(43): E331 ve E 332 kodlu gida katkı maddelerinin Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin
+Yerini Alan Gıdalar Yönetmeliği, Türk Gıda Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek
+Gıdaları Tebliği'nde belirlenen miktarlarla uyumlu olarak, tek başına veya birlikte kullanılmasına izin verilir.
+(44): Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda
+il
+Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla
+uyumlu olarak kullanılır.
+13.1.3 . Bebek ve Küçük Çocuk Ek Gıdaları
+E 170 Kalsiyum karbonat uantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+yu gi gidalar, sadece pH ayarlaması için
+E 260 Asetik asit uantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+Ki gıdalar, sadece pH ayarlaması için
+E 261 Potasyum asetatlar uantum satis sadece işlenmiş tahil bazlı ek gıdalar ve tahıl bazlı olmayan ek
+T gidalar, sadece pH ayarlaması için
+E 262 Sodyum asetatlar guantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+gidalar, sadece pH ayarlaması için
+E 263 Kalsiyum asetat uantum satis sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+d gıdalar, sadece pH ayarlaması için
+E 270 Laktik asit uantum satis sadece işlenmiş tahıl bazlı ek gidalar ve tahıl bazlı olmayan ek
+Ki gidalar, sadece pH ayarlaması için, L(4)-formu sadece
+E 296 Malik asi , sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek
+alik asit guantum satis ımı gidalar, sadece pH ayarlaması için, L(4)-formu sadece

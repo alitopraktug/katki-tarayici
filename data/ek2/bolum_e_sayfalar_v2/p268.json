@@ -1,0 +1,190 @@
+{
+ "sayfa": 268,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.005219,
+    92.333061,
+    95.766792,
+    63.986542,
+    96.459984,
+    90.053612
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "70",
+    "(1) (60)",
+    "sadece alkolsüz bira veya alkol miktarı hacmen 41,2'yi geçmeyen bira; “Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 06'dan az) *Obergâriges Einfachbier hariç'; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tini kahverengi biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "70",
+    "(1) (60)",
+    "sadece alkolsüz bira veya alkol miktarı hacmen 41,2'yi geçmeyen bira; “Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 06'dan az) *Obergâriges Einfachbier hariç'; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tini kahverengi biralar"
+   ],
+   "min_guven": [
+    null,
+    89.549362,
+    92.000496,
+    96.358177,
+    77.073486,
+    19.401939
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece alkolsüz bira veya alkol miktarı hacmen 61,2'yi geçmeyen bira; *Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 9206'dan az)'Obergâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tibi kâhverengi biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    "sadece alkolsüz bira veya alkol miktarı hacmen 61,2'yi geçmeyen bira; *Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 9206'dan az)'Obergâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tibi kâhverengi biralar"
+   ],
+   "min_guven": [
+    null,
+    91.058228,
+    90.012299,
+    96.325768,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(11)a (49) (50)",
+    "sadece alkolsüz bira veya alkol miktarı hacmen *61,2'yi geçmeyen bira; *Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 9066'dan az)*Obergüâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tipi kahverengi biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "' 350",
+    "(11)a (49) (50)",
+    "sadece alkolsüz bira veya alkol miktarı hacmen *61,2'yi geçmeyen bira; *Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği 9066'dan az)*Obergüâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tipi kahverengi biralar"
+   ],
+   "min_guven": [
+    null,
+    91.299355,
+    91.253021,
+    29.281143,
+    80.815475,
+    20.020538
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece alkolsüz bira veya alkol miktarı hacmen *61,2'yi geçmeyen bira; “Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği *A6'dan az)*Obergâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tipi kahverengi biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "6",
+    "",
+    "sadece alkolsüz bira veya alkol miktarı hacmen *61,2'yi geçmeyen bira; “Biğre de table/Tafelbier/Table beer'(orijinal malt içeriği *A6'dan az)*Obergâriges Einfachbier hariç”; Asitliği NaOH cinsinden minimum 30 milieşdeğere eşit olan biralar; *oud bruin'tipi kahverengi biralar"
+   ],
+   "min_guven": [
+    null,
+    90.712097,
+    92.270195,
+    95.921722,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "25",
+    "(52)",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "25",
+    "(52)",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    93.163933,
+    91.400558,
+    96.951271,
+    96.401047,
+    96.276436
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "25",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "25",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    79.152306,
+    96.695671,
+    96.472733,
+    null,
+    96.524582
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

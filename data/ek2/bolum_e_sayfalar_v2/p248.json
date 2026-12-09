@@ -1,0 +1,398 @@
+{
+ "sayfa": 248,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita mi a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/i veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.428276,
+    92.518837,
+    94.723572,
+    0,
+    95.784767,
+    90.862289
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin GAL Lei . sitrik asit esterleri",
+    "7 500",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece toz formunda satılan gıdalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin GAL Lei . sitrik asit esterleri",
+    "7 500",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece toz formunda satılan gıdalarda"
+   ],
+   "min_guven": [
+    null,
+    87.121971,
+    0,
+    92.976891,
+    null,
+    26.449005
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 4720",
+    "Yağ asitlerinin mono- ve digliseritlerinin ÜŞL e : sitrik asit esterleri .",
+    "9 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece sıvı formda satılan gidalarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinin ÜŞL e : sitrik asit esterleri .",
+    "9 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, sadece sıvı formda satılan gidalarda"
+   ],
+   "min_guven": [
+    null,
+    85.324875,
+    0,
+    79.808876,
+    null,
+    90.147446
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "",
+    "sadece hidrolize protein, peptid veya aminoasit içeren ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "",
+    "sadece hidrolize protein, peptid veya aminoasit içeren ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    91.844086,
+    96.305252,
+    96.33609,
+    null,
+    93.420715
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "20 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "20 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.243713,
+    92.324699,
+    85.28286,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "13.2",
+    "r Gida d",
+    "isi Özel Tıbbi Amaçlı Diyet Gıdalar Tet",
+    "in tanimanan t",
+    "bi amaçlı diyet gıdal:",
+    "—((13.1.4) numaralı kategoride belirtilenler hariç)"
+   ],
+   "hucreler_ham": [
+    "15.2",
+    "Türk Gıda Kod",
+    "isi Özel Tıbbi Amaçlı Diyet Gıdalar Tet",
+    "ği'nde tanımlanan özel t",
+    "bi amaçlı diyet gıdal:",
+    "—((13.1.4) numaralı kategoride belirtilenler hariç)"
+   ],
+   "min_guven": [
+    89.37043,
+    69.085907,
+    36.663265,
+    71.119125,
+    39.920521,
+    49.994259
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "u aegride bu",
+    "nan ürünler, ilgili gıda kategorilerinde izi",
+    "tin at maini",
+    "içerebilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Bu kategoride br",
+    "nan ürünler, ilgili gıda kategorilerinde izi",
+    "verilen katkı maddelerini «",
+    "içerebilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.449814,
+    76.228241,
+    17.394325,
+    66.737244,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    86.233925,
+    96.377449,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup Il",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    78.813309,
+    82.835022,
+    85.322968,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "50",
+    "(88) |",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "50",
+    "(88) |",
+    ""
+   ],
+   "min_guven": [
+    null,
+    73.078247,
+    91.914047,
+    96.8312,
+    42.093605,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    94.030533,
+    92.479942,
+    88.831223,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.107353,
+    92.247635,
+    96.033295,
+    95.994972,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.497498,
+    91.568596,
+    96.492447,
+    96.40789,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponzo 4R, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponzo 4R, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    87.371666,
+    87.135971,
+    96.354874,
+    91.933617,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.408829,
+    91.82,
+    96.130959,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

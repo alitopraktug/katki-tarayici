@@ -1,0 +1,467 @@
+{
+ "sayfa": 297,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ", Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar :",
+    "e Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ", Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar :",
+    "e Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    75.362549,
+    92.778267,
+    96.013092,
+    63.866829,
+    24.368141,
+    3.022385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içinr kullanım miktarlarına göre belir.",
+    "isimum uianm mitai, ni",
+    "nun ana bileşenleri o",
+    "ın Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içinr kullanım miktarlarına göre belir.",
+    "ıksimum kullanım miktarı, & nir",
+    "nun ana bileşenleri o",
+    "ın Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    41.366936,
+    28.091293,
+    67.727341,
+    89.622017
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin m:",
+    "taa, satam ssia",
+    "tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin m:",
+    "tarları, Aspartam- Asesülfar",
+    "tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    61.568981,
+    91.603584,
+    93.135437,
+    7.550133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları «",
+    "tst imi insinn ia",
+    "lir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları «",
+    "rbest imid cinsinden ifade &",
+    "lir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    27.666534,
+    90.934624,
+    93.539658,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asi",
+    "sinsinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asi",
+    ">insinden",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    57.530212,
+    89.82135,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade e",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade e",
+    "ilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    42.586853,
+    90.441063,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(71): — Tüm alüminyum laklardan gelen",
+    "minum iin masimum n",
+    "ktar 30mg/kg'dır.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(71): — Tüm alüminyum laklardan gelen",
+    "lüminyum için maksimum n",
+    "ktar 30mg/kg'dır.",
+    ""
+   ],
+   "dipnot_wl": "30,",
+   "min_guven": [
+    null,
+    null,
+    47.621803,
+    88.527115,
+    70.246353,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 1: belirlenir, fakat bu miktar Anattc",
+    "ii9 natt nisin ii sisin a natt nisin",
+    ":te eklendiğinde; dah çin ayrı ayrı belirleri",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 1: belirlenir, fakat bu miktar Anattc",
+    ")blii) ÇAnatto norbiksin) birl »iksin veya Anatto norbiksin",
+    ":te eklendiğinde; dah çin ayrı ayrı belirleri",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    64.815872,
+    4.78981,
+    32.978088,
+    94.968864
+   ]
+  },
+  {
+   "hucreler": [
+    "15.2",
+    "ei er abi",
+    "ddu meyveler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "15.2",
+    "İşlenmiş sert kabı",
+    "ddu meyveler",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.027306,
+    89.475662,
+    48.307053,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    32.105919,
+    96.495743,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    72.400558,
+    50.651188,
+    80.379898,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    "sadece tuzlu/baharatlı/çeşnili kaplanmış sert kabuklu meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    "sadece tuzlu/baharatlı/çeşnili kaplanmış sert kabuklu meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    72.376282,
+    89.828293,
+    96.721916,
+    null,
+    88.676079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    33.12999,
+    91.580162,
+    96.500694,
+    96.525848,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    0,
+    85.450783,
+    96.413177,
+    95.043228,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.389297,
+    91.37281,
+    96.100456,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202 214-219",
+    "pBidroksibenacallar m sorbat;",
+    "1 000",
+    "(1)(2) (5)",
+    "sadece kaplanmış sert kabuklu meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "aslş",
+    "pBidroksibenacallar m sorbat;",
+    "1 000",
+    "(1)(2) (5)",
+    "sadece kaplanmış sert kabuklu meyveler"
+   ],
+   "dipnot_wl": "0) (2) 6)",
+   "min_guven": [
+    null,
+    0,
+    0,
+    67.08905,
+    0,
+    95.695259
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece marine edilmiş sert kabuklu meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece marine edilmiş sert kabuklu meyveler"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.025284,
+    91.561302,
+    76.268188,
+    95.757889,
+    95.419716
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

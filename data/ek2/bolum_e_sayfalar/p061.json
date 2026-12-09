@@ -1,0 +1,494 @@
+{
+ "sayfa": 61,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Kay ve mağ iLe",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    76.622719,
+    92.809799,
+    94.674454,
+    10.18602,
+    96.169655,
+    90.298058
+   ]
+  },
+  {
+   "hucreler": [
+    "01.5",
+    "r Gida dei",
+    "ılaştırılmış Süt ve Süttozu Tebliği'nde tanın",
+    "inan uatimi s",
+    "t ve süttozu",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.5",
+    "Türk Gıda Kodeksi Ko",
+    "ılaştırılmış Süt ve Süttozu Tebliği'nde tanın",
+    "1nan koyulaştırılmış s",
+    "t ve süttozu",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.19529,
+    88.125023,
+    78.205353,
+    83.819832,
+    93.153862,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup",
+    "Ouantum satis prensibine Böre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "aromalandırılmamış ürünler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine Böre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "aromalandırılmamış ürünler hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    43.568314,
+    16.222824,
+    82.610199,
+    null,
+    90.377419
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.128899,
+    65.452583,
+    81.385078,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.17334,
+    91.729088,
+    86.656586,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 304",
+    "Askorbik asidin yağ asidi esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.155663,
+    96.235443,
+    88.367912,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)",
+    "sadece otomatik satış makineleri için kullanılan süttozu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1)",
+    "sadece otomatik satış makineleri için kullanılan süttozu"
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    92.516335,
+    91.697647,
+    96.6772,
+    91.336624,
+    96.233253
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.205544,
+    92.387665,
+    88.929817,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guahtüm satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.113983,
+    91.51651,
+    66.240067,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantüm satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.002052,
+    91.409561,
+    44.998737,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Heran asit — fosfatlar — di, tri. ve",
+    "1000",
+    "(1) (4)",
+    "sadece kuru madde içeriği 9628'den az olan koyulaştırılmış süt"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Heran asit — fosfatlar — di, tri. ve",
+    "1000",
+    "(1) (4)",
+    "sadece kuru madde içeriği 9628'den az olan koyulaştırılmış süt"
+   ],
+   "dipnot_wl": "((4)",
+   "min_guven": [
+    null,
+    91.306831,
+    31.890686,
+    64.555748,
+    23.073082,
+    84.232216
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "5 oaferik asit — fosfatlar — di-, tri- ve",
+    "1500",
+    "(1)(4)",
+    "sadece kuru madde içeriği 4628'den fazla olan koyulaştırılmış süt"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "5 oaferik asit — fosfatlar — di-, tri- ve",
+    "1 500",
+    "(1)(4)",
+    "sadece kuru madde içeriği 4628'den fazla olan koyulaştırılmış süt"
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    92.435699,
+    0,
+    76.380539,
+    64.620354,
+    64.667755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifosfatlar — fosfatlar — di-, tri- ve",
+    "2 500",
+    "(1) (4)",
+    "sadece süttozu ve yağsız süttozu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolifosfatlar — fosfatlar — di-, tri- ve",
+    "2 500",
+    "(1) (4)",
+    "sadece süttozu ve yağsız süttozu"
+   ],
+   "dipnot_wl": "4)",
+   "min_guven": [
+    null,
+    92.412552,
+    0,
+    86.314926,
+    0,
+    52.114571
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    "sadece otomatik satış makineleri için kullanılan süttozu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    "sadece otomatik satış makineleri için kullanılan süttozu"
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    93.087006,
+    96.564117,
+    96.480431,
+    79.887024,
+    96.201019
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "30",
+    "(46)",
+    "sadece dondurma üretimi için kullanılan süttozu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "30",
+    "(46)",
+    "sadece dondurma üretimi için kullanılan süttozu"
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    93.149704,
+    96.169754,
+    96.882996,
+    96.236382,
+    96.137238
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.823105,
+    91.222069,
+    81.171318,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500(ii)",
+    "Sodyum hidrojen karbonat",
+    "uantum stis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E S00(ii)",
+    "Sodyum hidrojen karbonat",
+    "guantum sâlis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    55.2043,
+    92.356888,
+    19.011246,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501(i)",
+    "Potasyum hidrojen karbonat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501(ii)",
+    "Potasyum hidrojen karbonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    55.145191,
+    96.115128,
+    80.63488,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

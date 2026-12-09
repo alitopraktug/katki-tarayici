@@ -1,0 +1,278 @@
+{
+ "sayfa": 310,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.455223,
+    91.721039,
+    95.483047,
+    35.701332,
+    96.157356,
+    90.06926
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(69): Tüm alüminyum laklardan gelen",
+    "lüminyum için maksimum m",
+    "ktar 150 mg/kg'dir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.438507,
+    92.136566,
+    80.978149,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(91): — Maksimum miktar, 200 ml suyla",
+    "şözüldükten sonra tüketime İ",
+    "ızır olan çözünmüş ta",
+    ":viye edici gıdalara uygulanır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    76.187042,
+    54.202835,
+    91.234505,
+    53.218246
+   ]
+  },
+  {
+   "hucreler": [
+    "17.2",
+    "Sıvı formdaki tak",
+    "yiye edici gıdalar, bebek ve küçük çocuk",
+    "ar için kullanılan takviye el",
+    "ici gıdalar hariç",
+    ""
+   ],
+   "min_guven": [
+    94.837776,
+    93.120415,
+    80.414413,
+    41.472687,
+    94.25441,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.061264,
+    96.541985,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    57.268875,
+    73.171738,
+    70.369156,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 11",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(69)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    28.84687,
+    76.519943,
+    79.514633,
+    96.884033,
+    95.742805
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    95.932487,
+    91.082314,
+    96.414185,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.964081,
+    90.869537,
+    90.031845,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    68.624992,
+    92.340256,
+    96.901505,
+    93.946533,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    35.508713,
+    89.547791,
+    93.429153,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    ". Ponceau 4R, Koşineal Red A",
+    "10",
+    "(6D) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    34.613754,
+    22.883369,
+    96.791527,
+    87.37471,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.170029,
+    89.399979,
+    96.494743,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "P 200-213",
+    "Kealblr — sorbatlar; Benzoik asit —",
+    "2 000",
+    "(1)(2)",
+    "şurup formundaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    49.846504,
+    0,
+    81.538986,
+    86.391876,
+    89.045273
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "B 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "400",
+    "0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    78.702438,
+    92.075485,
+    96.69696,
+    67.329529,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

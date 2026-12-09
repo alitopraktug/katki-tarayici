@@ -1,0 +1,110 @@
+{
+ "sayfa": 244,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar veya mp/kg)"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar veya mp/kg)"
+   ],
+   "min_guven": [
+    96.489914,
+    92.153572,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2l)p E410,E412, E414, E415 ve E 440 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2l)p E410,E412, E414, E415 ve E 440 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    4.854233
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(22): E47I, E 4729, E 472b ve E 472c adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(22): E47I, E 4729, E 472b ve E 472c adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(23): E400, E 401, E 402 ve E 404 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(23): E400, E 401, E 402 ve E 404 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.678398
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(42): Kalıntı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(42): Kalıntı olarak"
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.205437
+   ]
+  },
+  {
+   "hucreler": [
+    "13.14",
+    "Türk Gıda Kode",
+    "si Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller"
+   ],
+   "hucreler_ham": [
+    "13.14",
+    "Türk Gıda Kode",
+    "si Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller"
+   ],
+   "min_guven": [
+    78.415962,
+    92.912613,
+    90.51609
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,398 @@
+{
+ "sayfa": 240,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita ma a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksim mika (mel",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.896721,
+    91.935181,
+    95.297066,
+    2.718979,
+    96.55938,
+    85.000732
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    "Ya Tadene HE ayadlaman çin a Ye tahıl bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    "Ya Tadene HE ayadlaman çin a Ye tahıl bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    92.503349,
+    89.842896,
+    86.693169,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    "Gel, O e TE ayadlaman ada ve tahıl bazlı olmayan ck"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    "Gel, O e TE ayadlaman ada ve tahıl bazlı olmayan ck"
+   ],
+   "min_guven": [
+    null,
+    93.202103,
+    92.224541,
+    90.532379,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    "Salar, Sade Yaaa ya e Bidalar ve tahıl bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    "Salar, Sade Yaaa ya e Bidalar ve tahıl bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    93.245102,
+    91.070114,
+    90.703392,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    "Ya Tar Sadene Ya ayarlama aşın ye tahıl bazlı olmayan ek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    "Ya Tar Sadene Ya ayarlama aşın ye tahıl bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    78.191452,
+    85.206215,
+    88.236305,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "5 000",
+    "(42)",
+    "Sah bazlı olmayan aça Kisküviler ve gevrekler/peksimetler ve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "5 000",
+    "(42)",
+    "Sah bazlı olmayan aça Kisküviler ve gevrekler/peksimetler ve"
+   ],
+   "min_guven": [
+    null,
+    90.428162,
+    29.011719,
+    73.861572,
+    96.383682,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "5 000",
+    "(42)",
+    "Bi bazlı olmayan kn Bisküviler ve gevrekler/peksimetler ve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "5 000",
+    "(42)",
+    "Bi bazlı olmayan kn Bisküviler ve gevrekler/peksimetler ve"
+   ],
+   "min_guven": [
+    null,
+    92.802757,
+    90.546692,
+    62.526192,
+    96.737297,
+    19.047379
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "5 000",
+    "(42)",
+    "Komple dilen arda iler ve gevrekler/peksimetler ve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "5 000",
+    "(42)",
+    "Komple dilen arda iler ve gevrekler/peksimetler ve"
+   ],
+   "min_guven": [
+    null,
+    73.70256,
+    91.327667,
+    62.680367,
+    96.616882,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "1000",
+    "(4)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E338",
+    "Fosforik asit",
+    "1000",
+    "(4)",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    86.220314,
+    96.383118,
+    93.018631,
+    96.284325,
+    86.765121
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "min_guven": [
+    null,
+    91.475533,
+    96.23674,
+    90.065628,
+    96.524872,
+    96.248642
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "min_guven": [
+    null,
+    93.122017,
+    96.277145,
+    62.91386,
+    85.233276,
+    96.450752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E341",
+    "Kalsiyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E341",
+    "Kalsiyum fosfatlar",
+    "1000",
+    "(4) (20)",
+    "sadece tahıllar"
+   ],
+   "min_guven": [
+    null,
+    91.401108,
+    96.747871,
+    72.404739,
+    95.330009,
+    94.106819
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 341",
+    "Kalsiyum fosfatlar",
+    "1000",
+    "(4)",
+    "sadece meyve bazlı tatlılarda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E341",
+    "Kalsiyum fosfatlar",
+    "1000",
+    "(4)",
+    "sadece meyve bazlı tatlılarda"
+   ],
+   "min_guven": [
+    null,
+    89.495758,
+    96.20446,
+    78.219131,
+    93.566971,
+    96.323341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E354",
+    "Kalsiyum tartarat",
+    "5 000",
+    "(42)",
+    "sadece L(4)-formu; sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 354",
+    "Kalsiyum tartarat",
+    "5 000",
+    "(42)",
+    "sadece L(4)-formu; sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "min_guven": [
+    null,
+    91.621025,
+    92.676056,
+    88.773224,
+    96.68309,
+    66.676956
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 400",
+    "Aljinik asit",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 400",
+    "Aljinik asit",
+    "500",
+    "(23)",
+    "sadece tatlılar ve pudingler"
+   ],
+   "min_guven": [
+    null,
+    93.18148,
+    91.52269,
+    96.599792,
+    96.744209,
+    91.268616
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

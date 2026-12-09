@@ -1,0 +1,372 @@
+{
+ "sayfa": 295,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan efkan (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.389717,
+    90.704094,
+    95.074211,
+    0.990479,
+    96.432892,
+    89.9636
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(41) (46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.999481,
+    96.258087,
+    95.950417,
+    93.301834,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "3 000",
+    "",
+    "sadece tahıl-ve patates-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "3 000",
+    "",
+    "sadece tahıl-ve patates-bazlı atıştırmalıklar"
+   ],
+   "min_guven": [
+    null,
+    91.340965,
+    84.160172,
+    84.818222,
+    null,
+    41.897133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 416",
+    "Karaya gam",
+    "5 000",
+    "",
+    "sadece tahil-ve patates-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gam",
+    "5 000",
+    "",
+    "sadece tahil-ve patates-bazlı atıştırmalıklar"
+   ],
+   "min_guven": [
+    null,
+    90.543732,
+    96.46357,
+    75.955704,
+    null,
+    50.946861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol -2-laktilatlar",
+    "2000",
+    "(DD)",
+    "sadece tahıl-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol -2-laktilatlar",
+    "2000",
+    "(DD)",
+    "sadece tahıl-bazlı atıştırmalıklar"
+   ],
+   "min_guven": [
+    null,
+    93.138374,
+    91.699059,
+    71.634453,
+    45.435577,
+    87.892426
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(1D)",
+    "sadece tahil-ve patates-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(1D)",
+    "sadece tahil-ve patates-bazlı atıştırmalıklar"
+   ],
+   "min_guven": [
+    null,
+    92.750526,
+    87.600052,
+    89.21302,
+    8.802757,
+    51.403561
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E$901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    38.140724,
+    96.442871,
+    89.546158,
+    null,
+    96.342339
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.120384,
+    92.204231,
+    91.214462,
+    null,
+    96.486465
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.149277,
+    92.708496,
+    96.644531,
+    null,
+    96.12928
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.109512,
+    92.19487,
+    82.077225,
+    null,
+    96.437851
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.513527,
+    91.36351,
+    96.010048,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E951",
+    "Aspartam",
+    "500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    73.794861,
+    96.173256,
+    95.670181,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalin ye sodyum, potasyum ve",
+    "100",
+    "(52)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalin ye sodyum, potasyum ve",
+    "100",
+    "(52)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.411324,
+    23.491776,
+    96.780396,
+    96.254387,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.031708,
+    91.459152,
+    95.561584,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

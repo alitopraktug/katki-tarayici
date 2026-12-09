@@ -1,0 +1,224 @@
+{
+ "sayfa": 259,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Tikay (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.86261,
+    91.278915,
+    96.242897,
+    0,
+    95.575768,
+    88.170715
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "300",
+    "(1) (2)",
+    "süt bazlı içecekler hariç"
+   ],
+   "min_guven": [
+    null,
+    92.725578,
+    91.828819,
+    97.003029,
+    15.962723,
+    95.998375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "150",
+    "(1) (2)",
+    "süt bazlı içecekler hariç"
+   ],
+   "min_guven": [
+    null,
+    91.57605,
+    91.543045,
+    96.799835,
+    0,
+    96.281548
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "ALLürtetoksil a sültler ALALGİ lit .",
+    "20",
+    "6)",
+    "sadece meyve suyu içeren aromalandırılmış alkolsüz içeceklerin konsantrelerinden taşınma prensibi ile gelen"
+   ],
+   "min_guven": [
+    null,
+    92.11232,
+    0,
+    96.601204,
+    60.157608,
+    91.389038
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler Hlefine ina; N",
+    "50",
+    "(3)",
+    "sadece en az 235 g/l glukoz şurubu içeren aromalandırılmış alkolsüz içecekler"
+   ],
+   "min_guven": [
+    null,
+    92.31736,
+    0,
+    87.694542,
+    95.796417,
+    77.994568
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "350",
+    "6)",
+    "sadece meyve suyu bazlı ve en az Y02,5 arpa (arpa suyu) içeren konsantreler"
+   ],
+   "min_guven": [
+    null,
+    92.255974,
+    79.048721,
+    93.790672,
+    73.69519,
+    39.316921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "250",
+    "6G)",
+    "sadece meyve suyu bazlı veya meyve parçacıklı diğer konsantreler; capile, groselha"
+   ],
+   "min_guven": [
+    null,
+    93.072655,
+    92.701027,
+    96.963326,
+    69.110031,
+    35.971283
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.166664,
+    92.298096,
+    96.671371,
+    95.915932,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 246",
+    "Glikolipitler",
+    "50",
+    "",
+    "süt bazlı içecekler hariç"
+   ],
+   "min_guven": [
+    null,
+    93.160141,
+    91.525337,
+    91.592209,
+    null,
+    95.938454
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "1000",
+    "",
+    "sadece meyve bazlı içecekler için instant tozlar"
+   ],
+   "min_guven": [
+    null,
+    91.208344,
+    92.058151,
+    96.73558,
+    null,
+    95.957893
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-,tri-ve polifosfatlar",
+    "700",
+    "(1X4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.479797,
+    89.767494,
+    95.758698,
+    51.676056,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bolifsefa ki — fosfatlar — di.,tri-ve",
+    "500",
+    "64)",
+    "sadece sporcu içecekleri"
+   ],
+   "min_guven": [
+    null,
+    91.69838,
+    0,
+    96.604652,
+    52.335007,
+    96.055397
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

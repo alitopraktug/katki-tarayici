@@ -1,0 +1,188 @@
+{
+ "sayfa": 253,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı | Maksimum mitar (mg/l Dipnatlar | Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.028114,
+    92.091774,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam 8 | |"
+   ],
+   "min_guven": [
+    null,
+    93.264496,
+    60.012936
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.806633
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.454659
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.950378
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    81.751007
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve asesülfam-K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.077927
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950 'nin miktarları, Aspartam- asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    74.462135
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5D): — Maksimum kullanım miktarları serbest asit cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.37862
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.662674
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    16.441208
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E104,E 110, E 124 ve Grup İİİ” teki renklendiricilerin toplam miktarı, Grup II için belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.89053
+   ]
+  },
+  {
+   "hucreler": [
+    "13.4",
+    "Gluten intolerans",
+    "1 bireylere uygun gıdalar"
+   ],
+   "min_guven": [
+    90.929085,
+    96.096977,
+    50.319626
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Bu kategoride bulı",
+    "ran ürünler, ilgili gıda kategorilerinde izin verilen katkı maddelerini de içerebilir."
+   ],
+   "min_guven": [
+    null,
+    84.951981,
+    66.425537
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | | kuru makarna dahil"
+   ],
+   "min_guven": [
+    null,
+    0,
+    64.761169
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

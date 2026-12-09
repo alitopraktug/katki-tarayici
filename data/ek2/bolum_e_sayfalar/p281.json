@@ -1,0 +1,413 @@
+{
+ "sayfa": 281,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m8",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.184227,
+    92.866707,
+    94.097748,
+    33.042007,
+    96.508652,
+    91.604446
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "meyve distilat içkisi (meyve brendisi, meyve alkola içkileri), Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler, Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç. Viski whiekv whiskev sadece F. 150ta icerehilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "meyve distilat içkisi (meyve brendisi, meyve alkola içkileri), Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler, Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç. Viski whiekv whiskev sadece F. 150ta icerehilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    67.9105,
+    91.640709,
+    91.112869,
+    null,
+    11.925621
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "sadece likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "",
+    "sadece likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    48.64204,
+    90.919403,
+    96.973366,
+    null,
+    91.697563
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E174",
+    "Gümüş",
+    "uantum satis",
+    "",
+    "sadece likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E174",
+    "Gümüş",
+    "guantum satis",
+    "",
+    "sadece likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.44593,
+    95.915146,
+    90.440826,
+    null,
+    89.473412
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 175",
+    "Altın",
+    "uantum satis",
+    "",
+    "sadece likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 175",
+    "Altın",
+    "guantum satis",
+    "",
+    "sadece likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.973839,
+    95.481102,
+    90.000732,
+    null,
+    70.429581
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece bütün halinde armut içeren distile alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece bütün halinde armut içeren distile alkollü içkiler"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.210754,
+    92.082764,
+    95.599243,
+    96.655998,
+    96.250648
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar —di-,tri-ve polifosfatlar",
+    "1 000",
+    "(D(4)",
+    "BR : . : viski, whisky, whiskey hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar —di-,tri-ve polifosfatlar",
+    "1000",
+    "(D(4)",
+    "BR : . : viski, whisky, whiskey hariç"
+   ],
+   "dipnot_wl": "(4)",
+   "min_guven": [
+    null,
+    93.054985,
+    1.91423,
+    83.138535,
+    28.721489,
+    21.428329
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-!, 2-diol aljinat",
+    "10 000",
+    "",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-!, 2-diol aljinat",
+    "10 000",
+    "",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.754883,
+    23.171883,
+    82.807938,
+    null,
+    92.495827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gam",
+    "10 000",
+    "",
+    "sadece yumurta bazlı likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 416",
+    "Karaya gam",
+    "10 000",
+    "",
+    "sadece yumurta bazlı likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.925552,
+    96.766838,
+    82.660103,
+    null,
+    85.58625
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "sadece bulanık distile alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "100",
+    "",
+    "sadece bulanık distile alkollü içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.922188,
+    91.985413,
+    96.761574,
+    null,
+    96.241508
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sı B gliseritler",
+    "5 000",
+    "(0)",
+    "BR . . . viski, whisky, whiskey hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474 >",
+    "Yağ asitlerinin sukroz esterleri — sı B gliseritler",
+    "5 000",
+    "(0)",
+    "BR . . . viski, whisky, whiskey hariç"
+   ],
+   "dipnot_wl": "0)",
+   "min_guven": [
+    null,
+    15.147011,
+    54.539803,
+    87.205788,
+    24.452499,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.190651,
+    84.949959,
+    88.61441,
+    null,
+    92.489822
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "8 000",
+    "(0)",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "8 000",
+    "(0)",
+    "sadece emülsifiye edilmiş likörler"
+   ],
+   "dipnot_wl": "0)",
+   "min_guven": [
+    null,
+    93.220436,
+    88.186066,
+    89.963776,
+    77.464371,
+    92.518166
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "itit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    20.419296,
+    62.970993,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO, içeriği dikkate alınmaz.",
+    "1 anaaan s tai",
+    "n miktar olarak SO>(",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO, içeriği dikkate alınmaz.",
+    "| kaynaklardan gelecek topl",
+    "n miktar olarak SO>(",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "1 02 (",
+   "min_guven": [
+    null,
+    null,
+    59.837147,
+    87.249588,
+    63.830132,
+    22.65583
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

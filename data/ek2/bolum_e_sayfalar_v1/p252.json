@@ -1,0 +1,314 @@
+{
+ "sayfa": 252,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Faaae A leg (me/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar i"
+   ],
+   "min_guven": [
+    96.166801,
+    91.772491,
+    95.980988,
+    0,
+    96.195755,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1200",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.074043,
+    64.156395,
+    91.275932,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1.000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.80407,
+    91.901794,
+    47.786476,
+    37.768208,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "yağ aiseriler CZ esterleri —",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    87.487701,
+    0,
+    88.401939,
+    56.271824,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.873421,
+    92.211586,
+    87.875061,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "— 1 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.558289,
+    0,
+    59.23473,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2 000",
+    "(D",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.239235,
+    89.684349,
+    74.670853,
+    90.135117,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.296097,
+    91.360855,
+    76.622467,
+    12.08934,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "450",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.755249,
+    90.812035,
+    96.771332,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9Sİ",
+    "Aspartam",
+    "800",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    50.693203,
+    96.604485,
+    96.435005,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "400",
+    "G1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    50.256859,
+    89.184586,
+    96.474762,
+    76.82354,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsin ve sodyum, potasyum ve",
+    "240",
+    "(52)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.99276,
+    0,
+    96.713364,
+    96.748283,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "320",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.535866,
+    91.39267,
+    96.678291,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "100",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.195526,
+    90.900909,
+    96.110046,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "270",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    80.762291,
+    89.762848,
+    96.628365,
+    88.091652,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "26",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.722046,
+    86.580589,
+    96.982765,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "450",
+    "(1Da (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.194939,
+    53.033928,
+    96.286972,
+    46.177025,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

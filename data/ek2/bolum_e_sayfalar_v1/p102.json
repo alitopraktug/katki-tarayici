@@ -1,0 +1,224 @@
+{
+ "sayfa": 102,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Seansı (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.723557,
+    91.060684,
+    95.940903,
+    1.009857,
+    96.136826,
+    90.711105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 172",
+    "Demir oksitler ve hidroksitler",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "min_guven": [
+    null,
+    93.179726,
+    90.806618,
+    68.845757,
+    null,
+    94.878738
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202 i",
+    "b asit Sorbik asit — potasyum sorbat",
+    "1000",
+    "(2)",
+    "sadece meyve ve sebze preparatları (deniz yosunu bazlı preparatlar dâhil), meyve bazlı soslar, et veya et suyundan yapılan jöle / aspic; teneke veya cam ambalajdaki püre, mus/puding, komposto, salatalar ve benzeri ürünler hariç salça, domates püresi, biber püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    79.543823,
+    0,
+    89.354622
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "B 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1)(2)",
+    "sadece deniz yosunu bazlı preparatlar, zeytinler ve zeytin bazlı preparatlar"
+   ],
+   "min_guven": [
+    null,
+    0,
+    92.315887,
+    96.854797,
+    73.574127,
+    95.593575
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "2000",
+    "(1)(2)",
+    "sadece pişmiş kırmızı pancar"
+   ],
+   "min_guven": [
+    null,
+    92.928566,
+    91.565659,
+    72.725769,
+    42.281418,
+    95.402473
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1000",
+    "(1) (2)",
+    ". sadece zeytin bazlı preparatlar"
+   ],
+   "min_guven": [
+    null,
+    92.9291,
+    92.180107,
+    88.58918,
+    30.957253,
+    55.415154
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece işlenmiş beyaz sebzeler ve mantarlar"
+   ],
+   "min_guven": [
+    null,
+    91.803848,
+    92.130402,
+    96.526665,
+    96.827629,
+    95.990326
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "3)",
+    "sadece rehidrate kurutulmuş meyveler ve liçi, mostarda di Şrutta"
+   ],
+   "min_guven": [
+    null,
+    89.264557,
+    92.97773,
+    96.756714,
+    66.993408,
+    13.534363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "300",
+    "(3)",
+    "sadece soğan, sarımsak ve arpacık soğanı pulpu"
+   ],
+   "min_guven": [
+    null,
+    91.463692,
+    92.073898,
+    96.686012,
+    96.93116,
+    92.517616
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "800",
+    "8)",
+    "sadece bayır turpu / yaban turpu pulpu"
+   ],
+   "min_guven": [
+    null,
+    91.617844,
+    91.473656,
+    96.553055,
+    63.469124,
+    90.957382
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "800",
+    "6)",
+    "sadece pelteleşen meyve ekstraktı, son tüketiciye arz edilen sıvı pektin"
+   ],
+   "min_guven": [
+    null,
+    92.630119,
+    92.837288,
+    96.344986,
+    88.842049,
+    92.383507
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452 .",
+    "Fosforik asit di-, tri- — — poli ko atlar fosfatlar — di., tri- ve",
+    "800",
+    "(0) (4)",
+    "sadece meyve preparatları"
+   ],
+   "min_guven": [
+    null,
+    6.421661,
+    11.243515,
+    96.705521,
+    8.324318,
+    95.988144
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

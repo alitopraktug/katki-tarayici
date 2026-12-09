@@ -1,0 +1,305 @@
+{
+ "sayfa": 288,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.227951,
+    91.240288,
+    94.375374,
+    19.295662,
+    93.493179,
+    91.811211
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri",
+    "tami iin tii i",
+    "miktarlar serbest asil",
+    ":insinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri",
+    "toplamı için geçerlidir ve bı",
+    "miktarlar serbest asil",
+    ":insinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    95.484406,
+    77.110687,
+    85.064705,
+    51.888088
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tür SO: içeriği dikkate alınmaz.",
+    "anaaan ta",
+    "| miktar olarak SO2><",
+    "1sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tür SO: içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek topla",
+    "| miktar olarak SO2><",
+    "1sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "1 02",
+   "min_guven": [
+    null,
+    null,
+    64.695984,
+    92.07299,
+    50.928173,
+    55.622086
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    29.772385,
+    91.159561,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen m",
+    "ita. ainti tsit itmmi",
+    "<tedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen m",
+    "star. Kalıntı tespit edilememi",
+    "<tedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    54.802479,
+    0,
+    45.404785,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): EB 104, E 110, E 124 ve Grup İİP",
+    "ii tnniiitin tam",
+    "iktarı, Grup HI için",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): EB 104, E 110, E 124 ve Grup İİP",
+    "(ki renklendiricilerin toplam",
+    "iktarı, Grup HI için",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    10.864731,
+    83.732277,
+    68.519958,
+    32.067551
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı alüminyum laklar kullanılamaz.",
+    "sniniiin aitanan a",
+    "minyum laklardan g",
+    "en alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı alüminyum laklar kullanılamaz.",
+    ":nklendiriciden hazırlanan a",
+    "minyum laklardan g",
+    "en alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "dipnot_wl": "8",
+   "min_guven": [
+    null,
+    null,
+    24.77356,
+    36.689701,
+    91.332642,
+    60.222263
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.8",
+    "015fe a aii",
+    ";eren distile alkollü içkiler dâhil diğer a",
+    "t ii",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.8",
+    "9015'ten az alkol",
+    ";eren distile alkollü içkiler dâhil diğer a",
+    "<iollü içkiler",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.541847,
+    36.82756,
+    89.018471,
+    16.188065,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    76.205978,
+    95.214294,
+    null,
+    null,
+    91.387909
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    48.35384,
+    77.150772,
+    84.370987,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    ": (87)",
+    "sadece 9415'ten az alkol içeren alkollü içkiler ve nalewka na winie Owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winle z soku winogronowego, aromatyzowana nalewka na winie z soku winagronowego, napöj wininy owocowy dub miodowy, aromatyzowany napöj winny owocowy lub miodowy, wino owocowe niskoalkoholowe ve aramatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    ": (87)",
+    "sadece 9415'ten az alkol içeren alkollü içkiler ve nalewka na winie Owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winle z soku winogronowego, aromatyzowana nalewka na winie z soku winagronowego, napöj wininy owocowy dub miodowy, aromatyzowany napöj winny owocowy lub miodowy, wino owocowe niskoalkoholowe ve aramatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "dipnot_wl": "(8)",
+   "min_guven": [
+    null,
+    null,
+    91.214859,
+    96.017639,
+    47.367493,
+    14.198929
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

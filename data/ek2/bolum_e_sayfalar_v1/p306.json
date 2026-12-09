@@ -1,0 +1,314 @@
+{
+ "sayfa": 306,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Tuka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.492409,
+    91.055405,
+    94.252327,
+    0,
+    95.949089,
+    86.153969
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.232018,
+    92.26329,
+    69.648582,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 459",
+    "Beta-siklodekstrin",
+    "guantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar"
+   ],
+   "min_guven": [
+    null,
+    91.962608,
+    91.663544,
+    84.835922,
+    null,
+    96.090515
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 468",
+    "Capraz bağlı sodyum karboksi metil ——",
+    "30 009",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    92.909576,
+    8.740051,
+    65.994141,
+    null,
+    87.571068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Kl celiseler CZ esterleri —",
+    "guantum satis",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.548988,
+    0,
+    84.600586,
+    90.574966,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.54689,
+    92.179916,
+    83.44838,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "guantum satis",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.601219,
+    91.864571,
+    71.88327,
+    92.011917,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.760971,
+    92.047638,
+    83.482704,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "(©1)",
+    "sadece efervesan tablet formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    93.138512,
+    91.310074,
+    96.166626,
+    34.016815,
+    94.475204
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.32473,
+    96.251785,
+    90.499535,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    ":"
+   ],
+   "min_guven": [
+    null,
+    92.509659,
+    91.188583,
+    90.568817,
+    null,
+    57.730862
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB903",
+    "Karnauba mumu",
+    "200",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    90.535706,
+    96.898872,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.47982,
+    91.714439,
+    91.189934,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asestilfam K",
+    "500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.555267,
+    91.183311,
+    40.40184,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    91.045776,
+    92.237671,
+    80.590515,
+    null,
+    90.588295
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9S51",
+    "Aspartam",
+    "2 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    42.397888,
+    96.073242,
+    83.992126,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "5 500",
+    "",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    59.105507,
+    96.457054,
+    89.646973,
+    null,
+    91.339493
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

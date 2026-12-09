@@ -1,0 +1,521 @@
+{
+ "sayfa": 114,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m41 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Marsa ike) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.066429,
+    91.540741,
+    95.559319,
+    0,
+    96.537476,
+    90.727005
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.87307,
+    91.05526,
+    83.22142,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.153412,
+    91.706825,
+    83.990463,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-)",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.801605,
+    65.446213,
+    82.099648,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.218887,
+    92.658028,
+    76.7211,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 350",
+    "Sodyum malatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 350",
+    "Sodyum malatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.181,
+    92.094116,
+    89.87484,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 400-404",
+    "Aljinik asit — aljinatlar",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 400-404",
+    "Aljinik asit — aljinatlar",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    92.623604,
+    91.130318,
+    88.524277,
+    96.903397,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 406",
+    "Agar",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 406",
+    "Agar",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    90.971527,
+    96.49292,
+    93.397095,
+    96.675713,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    93.190109,
+    89.890038,
+    79.431694,
+    96.745461,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    92.596786,
+    91.605881,
+    92.988853,
+    96.54744,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    89.255608,
+    89.775986,
+    92.849907,
+    96.60672,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 415",
+    "Ksantan gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(62)",
+   "min_guven": [
+    null,
+    93.087372,
+    90.901192,
+    82.125015,
+    96.693169,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E418",
+    "Jellan gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E418",
+    "Jellan gam",
+    "10 000",
+    "(32)",
+    ""
+   ],
+   "dipnot_wl": "(32)",
+   "min_guven": [
+    null,
+    91.822136,
+    91.689056,
+    60.417358,
+    96.543365,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "gudantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.325729,
+    91.471786,
+    41.740891,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "gucantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.959366,
+    83.680908,
+    14.144821,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "uantum sais",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.195709,
+    96.075821,
+    16.42112,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 524",
+    "Sodyum hidroksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.680511,
+    95.851028,
+    85.516014,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.818291,
+    91.412003,
+    43.776363,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1 000",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1 000",
+    "",
+    "sadece enerjisi azaltılmış sürülebilir meyve veya sebze ürünleri ve enerjisi azaltılmış veya şeker ilavesiz kurutulmuş meyve bazlı sürülebilir ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.986137,
+    90.871078,
+    76.455078,
+    null,
+    95.777687
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

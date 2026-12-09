@@ -1,0 +1,24 @@
+Kategori numarası Kategori Adı
+06.2.1 Unlar
+
+06.2.2 Nişastalar
+
+06.3 Kahvaltılık tahıllar
+
+06.4 Makarna
+
+06.4.1 Taze makarna
+
+06.4.2 Kuru makarna
+
+06.4.3 Taze ön pişirilme yapılmış makarna
+
+06.4.4 Patates Gnocchi /Patates niyokki
+
+06.4.5 Dolgu makarnanın dolguları (ravioli ve benzeri)
+06.5 Noodle
+
+06.6 Yağ, un ve yumurta karışımı yarı-akışkan hamur (Batters)
+06.7 Ön pişirme yapılmış veya işlenmiş tahıllar
+
+07. Fırıncılık ürünleri

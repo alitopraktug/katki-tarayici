@@ -1,0 +1,242 @@
+{
+ "sayfa": 150,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ", Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ;",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    61.866489,
+    92.115135,
+    95.931671,
+    73.364258,
+    30.34095,
+    15.209686
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2.2",
+    "Nişastalar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.293045,
+    90.867813,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    65.353851,
+    96.053093,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler eset ATALAR NN",
+    "50",
+    "6)",
+    "bebek formülleri, devam formülleri ve işlenmiş tahıl bazlı gıdalar ve tahıl bazlı olmayan ek gıdalardaki nişastalar hariç"
+   ],
+   "min_guven": [
+    null,
+    91.781265,
+    0.848633,
+    92.858971,
+    85.383186,
+    90.035507
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tün içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek topla",
+    "1 miktar olarak SO cir",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.181587,
+    96.387589,
+    13.25386,
+    82.236252
+   ]
+  },
+  {
+   "hucreler": [
+    "06.3",
+    "Kahvaltılık tahıllar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.431061,
+    94.89296,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    64.45797,
+    96.250351,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup TI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "sadece kahvaltılık tahıllar (ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş, şişirilmiş/kabartılmış ve/veya meyve ile aramalandırılmış kahvaltılık tahıllar hariç)"
+   ],
+   "min_guven": [
+    null,
+    46.151558,
+    51.757278,
+    81.739372,
+    null,
+    90.317024
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller .",
+    ", guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar veya tahıl bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    94.567123,
+    5.512306,
+    28.156273,
+    null,
+    84.12735
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(53)",
+    "sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    93.162903,
+    92.56971,
+    96.816757,
+    96.53904,
+    90.485901
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150c",
+    "Amonyak karamel",
+    "guantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    73.843109,
+    90.167,
+    83.223,
+    null,
+    91.708023
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    91.731071,
+    92.330956,
+    89.725021,
+    null,
+    90.893341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii) E 160c E 162",
+    "Anatto norbiksin Paprika ekstraktı, kapsantin, kapsorubin Pancar kökü kırmızısı, betanin",
+    "20 guantum satis 200",
+    "(53)",
+    "sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar sadece ekstrüzyon yöntemi ile üretilmiş/ekstrüde edilmiş şişirilmiş/kabartılmış ve/veya meyve ile aromalandırılmış kahvaltılık tahıllar sadece meyve ile aromalandırılmış kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    25.484108,
+    91.321022,
+    89.676834,
+    96.559326,
+    89.73481
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

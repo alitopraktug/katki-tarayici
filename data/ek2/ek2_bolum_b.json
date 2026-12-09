@@ -1,0 +1,4308 @@
+{
+  "kaynak": "TGK Gıda Katkı Maddeleri Yönetmeliği EK-II Bölüm B (RG 13.10.2023, 32338 Mük.), OCR: Tesseract 5.4 tur, psm 6",
+  "sayfa_araligi": "9-24",
+  "uyari": "OCR çıktısıdır. Üretime aktarılmadan önce sayfa görüntüsüyle karşılaştırılmalıdır.",
+  "kayit_sayisi": 326,
+  "kategoriler_arasi_tekrar": [
+    "E 170",
+    "E 172"
+  ],
+  "kayitlar": [
+    {
+      "e_kodu": "E 100",
+      "resmi_ad_tr": "Kurkumin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 101",
+      "resmi_ad_tr": "Riboflavinler",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 102",
+      "resmi_ad_tr": "Tartrazin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 104",
+      "resmi_ad_tr": "Kinolin Sarısı",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 110",
+      "resmi_ad_tr": "Sunset Yellow FCF / Orange Yellow S",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 120",
+      "resmi_ad_tr": "Karminik asit, Karmin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 122",
+      "resmi_ad_tr": "Azorubin, Karmosin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 123",
+      "resmi_ad_tr": "Amarant",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 124",
+      "resmi_ad_tr": "Ponzo 4R, Koşineal Red A",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 127",
+      "resmi_ad_tr": "Eritrosin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 129",
+      "resmi_ad_tr": "Allura Red AC",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 131",
+      "resmi_ad_tr": "Patent Blue V",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 132",
+      "resmi_ad_tr": "İndigotin, İndigo karmin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 133",
+      "resmi_ad_tr": "Brilliant Blue FCF",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 140",
+      "resmi_ad_tr": "Klorofiller ve klorofilinler",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 142",
+      "resmi_ad_tr": "Green S",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 9
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 150a",
+      "resmi_ad_tr": "Sade karamel(')",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 150b",
+      "resmi_ad_tr": "Kostik sülfit karamel",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 150c",
+      "resmi_ad_tr": "Amonyak karamel",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 150d",
+      "resmi_ad_tr": "Amonyum sülfit karamel",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 151",
+      "resmi_ad_tr": "Brilliant Black PN",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 153",
+      "resmi_ad_tr": "Bitkisel karbon",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 155",
+      "resmi_ad_tr": "Brown HT",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 160a",
+      "resmi_ad_tr": "Karotenler",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 160b (i)",
+      "resmi_ad_tr": "Anatto biksin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 160c",
+      "resmi_ad_tr": "Paprika ekstraktı, kapsantin, kapsorubin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 160d",
+      "resmi_ad_tr": "Likopen",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 160e",
+      "resmi_ad_tr": "Beta-apo-8'-karotenal (C 30)",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 161b",
+      "resmi_ad_tr": "Lutein",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 162",
+      "resmi_ad_tr": "Pancar kökü kırmızısı, betanin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 163",
+      "resmi_ad_tr": "Antosiyaninler",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 170",
+      "resmi_ad_tr": "Kalsiyum karbonat",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 172",
+      "resmi_ad_tr": "Demir oksitler ve hidroksitler",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 10
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 173",
+      "resmi_ad_tr": "Alüminyum",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 174",
+      "resmi_ad_tr": "Gümüş",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 175",
+      "resmi_ad_tr": "Altın",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 180",
+      "resmi_ad_tr": "Litolrubin BK",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 420",
+      "resmi_ad_tr": "Sorbitoller",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 421",
+      "resmi_ad_tr": "Mannitol",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 950",
+      "resmi_ad_tr": "Asesülfam K",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 951",
+      "resmi_ad_tr": "Aspartam",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 952",
+      "resmi_ad_tr": "Siklamatlar",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 953",
+      "resmi_ad_tr": "İzomalt",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 954",
+      "resmi_ad_tr": "Sakkarinler",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 955",
+      "resmi_ad_tr": "Sukraloz",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 957",
+      "resmi_ad_tr": "Taumatin",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 959",
+      "resmi_ad_tr": "Neohesperidin DC",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 11
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 960a",
+      "resmi_ad_tr": "Steviadan steviol glikozitler",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 960c",
+      "resmi_ad_tr": "Enzimatik olarak üretilen steviol glikozitler",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 960d",
+      "resmi_ad_tr": "Glukosile steviol glikozitler",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 961",
+      "resmi_ad_tr": "Neotam",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 962",
+      "resmi_ad_tr": "Aspartam-Asesülfam tuzu",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 964",
+      "resmi_ad_tr": "Poliglisitol şurup",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 965",
+      "resmi_ad_tr": "Maltitoller",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 966",
+      "resmi_ad_tr": "Laktitol",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 967",
+      "resmi_ad_tr": "Ksilitol",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 968",
+      "resmi_ad_tr": "Eritritol",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 969",
+      "resmi_ad_tr": "Advantam",
+      "kategori": {
+        "no": 2,
+        "ad": "Tatlandırıcılar"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 170",
+      "resmi_ad_tr": "Kalsiyum karbonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 172",
+      "resmi_ad_tr": "Demir oksitler ve hidroksitler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 200",
+      "resmi_ad_tr": "Sorbik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 202",
+      "resmi_ad_tr": "Potasyum sorbat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 210",
+      "resmi_ad_tr": "Benzoik asit (')",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 211",
+      "resmi_ad_tr": "Sodyum benzoat (!)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 12
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 212",
+      "resmi_ad_tr": "Potasyum benzoat (')",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 213",
+      "resmi_ad_tr": "Kalsiyum benzoat (')",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 214",
+      "resmi_ad_tr": "Etil-p-hidroksibenzoat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 215",
+      "resmi_ad_tr": "Sodyum etil p-hidroksibenzoat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 218",
+      "resmi_ad_tr": "Metil p-hidroksibenzoat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 219",
+      "resmi_ad_tr": "Sodyum metil p-hidroksibenzoat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 220",
+      "resmi_ad_tr": "Kükürt dioksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 221",
+      "resmi_ad_tr": "Sodyum sülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 222",
+      "resmi_ad_tr": "Sodyum hidrojen sülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 223",
+      "resmi_ad_tr": "Sodyum metabisülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 224",
+      "resmi_ad_tr": "Potasyum metabisülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 226",
+      "resmi_ad_tr": "Kalsiyum sülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 227",
+      "resmi_ad_tr": "Kalsiyum hidrojen sülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 228",
+      "resmi_ad_tr": "Potasyum hidrojen sülfit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 234",
+      "resmi_ad_tr": "Nisin",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 235",
+      "resmi_ad_tr": "Natamisin",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 239",
+      "resmi_ad_tr": "Hekzamnetilen tetramin",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 242",
+      "resmi_ad_tr": "Dimetil dikarbonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 243",
+      "resmi_ad_tr": "Etil laurol arjinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 246",
+      "resmi_ad_tr": "Glikolipitler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 249",
+      "resmi_ad_tr": "Potasyum nitrit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 250",
+      "resmi_ad_tr": "Sodyum nitrit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 251",
+      "resmi_ad_tr": "Sodyum nitrat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 13
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 252",
+      "resmi_ad_tr": "Potasyum nitrat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 260",
+      "resmi_ad_tr": "Asetik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 261",
+      "resmi_ad_tr": "Potasyum asetatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 262",
+      "resmi_ad_tr": "Sodyum asetatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 263",
+      "resmi_ad_tr": "Kalsiyum asetat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 270",
+      "resmi_ad_tr": "Laktik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 280",
+      "resmi_ad_tr": "Propiyonik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 281",
+      "resmi_ad_tr": "Sodyum propiyonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 282",
+      "resmi_ad_tr": "Kalsiyum propiyonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 283",
+      "resmi_ad_tr": "Potasyum propiyonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 284",
+      "resmi_ad_tr": "Borik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 285",
+      "resmi_ad_tr": "Sodyum tetraborat (boraks)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 290",
+      "resmi_ad_tr": "Karbon dioksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 296",
+      "resmi_ad_tr": "Malik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 297",
+      "resmi_ad_tr": "Fumarik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 301",
+      "resmi_ad_tr": "Sodyum askorbat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 302",
+      "resmi_ad_tr": "Kalsiyum askorbat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 304",
+      "resmi_ad_tr": "Askorbik asidin yağ asidi esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 306",
+      "resmi_ad_tr": "Tokoferolce zengin ekstrakt",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 307",
+      "resmi_ad_tr": "Alfa-tokoferol",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 308",
+      "resmi_ad_tr": "Gama-tokoferol",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 14
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 309",
+      "resmi_ad_tr": "Delta-tokoferol",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 310",
+      "resmi_ad_tr": "Propil gallat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 315",
+      "resmi_ad_tr": "Eritorbik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 316",
+      "resmi_ad_tr": "Sodyum eritorbat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 319",
+      "resmi_ad_tr": "Tersinir-bütil hidrokinon (TBHO)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 320",
+      "resmi_ad_tr": "Bütillendirilmiş hidroksianisol (BHA)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 321",
+      "resmi_ad_tr": "Bütillendirilmiş hidroksitoluen (BHT)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 322",
+      "resmi_ad_tr": "Lesitinler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 322a",
+      "resmi_ad_tr": "Yulaf lesitini",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 325",
+      "resmi_ad_tr": "Sodyum laktat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 326",
+      "resmi_ad_tr": "Potasyum laktat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 327",
+      "resmi_ad_tr": "Kalsiyum laktat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 330",
+      "resmi_ad_tr": "Sitrik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 331",
+      "resmi_ad_tr": "Sodyum sitratlar .",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 332",
+      "resmi_ad_tr": "Potasyum sitratlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 333",
+      "resmi_ad_tr": "Kalsiyum sitratlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 334",
+      "resmi_ad_tr": "Tartarik asit (L(4)-)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 335",
+      "resmi_ad_tr": "Sodyum tartaratlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 336",
+      "resmi_ad_tr": "Potasyum tartaratlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 337",
+      "resmi_ad_tr": "Sodyum potasyum tartarat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 338",
+      "resmi_ad_tr": "Fosforik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 339",
+      "resmi_ad_tr": "Sodyum fosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 340",
+      "resmi_ad_tr": "Potasyum fosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 15
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 341",
+      "resmi_ad_tr": "Kalsiyum fosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 343",
+      "resmi_ad_tr": "Magnezyum fosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 350",
+      "resmi_ad_tr": "Sodyum malatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 351",
+      "resmi_ad_tr": "Potasyum malat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 352",
+      "resmi_ad_tr": "Kalsiyum malatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 353",
+      "resmi_ad_tr": "Metatartarik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 354",
+      "resmi_ad_tr": "Kalsiyum tartarat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 355",
+      "resmi_ad_tr": "Adipik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 356",
+      "resmi_ad_tr": "Sodyum adipat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 357",
+      "resmi_ad_tr": "Potasyum adipat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 363",
+      "resmi_ad_tr": "Süksinik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 380",
+      "resmi_ad_tr": "Triamonyum sitrat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 385",
+      "resmi_ad_tr": "Kalsiyum disodyum etilen diamin tetra-asetat (Kalsiyum disodyum",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 392",
+      "resmi_ad_tr": "Biberiye ekstraktları",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 400",
+      "resmi_ad_tr": "Aljinik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 401",
+      "resmi_ad_tr": "Sodyum aljinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 402",
+      "resmi_ad_tr": "Potasyum aljinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 403",
+      "resmi_ad_tr": "Amonyum aljinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 404",
+      "resmi_ad_tr": "Kalsiyum aljinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 405",
+      "resmi_ad_tr": "Propan-1, 2-diol aljinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 406",
+      "resmi_ad_tr": "Agar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 407a",
+      "resmi_ad_tr": "İşlenmiş eucheuma deniz yosunu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 16
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 407",
+      "resmi_ad_tr": "Karragenan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 410",
+      "resmi_ad_tr": "Locust bean gum / Keçiboynuzu gamı",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 412",
+      "resmi_ad_tr": "Guar gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 413",
+      "resmi_ad_tr": "Tragacanth / Kitre gamı",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 414",
+      "resmi_ad_tr": "Gam arabik (akasya gamı)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 415",
+      "resmi_ad_tr": "Ksantan gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 416",
+      "resmi_ad_tr": "Karaya gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 417",
+      "resmi_ad_tr": "Tara gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 418",
+      "resmi_ad_tr": "Jellan gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 422",
+      "resmi_ad_tr": "Gliserol",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 423",
+      "resmi_ad_tr": "Gam arabikle modifiye edilmiş oktenil süksinik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 425",
+      "resmi_ad_tr": "Konjak",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 426",
+      "resmi_ad_tr": "Soya fasulyesi hemiselülozu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 427",
+      "resmi_ad_tr": "Cassia gum / Sinameki gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 431",
+      "resmi_ad_tr": "Polioksietilen (40) stearat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 432",
+      "resmi_ad_tr": "Polioksietilen sorbitan monolaurat (polisorbat 20)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 433",
+      "resmi_ad_tr": "Polioksietilen sorbitan monooleat (polisorbat 80)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 434",
+      "resmi_ad_tr": "Polioksietilen sorbitan monopalmitat (polisorbat 40)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 435",
+      "resmi_ad_tr": "Polioksietilen sorbitan monostearat (polisorbat 60)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 436",
+      "resmi_ad_tr": "Polioksietilen sorbitan tristearat (polisorbat 65)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 440",
+      "resmi_ad_tr": "Pektinler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 442",
+      "resmi_ad_tr": "Amonyum fosfatitler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 17
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 444",
+      "resmi_ad_tr": "Sukroz asetat izobütirat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 445",
+      "resmi_ad_tr": "Ağaç reçinesinin gliserol esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 450",
+      "resmi_ad_tr": "Difosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 451",
+      "resmi_ad_tr": "Trifosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 452",
+      "resmi_ad_tr": "Polifosfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 456",
+      "resmi_ad_tr": "Potasyum poliaspartat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 459",
+      "resmi_ad_tr": "Beta-siklodekstrin",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 460",
+      "resmi_ad_tr": "Selüloz l",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 461",
+      "resmi_ad_tr": "Metil selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 462",
+      "resmi_ad_tr": "Etil selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 463",
+      "resmi_ad_tr": "Hidroksipropil selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 463a",
+      "resmi_ad_tr": "Düşük sübstitüe hidroksipropil selüloz (L-HPC)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 464",
+      "resmi_ad_tr": "Hidroksipropil metil selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 465",
+      "resmi_ad_tr": "Etil metil selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 466",
+      "resmi_ad_tr": "Sodyum karboksi metil selüloz, Selüloz gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 468",
+      "resmi_ad_tr": "Çapraz-bağlı sodyum karboksi metil selüloz, çapraz bağlı selüloz gam",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 469",
+      "resmi_ad_tr": "Enzimatik hidrolize karboksi metil selüloz, Enzimatik hidrolize selüloz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 470a",
+      "resmi_ad_tr": "Yağ asitlerinin sodyum, potasyum ve kalsiyum tuzları",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 470b",
+      "resmi_ad_tr": "Yağ asitlerinin magnezyum tuzları",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 471",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 472a",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 472b",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritlerinin laktik asit esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 18
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 472c",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 472d",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritlerinin tartarik asit esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 472f",
+      "resmi_ad_tr": "hee asitlerinin mono- ve digliseritlerinin tartarik ve asetik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 473",
+      "resmi_ad_tr": "Yağ asitlerinin sukroz esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 474",
+      "resmi_ad_tr": "Sukrogliseritler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 475",
+      "resmi_ad_tr": "Yağ asitlerinin poligliserol esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 476",
+      "resmi_ad_tr": "Poligliserol polirisinoleat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 477",
+      "resmi_ad_tr": "Yağ asitlerinin propan-1,2-diol esterleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 479b",
+      "resmi_ad_tr": "Yağ asitlerinin mono- ve digliseritleri ile reaksiyona girmiş, ısıl işlemle",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 481",
+      "resmi_ad_tr": "Sodyum stearol-2-laktilat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 482",
+      "resmi_ad_tr": "Kalsiyum stearol-2-laktilat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 483",
+      "resmi_ad_tr": "Stearil tartarat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 491",
+      "resmi_ad_tr": "Sorbitan monostearat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 492",
+      "resmi_ad_tr": "Sorbitan tristearat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 493",
+      "resmi_ad_tr": "Sorbitan monolaurat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 494",
+      "resmi_ad_tr": "Sorbitan monooleat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 495",
+      "resmi_ad_tr": "Sorbitan monopalmitat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 499",
+      "resmi_ad_tr": "Stigmasterol yönünden zengin bitki sterolleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 500",
+      "resmi_ad_tr": "Sodyum karbonatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 501",
+      "resmi_ad_tr": "Potasyum karbonatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 503",
+      "resmi_ad_tr": "Amonyum karbonatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 19
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 504",
+      "resmi_ad_tr": "Magnezyum karbonatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 507",
+      "resmi_ad_tr": "Hidroklorik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 508",
+      "resmi_ad_tr": "Potasyum klorür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 509",
+      "resmi_ad_tr": "Kalsiyum klarür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 512",
+      "resmi_ad_tr": "Kalay klorür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 513",
+      "resmi_ad_tr": "Sülfürik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 514",
+      "resmi_ad_tr": "Sodyum sülfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 515",
+      "resmi_ad_tr": "Potasyum sülfatlar",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 516",
+      "resmi_ad_tr": "Kalsiyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 517",
+      "resmi_ad_tr": "Amonyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 520",
+      "resmi_ad_tr": "Alüminyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 521",
+      "resmi_ad_tr": "Alüminyum sodyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 522",
+      "resmi_ad_tr": "Alüminyum potasyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 523",
+      "resmi_ad_tr": "Alüminyum amonyum sülfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 524",
+      "resmi_ad_tr": "Sodyum hidroksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 525",
+      "resmi_ad_tr": "Potasyum hidroksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 526",
+      "resmi_ad_tr": "Kalsiyum hidroksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 527",
+      "resmi_ad_tr": "Amonyum hidroksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 528",
+      "resmi_ad_tr": "Magnezyum hidroksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 529",
+      "resmi_ad_tr": "Kalsiyum oksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 530",
+      "resmi_ad_tr": "Magnezyum oksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 20
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 534",
+      "resmi_ad_tr": "Demir tartarat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 535",
+      "resmi_ad_tr": "Sodyum ferrosiyanür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 536",
+      "resmi_ad_tr": "Potasyum ferrosiyanür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 538",
+      "resmi_ad_tr": "Kalsiyum ferrosiyanür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 541",
+      "resmi_ad_tr": "Sodyum alüminyum fosfat asidik",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 551",
+      "resmi_ad_tr": "Silikon dioksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 552",
+      "resmi_ad_tr": "Kalsiyum silikat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 553a",
+      "resmi_ad_tr": "Magnezyum silikat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 553b",
+      "resmi_ad_tr": "Talk",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 554",
+      "resmi_ad_tr": "Sodyum alüminyum silikat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 555",
+      "resmi_ad_tr": "Potasyum alüminyum silikat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 570",
+      "resmi_ad_tr": "Yağ asitleri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 574",
+      "resmi_ad_tr": "Glukonik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 575",
+      "resmi_ad_tr": "Glukono-delta-lakton",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 576",
+      "resmi_ad_tr": "Sodyum glukonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 577",
+      "resmi_ad_tr": "Potasyum glukonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 578",
+      "resmi_ad_tr": "Kalsiyum glukonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 579",
+      "resmi_ad_tr": "Ferro glukonat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 585",
+      "resmi_ad_tr": "Ferro laktat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 586",
+      "resmi_ad_tr": "4-Heksilresorsinol",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 620",
+      "resmi_ad_tr": "Giutamik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 621",
+      "resmi_ad_tr": "Monosodyum glutamat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 21
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 622",
+      "resmi_ad_tr": "Monopotasyum glutamat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 623",
+      "resmi_ad_tr": "Kalsiyum diglutamat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 624",
+      "resmi_ad_tr": "Monoamonyum glutamat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 625",
+      "resmi_ad_tr": "Magnezyum diglutamat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 626",
+      "resmi_ad_tr": "Guanilik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 627",
+      "resmi_ad_tr": "Disodyum guanilat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 628",
+      "resmi_ad_tr": "Dipotasyum guanilat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 629",
+      "resmi_ad_tr": "Kalsiyum guanilat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 630",
+      "resmi_ad_tr": "İnosinik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 631",
+      "resmi_ad_tr": "Disodyum inosinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 632",
+      "resmi_ad_tr": "Dipotasyum inosinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 633",
+      "resmi_ad_tr": "Kalsiyum inosinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 634",
+      "resmi_ad_tr": "Kalsiyum 5'-ribonükleotitler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 635",
+      "resmi_ad_tr": "Disodyum 5'-ribonükleotitler",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 640",
+      "resmi_ad_tr": "Glisin ve glisinin sodyum tuzu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 641",
+      "resmi_ad_tr": "L-lösin",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 650",
+      "resmi_ad_tr": "Çinko asetat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 900",
+      "resmi_ad_tr": "Dimetil polisiloksan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 901",
+      "resmi_ad_tr": "Balmumu, beyaz ve sarı",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 902",
+      "resmi_ad_tr": "Kandelila mumu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 903",
+      "resmi_ad_tr": "Karnauba mumu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 22
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 904",
+      "resmi_ad_tr": "Şellak",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 905",
+      "resmi_ad_tr": "Mikrokristalin mum",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 907",
+      "resmi_ad_tr": "Hidrojenize poli-l1-deken",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 914",
+      "resmi_ad_tr": "Oksitlenmiş polietilen mumu",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 920",
+      "resmi_ad_tr": "L-sistein",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 927b",
+      "resmi_ad_tr": "Karbamid",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 938",
+      "resmi_ad_tr": "Argon",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 939",
+      "resmi_ad_tr": "Helyum",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 941",
+      "resmi_ad_tr": "Azot",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 942",
+      "resmi_ad_tr": "Azot oksit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 943a",
+      "resmi_ad_tr": "Bütan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 943b",
+      "resmi_ad_tr": "İzobütan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 944",
+      "resmi_ad_tr": "Propan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 948",
+      "resmi_ad_tr": "Oksijen",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 949",
+      "resmi_ad_tr": "Hidrojen",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 999",
+      "resmi_ad_tr": "Kuilaya ekstraktı",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1103",
+      "resmi_ad_tr": "İnvertaz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1105",
+      "resmi_ad_tr": "Lisozim",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1200",
+      "resmi_ad_tr": "Polidekstroz",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1201",
+      "resmi_ad_tr": "Polivinilpirolidon",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1202",
+      "resmi_ad_tr": "Polivinilpolipirolidon",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1203",
+      "resmi_ad_tr": "Polivinil alkol (PVA)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 23
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1204",
+      "resmi_ad_tr": "Pullulan",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1205",
+      "resmi_ad_tr": "Bazik metakrilat kopolimeri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1206",
+      "resmi_ad_tr": "Nötr metakrilat kopolimeri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1207",
+      "resmi_ad_tr": "Anyonik metakrilat kopolimeri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1208",
+      "resmi_ad_tr": "Polivinilpirolidon-vinil asetat kopolimeri",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1209",
+      "resmi_ad_tr": "Polivinil alkol-polietilen glikol-aşı/fı-kopolimer",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1210",
+      "resmi_ad_tr": "Karbomer",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1404",
+      "resmi_ad_tr": "Okside edilmiş nişasta",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1410",
+      "resmi_ad_tr": "Mononişasta fosfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1412",
+      "resmi_ad_tr": "Dinişasta fosfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1413",
+      "resmi_ad_tr": "Fosfatlandırılmış dinişasta fosfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1414",
+      "resmi_ad_tr": "Asetillendirilmiş dinişasta fosfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1420",
+      "resmi_ad_tr": "Asetillendirilmiş nişasta",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1422",
+      "resmi_ad_tr": "Asetillendirilmiş dinişasta adipat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1440",
+      "resmi_ad_tr": "Hidroksi propil nişasta",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1442",
+      "resmi_ad_tr": "Hidroksi propil dinişasta fosfat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1450",
+      "resmi_ad_tr": "Nişasta sodyum oktenil suksinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1451",
+      "resmi_ad_tr": "Asetillendirilmiş okside edilmiş nişasta",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1452",
+      "resmi_ad_tr": "Nişasta alüminyum oktenil suksinat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1505",
+      "resmi_ad_tr": "Trietil sitrat",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1517",
+      "resmi_ad_tr": "Gliseril diasetat (diasetin)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    },
+    {
+      "e_kodu": "E 1518",
+      "resmi_ad_tr": "Gliseril triasetat (triasetin)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      },
+      "kaynak": {
+        "dosya": "RG_20231013M1-1-1_ekler.pdf",
+        "sayfa": 24
+      },
+      "dogrulama": "ocr_kontrol_bekliyor"
+    }
+  ],
+  "supheli_satirlar": [
+    {
+      "sayfa": 9,
+      "satir": "Eİ14i Klorofililerin ve klorofilinlerin bakır kompleksleri",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      }
+    },
+    {
+      "sayfa": 10,
+      "satir": "E 160blii) Anatto norbiksin",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      }
+    },
+    {
+      "sayfa": 10,
+      "satir": "E 16lg Kantaksantin (*)",
+      "kategori": {
+        "no": 1,
+        "ad": "Renklendiriciler"
+      }
+    },
+    {
+      "sayfa": 14,
+      "satir": "EFE 300 Askorbik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      }
+    },
+    {
+      "sayfa": 16,
+      "satir": "EDTA)",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      }
+    },
+    {
+      "sayfa": 19,
+      "satir": "E 472€ Yağ asitlerinin mono- ve digliseritlerinin mono- ve diasetil tartarik asit",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      }
+    },
+    {
+      "sayfa": 20,
+      "satir": "ESI1 Magnezyum klorür",
+      "kategori": {
+        "no": 3,
+        "ad": "Renklendiriciler ve tatlandırıcılar dışındaki katkı maddeleri"
+      }
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+ "sayfa": 236,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (meg/! veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.372414,
+    91.710953,
+    95.462906,
+    7.893204,
+    96.425285,
+    88.880882
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P2>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    27.776978,
+    85.048065,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(14): E322,E47I, E472c ve E 473 kı maksimum miktar, gıdaya eklene",
+    "İlu gida katkı maddelerini diğer katkı maddelerinin",
+    "ı birden fazlası bir gıday niktarı kadar oransal ola!",
+    "ilave edilirse, bu katkı maddelerinin herbiri için izin verilen ık azaltılır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.19429,
+    64.264496,
+    62.213303,
+    73.018723
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(15): E 339 ve E 340 adlı katkı maddel Alan Gıdalar Yönetmeliği, Türk ( Tebliği'nde belirlenen miktarları:",
+    "rinin, Türk Gıda Kodeksi ıda Kodeksi Bebek Formü uyumlu olarak tek başına",
+    "tebek ve Küçük Çocuklar leri ve Devam Formüller eya birlikte kullanılması",
+    "1 Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek Gıdaları a izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    36.868305,
+    61.974739,
+    72.364189,
+    93.735779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(16) E306, E 307, E 308 ve E 309 ad",
+    "ı katkı maddelerinin tek b:",
+    "şına veya birlikte kullanı",
+    "masına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.030518,
+    4.826721,
+    82.297791,
+    96.173927
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(43): — E331 ve E 332 kodlu gida katkı Yerini Alan Gıdalar Yönetmeliği Gıdaları Tebliği'nde belirlenen t",
+    "naddelerinin Türk Gıda K Türk Gıda Kodeksi Bebek iktarlarla uyumlu olarak t",
+    "deksi Bebek ve Küçük Çı Formülleri ve Devam Fo k başına veya birlikte ku",
+    "cuklara Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin mülleri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek lanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    35.74691,
+    87.753777,
+    90.830193,
+    92.1549
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(44): — Türk Gıda Kodeksi Bebek ve Kük Kodeksi Bebek Formülleri ve De uvumlu olarak kullanılır.",
+    "ik Çocuklara Yönelik Gıd. am Formülleri Tebliği ve",
+    "lar ile Vücut Ağırlığı Ko ürk Gıda Kodeksi Bebek",
+    "rolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği, Türk Gıda ve Küçük Çocuk Ek Gıdaları Tebliği'nde belirlenen miktarlarla"
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.142605,
+    63.309078,
+    82.150436,
+    10.10585
+   ]
+  },
+  {
+   "hucreler": [
+    "13.12",
+    "Devam formülleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    0,
+    96.332001,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Nat: Asitlendirilmiş sütlerin üretiminde,",
+    "ratojen olmayan L(t)-lakt",
+    "< asit üreten kültürler kul",
+    "anılabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.540787,
+    0,
+    82.289078,
+    95.917442
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum Satis",
+    "",
+    "sadece L(1)-formu"
+   ],
+   "min_guven": [
+    null,
+    91.545204,
+    96.131569,
+    65.605637,
+    null,
+    65.946777
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304(i)",
+    "L-askorbil palmitat",
+    "10",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    81.355934,
+    91.161377,
+    96.759933,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 306",
+    "Tokoferolce-zengin ekstrakt",
+    "10",
+    "(16)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.21785,
+    92.25251,
+    96.836609,
+    96.437096,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 307",
+    "Alfa-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.376007,
+    90.14682,
+    95.920837,
+    96.652382,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 308",
+    "Gama-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.385239,
+    90.733109,
+    96.624092,
+    84.760147,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 309",
+    "Delta-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.032272,
+    90.500511,
+    95.607285,
+    96.4571,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "1000",
+    "(14)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.553215,
+    92.759979,
+    73.198616,
+    96.401543,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum sâtis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    48.405758,
+    96.276741,
+    79.364662,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "2 000",
+    "(43)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.149323,
+    92.010628,
+    73.358261,
+    96.681564,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "(43)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.114571,
+    92.440193,
+    88.600906,
+    96.755058,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

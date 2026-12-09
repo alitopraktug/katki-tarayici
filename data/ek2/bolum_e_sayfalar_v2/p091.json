@@ -1,0 +1,502 @@
+{
+ "sayfa": 91,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mitat m1 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/I veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.358673,
+    92.796478,
+    95.848701,
+    0,
+    96.04644,
+    89.482689
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece kurutulmuş hindistan cevizi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece kurutulmuş hindistan cevizi"
+   ],
+   "min_guven": [
+    null,
+    93.093445,
+    92.047951,
+    86.89476,
+    96.8909,
+    96.18631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "s0",
+    "(3)",
+    "sadece işlenmiş beyaz sebzeler, bakliyat dâhil"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece işlenmiş beyaz sebzeler, bakliyat dâhil"
+   ],
+   "min_guven": [
+    null,
+    93.158432,
+    92.044266,
+    90.635406,
+    96.273659,
+    96.310699
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "sadece kurutulmuş mantarlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "sadece kurutulmuş mantarlar"
+   ],
+   "min_guven": [
+    null,
+    92.059021,
+    92.042992,
+    96.357475,
+    90.883583,
+    95.927757
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "(3)",
+    "sadece kurutulmuş zencefil"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "(3)",
+    "sadece kurutulmuş zencefil"
+   ],
+   "min_guven": [
+    null,
+    93.199272,
+    92.955811,
+    96.652908,
+    96.92424,
+    77.689575
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece kurutulmuş domatesler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece kurutulmuş domatesler"
+   ],
+   "min_guven": [
+    null,
+    93.195877,
+    91.656357,
+    96.478668,
+    96.487251,
+    96.11409
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "400",
+    "3)",
+    "sadece kurutulmuş beyaz sebzeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "400",
+    "3)",
+    "sadece kurutulmuş beyaz sebzeler"
+   ],
+   "min_guven": [
+    null,
+    93.097641,
+    90.548058,
+    96.953682,
+    80.735481,
+    95.894386
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "500",
+    "(3)",
+    "sadece Kurutulmuş meyveler ve sert kabugu ayrılmamış sert kabuklu meyveler (kurutulmuş elma, armut, muz, kayısı, seftali üzüm incir ve erik haric$"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "500",
+    "(3)",
+    "sadece Kurutulmuş meyveler ve sert kabugu ayrılmamış sert kabuklu meyveler (kurutulmuş elma, armut, muz, kayısı, seftali üzüm incir ve erik haric$"
+   ],
+   "min_guven": [
+    null,
+    93.259262,
+    92.562622,
+    96.558052,
+    96.634605,
+    25.314285
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "600",
+    "(3)",
+    "sadece kurutulmuş elma ve armut"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "600",
+    "(3)",
+    "sadece kurutulmuş elma ve armut"
+   ],
+   "min_guven": [
+    null,
+    93.242874,
+    91.814758,
+    96.559708,
+    96.133896,
+    96.235855
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "1000 .",
+    "(3)",
+    "sadece kurutulmuş muz"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "1000 «",
+    "(3)",
+    "sadece kurutulmuş muz"
+   ],
+   "min_guven": [
+    null,
+    92.565926,
+    91.445679,
+    48.252998,
+    96.337532,
+    96.212456
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "2 000",
+    "(3)",
+    "sadece kurutulmuş kayısı, şeftali, üzüm, erik ve incir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "2000",
+    "(3)",
+    "sadece kurutulmuş kayısı, şeftali, üzüm, erik ve incir"
+   ],
+   "min_guven": [
+    null,
+    92.966949,
+    91.738548,
+    75.558716,
+    87.994377,
+    95.955383
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 907",
+    "Hidrojenize poli-1-deken",
+    "2 000",
+    "",
+    "sadece kurutulmuş meyveler (parlatıcı ajan olarak)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 907",
+    "Hidrojenize poli-1-deken",
+    "2 000",
+    "",
+    "sadece kurutulmuş meyveler (parlatıcı ajan olarak)"
+   ],
+   "min_guven": [
+    null,
+    90.884491,
+    71.679291,
+    77.313957,
+    null,
+    95.97995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0) Katkı maddeleri tek başına veya birl",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(0) Katkı maddeleri tek başına veya birl",
+    "<te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.529224,
+    91.651642,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tı",
+    "ami iin tiit u miti",
+    "lar serbest asit olar:",
+    "ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tı",
+    "ilamı için geçerlidir ve bu miktı",
+    "lar serbest asit olar:",
+    "ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.967419,
+    56.11573,
+    41.580231,
+    95.72522
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm k SO: içeriği dikkate alınmaz.",
+    "naatan taam mi",
+    "r olarak SO2 cinsin:",
+    "m verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm k SO: içeriği dikkate alınmaz.",
+    "ynaklardan gelecek toplam mik",
+    "r olarak SO2 cinsin:",
+    "m verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.643982,
+    56.054123,
+    56.054123,
+    50.294502
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(34): EB120,E122,E129,E131 ve E13",
+    "u tniniiitin t a",
+    "ta veya birlikte kul",
+    "nılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(34): EB120,E122,E129,E131 ve E13",
+    "kodlu renklendiricilerin tek ba;",
+    "ta veya birlikte kul",
+    "nılabileceği maksimum miktar"
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.551521,
+    83.974762,
+    59.172382,
+    91.107712
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.2",
+    "ire, a vea aau",
+    "1 içindeki meyve ve sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.2",
+    "Sirke, yağ veya salamu",
+    "1 içindeki meyve ve sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.347542,
+    92.472984,
+    61.544956,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.375847,
+    96.805962,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler (turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    87.401772,
+    91.802132,
+    87.466644,
+    null,
+    95.880585
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

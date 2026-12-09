@@ -1,0 +1,39 @@
+Gıda katkı Gıda katkı maddesinin Taşıyıcı olarak
+maddesinin | Gıda katkı maddesinin adı Maksimum miktar eklenebileceği besin şıyıcı Olarak
+. kullanılabilir mi?
+E kodu öğesi
+Pes Tüm besin öğeleri oarak e
+olarak
+P 066 Tüm besin öğdleri olarak
+olarak
+PER , Ni PAR Evet, sadece taşıyıcı
+E 967 Ksilitol guantum satis Tüm besin öğeleri
+olarak
+E 968 Eritritol guantum satis Tüm besin öğeleri Evet, sadece taşıyıcı
+olarak
+E 1200 Polidekstroz Tüm besin öğeleri Evet
+E 1404 Okside edilmiş nişasta Tüm besin öğeleri Evet
+E 1410 Mononişasta fosfat Tüm besin öğeleri Evet
+E1413 Fosfatlandırılmış dinişasta guantum satis Tüm besin öğeleri Evet
+fosfat
+E 1414 Asetillendirilmiş dinişasta guantüm satis Tüm besin öğeleri Evet
+fosfat
+E 1420 Asetillendirilmiş nişasta Tüm besin öğeleri Evet
+adipat
+E 1440 Hidroksi propil nişasta Tüm besin öğeleri Evet
+E 1442 Hidroksi propil dinişasta fosfat Tüm besin öğeleri Evet
+E 1450 Nişasta sodyum oktenil Tüm besin öğeleri Evet
+suksinat
+EB 1451 Asetillendirilmiş okside nedi Tüm besin öğeleri Evet
+nişasta
+Sadece vitamin preparatı
+Nişasta alüminyum oktenil olarak kullanılan takviye
+E 1452 suksinat Son üründe 35 000 mg/kg edici gıdaların Evet
+kapsüllenmesi amacıyla
+Gliseril triasetat ı e. KEL Evet, sadece taşıyıcı
+E 1518 Üriasetin) ©) Tüm besin öğeleri olarak
+1 Propan-1, 2-diol Son üründe 1 000 mg/kg AA Evet, sadece taşıyıcı
+E1520€) (propilen glikol) (taşınarak gelen) Tüm besin öğeleri olarak
+(!) Gıdalarda tüm kaynaklardan gelen E 1518 ve E 1520 için maksimum miktar 3 000 mg/kg'dır (E 1505 ve E 1517 ile
+tek başına veya birlikte kullanıldığında). İçeceklerde ise, kremalı likörler haricinde, E 1520 için tüm kaynaklardan
+gelen maksimum miktar 1 000 meg/l'dir.

@@ -1,0 +1,424 @@
+{
+ "sayfa": 193,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.375954,
+    91.981003,
+    96.097809,
+    55.617214,
+    96.256775,
+    91.216316
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "auantum satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "min_guven": [
+    null,
+    92.900314,
+    90.487167,
+    90.486511,
+    96.702721,
+    91.792122
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum Satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "min_guven": [
+    null,
+    92.96933,
+    92.720734,
+    80.670357,
+    96.439919,
+    92.573837
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 586",
+    "4-Heksilresorsinol",
+    "2",
+    "(90)",
+    "sadece taze, dondurulmuş veya derin dondurulmuş kabuklular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 586",
+    "4-Heksilresorsinol",
+    "2",
+    "(90)",
+    "sadece taze, dondurulmuş veya derin dondurulmuş kabuklular"
+   ],
+   "min_guven": [
+    null,
+    93.164772,
+    91.922607,
+    96.84375,
+    96.682297,
+    95.990921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına vey:",
+    "iit uanaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına vey:",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    96.287666,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut t SO: içeriği dikkate alınmaz.",
+    "n anaatan t",
+    "m miktar olarak SOz(",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut t SO: içeriği dikkate alınmaz.",
+    "n kaynaklardan gelecek top",
+    "m miktar olarak SOz(",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.461182,
+    86.35939,
+    0,
+    58.920574
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsine",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsine",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    87.248703,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): — Yenilebilir kısımlarındaki maks",
+    "num mita",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(10): — Yenilebilir kısımlarındaki maks",
+    "num miktar",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.016483,
+    96.054405,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(90): — Ette kalıntı olarak",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(90): — Ette kalıntı olarak",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.545479,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(95): — Fosforik asit — fosfatlar — di-,",
+    "i itstata 338 .",
+    "2) ile birlikte kullanılı",
+    "1az."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(95): — Fosforik asit — fosfatlar — di-,",
+    "i-ve polifosfatlar (E 338 —",
+    "2) ile birlikte kullanılı",
+    "1az."
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.474579,
+    90.331665,
+    77.755005,
+    43.809212
+   ]
+  },
+  {
+   "hucreler": [
+    "09.2",
+    "ei ba ve",
+    "u ürünleri, yumuşakçalar ve kabuklul",
+    "i",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09.2",
+    "İşlenmiş balık ve",
+    "u ürünleri, yumuşakçalar ve kabuklul",
+    "'dâhil",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.589142,
+    90.818275,
+    54.579399,
+    77.322937,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.460281,
+    96.095139,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 11",
+    "Kullanımı na izin verilen Bi Be B renklendiricileri",
+    "uantum satis",
+    "",
+    "sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II p",
+    "Kullanımı na izin verilen Bi Be B renklendiricileri",
+    "KM uantum satis",
+    "",
+    "sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    51.597992,
+    7.130737,
+    26.412704,
+    null,
+    62.522602
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(84)",
+    "TA PE sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup Iİ",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(84)",
+    "TA PE sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    46.294357,
+    91.986847,
+    96.58062,
+    96.95356,
+    19.037415
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    92.53009,
+    91.356628,
+    96.696442,
+    96.172928,
+    95.97953
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    10.636024,
+    92.285004,
+    83.931633,
+    null,
+    96.323257
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

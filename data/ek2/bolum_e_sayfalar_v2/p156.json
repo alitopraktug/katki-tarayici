@@ -1,0 +1,424 @@
+{
+ "sayfa": 156,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ".",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/| veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    85.474747,
+    90.902031,
+    94.796471,
+    21.84494,
+    96.197998,
+    90.174644
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına vi",
+    "a itit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına vi",
+    "'a birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.938698,
+    86.32959,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsi",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsi",
+    "den ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    27.580177,
+    95.952202,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): — Fosfatların toplam miktarı, E",
+    "38452 iin aitnn ma",
+    "mum miktarı geçemez",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(81): — Fosfatların toplam miktarı, E",
+    "38-452 için belirlenen mak",
+    "mum miktarı geçemez",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.170792,
+    95.867516,
+    95.655899,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve belirlenir, fakat bu miktar Ar",
+    "160ii natta nisin tt isin a natt n",
+    "»irlikte eklendiğinde; « sin için ayrı ayrı belir",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve belirlenir, fakat bu miktar Ar",
+    "160b(ii) (Anatto norbiksin' tto biksin veya Anatto norb",
+    "»irlikte eklendiğinde; « sin için ayrı ayrı belir",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.278248,
+    41.561718,
+    28.637421,
+    91.483505
+   ]
+  },
+  {
+   "hucreler": [
+    "06.6",
+    "a, u ve uur",
+    "<arışımı yarı-akışkan hamur",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "06.6",
+    "Yağ, un ve yumurt:",
+    "<arışımı yarı-akışkan hamur",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.341064,
+    56.848961,
+    74.963821,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeteri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeteri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    57.422142,
+    87.883148,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.39241,
+    49.727348,
+    77.8815,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    51.372299,
+    91.207535,
+    95.959023,
+    null,
+    95.435532
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.894775,
+    91.966141,
+    96.870537,
+    92.728539,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow £",
+    "35",
+    "(60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow £",
+    "35",
+    "(60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.979988,
+    84.45092,
+    95.340332,
+    44.168987,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "55",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "55",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.1157,
+    48.266838,
+    96.703209,
+    95.698898,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(1)",
+    "Anatto biksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(1)",
+    "Anatto biksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.01738,
+    96.55999,
+    96.094711,
+    96.127151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "50",
+    "(94)",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    64.370338,
+    91.224304,
+    94.923294,
+    96.288177,
+    95.739494
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece kaplama amaçlı hamur"
+   ],
+   "min_guven": [
+    null,
+    91.293503,
+    91.783707,
+    96.999146,
+    null,
+    95.137932
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-203",
+    "Sorbik asit — sorbatlar",
+    "2 000",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-203",
+    "Sorbik asit — sorbatlar",
+    "2 000",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.903717,
+    90.323174,
+    82.378944,
+    70.924431,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

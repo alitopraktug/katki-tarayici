@@ -1,0 +1,413 @@
+{
+ "sayfa": 98,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mik z) (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.28569,
+    91.383308,
+    95.296486,
+    4.426819,
+    96.914841,
+    89.073914
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 585",
+    "Ferro laktat",
+    "150",
+    "(56)",
+    "sadece isveç karaciger patelerinde bir gida bileşeni olarak kullanılan Albatrellus ovinus mantarı ve oksidasyonla karartılan zevtinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 585",
+    "Ferro laktat",
+    "150",
+    "(56)",
+    "sadece isveç karaciger patelerinde bir gida bileşeni olarak kullanılan Albatrellus ovinus mantarı ve oksidasyonla karartılan zevtinler"
+   ],
+   "dipnot_wl": "(56)",
+   "min_guven": [
+    null,
+    93.03511,
+    96.003166,
+    96.806213,
+    95.439743,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.786713,
+    90.39209,
+    96.838417,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.533348,
+    89.693237,
+    96.819672,
+    null,
+    92.171608
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E951",
+    "Aspartam",
+    "1 000",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E951",
+    "Aspartam",
+    "1.000",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    79.111374,
+    96.266335,
+    53.346905,
+    null,
+    92.068748
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "1.000",
+    "6D",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum tuzları",
+    "1 000",
+    "6D",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": "(51)",
+   "min_guven": [
+    null,
+    90.639412,
+    90.438637,
+    48.78392,
+    57.722546,
+    92.102036
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "200",
+    "(52)",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    52.924431,
+    91.34584,
+    96.555367,
+    93.118622,
+    91.332222
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.088486,
+    89.609718,
+    96.421188,
+    null,
+    86.991173
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC P",
+    "50",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC P",
+    "50",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.713654,
+    83.881798,
+    94.765823,
+    null,
+    91.090385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    49.803566,
+    91.758682,
+    96.546638,
+    null,
+    91.587059
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Asp -Asesülfam tuzu",
+    "350",
+    "(11)a (49) (50)",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Asp -Asesülfam tuzu",
+    "350",
+    "(11)a (49) (50)",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    91.206985,
+    89.635368,
+    96.656471,
+    65.978058,
+    91.920631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi-azaltılmış veya şeker ilavesiz meyveler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.876503,
+    91.694901,
+    96.842926,
+    null,
+    91.4086
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm k olmayan bir SO> içeriği dikkate alın",
+    "naaan taam mii a.",
+    "* olarak SO2 cinsinc",
+    "n verilmiştir; 10 mg/kg veya 10 mg/L'den fazla"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm k olmayan bir SO> içeriği dikkate alın",
+    "ynaklardan gelecek toplam miki 1az.",
+    "* olarak SO2 cinsinc",
+    "n verilmiştir; 10 mg/kg veya 10 mg/L'den fazla"
+   ],
+   "dipnot_wl": "02",
+   "min_guven": [
+    null,
+    null,
+    46.13723,
+    86.502655,
+    81.14933,
+    81.14933
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri v",
+    "a satam si aa",
+    "fade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri v",
+    "ya (b) Aspartam eşdeğeri olarak",
+    "fade edilir.",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    82.595947,
+    95.043983,
+    96.128845,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(34) E 120, E 122, E 129, E 131 ve E 13:",
+    "u tnniiiin t as",
+    "a veya birlikte kull",
+    "ılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(34) E 120, E 122, E 129, E 131 ve E 13:",
+    "kodlu renklendiricilerin tek baş",
+    "a veya birlikte kull",
+    "ılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    69.199165,
+    91.950882,
+    64.652161,
+    52.079666
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

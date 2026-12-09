@@ -1,0 +1,260 @@
+{
+ "sayfa": 179,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "ni Kategori numarası",
+    "E-kodu |",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    7.313774,
+    19.369843,
+    95.497948,
+    41.91988,
+    7.985703,
+    13.939522
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "20",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    89.794128,
+    91.827934,
+    96.20768,
+    null,
+    91.339027
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "sadece sosisler, pateler, terinler ve funcheon meat"
+   ],
+   "min_guven": [
+    null,
+    52.31871,
+    91.27092,
+    96.968018,
+    96.459404,
+    36.726475
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "sadece sosisler, pateler, terinler ve Zuncheon meat"
+   ],
+   "min_guven": [
+    null,
+    36.668053,
+    90.998253,
+    96.679878,
+    96.939056,
+    36.488319
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika eks traktı, kapsantin, kapsorubin",
+    "10",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    90.21405,
+    86.24263,
+    96.985199,
+    null,
+    91.979004
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    92.962158,
+    91.440445,
+    88.083038,
+    null,
+    91.804466
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202; 214-219",
+    "Sorbik asit — potasyum sorbat; p-hidroksibenzoatlar",
+    "1000",
+    "(12)",
+    "sadece pate"
+   ],
+   "min_guven": [
+    null,
+    93.05497,
+    92.132034,
+    56.486351,
+    20.890587,
+    93.282227
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1) (2)",
+    "sadece etli jöle (aspic)"
+   ],
+   "min_guven": [
+    null,
+    93.207245,
+    91.72554,
+    72.304359,
+    76.087051,
+    92.972977
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219",
+    "Sorbik asit — potasyum sorbat, Benzoik asit — benzoatlar; p- hidroksibenzoatlar",
+    "guantum satis",
+    "(1) (2)",
+    "sadece kurutulmuş et ürünlerinin yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.156158,
+    91.173409,
+    90.612198,
+    35.274696,
+    96.048798
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1)(2)",
+    "sadece etli jöle (aspic)"
+   ],
+   "min_guven": [
+    null,
+    92.798523,
+    90.986008,
+    96.761566,
+    65.695366,
+    92.792824
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 235",
+    "Natamisin",
+    "1",
+    "(8)",
+    "sadece kurutulmuş kürlenmiş sosislerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    93.241425,
+    89.797134,
+    45.880466,
+    96.899872,
+    91.68515
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E243",
+    "Etil laurol atjinat",
+    "160",
+    "",
+    "kavurma, emülsifiye edilmiş sosisler, tütsülenmiş sosisler ve ciğer ezmesi hariç"
+   ],
+   "min_guven": [
+    null,
+    89.374916,
+    63.861012,
+    96.812027,
+    null,
+    91.370308
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "150",
+    "(7) (59)",
+    "sterilize et ürünleri hariç (Fo>3,00) kavurma hariç"
+   ],
+   "min_guven": [
+    null,
+    92.029587,
+    92.667847,
+    96.564255,
+    95.092201,
+    91.135292
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "150",
+    "(7) (59) (444)",
+    "sadece ısıl işlem görmüş sucuklar"
+   ],
+   "min_guven": [
+    null,
+    92.077576,
+    92.888161,
+    96.794571,
+    5.899086,
+    95.811348
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

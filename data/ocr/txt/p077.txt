@@ -1,0 +1,36 @@
+acar sm) asl O aa | naki vo” SAATA
+e SoLAŞ vr ; , TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 304 Askorbik asidin yağ asidi esterleri guantum satis | zeytinyağları hariç
+. , TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 306 Tokoferolce zengin ekstrakt guantum satis ıı zeytinyağları hariç
+, TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 307 Alfa-tokoferol guantum satis O zeytinyağları hariç
+sadece rafine zeytinyağı ve riviera zeytinyağı; prina yağı ve
+P 307 Alfartokoferol a0 | rafine prina yağı dâhil
+. TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 308 Gama-tokoferol guantum satis | zeytinyağları hariç
+E 309 Delta-tokoferol uantum satis TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+g zeytinyağları hariç
+sadece ısıl işlem görmüş gıdaların endüstriyel üretiminde
+EB 310-320 Propil gallat, TBHO ve BHA 200 (1) (41) kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar
+PU 8: (prina yağı hariç) ve lard / eritilmiş domuz yağı, balık yağı,
+sığır, kanatlı ve koyun yağı
+sadece ısıl işlem görmüş gıdaların endüstriyel üretiminde
+NB KAL LE . kullanılan katı ve sıvı yağlar; katı ve sıvı kızartmalık yağlar
+E321 Bütillendirilmiş hidroksitoluen (BHT) 4) (prina yağı hariç) ve lard / eritilmiş domuz yağı, balık yağı,
+sığır, kanatlı ve koyun yağı
+ves. TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 322 Lesitinler 30-000 | zeytinyağları hariç
+E 330 Sitrik asit uantum satis TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+ag zeytinyağları hariç
+E331 Sodyum sitratlar uantum satis TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+d zeytinyağları hariç
+E 332 | Potas sitratlar uantum satis TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+3 d zeytinyağları hariç
+; $ - TGK Zeytinyağı ve Prina Yağı Tebliği'nde tanımlanan
+E 333 Kalsiyum sitratlar guantum satis | zeytinyağları hariç
+sadece ısıl işlem görmemiş gıda ürünlerinde kullanılan,
+Kani bitkisel sıvı yağlar (zetinyağları hariç) ve çoklu doymamış
+E 392 Bibi traktl Gi İn Arl :
+iberiye ekstraktları 30 (4D (46) yağ asiti içeriği toplam yağ asitlerinin *615'inden (ağırlıkça
+(w/w)) daha fazla olan katı yağlar

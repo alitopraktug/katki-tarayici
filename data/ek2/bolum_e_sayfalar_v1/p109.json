@@ -1,0 +1,386 @@
+{
+ "sayfa": 109,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veye",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.235123,
+    91.643288,
+    95.522964,
+    18.863533,
+    96.624275,
+    90.126396
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    91.478363,
+    90.9198,
+    86.297928,
+    null,
+    96.409584
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    92.783203,
+    92.079506,
+    88.663963,
+    null,
+    96.522568
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    65.02993,
+    91.560661,
+    96.956825,
+    96.55072,
+    96.462021
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160blii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    52.679169,
+    90.347923,
+    96.926651,
+    96.584404,
+    95.925095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    89.618393,
+    91.614395,
+    86.496765,
+    null,
+    96.456757
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    91.622368,
+    91.998077,
+    96.856232,
+    94.776634,
+    96.521118
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(31)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    83.944008,
+    90.312309,
+    96.842087,
+    96.43943,
+    96.406639
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantuüm satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    93.216721,
+    92.674049,
+    40.078716,
+    null,
+    95.785172
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    92.809738,
+    91.429352,
+    89.448364,
+    null,
+    95.929688
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1000",
+    "(1) (2)",
+    "sadece düşük şekerli ve benzer düşük kalorili veya şekersiz ürünler, sürülebilir ürünler, mermeladas"
+   ],
+   "min_guven": [
+    null,
+    15.765671,
+    92.137505,
+    78.285583,
+    46.507576,
+    91.322052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "01)(2)",
+    "sadece düşük şekerli ve benzer düşük kalorili veya şekersiz ürünler, mearmeladas"
+   ],
+   "min_guven": [
+    null,
+    91.767654,
+    91.713211,
+    96.957977,
+    39.650227,
+    31.161774
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 214-219",
+    "p-hidroksibenzoatlar (PHB)",
+    "10",
+    "",
+    "100 g ve altı ile 5 kg ve üzeri ağırlıklarda ısıl işlem vabılamavan ambalailardaki tüm recel. iöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    91.29332,
+    92.571381,
+    96.808281,
+    null,
+    31.995605
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.015923,
+    92.302849,
+    96.88768,
+    94.7659,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "6)",
+    "sadece sülfitle muamele edilmiş meyvelerden yapılan reçel, iöle ve marmelatlar"
+   ],
+   "min_guven": [
+    null,
+    91.942841,
+    92.268669,
+    96.468681,
+    89.177368,
+    91.969185
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.327072,
+    96.508232,
+    84.71994,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.258942,
+    84.408707,
+    70.008583,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.881104,
+    96.104179,
+    87.175232,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.307922,
+    95.6092,
+    89.078125,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.220856,
+    96.425644,
+    75.486488,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.615524,
+    92.365639,
+    87.305771,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

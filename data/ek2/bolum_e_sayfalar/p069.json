@@ -1,0 +1,494 @@
+{
+ "sayfa": 69,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Ni Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita im aa m",
+    "Dipnotlar ;",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Ni Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya me/kg)",
+    "Dipnotlar ;",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    91.100327,
+    94.80555,
+    44.108742,
+    28.197891,
+    21.363602
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.4",
+    "eir aii uu pexi",
+    "“leri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7.4",
+    "Peynir altı suyu peyı",
+    "“leri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    88.184135,
+    78.059532,
+    54.520653,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup ll",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    ". guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    44.764908,
+    48.600983,
+    0,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "AA Sorbik asit - potasyum sorbat",
+    "1000",
+    "(2)",
+    "sadece hazır ambalajlı, dilimlenmiş peynir; katmanlı peynir ve çeşitli gıda bileşenleri ilave edilmiş peynirler"
+   ],
+   "hucreler_ham": [
+    "",
+    "İ E 200-202",
+    "AA Sorbik asit - potasyum sorbat",
+    "1000",
+    "(2)",
+    "sadece hazır ambalajlı, dilimlenmiş peynir; katmanlı peynir ve çeşitli gıda bileşenleri ilave edilmiş peynirler"
+   ],
+   "dipnot_wl": "1)(2)",
+   "min_guven": [
+    null,
+    0,
+    19.360977,
+    93.176262,
+    1.409714,
+    94.191719
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "(30)",
+    "sadece sert, yarı sert ve yarı yumuşak peynirler için peynire işlenecek sütte"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "150",
+    "(30)",
+    "sadece sert, yarı sert ve yarı yumuşak peynirler için peynire işlenecek sütte"
+   ],
+   "dipnot_wl": "(30)",
+   "min_guven": [
+    null,
+    93.171555,
+    91.785088,
+    96.802353,
+    96.487587,
+    96.034264
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 260",
+    "Asetik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.938683,
+    96.339722,
+    40.545879,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.200867,
+    96.699722,
+    78.979553,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.027122,
+    96.442802,
+    90.479813,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460(ii)",
+    "Toz selüloz",
+    "uantum stis",
+    "",
+    "sadece rendelenmiş ve dilimlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460fii)",
+    "Toz selüloz",
+    "guantum sâtis",
+    "",
+    "sadece rendelenmiş ve dilimlenmiş peynir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    17.978043,
+    95.962013,
+    74.518112,
+    null,
+    95.664909
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E575",
+    "Glukono-delta-lakton",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.010651,
+    90.696632,
+    76.690056,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birliki",
+    "uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya birliki",
+    "kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    77.556824,
+    96.514961,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topl",
+    "ni iin nii u n",
+    "<tarlar serbest asit",
+    "1sinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin topl",
+    "nı için geçerlidir ve bun",
+    "<tarlar serbest asit",
+    "1sinden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    46.332096,
+    71.254578,
+    0,
+    55.548103
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir altı",
+    "uunun uaastimas",
+    "1 ardından eşdeğer",
+    "1iktarda yerine eklenen suda"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir altı",
+    "uyunun uzaklaştırılması",
+    "1 ardından eşdeğer",
+    "1iktarda yerine eklenen suda"
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    91.624641,
+    0,
+    75.352676,
+    22.713875
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.5",
+    "eri pexrir (Eri",
+    "e peyniri dâhil)",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7.5",
+    "İşlenmiş peynir (Erit",
+    "e peyniri dâhil)",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.039246,
+    93.25956,
+    95.098015,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    57.916504,
+    96.541878,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen da gı klen diricileri",
+    "uantum satis",
+    "",
+    ": : . sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen da gı klen diricileri",
+    ". gzuantum satis",
+    "",
+    ": : . sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    57.9035,
+    53.978561,
+    0,
+    null,
+    2.836441
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "dipnot_wl": "(33)",
+   "min_guven": [
+    null,
+    93.237686,
+    86.943436,
+    96.368828,
+    96.81205,
+    73.50827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "dipnot_wl": "(33)",
+   "min_guven": [
+    null,
+    93.205589,
+    92.164917,
+    96.367882,
+    96.752426,
+    39.935535
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

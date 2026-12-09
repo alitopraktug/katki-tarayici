@@ -1,0 +1,440 @@
+{
+ "sayfa": 141,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maks a ne/ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.086906,
+    91.942886,
+    94.323761,
+    9.581795,
+    96.411255,
+    88.627411
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum şatiş",
+    "",
+    "sadece soslar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    83.087349,
+    89.549347,
+    77.00206,
+    null,
+    95.685394
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "s0",
+    "(6D)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "s0",
+    "(6D)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "dipnot_wl": "(60)",
+   "min_guven": [
+    null,
+    92.310974,
+    91.848991,
+    5.642532,
+    66.878342,
+    96.401291
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.242348,
+    91.764809,
+    77.58963,
+    92.345726,
+    95.975845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    91.990654,
+    90.094376,
+    73.646866,
+    96.516457,
+    95.975105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    90.824066,
+    90.010262,
+    57.102394,
+    94.663757,
+    96.273079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.748039,
+    85.957436,
+    96.098274,
+    96.791039,
+    96.133972
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.759521,
+    91.414528,
+    91.820114,
+    96.798462,
+    96.235161
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "80",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "80",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    46.110996,
+    91.863663,
+    96.841965,
+    95.672752,
+    96.517326
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    13.239456,
+    90.954842,
+    96.929901,
+    95.008766,
+    96.229172
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplaması hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplaması hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.898979,
+    92.602776,
+    96.631714,
+    null,
+    91.249504
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "200",
+    "",
+    "sadece sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplamasında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "200",
+    "",
+    "sadece sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplamasında"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.046646,
+    92.015823,
+    96.795395,
+    null,
+    91.408394
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E173",
+    "Alüminyum",
+    "uantum sis",
+    "",
+    "sekerle Balarin die kapla Şüslenmesinde kullanılan şeker bazlı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E173",
+    "Alüminyum",
+    "guantum satis",
+    "",
+    "sekerle Balarin die kapla Şüslenmesinde kullanılan şeker bazlı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.644531,
+    95.133148,
+    67.529915,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 174",
+    "Gümüş",
+    "uantum atis",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 174",
+    "Gümüş",
+    "guantum Satis",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    11.711899,
+    95.780685,
+    75.77166,
+    null,
+    96.461517
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 175",
+    "Altın",
+    "uantum satis",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 175",
+    "Altın",
+    "guantum satis",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.515823,
+    95.427124,
+    89.161041,
+    null,
+    96.061714
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1 000",
+    "1) (2)",
+    "an abu ali Maranki Yanlar benrer ürünler) ve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1) (2)",
+    "an abu ali Maranki Yanlar benrer ürünler) ve"
+   ],
+   "dipnot_wl": "(23)",
+   "min_guven": [
+    null,
+    93.055489,
+    88.59713,
+    61.09623,
+    10.540985,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

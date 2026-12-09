@@ -1,0 +1,372 @@
+{
+ "sayfa": 100,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    94.070045,
+    93.008621,
+    95.69455,
+    26.1828,
+    96.278854,
+    90.187256
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "E110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece mostarda di frutta"
+   ],
+   "min_guven": [
+    null,
+    49.662003,
+    91.274956,
+    88.267105,
+    89.102074,
+    91.710922
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "min_guven": [
+    null,
+    93.190598,
+    92.942039,
+    96.155396,
+    null,
+    96.24691
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    93.221092,
+    91.302284,
+    96.590454,
+    96.840805,
+    96.248375
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    80.044739,
+    91.031113,
+    96.769356,
+    96.693092,
+    96.310249
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "20",
+    "(61)",
+    "sadece mostarda di frutta"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "20",
+    "(61)",
+    "sadece mostarda di frutta"
+   ],
+   "min_guven": [
+    null,
+    92.438942,
+    82.352356,
+    96.928505,
+    96.186768,
+    92.178085
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    93.286484,
+    92.12632,
+    96.196663,
+    96.519501,
+    95.77359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 131",
+    "Patent Blue V",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 131",
+    "Patent Blue V",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    93.202415,
+    92.717201,
+    96.619026,
+    96.618019,
+    96.202965
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 133",
+    "Brilliant Blue FCF",
+    "200",
+    "(34)",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    93.133537,
+    92.768059,
+    96.796951,
+    96.472923,
+    96.018539
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    92.845161,
+    91.07296,
+    87.627228,
+    null,
+    96.326454
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "Klorofillerin ve klorofilinlerin bakır kompleksleri",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "EM4I",
+    "Klorofillerin ve klorofilinlerin bakır kompleksleri",
+    "ni gucntum satiş",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    47.449913,
+    90.77916,
+    0,
+    null,
+    96.103462
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "Köne ilerin ve klorofilinlerin bakır",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E141",
+    "Köne ilerin ve klorofilinlerin bakır",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "min_guven": [
+    null,
+    86.889221,
+    0,
+    83.905945,
+    null,
+    95.821358
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a",
+    "Sade karamel",
+    "uantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a",
+    "Sade karamel",
+    "guantum satis",
+    "",
+    "sadece deniz yosunu bazlı balık yumurtası analogları"
+   ],
+   "min_guven": [
+    null,
+    92.631836,
+    96.257759,
+    89.464661,
+    null,
+    95.701981
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece korunarak hazırlanmış kırmızı meyveler"
+   ],
+   "min_guven": [
+    null,
+    88.436241,
+    91.280296,
+    90.765518,
+    null,
+    95.715179
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

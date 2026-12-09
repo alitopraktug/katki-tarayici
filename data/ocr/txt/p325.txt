@@ -1,0 +1,27 @@
+Eklenen gıda ş
+katkı Eklenen gıda katkı | Enzim preparatlarındal Son üründe İçeceklerde Taşıyıcı olarak
+Mr nt , , maksimum miktar maksimum kullanılabilir
+maddesinin E maddesinin adı maksimum miktar . . . .
+(içecekler hariç) miktar mi?
+kodu
+B SOS Amonyum karbonatlar yat
+PSO04 Magnezyum karbanatlar yet
+BS08 Potasyum Klorür Evet
+E 509 Kalsiyum klorür guantum satis guantüm satis Evet
+ESİNİ Magnezyum klorür guantum satis guantum satis Evet
+Evet, sadece E
+E 514 Sodyum sülfatlar guantum Satis guantum satis guantum satis 514(i) sodyum
+sülfat
+PSİ Potasyum sülfarlar Pyet
+B316 Kakiyim sülfat Pyet
+E5I17 Amonyum sülfat 100 000 mg/kg 100 me/kg Evet
+ESA Sodyum hidroksi
+v5 Potasyum hidroksi byet
+P526 Kalsiyum Hidroksit yet
+B327 Amonyum hidroksit yet
+P 328 Magnezyum hidroksit yet
+P329 Kaksiyum obs yet
+E590 Magnezyum oksit
+preparatlarda
+b316 Sodyum glukonat
+BS Kalsiyum glukonat vet

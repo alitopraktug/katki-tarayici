@@ -1,0 +1,206 @@
+{
+ "sayfa": 288,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.227951,
+    91.240288,
+    94.375374,
+    19.295662,
+    93.493179,
+    91.811211
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri",
+    "toplamı için geçerlidir ve bu",
+    "miktarlar serbest asit",
+    ">insinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    94.635185,
+    93.140778,
+    93.297562,
+    38.162552
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tür SO: içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek topla:",
+    "1 miktar olarak SO> c",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    70.578705,
+    68.260773,
+    44.327118,
+    63.665512
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.080811,
+    93.43483,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen m",
+    "«tar. Kalıntı tespit edilememe",
+    "<tedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.399422,
+    12.686829,
+    85.146263,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): EB 104, E 110, E 124 ve Grup İNİ”",
+    ":ki renklendiricilerin toplam",
+    "niktarı, Grup HI için",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    13.75164,
+    57.918243,
+    83.553261,
+    83.553261
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı alüminyum laklar kullanılamaz.",
+    "enklendiriciden hazırlanan al",
+    "iminyum laklardan gı",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    34.682663,
+    91.871704,
+    84.066666,
+    48.387215
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.8",
+    "9015'ten az alkol",
+    "çeren distile alkollü içkiler dâhil diğer al",
+    "collü içkiler",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.541847,
+    38.569321,
+    82.623383,
+    84.388115,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    76.205978,
+    95.214294,
+    null,
+    null,
+    91.550278
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    48.35384,
+    77.150772,
+    84.370987,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    ": (87)",
+    "sadece 9415'ten az alkol içeren alkollü içkiler ve nalewka na winie Owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winle z soku winogronowego, aromatyzowana nalewka na winie z soku winagronowego, napöj wininy owocowy dub miodowy, aromatyzowany napöj winny owocowy lub miodowy, wino owocowe niskoalkoholowe ve aramatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.214859,
+    96.017639,
+    47.367493,
+    14.198929
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

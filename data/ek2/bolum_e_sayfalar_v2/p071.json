@@ -1,0 +1,372 @@
+{
+ "sayfa": 71,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numara:",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numara:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    72.030617,
+    92.526855,
+    96.498749,
+    54.501686,
+    96.332001,
+    90.473907
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına veya b",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.175503,
+    91.676086,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "ami iin ii u mi",
+    "rlar serbest asit ci",
+    "sinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "3plamı için geçerlidir ve bu mik",
+    "rlar serbest asit ci",
+    "sinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.142464,
+    45.551735,
+    60.591534,
+    75.339188
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>205 cinsinden",
+    "a ii,",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>205 cinsinden",
+    "fade edilir,",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.859917,
+    79.614578,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29). — Bu madde bazı peynir çeşitlerinde",
+    "mtntasn imi snuuna",
+    ")»ğal olarak buluna",
+    "ilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(29). — Bu madde bazı peynir çeşitlerinde",
+    "“ermentasyon işlemi sonucunda",
+    ")»ğal olarak buluna",
+    "ilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.656906,
+    13.015175,
+    33.967484,
+    83.932144
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(33): E 100, E 102, E 120, BE 122,EB 16",
+    "i 161 u tnniii.",
+    "in tek başına veya",
+    "irlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(33): E 100, E 102, E 120, BE 122,EB 16",
+    "ve E 161b kodlu renklendirici.",
+    "in tek başına veya",
+    "irlikte kullanılabileceği maksimum miktar"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    0,
+    80.258217,
+    80.258217
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin adlı 1 alüminyum laklar kullanılamaz.",
+    "ininiin naianan aumi",
+    "um laklardan gele",
+    "alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin adlı 1 alüminyum laklar kullanılamaz.",
+    ">klendiriciden hazırlanan alümir",
+    "um laklardan gele",
+    "alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.940033,
+    25.040291,
+    92.373543,
+    91.115067
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 16 belirlenir, fakat bu miktar Anatto",
+    "ii natt ntisin, iit iisin a natt nisin iin",
+    "lendiğinde; daha! yrı ayrı belirlenmi",
+    "iksek olan bireysel maksimum miktar, toplam miktar olarak maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 16 belirlenir, fakat bu miktar Anatto",
+    "»(ii) (Anatto norbiksin) birlikte « ksin veya Anatto norbiksin için",
+    "lendiğinde; daha! yrı ayrı belirlenmi",
+    "iksek olan bireysel maksimum miktar, toplam miktar olarak maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.292549,
+    53.719681,
+    28.695114,
+    91.957367
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.6",
+    "exir reri (aeg",
+    "16 kapsamındaki ürünler hariç)",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7.6",
+    "Peynir ürünleri (katego:",
+    "16 kapsamındaki ürünler hariç)",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.708038,
+    46.8885,
+    95.965942,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    66.016083,
+    96.468903,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Bia Taa aa lendi ON",
+    "uantum satis",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Bia Taa aa lendi ON",
+    "guantum satis",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler"
+   ],
+   "min_guven": [
+    null,
+    79.99379,
+    0,
+    86.521385,
+    null,
+    90.23262
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "belirlenmiş Olan gara lan diana ikta",
+    "100",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "belirlenmiş Olan gara lan diana ikta",
+    "100",
+    "",
+    "sadece aromalandırılmış olgunlaştırılmamış ürünler"
+   ],
+   "min_guven": [
+    null,
+    32.527489,
+    0,
+    96.806488,
+    null,
+    91.097321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.256096,
+    90.295593,
+    90.874962,
+    null,
+    84.135788
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "125",
+    "",
+    "sadece red marbled ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "125",
+    "",
+    "sadece red marbled ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.130249,
+    90.932747,
+    96.900749,
+    null,
+    92.842087
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

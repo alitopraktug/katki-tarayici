@@ -1,0 +1,23 @@
+E - kodu Adı
+E 407 Karragenan
+E 410 Locust bean gum / Keçiboynuzu gamı
+E412 Guar gam
+E 413 Tragacanth / Kitre gamı
+E 414 Gam arabik (akasya gamı)
+E 415 Ksantan gam
+E 416 Karaya gam
+E417 Tara gam
+E 418 Jellan gam
+E 422 Gliserol
+E 423 Gam arabikle modifiye edilmiş oktenil süksinik asit
+E 425 Konjak
+E 426 Soya fasulyesi hemiselülozu
+E 427 Cassia gum / Sinameki gam
+E 431 Polioksietilen (40) stearat
+E 432 Polioksietilen sorbitan monolaurat (polisorbat 20)
+E 433 Polioksietilen sorbitan monooleat (polisorbat 80)
+E 434 Polioksietilen sorbitan monopalmitat (polisorbat 40)
+E 435 Polioksietilen sorbitan monostearat (polisorbat 60)
+E 436 Polioksietilen sorbitan tristearat (polisorbat 65)
+E 440 Pektinler
+E 442 Amonyum fosfatitler

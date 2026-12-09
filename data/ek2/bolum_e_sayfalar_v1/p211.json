@@ -1,0 +1,296 @@
+{
+ "sayfa": 211,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "lann (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.562416,
+    91.862839,
+    95.850037,
+    15.413734,
+    95.999809,
+    90.810066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E413",
+    "Tragacanth / Kitre gamı",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.480133,
+    92.845749,
+    83.847931,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E414",
+    "Gam arabik (akasya gamı)",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.811661,
+    93.070526,
+    85.909645,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "guanlum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.590027,
+    91.355324,
+    31.578476,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E418",
+    "Jellan gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.662773,
+    92.691887,
+    86.354988,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 422",
+    "Gliserol",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.840698,
+    96.502823,
+    89.237381,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.790985,
+    91.7743,
+    89.544174,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460 (i)",
+    "Mikrokristalin Selüloz, Selüloz jel",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    85.902763,
+    96.306213,
+    91.764359,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 463",
+    "Hidroksipropil selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.175034,
+    91.714325,
+    88.473381,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 464",
+    "Hidroksipropil metil selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.036278,
+    92.219894,
+    89.140137,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 465",
+    "Etil metil selüloz",
+    "guantum silis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.003899,
+    95.204834,
+    43.237617,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 466",
+    "saşyum karboksi metil selüloz, Selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    58.998333,
+    0,
+    86.331596,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.078438,
+    91.916595,
+    82.900291,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.627335,
+    92.330734,
+    62.321789,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.277275,
+    90.460533,
+    88.468597,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 640",
+    "Glisin ve glisinin sodyum tuzu",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.777802,
+    91.721214,
+    77.313934,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

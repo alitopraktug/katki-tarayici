@@ -1,0 +1,116 @@
+{
+ "sayfa": 239,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mika (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.290413,
+    91.464958,
+    96.415344,
+    32.222969,
+    96.683701,
+    82.969482
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 309",
+    "Dektastekolkrl",
+    "100",
+    "(19)",
+    "gevrekipeksimct dâhil ve tahıl bazlı olmayan ek gıdalar —"
+   ],
+   "hucreler_ham": [
+    "",
+    "B309",
+    "Dektastekolkrl",
+    "100",
+    "(19)",
+    "gevrekipeksimct dâhil ve tahıl bazlı olmayan ek gıdalar —"
+   ],
+   "dipnot_wl": "(19)",
+   "min_guven": [
+    null,
+    0,
+    0,
+    85.623825,
+    67.12529,
+    50.652214
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "10 000",
+    "",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "10 000",
+    "",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.248795,
+    93.19706,
+    70.284622,
+    null,
+    75.540054
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "guantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için, L(4)-formu sadece"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.939728,
+    95.61499,
+    73.942535,
+    null,
+    73.047699
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

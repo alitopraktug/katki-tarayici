@@ -1,0 +1,14 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sinırlamalar/istisnalar
+veya mg/kg)
+P262 Sodyum aşetatlar sana sadi OP |
+FP 302 Kalsiyum askorbat avanta satir OP
+325 Sodyum laktat anana sacir OP
+P326 Potasyum laktat onan satir OP
+E 327 Kalsiyum laktat guantum Satis e
+E4T7I Yağ asitlerinin mono- ve digliseritleri | guantum satis aa
+Yağ asitlerinin mono- ve Ri
+Barda digliseritlerinin asetik asit esterleri zenc OP)
+Yağ asitlerinin mono- ve -
+Yağ asitlerinin mono- ve
+E 472e digliseritlerinin mono- ve diasetil guantum satis
+tartarik asit esterleri

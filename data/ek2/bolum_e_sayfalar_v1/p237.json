@@ -1,0 +1,296 @@
+{
+ "sayfa": 237,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ;",
+    "NE Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    27.050591,
+    91.182327,
+    95.083466,
+    81.537735,
+    80.054947,
+    30.618835
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "",
+    "(4) (44)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.16095,
+    96.626976,
+    null,
+    95.390099,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(4) (15)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.901192,
+    96.381721,
+    67.083572,
+    90.664986,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "",
+    "(4) (15)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.740112,
+    96.45974,
+    null,
+    86.425323,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "300",
+    "(17)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.027779,
+    92.531311,
+    96.628242,
+    82.159119,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gamı",
+    "1 000",
+    "(17)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.585518,
+    91.776901,
+    71.865631,
+    96.173576,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "1000",
+    "(17)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.577141,
+    86.896736,
+    67.690704,
+    96.265579,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "5 000",
+    "",
+    "sadece asitlendirilmiş devam formülleri"
+   ],
+   "min_guven": [
+    null,
+    93.161324,
+    90.567474,
+    84.189384,
+    null,
+    91.56459
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "4 000",
+    "(14)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    82.884079,
+    91.892128,
+    82.28746,
+    96.598648,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- Ve digliseritlerinin sitrik asit esterleri",
+    "7 500",
+    "(14)",
+    "sadece toz olarak satıldığında"
+   ],
+   "min_guven": [
+    null,
+    61.331001,
+    81.529457,
+    91.992462,
+    95.952019,
+    96.460594
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "B4n ©",
+    "Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri",
+    "9 000",
+    "(14)",
+    "sadece sıvı olarak satılan ve kısmen hidrolize olmuş protein, peptit veya amino asit içeren ürünler"
+   ],
+   "min_guven": [
+    null,
+    8.101166,
+    89.559219,
+    89.136787,
+    94.766869,
+    94.462158
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473",
+    "öElarini ; Yağ asitlerinin sukroz esterleri",
+    "120",
+    "(14)",
+    "sadece hidrolize olmuş protein, peptit veya aminocasitleri içeren ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.296944,
+    0,
+    95.228928,
+    95.991982,
+    44.519775
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsind",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.335915,
+    91.850449,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(14): E 322, E 471, E 472c ve E 473 | maksimum miktar, gıdaya eklen",
+    "odlu gida katkı maddelerii n diğer katkı maddelerinit",
+    "in birden fazlası bir gıda miktarı kadar oransal ol",
+    "a ilave edilirse, bu katkı maddelerinin herbiri için izin verilen rak azaltılır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    63.232845,
+    16.822739,
+    94.603996,
+    81.350418
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(15): E 339 ve E 340 adlı katkı madd Alan Gıdalar Yönetmeliği, Türk Tebliği'nde belirlenen miktarlar",
+    "lerinin, Türk Gıda Kodeks Sıda Kodeksi Bebek Form a uyumlu olarak tek başın:",
+    "Bebek ve Küçük Çocukl, illeri ve Devam Formüllı veya birlikte kullanılma",
+    "va Yönelik Gıdalar ile Vücut Ağırlığı Kontrolü İçin Diyetin Yerini ri Tebliği ve Türk Gıda Kodeksi Bebek ve Küçük Çocuk Ek Gıdaları ına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.139717,
+    81.960548,
+    49.545444,
+    83.268951
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(06: E306, E 307, E 308 ve E 309 a",
+    "lı katkı maddelerinin tek b",
+    "ışına veya birlikte kullan",
+    "lmaşına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    20.598427,
+    53.065643,
+    76.414566,
+    52.209831
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

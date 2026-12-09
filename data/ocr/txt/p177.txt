@@ -1,0 +1,10 @@
+Kategori numarası Sınırlamalar/istisnalar
+Fina yağ içeriği 10'dan fazla olmayan et; kurutulmuş sosisler
+sadece yağ içeriği '410'dan fazla olan et; kurutulmuş sosisler hariç
+(1): — Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir.
+(4): — Maksimum miktar P>05s cinsinden ifade edilir.
+(7): — Üretim sırasında eklenebilecek maksimum miktar, NaNO> veya NaNO3z cinsinden ifade edilir.
+(8): 1 mg/dm?'lik yüzeyde (5 mm'lik derinlikte bulunmayacak)
+(9): E 315 ve E 316 tek başına veya birlikte kullanılabilir, maksimum miktar eritorbik asit cinsinden ifade edilir.
+(13): — Maksimum miktar yağ cinsinden ifade edilir.

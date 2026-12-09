@@ -1,0 +1,260 @@
+{
+ "sayfa": 67,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum mika (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.329239,
+    90.757149,
+    95.739235,
+    32.925613,
+    96.063499,
+    89.184265
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 280-283",
+    "Propiyonik asit—propiyonatlar",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.185486,
+    89.622536,
+    84.517929,
+    null,
+    96.229095
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Toz selüloz",
+    "guantum satis",
+    "",
+    "sadece dilimlenmiş ve rendelenmiş olgunlaştırılmış peynir"
+   ],
+   "min_guven": [
+    null,
+    91.490448,
+    96.282852,
+    90.271538,
+    null,
+    91.662865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500(ii)",
+    "Sodyum hidrojen karbonat",
+    "guantum satis",
+    "",
+    "sadece ekşitilmiş sütten yapılmış peynir"
+   ],
+   "min_guven": [
+    null,
+    55.315571,
+    96.439484,
+    85.408379,
+    null,
+    92.344025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.96991,
+    90.272415,
+    84.104774,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.825623,
+    96.202148,
+    60.999146,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit—-silikatlar",
+    "10 000",
+    "(0)",
+    "sadece dilimlenmiş veya rendelenmiş sert ve yarı sert peynirler"
+   ],
+   "min_guven": [
+    null,
+    93.179794,
+    31.526268,
+    94.753281,
+    59.978706,
+    95.988968
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.275932,
+    89.533394,
+    89.773903,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: Katkı maddeleri tek başına veya birl",
+    "«te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.528427,
+    88.539749,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin tc",
+    "»lamı için geçerlidir ve bı",
+    "miktarlar serbest a",
+    "it cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    89.49736,
+    79.249985,
+    96.611923,
+    96.385361
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(29): Bu madde bazı peynir çeşitlerinde f",
+    "rmentasyon işlemi sonucı",
+    "ıda doğal olarak bı",
+    "lunabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.245277,
+    88.724014,
+    74.330322,
+    91.233414
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "İti suyunun uzaklaştırılm",
+    "sının ardından yeri",
+    "e eşit miktarda eklenen suda"
+   ],
+   "min_guven": [
+    null,
+    null,
+    83.409073,
+    56.251823,
+    96.483475,
+    96.347878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(83): E 120 Karminik asit, karmin adlı re: alüminyum laklar kullanılamaz.",
+    "klendiriciden hazırlanan :",
+    "üminyum laklarda",
+    "gelen alüminyum için maksimum miktar 3,2 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    89.618378,
+    44.075417,
+    88.018585,
+    55.56078
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160t belirlenir, fakat bu miktar Anatto bi",
+    "ii) (Anatto norbiksin) bir! sin veya Anatto norbiksir",
+    "kte eklendiğinde; c için ayrı ayrı belirl",
+    "iha yüksek olan bireysel maksimum miktar, toplam miktar olarak nmiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.089409,
+    24.666122,
+    36.318352,
+    41.755692
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

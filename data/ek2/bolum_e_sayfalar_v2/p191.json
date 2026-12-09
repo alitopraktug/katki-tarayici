@@ -1,0 +1,528 @@
+{
+ "sayfa": 191,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita mi aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "benz (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.351089,
+    91.843704,
+    95.332069,
+    0,
+    96.320816,
+    90.309212
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1.1",
+    "eei ba",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09.101",
+    "İşlenmemiş balık",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    5.190781,
+    96.024117,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller ;",
+    "uantum satis",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş işlenmemiş balık, tatlandırma amacı dışında"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller ;",
+    ". guantum satis",
+    "",
+    "sadece dondurulmuş ve derin dondurulmuş işlenmemiş balık, tatlandırma amacı dışında"
+   ],
+   "min_guven": [
+    null,
+    92.546028,
+    44.131866,
+    11.991333,
+    null,
+    93.053902
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.234993,
+    96.385506,
+    86.476479,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.540855,
+    93.097404,
+    83.930191,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.171906,
+    92.34938,
+    77.169403,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "min_guven": [
+    null,
+    92.500191,
+    95.681374,
+    96.656601,
+    96.013031,
+    96.271385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "min_guven": [
+    null,
+    93.167038,
+    91.288818,
+    96.416512,
+    96.860107,
+    96.012848
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "300",
+    "(96)",
+    "sadece ton balığı"
+   ],
+   "min_guven": [
+    null,
+    93.261658,
+    91.634331,
+    96.319824,
+    96.540337,
+    96.353661
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E315",
+    "Eritorbik asit",
+    "1 500",
+    "(©)",
+    "sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 315",
+    "Eritorbik asit",
+    "1500",
+    "(©)",
+    "sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık"
+   ],
+   "min_guven": [
+    null,
+    92.944214,
+    91.810577,
+    92.469681,
+    19.108475,
+    96.015671
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E316",
+    "Sodyum eritorbat",
+    "1500",
+    "©)",
+    "sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık"
+   ],
+   "hucreler_ham": [
+    "",
+    "E316",
+    "Sodyum eritorbat",
+    "1500",
+    "©)",
+    "sadece dondurulmuş ve derin dondurulmuş kırmızı derili balık"
+   ],
+   "min_guven": [
+    null,
+    91.040337,
+    91.686058,
+    94.090874,
+    45.017086,
+    95.554504
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.908943,
+    96.646019,
+    90.27504,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    60.282089,
+    92.04187,
+    83.874092,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.948166,
+    92.026314,
+    77.593269,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.078583,
+    92.675934,
+    90.150703,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bollasfalar O yatlar—dirari-ve",
+    "5 000",
+    "(D)(4)",
+    "sadece dondurulmuş ve derin dondurulmuş balık filetoları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Bollasfalar O yatlar—dirari-ve",
+    "5 000",
+    "(D)(4)",
+    "sadece dondurulmuş ve derin dondurulmuş balık filetoları"
+   ],
+   "min_guven": [
+    null,
+    92.577698,
+    0,
+    63.010925,
+    40.474621,
+    91.967194
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına ve)",
+    "iit utaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına ve)",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.693409,
+    78.570969,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsin",
+    "n ita ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsin",
+    "2n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.375359,
+    76.517593,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): E 315 ve E 316 tek başına vey",
+    "itit uaniaii, masi",
+    "mum miktar eritorbik a",
+    "t cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(0): E 315 ve E 316 tek başına vey",
+    "birlikte kullanılabilir, maksi",
+    "mum miktar eritorbik a",
+    "t cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.396927,
+    64.396927,
+    62.30397,
+    65.187408
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(96): E 300, E 301 ve E 302 tek baş",
+    "ia a iit uaniaii",
+    "maksimum miktar ask",
+    "rbik asit cinsinden ifade edilen toplam miktar için geçerlidir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(96): E 300, E 301 ve E 302 tek baş",
+    "(a veya birlikte kullanılabili.",
+    "maksimum miktar ask",
+    "rbik asit cinsinden ifade edilen toplam miktar için geçerlidir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    67.178764,
+    37.358406,
+    93.206261,
+    89.968269
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

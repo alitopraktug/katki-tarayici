@@ -1,0 +1,188 @@
+{
+ "sayfa": 56,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "GaBi yara marka",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.954605,
+    92.405212,
+    96.291832,
+    0,
+    95.712532,
+    86.468231
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "sadece kurutulmuş toz formdaki gıdalar, EK II Bölüm A bunların karışımları)"
+   ],
+   "min_guven": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    82.835861
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 459",
+    "Beta-siklodekstrin",
+    "guantum satis",
+    "",
+    "sadece tablet ve Tae İlla gidalar hariç gıdalar (EKTİ"
+   ],
+   "min_guven": [
+    null,
+    92.996284,
+    91.544662,
+    85.894157,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "(1)",
+    "sadece tablet ve Te listelenen gıdalar harlı gıdalar (EK TI"
+   ],
+   "min_guven": [
+    null,
+    90.74807,
+    90.899918,
+    79.893204,
+    52.044144,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlil",
+    "te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.441788,
+    96.284943,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinden ifa",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    18.650574,
+    95.739281,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(57*): EK Tİ'de yer alan 01'den 18'e kadat maksimum miktar uygulanır.",
+    "numaralandırılmış gida k",
+    "itegorileri ve gidalar",
+    ";in farklı bir maksimum miktar belirtilmedikçe burada verilen"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    85.793091,
+    78.870682,
+    73.808823
+   ]
+  },
+  {
+   "hucreler": [
+    "01",
+    "Süt ürünleri ve analog!",
+    "ırı",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.869469,
+    46.425587,
+    94.104729,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.1",
+    "Aromalandırılmamış p",
+    "istörize ve sterilize (UHT dâhil) süt",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    30.863136,
+    91.837502,
+    32.49131,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "4 000",
+    "",
+    "sadece UHT keçi sütü"
+   ],
+   "min_guven": [
+    null,
+    92.485138,
+    92.24324,
+    71.033951,
+    null,
+    90.40242
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

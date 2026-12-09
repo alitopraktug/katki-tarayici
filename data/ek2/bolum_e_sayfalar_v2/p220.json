@@ -1,0 +1,398 @@
+{
+ "sayfa": 220,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a ma",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar se"
+   ],
+   "hucreler_ham": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya me/kg)",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar se"
+   ],
+   "min_guven": [
+    0,
+    92.369743,
+    95.91774,
+    89.899544,
+    0,
+    14.201271
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 620-625",
+    "Glutamik asit — glutamatlar",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 620-625",
+    "Glutamik asit — glutamatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.157104,
+    92.359467,
+    88.491821,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 626-635",
+    "Ribonükleotitler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 626-635",
+    "Ribonükleotitler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.028641,
+    91.877396,
+    90.586075,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya b",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    54.340668,
+    80.862968,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.268799,
+    96.659775,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(57): Maksimum miktar susuz potasyur",
+    "tsiani insinn ii",
+    "le edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(57): Maksimum miktar susuz potasyur",
+    "ferrosiyanür cinsinden ifi",
+    "le edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    71.201721,
+    87.792236,
+    96.224731,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(92): Kuru madde üzerinden ifade edili",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(92): Kuru madde üzerinden ifade edili",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    73.851524,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2",
+    "ar, baaraar",
+    "çeşniler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.2",
+    "Otlar, baharatlar",
+    "çeşniler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.836197,
+    82.306282,
+    91.662643,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.1",
+    "dar ve baaraf",
+    "r",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.2.1",
+    "Otlar ve baharat",
+    "r",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.967346,
+    91.848755,
+    91.356712,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "150",
+    "(3)",
+    "sadece tarçın (Cinnamomum ceylanicum)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "150",
+    "(3)",
+    "sadece tarçın (Cinnamomum ceylanicum)"
+   ],
+   "min_guven": [
+    null,
+    93.229401,
+    86.814362,
+    96.482597,
+    96.410797,
+    87.163063
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Selüloz",
+    "uantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460",
+    "Selüloz",
+    "guantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "min_guven": [
+    null,
+    86.001884,
+    95.827019,
+    87.705322,
+    null,
+    93.025848
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 470a",
+    "Kalsın mz in sodyum, potasyum ve",
+    "uantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 470a",
+    "Kalsın mz in sodyum, potasyum ve",
+    "guantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "min_guven": [
+    null,
+    84.929962,
+    0,
+    49.573723,
+    null,
+    92.234558
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "anaanan t",
+    "m miktar olarak SO> cit",
+    "inden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "<caynaklardan gelecek top",
+    "m miktar olarak SO> cit",
+    "inden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.873848,
+    32.837112,
+    43.065224,
+    85.187866
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.2",
+    "eier ve ee",
+    "verici soslar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "12.2.2",
+    "Çeşniler ve lezzet",
+    "verici soslar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.696556,
+    63.795082,
+    95.099503,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    63.800282,
+    95.951202,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

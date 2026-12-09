@@ -1,0 +1,398 @@
+{
+ "sayfa": 310,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.455223,
+    91.721039,
+    95.483047,
+    35.701332,
+    96.157356,
+    90.06926
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(69): Tüm alüminyum laklardan gelen",
+    "minum iin masimum mn",
+    "ktar 150 mg/kg'dir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(69): Tüm alüminyum laklardan gelen",
+    "lüminyum için maksimum m",
+    "ktar 150 mg/kg'dir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.356457,
+    72.960983,
+    79.897964,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(91): — Maksimum miktar, 200 ml suyla",
+    "tn snta ttim",
+    "zır olan çözünmüş te",
+    "viye edici gıdalara uygulanır."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(91): — Maksimum miktar, 200 ml suyla",
+    ";özüldükten sonra tüketime |",
+    "zır olan çözünmüş te",
+    "viye edici gıdalara uygulanır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    76.537643,
+    89.822655,
+    71.087196,
+    57.792927
+   ]
+  },
+  {
+   "hucreler": [
+    "17.2",
+    "ivi frdai fa",
+    "riye edici gıdalar, bebek ve küçük çocuk",
+    "ui iin uanian tai",
+    "ici gıdalar hariç",
+    ""
+   ],
+   "hucreler_ham": [
+    "17.2",
+    "Sıvı formdaki tal",
+    "riye edici gıdalar, bebek ve küçük çocuk",
+    "ır için kullanılan takviye e",
+    "ici gıdalar hariç",
+    ""
+   ],
+   "min_guven": [
+    94.837776,
+    91.279182,
+    81.993019,
+    94.63813,
+    96.476112,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.061264,
+    96.541985,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    57.268875,
+    73.171738,
+    70.369156,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "(69)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 11",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "(69)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    28.84687,
+    76.519943,
+    79.514633,
+    96.884033,
+    95.742805
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    95.932487,
+    91.082314,
+    96.414185,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.964081,
+    90.869537,
+    90.031845,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    68.624992,
+    92.340256,
+    96.901505,
+    93.946533,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(61) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    35.508713,
+    89.547791,
+    93.429153,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    ". Ponceau 4R, Koşineal Red A",
+    "10",
+    "(6D) (69)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    ". Ponceau 4R, Koşineal Red A",
+    "10",
+    "(6D) (69)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    34.613754,
+    22.883369,
+    96.791527,
+    87.37471,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.170029,
+    89.399979,
+    96.494743,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Kealblr — sorbatlar; Benzoik asit —",
+    "2 000",
+    "(1)(2)",
+    "şurup formundaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "P 200-213",
+    "Kealblr — sorbatlar; Benzoik asit —",
+    "2 000",
+    "(1)(2)",
+    "şurup formundaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    49.846504,
+    0,
+    81.538986,
+    86.391876,
+    89.045273
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "400",
+    "0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "B 310-321",
+    "Propil gallat, TBHO, BHA ve BHT",
+    "400",
+    "0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    78.702438,
+    92.075485,
+    96.69696,
+    67.329529,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,224 @@
+{
+ "sayfa": 108,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mia, (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.168625,
+    91.733505,
+    95.327721,
+    39.428562,
+    96.37278,
+    88.989151
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mil olamaz.",
+    "arları, Aspartam- Asesülfam tu",
+    "unun tek başına fvey",
+    "E 951 ve E 950 ile birlikte kullanım miktarından fazla"
+   ],
+   "min_guven": [
+    null,
+    null,
+    71.681122,
+    90.914856,
+    92.904922,
+    76.626297
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Maksimum kullanım miktarları s",
+    "rbest asit cinsinden ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.123489,
+    92.541374,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları s",
+    "rbest imid cinsinden ifade edilir",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    53.177837,
+    88.154861,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade e",
+    "ilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    53.340702,
+    92.374336,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.2",
+    "“Türk Gıda Kodeksi Reç",
+    "1, Jöle, Marmelat ve Tatlandırılmış Kestan",
+    "Püresi Tebliği” nde tanımlanı",
+    "n reçel, jöle, marme",
+    "at ve tatlandırılmış kestane püresi"
+   ],
+   "min_guven": [
+    91.562943,
+    91.187408,
+    92.497307,
+    88.759956,
+    65.882889,
+    96.136032
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    88.764679,
+    91.222221,
+    82.880898,
+    null,
+    96.335922
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guanltum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    93.259712,
+    89.108543,
+    49.053768,
+    null,
+    96.642128
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(31) (66)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    92.026772,
+    91.335838,
+    96.807899,
+    95.997879,
+    96.395332
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    92.183533,
+    89.454514,
+    79.949799,
+    null,
+    96.346695
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E141",
+    "Klorofillerin ve klorofilinlerin bakır kompleksleri",
+    "guantüm satis",
+    "",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    72.588783,
+    91.343758,
+    53.856853,
+    null,
+    92.407555
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 142",
+    "Green S",
+    "100",
+    "(310)",
+    "kestane püresi hariç"
+   ],
+   "min_guven": [
+    null,
+    92.220222,
+    83.18029,
+    96.700577,
+    48.154236,
+    95.97554
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

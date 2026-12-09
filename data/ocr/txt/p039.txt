@@ -1,0 +1,16 @@
+(Ü) E355 —357: Adipik asit — adipatlar
+E - kodu Adı
+E 355 Adipik asit
+E 356 Sodyum adipat
+E 357 Potasyum adipat
+(k) FE 432 — 436: Polisorbatlar
+E - kodu Adı
+E 432 Polioksietilen sorbitan monolaurat (polisorbat 20)
+E 433 Polioksietilen sorbitan monooleat (polisorbat 80)
+E 434 Polioksietilen sorbitan monopalmitat (polisorbat 40)
+E 435 Polioksietilen sorbitan monostearat (polisorbat 60)
+E 436 Polioksietilen sorbitan tristearat (polisorbat 65)
+(D E 473 —474: Yağ asitlerinin sukroz esterleri, sukrogliseritler
+E - kodu Adı
+E 473 Yağ asitlerinin sukroz esterleri
+E 474 Sukrogliseritler

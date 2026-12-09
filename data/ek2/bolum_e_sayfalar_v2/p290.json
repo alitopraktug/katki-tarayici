@@ -1,0 +1,190 @@
+{
+ "sayfa": 290,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m8",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar BE"
+   ],
+   "hucreler_ham": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "Sınırlamalar/istisnalar BE"
+   ],
+   "min_guven": [
+    28.744431,
+    91.148598,
+    96.01384,
+    72.189125,
+    15.592636,
+    16.055725
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece Y415'ten az alkol içeren alkollü içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece Y415'ten az alkol içeren alkollü içkiler"
+   ],
+   "min_guven": [
+    null,
+    92.828552,
+    92.199181,
+    96.272705,
+    11.431519,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "sakalı iş Kükürt dioksit — sülfitler",
+    "200",
+    "6)",
+    "sadece nalewka na winie 0owocowym, aromatyzowana nalewka na winle owocowym, nalewka na winle z soku wİnogronowego, aromatyzowana nalewka na winie z soku winogronowego, napöj winny owocowy İub miodowy, aromatyzowany napöj winny owocowy İub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocawe niskoalkoholowe"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "sakalı iş Kükürt dioksit — sülfitler",
+    "200",
+    "6)",
+    "sadece nalewka na winie 0owocowym, aromatyzowana nalewka na winle owocowym, nalewka na winle z soku wİnogronowego, aromatyzowana nalewka na winie z soku winogronowego, napöj winny owocowy İub miodowy, aromatyzowany napöj winny owocowy İub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocawe niskoalkoholowe"
+   ],
+   "min_guven": [
+    null,
+    83.79673,
+    30.16143,
+    91.538887,
+    74.29158,
+    25.452896
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "20",
+    "(3)",
+    "sadece fermente üzüm şırası bazlı içkiler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "20",
+    "(3)",
+    "sadece fermente üzüm şırası bazlı içkiler"
+   ],
+   "min_guven": [
+    null,
+    91.241608,
+    91.423386,
+    96.947746,
+    96.58403,
+    96.126083
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    1.031685,
+    90.850342,
+    96.388054,
+    96.330528,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "0)4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "0)4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.773071,
+    91.943474,
+    85.36515,
+    33.991653,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 353",
+    "Meta ik asit",
+    "100",
+    "",
+    "sadece nalewka na winle z soku winogronowego ve aromatyzowana nalewka na winie z soku winogronowego"
+   ],
+   "hucreler_ham": [
+    "",
+    "E353",
+    "Meta ik asit",
+    "100",
+    "",
+    "sadece nalewka na winle z soku winogronowego ve aromatyzowana nalewka na winie z soku winogronowego"
+   ],
+   "min_guven": [
+    null,
+    81.935646,
+    70.39415,
+    96.877892,
+    null,
+    43.714188
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

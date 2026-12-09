@@ -1,0 +1,440 @@
+{
+ "sayfa": 282,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.325447,
+    92.12973,
+    96.304871,
+    9.680801,
+    96.493996,
+    90.578728
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "| ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    61.161427,
+    51.917778,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ",
+    "i nniiitin tat",
+    "miktarı, Grup Il içir",
+    "selirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ",
+    "eki renklendiricilerin toplar",
+    "miktarı, Grup Il içir",
+    "selirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    25.53183,
+    91.079712,
+    52.716225,
+    40.049332
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): E 120 karminik asit, karmin adl alüminyum laklar kullanılamaz.",
+    "tnniiin naanan",
+    "üminyum laklardan |",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(87): E 120 karminik asit, karmin adl alüminyum laklar kullanılamaz.",
+    "renklendiriciden hazırlanan",
+    "üminyum laklardan |",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    62.281075,
+    80.559265,
+    48.346157,
+    20.454155
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7",
+    "r Gida de",
+    "Aromatize Şarap, Aromatize Şarap Bazlı",
+    "ii mati aa",
+    "eyli Tebliği'nde tan",
+    "1lanan aromatize şarap ürünleri"
+   ],
+   "hucreler_ham": [
+    "14.2.7",
+    "Türk Gıda Kodek.",
+    "Aromatize Şarap, Aromatize Şarap Bazlı",
+    "'çki ve Aromatize Şarap Ko",
+    "eyli Tebliği'nde tan",
+    "1lanan aromatize şarap ürünleri"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    90.810646,
+    68.51503,
+    68.51503,
+    71.916702,
+    71.916702,
+    37.0681
+   ]
+  },
+  {
+   "hucreler": [
+    "142.7.1",
+    "raie arapi",
+    "r",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.7.1",
+    "Aromatize şarapi",
+    "r",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    83.085091,
+    36.101719,
+    90.060432,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    76.843239,
+    96.288628,
+    null,
+    null,
+    89.873474
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.762939,
+    91.76432,
+    83.348892,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    93.250298,
+    92.211754,
+    96.550301,
+    93.615944,
+    91.822906
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    93.203667,
+    91.407318,
+    96.382011,
+    92.478088,
+    27.471001
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 102",
+    "Tartrazin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    91.887802,
+    90.998314,
+    96.373901,
+    94.759979,
+    46.13192
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    91.3144,
+    89.127815,
+    96.630096,
+    94.014259,
+    90.336357
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "50",
+    "(27)",
+    "sadece bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "50",
+    "(27)",
+    "sadece bitter vino"
+   ],
+   "dipnot_wl": "(27)",
+   "min_guven": [
+    null,
+    2.998161,
+    36.406536,
+    22.929222,
+    96.474922,
+    87.295029
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(26) (27) (87)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(26) (27) (87)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27) (87)",
+   "min_guven": [
+    null,
+    93.22821,
+    92.306015,
+    96.289093,
+    95.694656,
+    80.246384
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    93.13427,
+    91.638351,
+    96.565575,
+    95.824203,
+    90.178062
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 123",
+    "Amarant",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 123",
+    "Amarant",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "dipnot_wl": "(26) (27)",
+   "min_guven": [
+    null,
+    92.788643,
+    91.100723,
+    96.617134,
+    95.67672,
+    91.16864
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

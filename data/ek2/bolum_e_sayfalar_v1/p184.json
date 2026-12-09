@@ -1,0 +1,206 @@
+{
+ "sayfa": 184,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimn mia (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.68251,
+    92.664284,
+    96.181335,
+    3.051483,
+    96.780762,
+    91.726982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    "sadece yenilebilir kılıflar"
+   ],
+   "min_guven": [
+    null,
+    92.333572,
+    92.770691,
+    96.838837,
+    96.884499,
+    95.969994
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece yenilebilir kılıflar"
+   ],
+   "min_guven": [
+    null,
+    90.883255,
+    91.75531,
+    96.862717,
+    null,
+    95.942528
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "guantum satis",
+    "",
+    "sadece su aktivitesi 0,6'dan yüksek olan kollajen bazlı kılıflar"
+   ],
+   "min_guven": [
+    null,
+    93.124168,
+    92.03566,
+    90.997604,
+    null,
+    92.00267
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202; 214-219",
+    "Sorbik asit — potasyum sorbat; p-hidroksibenzoatlar",
+    "1 000",
+    "1)02)",
+    "sadece et ürünlerinin jelatin kaplamaları (pişmiş, kürlenmiş veya kurutulmuş)"
+   ],
+   "min_guven": [
+    null,
+    92.335052,
+    90.88063,
+    71.846024,
+    37.734001,
+    91.230698
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifosfa asit — fosfatlar — di-, tri- ve",
+    "— / 649",
+    "(1)(4)",
+    "sadece et için kaplama ajanı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.711761,
+    0,
+    49.977287,
+    62.412827,
+    96.417068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "12 600",
+    "(4) (89)",
+    "sadece sosisler için doğal kılıflar"
+   ],
+   "min_guven": [
+    null,
+    92.850967,
+    96.260704,
+    94.160263,
+    89.898026,
+    90.664856
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına veya",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.606232,
+    95.778984,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "n toplamı için geçerlidir ve t",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.195343,
+    87.94944,
+    85.254562,
+    30.299606
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsindı",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.546867,
+    92.997589,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İİİ",
+    "teki renklendiricilerin toplar",
+    "miktarı, Grup IN için !",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.60693,
+    92.32093,
+    49.104446,
+    92.207619
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

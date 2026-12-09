@@ -1,0 +1,424 @@
+{
+ "sayfa": 242,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita im a m",
+    "Dipnotlar P",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/ veya mg/kg)",
+    "Dipnotlar P",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.493225,
+    90.956085,
+    95.046585,
+    23.147514,
+    49.223385,
+    90.123924
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472b",
+    "Yağ asitlerinin mono- ve digliseritlerinir laktik asit esterleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "B472b",
+    "Yağ asitlerinin mono- ve digliseritlerinir laktik asit esterleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gıdalar, tahıl bazlı olmayan ek gidalar"
+   ],
+   "min_guven": [
+    null,
+    61.248291,
+    91.206108,
+    76.098358,
+    95.986015,
+    90.698792
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin mono- ve digliseritlerinir sitrik asit esterleri",
+    "5 000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gidalar, tahıl bazlı olmayan ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E472c",
+    "Yağ asitlerinin mono- ve digliseritlerinir sitrik asit esterleri",
+    "5000",
+    "(22)",
+    "sadece bisküviler ve gevrekler/peksimetler, işlenmiş tahıl bazlı ek gidalar, tahıl bazlı olmayan ek gidalar"
+   ],
+   "min_guven": [
+    null,
+    45.220139,
+    92.09201,
+    77.436134,
+    96.044548,
+    79.343956
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.230438,
+    92.562515,
+    83.916725,
+    null,
+    91.674698
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.106766,
+    92.699287,
+    89.494659,
+    null,
+    91.514641
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 503",
+    "Amonyum karbonatlar",
+    "uantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 503",
+    "Amonyum karbonatlar",
+    "guantum satis",
+    "",
+    "sadece kabartıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    92.561249,
+    92.117584,
+    79.504944,
+    null,
+    92.373116
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 507",
+    "Hidroklorik asit",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahı! bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 507",
+    "Hidroklorik asit",
+    "gi uantum satis",
+    "",
+    "sadece işlenmiş tahı! bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    92.629822,
+    96.22345,
+    8.171501,
+    null,
+    91.684578
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 524",
+    "Sodyum hidroksit Y",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 524",
+    "Sodyum hidroksit Y",
+    "uantum satis d",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    90.634438,
+    0,
+    17.229347,
+    null,
+    75.336182
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 525",
+    "Potasyum hidroksit YU",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 525",
+    "Potasyum hidroksit YU",
+    "Ki uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    90.748016,
+    44.499725,
+    54.034214,
+    null,
+    85.28994
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 526",
+    "Kalsi hidroksit 5",
+    "uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 526",
+    "Kalsi hidroksit 5",
+    "Kl uantum satis",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar, sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    42.416016,
+    32.312355,
+    21.892883,
+    null,
+    84.92878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551",
+    "Silikon dioksit",
+    "2000",
+    "",
+    "sadece kuru tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551",
+    "Silikon dioksit",
+    "2000",
+    "",
+    "sadece kuru tahıllar"
+   ],
+   "min_guven": [
+    null,
+    81.986046,
+    95.867378,
+    76.216545,
+    null,
+    96.241798
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "5 000",
+    "(42)",
+    "sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "5 000",
+    "(42)",
+    "sadece bisküviler ve gevrekler/peksimetler"
+   ],
+   "min_guven": [
+    null,
+    92.882133,
+    67.160263,
+    73.763901,
+    96.795776,
+    91.994514
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 920",
+    "L-sistein",
+    "1000",
+    "",
+    "sadece bebekler ve küçük çocuklar için bisküviler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 920",
+    "L-sistein",
+    "1 000",
+    "",
+    "sadece bebekler ve küçük çocuklar için bisküviler"
+   ],
+   "min_guven": [
+    null,
+    93.190102,
+    87.324486,
+    74.200165,
+    null,
+    96.190857
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1404",
+    "Okside edilmiş nişasta",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1404",
+    "Okside edilmiş nişasta",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar"
+   ],
+   "min_guven": [
+    null,
+    91.587784,
+    85.753166,
+    70.819344,
+    null,
+    65.194626
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1410",
+    "Mononişaşta fosfat",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1410",
+    "Mononişaşta fosfat",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gidalar"
+   ],
+   "min_guven": [
+    null,
+    90.883865,
+    43.794312,
+    85.715866,
+    null,
+    77.778183
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1412",
+    "Dinişasta fosfat",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1412",
+    "Dinişasta fosfat",
+    "50 000",
+    "",
+    "sadece işlenmiş tahıl bazlı ek gıdalar ve tahıl bazlı olmayan ek gıdalar"
+   ],
+   "min_guven": [
+    null,
+    56.713566,
+    92.948845,
+    76.579544,
+    null,
+    64.179138
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

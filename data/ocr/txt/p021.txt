@@ -1,0 +1,23 @@
+E - kodu Adı
+E 534 Demir tartarat
+E 535 Sodyum ferrosiyanür
+E 536 Potasyum ferrosiyanür
+E 538 Kalsiyum ferrosiyanür
+E541 Sodyum alüminyum fosfat asidik
+E 551 Silikon dioksit
+E 552 Kalsiyum silikat
+E 553a Magnezyum silikat
+E 553b Talk
+E 554 Sodyum alüminyum silikat
+E 555 Potasyum alüminyum silikat
+E 570 Yağ asitleri
+E574 Glukonik asit
+E 575 Glukono-delta-lakton
+E 576 Sodyum glukonat
+E 577 Potasyum glukonat
+E 578 Kalsiyum glukonat
+E 579 Ferro glukonat
+E 585 Ferro laktat
+E 586 4-Heksilresorsinol
+E 620 Giutamik asit
+E 621 Monosodyum glutamat

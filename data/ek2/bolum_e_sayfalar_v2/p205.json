@@ -1,0 +1,144 @@
+{
+ "sayfa": 205,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (mg/l Adı Dipnotlar Sınırlamalar/istisnalar veya mg/kg)"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (mg/l Adı Dipnotlar Sınırlamalar/istisnalar veya mg/kg)"
+   ],
+   "min_guven": [
+    96.228333,
+    91.201897,
+    59.174843
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(68): E 123 amarant adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar İ1Omg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(68): E 123 amarant adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar İ1Omg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(86): E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 3 mg/kg'dır. Bu hükme istisna olarak, sadece pastörize ürünler için maksimum miktar 50 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(86): E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 3 mg/kg'dır. Bu hükme istisna olarak, sadece pastörize ürünler için maksimum miktar 50 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.347198
+   ]
+  },
+  {
+   "hucreler": [
+    "10",
+    "Yumurta ve yumı",
+    "'ta ürünleri"
+   ],
+   "hucreler_ham": [
+    "10",
+    "Yumurta ve yumı",
+    "'ta ürünleri"
+   ],
+   "min_guven": [
+    96.948936,
+    85.560059,
+    91.954773
+   ]
+  },
+  {
+   "hucreler": [
+    "10.1",
+    "İşlenmemiş yumu",
+    "ta"
+   ],
+   "hucreler_ham": [
+    "10.1",
+    "İşlenmemiş yumu",
+    "ta"
+   ],
+   "min_guven": [
+    88.083298,
+    95.669952,
+    74.209641
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EK Il, Bölüm B |”",
+    "; listelenen gıda renklendiricileri, yumurta kabuklarının süsleme amacıyla renklendirilmesinde veya yumurta kabuklarının damgalanmasında kullanılabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "EK Il, Bölüm B |”",
+    "; listelenen gıda renklendiricileri, yumurta kabuklarının süsleme amacıyla renklendirilmesinde veya yumurta kabuklarının damgalanmasında kullanılabilir."
+   ],
+   "min_guven": [
+    null,
+    71.264442,
+    61.547314
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(77): Tüm alüminyum laklardan gelen alüminyum için maksimum miktar “guantum satis'tir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(77): Tüm alüminyum laklardan gelen alüminyum için maksimum miktar “guantum satis'tir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    32.176727
+   ]
+  },
+  {
+   "hucreler": [
+    "10.2",
+    "İşlenmiş yumurta",
+    "“e yumurta ürünleri"
+   ],
+   "hucreler_ham": [
+    "10.2",
+    "İşlenmiş yumurta",
+    "“e yumurta ürünleri"
+   ],
+   "min_guven": [
+    96.490738,
+    96.216797,
+    67.467438
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

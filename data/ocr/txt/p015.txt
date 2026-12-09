@@ -1,0 +1,24 @@
+E - kodu Adı
+E 309 Delta-tokoferol
+E 310 Propil gallat
+E 315 Eritorbik asit
+E 316 Sodyum eritorbat
+E 319 Tersinir-bütil hidrokinon (TBHO)
+E 320 Bütillendirilmiş hidroksianisol (BHA)
+E 321 Bütillendirilmiş hidroksitoluen (BHT)
+E 322 Lesitinler
+E 322a Yulaf lesitini
+E 325 Sodyum laktat
+E 326 Potasyum laktat
+E 327 Kalsiyum laktat
+E 330 Sitrik asit
+E 331 Sodyum sitratlar .
+E 332 Potasyum sitratlar
+E 333 Kalsiyum sitratlar
+E 334 Tartarik asit (L(4)-)
+E 335 Sodyum tartaratlar
+E 336 Potasyum tartaratlar
+E 337 Sodyum potasyum tartarat
+E 338 Fosforik asit
+E 339 Sodyum fosfatlar
+E 340 Potasyum fosfatlar

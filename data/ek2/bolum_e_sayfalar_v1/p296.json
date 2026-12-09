@@ -1,0 +1,278 @@
+{
+ "sayfa": 296,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "are (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    37.717934,
+    91.362938,
+    96.073097,
+    22.629272,
+    95.782547,
+    91.403061
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.142006,
+    87.34993,
+    92.10038,
+    null,
+    96.256416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.138428,
+    32.541565,
+    91.431778,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "20",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.575974,
+    92.575607,
+    96.798615,
+    29.896278,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "18",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.113083,
+    91.026306,
+    96.605942,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.235466,
+    79.861053,
+    96.766632,
+    null,
+    96.275185
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)b (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.107529,
+    80.261765,
+    96.039421,
+    89.337463,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "5",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.07193,
+    90.801865,
+    96.333183,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "»irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.109932,
+    67.902008,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve b",
+    "miktarlar serbest asil",
+    "cinsinden ifade edilir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    95.767754,
+    83.744514,
+    65.909607,
+    95.859947
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO2 içeriği dikkate alınmaz.",
+    "n kaynaklardan gelecek tople",
+    "n miktar olarak SO>«",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.300526,
+    73.961411,
+    44.073429,
+    77.33403
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.190018,
+    42.689774,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(5): E 214-219: p-hidroksibenzoatlar",
+    "'PHB), maksimum 300mg/k;",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.643623,
+    75.667404,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Limitler (a) Asesülfam K eşdeğe",
+    "i veya (b) Aspartam eşdeğeri",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.574047,
+    92.907166,
+    95.922615,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.77964,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

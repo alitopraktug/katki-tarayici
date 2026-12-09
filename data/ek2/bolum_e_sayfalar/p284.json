@@ -1,0 +1,224 @@
+{
+ "sayfa": 284,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (meg/I Adı Dipnotlar Sınırlamalar/istisnalar veya me/kg)"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (meg/I Adı Dipnotlar Sınırlamalar/istisnalar veya me/kg)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.823639,
+    91.20816,
+    2.573509
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DV): Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DV): Katkı maddeleri tek başına veya birlikte kullanılabilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    17.819252
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    83.376831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO> cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO: içeriği dikkate alınmaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO> cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO: içeriği dikkate alınmaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    79.574326
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P20s cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P20s cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    45.624332
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    73.894066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(26): — Americano'da E 100, E 101, E 102, E 104, E 120, E 122, E 123, E 124 adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(26): — Americano'da E 100, E 101, E 102, E 104, E 120, E 122, E 123, E 124 adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    71.581795
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(27): Bitter vino'da E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124, E 129 adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(27): Bitter vino'da E 100, E 101, E 102, E 104, E 110, E 120, E 122, E 123, E 124, E 129 adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin verilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    67.735962
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    53.377251
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7.2",
+    "Aromatize şarap",
+    "azlı içkiler"
+   ],
+   "hucreler_ham": [
+    "14.2.7.2",
+    "Aromatize şarap",
+    "azlı içkiler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    84.904984,
+    84.286232,
+    59.958797
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | | E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri | | | E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    75.561859,
+    76.549934
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin | 100 | (28) | sadece bitter soda"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin | 100 | (28) | sadece bitter soda"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.042503,
+    69.241196
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

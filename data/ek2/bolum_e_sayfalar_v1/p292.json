@@ -1,0 +1,137 @@
+{
+ "sayfa": 292,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "",
+    "E 959 E 960a — 960d",
+    "Neohesperidin DC Steviol glikozitler",
+    "30 150",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.407196,
+    90.777008,
+    96.276283,
+    90.031677,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.778679,
+    91.003815,
+    96.875168,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.927544,
+    89.119789,
+    96.874306,
+    66.409683,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969 EB Ttos",
+    "Advantam AE Lisezim (D): Katkı maddeleri tek başına veya",
+    "6 , guantum satis birlikte kullanılabilir.",
+    "",
+    "sadece nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napöj winny Owocowy İub miodowy, aromatyzowany napöj winny Owocowy İub miodowy, wino owocowe niskoalkoholowe ve aromatyzowane wino owocowe niskoalkoholowe"
+   ],
+   "min_guven": [
+    null,
+    0,
+    13.15477,
+    79.409775,
+    null,
+    30.059647
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve b",
+    "miktarlar serbest asit",
+    "cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    89.913773,
+    71.229012,
+    85.1437,
+    96.060516
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO: içeriği dikkate alınmaz.",
+    "1 kaynaklardan gelecek tople",
+    "n miktar olarak SO> <",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.239685,
+    35.677971,
+    59.728477,
+    53.28157
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os cinsind",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.501358,
+    92.076744,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "Kategori numarası E-kodu Adı Maksimum mintan (mg/l Dipnotlar Sınırlamalar/istisnalar",
+  "E 955 Sukraloz 250"
+ ],
+ "tablo_alti": []
+}

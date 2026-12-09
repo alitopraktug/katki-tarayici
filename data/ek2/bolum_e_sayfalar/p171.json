@@ -1,0 +1,197 @@
+{
+ "sayfa": 171,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "nani (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.528503,
+    92.193695,
+    95.945213,
+    20.450172,
+    96.633141,
+    91.470398
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "auantum satis",
+    "",
+    "sadece gehaki; karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmıs et karısımları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece gehaki; karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmıs et karısımları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    57.504803,
+    79.482849,
+    44.239006,
+    null,
+    49.379616
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    "sadece gehakt; karışımları ve kalkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmız et karıcımları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "auantum satis",
+    "",
+    "sadece gehakt; karışımları ve kalkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmız et karıcımları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    32.540466,
+    91.672173,
+    39.550129,
+    null,
+    24.202759
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "sadece gehaki; eklendiği hazırlanmız et karısımları"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "sadece gehaki; eklendiği hazırlanmız et karısımları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    40.296803
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "1) (4)",
+    "sadece kahvaltılık sosisler (breakfast sausages): Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır; Finnish grey salted Cristmas ham, etin içine karıştırılan sebze ve/veya tahıl içeriği en az 64 olan burger etleri (Burger meat), Kasseler, Brüte, Surfleisch, toorvorst, Sa$lökk, ahjupraad, Bild klobâsa, Vinnâ klobâsa, Svâteöni klobâsa ve Syrovâ klobdsa ve gıda işletmecisi tarafından pişirilerek yaprak döner ya da kıyma döner veya bunların karışımı şeklinde son tüketiciye sunulan sıvı çeşnilerle muamele edilmiş koyun, kuzu, dana ve/veya sığır etinden üretilmiş dondurulmuş döner veya sıvı çeşnilerle muamele edilmiş/muamele edilmemiş kanatlı etinden üretilmiş dondurulmuş döner"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "1) (4)",
+    "sadece kahvaltılık sosisler (breakfast sausages): Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır; Finnish grey salted Cristmas ham, etin içine karıştırılan sebze ve/veya tahıl içeriği en az 64 olan burger etleri (Burger meat), Kasseler, Brüte, Surfleisch, toorvorst, Sa$lökk, ahjupraad, Bild klobâsa, Vinnâ klobâsa, Svâteöni klobâsa ve Syrovâ klobdsa ve gıda işletmecisi tarafından pişirilerek yaprak döner ya da kıyma döner veya bunların karışımı şeklinde son tüketiciye sunulan sıvı çeşnilerle muamele edilmiş koyun, kuzu, dana ve/veya sığır etinden üretilmiş dondurulmuş döner veya sıvı çeşnilerle muamele edilmiş/muamele edilmemiş kanatlı etinden üretilmiş dondurulmuş döner"
+   ],
+   "dipnot_wl": "0)(4)",
+   "min_guven": [
+    null,
+    84.674347,
+    92.08754,
+    62.275738,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.235977,
+    91.226036,
+    76.31459,
+    null,
+    43.978271
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner haric"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "guahtum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner haric"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.815887,
+    91.984093,
+    59.007015,
+    null,
+    90.276344
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

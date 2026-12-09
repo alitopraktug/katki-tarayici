@@ -1,0 +1,398 @@
+{
+ "sayfa": 302,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan ka) (me/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.397301,
+    92.241623,
+    96.204086,
+    0.042938,
+    96.264854,
+    84.873871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "yağ selseriller sukroz esterleri —",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "yağ selseriller sukroz esterleri —",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.656906,
+    0,
+    86.712593,
+    76.632011,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2.000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.249962,
+    92.866531,
+    60.514908,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterleri —",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterleri —",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.422592,
+    81.154648,
+    95.816147,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(D",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(D",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.769119,
+    90.964554,
+    85.680389,
+    84.827087,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 483",
+    "Stearil tartarat",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.66275,
+    92.797997,
+    86.593575,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.844444,
+    90.455017,
+    82.170975,
+    95.872482,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.231316,
+    89.945984,
+    96.893341,
+    null,
+    95.919495
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    68.059006,
+    96.173935,
+    87.719673,
+    null,
+    96.270119
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum",
+    "250",
+    "(5D)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "Siklamik asit ve sodyum ve kalsiyum",
+    "250",
+    "(5D)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.660789,
+    72.924797,
+    96.785637,
+    70.376205,
+    96.53112
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Dakiarin ve sodyum, potasyum ve yum tuzları",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Dakiarin ve sodyum, potasyum ve yum tuzları",
+    "100",
+    "(52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.031982,
+    0,
+    95.884872,
+    96.923431,
+    96.289337
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    78.99398,
+    90.871742,
+    96.518982,
+    null,
+    96.390694
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.350845,
+    90.730766,
+    95.692894,
+    null,
+    95.328438
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.234207,
+    90.914879,
+    96.143913,
+    null,
+    96.41584
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.275948,
+    90.123222,
+    96.162666,
+    92.757042,
+    96.017792
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,521 @@
+{
+ "sayfa": 106,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mirtar (mg/l veye",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.21199,
+    92.261673,
+    95.299332,
+    0,
+    96.443047,
+    90.738235
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "sadece sültitle muamele edilmiş meyvelerden yapılan reçel, jöle ve mearmeladas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "sadece sültitle muamele edilmiş meyvelerden yapılan reçel, jöle ve mearmeladas"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    91.408409,
+    92.236954,
+    96.671806,
+    96.857239,
+    30.741982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.277443,
+    96.098793,
+    77.65522,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.893829,
+    96.427147,
+    83.980026,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "|",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "|",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    22.1688,
+    92.717445,
+    96.575142,
+    83.835037,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 327",
+    "Kalsiyum laktat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.084999,
+    95.111336,
+    84.89415,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.204041,
+    96.828224,
+    87.601921,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum Sâtis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.837288,
+    92.429298,
+    44.785805,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    76.304001,
+    91.333069,
+    88.339027,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(1)-)",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 334",
+    "Tartarik asit (L(1)-)",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.375526,
+    37.063553,
+    87.650398,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E335",
+    "Sodyum tartaratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 335",
+    "Sodyum tartaratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.882271,
+    92.392136,
+    89.643448,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 350",
+    "Sodyum malatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 350",
+    "Sodyum malatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.162819,
+    91.416794,
+    90.267937,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.089897,
+    92.125671,
+    89.686142,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    65.962799,
+    91.827904,
+    89.874191,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.243225,
+    91.218323,
+    88.018059,
+    null,
+    95.729752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    95.897675,
+    80.431847,
+    null,
+    96.012833
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "balam e asıt ve sodyum ve kalsıyum",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 952",
+    "balam e asıt ve sodyum ve kalsıyum",
+    "1000",
+    "",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.048416,
+    10.689514,
+    90.704636,
+    null,
+    89.500923
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalsin Kalan potasyum ve",
+    "200",
+    "(51)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalsin Kalan potasyum ve",
+    "200",
+    "(51)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": "61)",
+   "min_guven": [
+    null,
+    93.219688,
+    3.72995,
+    96.568687,
+    96.438812,
+    96.22522
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "(52)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "400",
+    "(52)",
+    "sadece enerjisi azaltılmış reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    92.87867,
+    91.739258,
+    96.463715,
+    96.624802,
+    95.934326
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

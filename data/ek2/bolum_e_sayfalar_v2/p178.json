@@ -1,0 +1,294 @@
+{
+ "sayfa": 178,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.55291,
+    91.877762,
+    95.284584,
+    52.372074,
+    95.828865,
+    91.560532
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    86.717476,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik as",
+    "insinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik as",
+    "cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.504776,
+    80.504776,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): E 120 karminik asit, karmin adl laklar kullanılamaz.",
+    "tnniiin aanan",
+    "lüminyum laklardan gx",
+    "2n alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(66): E 120 karminik asit, karmin adl laklar kullanılamaz.",
+    "renklendiriciden hazırlanan",
+    "lüminyum laklardan gx",
+    "2n alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    78.992531,
+    89.052292,
+    19.912529,
+    53.650032
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E * belirlenir, fakat bu miktar Anatı",
+    "ii natt nisin i isin a natt nis",
+    "ikte eklendiğinde; dah | için ayrı ayrı belirleni",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E * belirlenir, fakat bu miktar Anatı",
+    "Ob(ii) (Anatto norbiksin) bi biksin veya Anatto norbiks",
+    "ikte eklendiğinde; dah | için ayrı ayrı belirleni",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    86.107224,
+    91.223297,
+    95.904343
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.2",
+    "Ii ie gr",
+    "t ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.3.2",
+    "Isıl işlem görmüş",
+    "t ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.445892,
+    73.098343,
+    73.098343,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "Kavurma hariç Jolie gras, foie gras entier, blocs de foie gras, Libamâj, libamâj egeszben, libamâj tömbben hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "Kavurma hariç Jolie gras, foie gras entier, blocs de foie gras, Libamâj, libamâj egeszben, libamâj tömbben hariç"
+   ],
+   "min_guven": [
+    null,
+    58.96981,
+    95.549286,
+    null,
+    null,
+    42.281033
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    93.233994,
+    93.003433,
+    96.618729,
+    null,
+    91.761505
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(66)",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(66)",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    93.137779,
+    91.18985,
+    96.352295,
+    96.869659,
+    90.801559
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "25",
+    "",
+    "sadece Zuncheon meat"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "25",
+    "",
+    "sadece Zuncheon meat"
+   ],
+   "min_guven": [
+    null,
+    92.693451,
+    92.761169,
+    96.631104,
+    null,
+    12.064301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece sosisler, pateler ve terinler"
+   ],
+   "min_guven": [
+    null,
+    82.767128,
+    90.715477,
+    80.081924,
+    null,
+    90.785965
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

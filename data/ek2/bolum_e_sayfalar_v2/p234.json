@@ -1,0 +1,424 @@
+{
+ "sayfa": 234,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Makal Tiz (mg/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.445427,
+    88.270348,
+    94.108711,
+    13.142281,
+    96.11702,
+    86.94223
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece jelatin"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece jelatin"
+   ],
+   "min_guven": [
+    null,
+    93.055573,
+    91.298485,
+    96.911949,
+    96.428558,
+    96.389519
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "polifasfader — fosfatlar — di-, tri- ve —",
+    "20 000",
+    "(1) (4)",
+    "sadece bitkisel protein içecekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "polifasfader — fosfatlar — di-, tri- ve —",
+    "34 0009",
+    "(1) (4)",
+    "sadece bitkisel protein içecekleri"
+   ],
+   "min_guven": [
+    null,
+    91.905807,
+    0,
+    59.979233,
+    0,
+    95.810638
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece bitkisel protein ürünleri, sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece bitkisel protein ürünleri, sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.19664,
+    91.293663,
+    88.689537,
+    null,
+    95.917946
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bi",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bi",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.879478,
+    92.412437,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "iami iin ii",
+    "miktarlar serbest asit ol",
+    "Yak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "plamı için geçerlidir vet",
+    "miktarlar serbest asit ol",
+    "Yak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    29.214493,
+    76.467239,
+    95.359245,
+    49.398224
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "anaanan tii",
+    "n miktar olarak SO> cins",
+    "ıden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "aynaklardan gelecek topli",
+    "n miktar olarak SO> cins",
+    "ıden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.129166,
+    63.940701,
+    90.061066,
+    7.186211
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P2>0s cinsinden",
+    "a ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P2>0s cinsinden",
+    "ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.560043,
+    91.905556,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İlİ'te",
+    "i tniniiiin tan",
+    "miktarı, Grup III için be",
+    "ilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İlİ'te",
+    "| renklendiricilerin toplar",
+    "miktarı, Grup III için be",
+    "ilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    74.170578,
+    66.512527,
+    37.208096,
+    13.016251
+   ]
+  },
+  {
+   "hucreler": [
+    "13",
+    "Vr Gida de, i vere aai e ibbi aac Giufe iaaeraci",
+    "Bebek ve Küçük Çocuklara Yönelik Gi iğün yerine geçen gıdalar yet gıdalar hirevlere uvsıun gıdalar",
+    "ata i uut iii",
+    "introlü için Diyetin Ye",
+    "nt Alan Uldalar Yönetmeliği'nde tanımlanan gidalar,"
+   ],
+   "hucreler_ham": [
+    "v",
+    "Kürk Gıda Koödek. Kilo verme amaçlı Özel tıbbi amaçlı « Gluten intaleransl",
+    "Bebek ve Küçük Çocuklara Yönelik Gi iğün yerine geçen gıdalar yet gıdalar hirevlere uvsıun gıdalar",
+    "alar ile Vücut Ağırlığı K",
+    "introlü için Diyetin Ye",
+    "nt Alan Uldalar Yönetmeliği'nde tanımlanan gidalar,"
+   ],
+   "min_guven": [
+    0,
+    16.963768,
+    22.173683,
+    77.360016,
+    67.869278,
+    56.28727
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1",
+    "ebe ve c e",
+    "uklara yönelik gıdalar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "13.1",
+    "Bebek ve küçük çe",
+    "uklara yönelik gıdalar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    83.726105,
+    90.740654,
+    91.570267,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "GI II, I",
+    "ALT KATEGORİLERE UYGULANIR.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "GİRİŞ KISMI, TÜ!",
+    "ALT KATEGORİLERE UYGULANIR.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    76.817444,
+    96.228622,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Belirtilen maksimum kullanım miktarları.",
+    "ittiinin taimata",
+    "ıltusunda hazırlanmış tü",
+    "etime hazır gıdalar içindir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Belirtilen maksimum kullanım miktarları.",
+    "ireticilerin talimatları doğ",
+    "ıltusunda hazırlanmış tü",
+    "etime hazır gıdalar içindir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.160652,
+    89.852493,
+    88.516449,
+    91.970345
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "E 307, E 325, E 330, E 331, E 332, E 333 Gıdalar ile Vücut Ağırlığı Kontrolü İçin 1 Gıda Kodeksi Bebek ve Küçük Çocuk Ek",
+    "338, 340, 410, 4 tin ini an iaa iaai iii nin",
+    "(© ve E 1450 kodlu katkı Yönetmeliği ve Türk Gıd ©r alan hükümler ile uyu:",
+    "naddeleri, Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk lu olarak kullanılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "E 307, E 325, E 330, E 331, E 332, E 333 Gıdalar ile Vücut Ağırlığı Kontrolü İçin 1 Gıda Kodeksi Bebek ve Küçük Çocuk Ek",
+    "E 338, E 340, E 410, E 4\" yetin Yerini Alan Gıdalar ıdaları Tebliği eklerinde :",
+    "(© ve E 1450 kodlu katkı Yönetmeliği ve Türk Gıd ©r alan hükümler ile uyu:",
+    "naddeleri, Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk lu olarak kullanılır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    67.168762,
+    14.997208,
+    42.996483,
+    91.454193
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.1",
+    "ebe freri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "13.1.1",
+    "Bebek formülleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    89.73304,
+    95.72493,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Not: Asitlendirilmiş süt üretiminde, patoj",
+    "1 maan 19 ati as",
+    "üreten kültürler kullanıl",
+    "»ilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Not: Asitlendirilmiş süt üretiminde, patoj",
+    "1 olmayan L(1)- laktik as:",
+    "üreten kültürler kullanıl",
+    "»ilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.573067,
+    58.339615,
+    91.650063,
+    61.375549
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

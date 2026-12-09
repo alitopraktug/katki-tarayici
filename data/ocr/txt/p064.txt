@@ -1,0 +1,13 @@
+Kategori numarası Sınırlamalar/istisnalar
+sadece sterilize, pastörize, UHT krema ve çırpılmış krema
+KE sadece sterilize krema ve yağı azaltılmış sterilize krema
+(1): Katkı maddeleri tek başına veya birlikte kullanılabilir.
+(4): Maksimum miktar P205 cinsinden ifade edilir.
+(61): E 104, E 110, E 124 ve Grup Hİ'teki renklendiricilerin toplam miktarı, Grup Ili için belirtilen maksimum miktarı geçemez.
+01.7 Peynir ve peynir ürünleri
+01.7.1 Olgunlaştırılmamış peynirler (kategori 16 kapsamındaki ürünler hariç)
+AE sadece aromalandırılmış olgunlaştırılmamış peynirler
+izin verilen gıda renklendiricileri
+EE
+Grup Hİ | belirlenmiş olan gıda renklendiricileri 150 sadece aromalandırılmış olgunlaştırılmamış peynirler
+vin amma a — ha

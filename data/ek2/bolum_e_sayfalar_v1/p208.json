@@ -1,0 +1,224 @@
+{
+ "sayfa": 208,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.229919,
+    90.322105,
+    96.281982,
+    27.100258,
+    96.393211,
+    91.003067
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeler",
+    "n toplamı için geçerlidir ve |",
+    "u miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.139526,
+    92.139549,
+    91.525574,
+    86.397141
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05s cinsindi",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    17.717735,
+    92.340614,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(38): Alüminyum cinsinden ifade edil",
+    "r.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.294601,
+    92.334564,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik as",
+    "cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.096008,
+    95.201958,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(77): Tüm alüminyum laklardan geler",
+    "alüminyum için maksimum",
+    "niktar “guantum satis'ti",
+    "."
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.217186,
+    91.287445,
+    33.303391,
+    87.290604
+   ]
+  },
+  {
+   "hucreler": [
+    "11",
+    "Şekerler, şurupla",
+    "bal ve sofralık tatlandırıcılar ,",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    68.268494,
+    66.190361,
+    66.190361,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "111",
+    "Türk Gıda Kodeks",
+    "Şeker Tebliği'nde tanımlanan şekerle:",
+    "ve şuruplar",
+    "",
+    ""
+   ],
+   "min_guven": [
+    0.081291,
+    91.711502,
+    84.261414,
+    96.787811,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "10",
+    "(3)",
+    "sadece şekerler, glukoz şurubu hariç"
+   ],
+   "min_guven": [
+    null,
+    93.193283,
+    91.554848,
+    96.904526,
+    91.75573,
+    96.275856
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "20",
+    "8)",
+    "sadece glukoz şurubu, suyu alınmış ya da alınmamış"
+   ],
+   "min_guven": [
+    null,
+    93.212013,
+    91.927422,
+    96.852364,
+    60.939236,
+    92.009697
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Folifaafai sit — fosfatlar — di tri: ve",
+    "— 16 609",
+    "(4)",
+    "sadece kuru toz gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.498482,
+    0,
+    44.336021,
+    87.538193,
+    96.413826
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "guantum satis",
+    "(1)",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.365746,
+    93.107765,
+    28.778244,
+    28.83992,
+    95.09433
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

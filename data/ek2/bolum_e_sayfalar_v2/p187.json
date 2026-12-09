@@ -1,0 +1,268 @@
+{
+ "sayfa": 187,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Kem (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.922218,
+    81.512985,
+    95.847618,
+    16.217873,
+    96.217911,
+    89.591682
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitcitler NR",
+    "50",
+    "(39)",
+    "sadece rohischinken, nassgepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 2 gün/kg olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "il E 249-250",
+    "Nitcitler NR",
+    "50",
+    "(39)",
+    "sadece rohischinken, nassgepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 2 gün/kg olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    18.042358,
+    18.068481,
+    94.818512,
+    82.558243,
+    58.388786
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39)",
+    "sadece rohschinken, nassgepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 2 gür/kg olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39)",
+    "sadece rohschinken, nassgepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 2 gür/kg olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    92.932922,
+    91.692459,
+    96.690567,
+    96.962143,
+    31.408585
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7) Üretim sırasında eklenebilecekr",
+    "simum mita, a2 a",
+    "1 NaNOş cinsinden ife",
+    "> edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(7) Üretim sırasında eklenebilecekr",
+    "ksimum miktar, NaNO2 ve",
+    "1 NaNOş cinsinden ife",
+    "> edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.935188,
+    59.109608,
+    38.615768,
+    84.542648
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(39). Maksimum kalıntı miktarı, üretir",
+    "tssinin snunai ai",
+    "seviyesi, NaNO> veye",
+    "JaNO3 cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(39). Maksimum kalıntı miktarı, üretir",
+    "prosesinin sonundaki kalır",
+    "seviyesi, NaNO> veye",
+    "JaNO3 cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.478531,
+    83.697693,
+    56.115456,
+    65.087318
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.395409,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin «",
+    "a ata nittata nm",
+    "nedeniyle bazı ısıl işli",
+    "1 uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin «",
+    "ğal olarak nitrata dönüşme",
+    "nedeniyle bazı ısıl işli",
+    "1 uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.713566,
+    85.179771,
+    90.837868,
+    85.687607
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.2",
+    "Geeee uru ardida, abii",
+    "irlenmiş ürünler (Kuru kürleme işlem iyon/olgunlaştırma periyodu ile devan",
+    "nitit a nitat, tu i",
+    "diğer bileşenleri içer",
+    "1 kür karışımının et yüzeyine kuru olarak uygulanmasının"
+   ],
+   "hucreler_ham": [
+    "08.342 .",
+    "Geleneksel kuru | ardından, stabiliz",
+    "irlenmiş ürünler (Kuru kürleme işlem iyon/olgunlaştırma periyodu ile devan",
+    "nitrit ve/veya nitrat, tuz' :der)",
+    "diğer bileşenleri içer",
+    "1 kür karışımının et yüzeyine kuru olarak uygulanmasının"
+   ],
+   "min_guven": [
+    36.858414,
+    65.476364,
+    35.841942,
+    47.97562,
+    58.897598,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritl itritler",
+    "175",
+    "69)",
+    "sadece kuru kürlenmiş (dry cured) bacon ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 249.2 -250",
+    "Nitritl itritler",
+    "115",
+    "69)",
+    "sadece kuru kürlenmiş (dry cured) bacon ve benzeri ürünler: Kuru kürleme işlemini takiben en az 4 gün olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    28.756882,
+    0,
+    74.393463,
+    80.240585,
+    91.190544
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlı Mrabar",
+    "250",
+    "(69) (59)",
+    "sadece kuru kürlenmiş (dry cured) bacon ve benzeri ürünler: Kuru kürleme işlemini takiben eri az 4 gün olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlı Mrabar",
+    "250",
+    "(69) (59)",
+    "sadece kuru kürlenmiş (dry cured) bacon ve benzeri ürünler: Kuru kürleme işlemini takiben eri az 4 gün olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    89.058617,
+    0,
+    95.963142,
+    58.966667,
+    90.757713
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

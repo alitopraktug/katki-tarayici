@@ -1,0 +1,314 @@
+{
+ "sayfa": 297,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ", Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar :",
+    "e Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    75.362549,
+    92.778267,
+    96.013092,
+    63.866829,
+    24.368141,
+    3.022385
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için n kullanım miktarlarına göre belirl",
+    "aksimum kullanım miktarı, b nir",
+    "ınun ana bileşenleri o",
+    "ın Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.546234,
+    91.478424,
+    56.516922,
+    85.502136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin mi",
+    "starları, Aspartam- Asesülfan",
+    "tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    72.7603,
+    45.192665,
+    93.071632,
+    6.178139
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları s",
+    "rbest imid cinsinden ifade ec",
+    "lir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.528381,
+    90.086121,
+    82.603722,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit",
+    "cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.273117,
+    96.634789,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade e",
+    "ilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.570385,
+    91.286987,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(71): — Tüm alüminyum laklardan gelen",
+    "Ilüminyum için maksimum n",
+    "iktar 30mg/kg'dır.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    46.588917,
+    30.616745,
+    36.379723,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E 14 belirlenir, fakat bu miktar Anatto",
+    "Dblii) (Anatto norbiksin) birl >iksin veya Anatto norbiksin",
+    "<te eklendiğinde; dah; çin ayrı ayrı belirlenir",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak iş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    66.135742,
+    36.429996,
+    13.671074,
+    94.020416
+   ]
+  },
+  {
+   "hucreler": [
+    "15.2",
+    "İşlenmiş sert kabı",
+    "klu meyveler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.027306,
+    93.199074,
+    92.426041,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    32.105919,
+    96.495743,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup lI",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    72.400558,
+    50.651188,
+    80.379898,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    "sadece tuzlu/baharatlı/çeşnili kaplanmış sert kabuklu meyveler"
+   ],
+   "min_guven": [
+    null,
+    72.376282,
+    89.828293,
+    96.721916,
+    null,
+    88.676079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    33.12999,
+    91.580162,
+    96.500694,
+    96.525848,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    85.450783,
+    96.413177,
+    95.043228,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.389297,
+    91.37281,
+    96.100456,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "aslş",
+    "pBidroksibenacallar m sorbat;",
+    "1 000",
+    "(1)(2) (5)",
+    "sadece kaplanmış sert kabuklu meyveler"
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    67.08905,
+    0,
+    95.695259
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece marine edilmiş sert kabuklu meyveler"
+   ],
+   "min_guven": [
+    null,
+    93.025284,
+    91.561302,
+    76.268188,
+    95.757889,
+    95.419716
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

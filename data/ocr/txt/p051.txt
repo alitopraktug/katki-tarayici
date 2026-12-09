@@ -1,0 +1,19 @@
+Kategori numarası Kategori Adı
+12.3 Sirkeler ve seyreltik asetik asit (hacmen ?44-30 oranında su ile seyreltilmiş)
+12.4 Hardal
+12.5 Çorbalar ve et suları
+12.6 Soslar
+12.7 Salatalar ve sandviç arasına sürülebilir tuzlu / baharatlı soslar
+12.8 Maya ve maya ürünleri
+12.9 Protein ürünleri, kategori 1.8 kapsamında yer alan ürünler hariç
+Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Gıdalar ile Vücut Ağırlığı
+Kontrolü İçin Diyetin Yerini Alan Gıdalar Yönetmeliği'nde tanımlanan gıdalar,
+13. Kilo verme amaçlı öğün yerine geçen gıdalar
+Özel tıbbi amaçlı diyet gidalar
+Gluten intoleranslı bireylere uygun gıdalar
+13.1 Bebek ve küçük çocuklara yönelik gıdalar
+13.1.1 Bebek formülleri
+13.1.2 Devam formülleri
+13.1.3 Bebek ve küçük çocuk ek gıdaları
+13.1.4 Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler
+o ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller

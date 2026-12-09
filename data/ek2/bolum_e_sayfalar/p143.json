@@ -1,0 +1,413 @@
+{
+ "sayfa": 143,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum mihtar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.204002,
+    91.455917,
+    96.305023,
+    46.445992,
+    96.541985,
+    90.66803
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "5 000",
+    "",
+    "se kaplamalar ck ürünleri ve tatlılar için dolgular, üst malzemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "5 000",
+    "",
+    "se kaplamalar ck ürünleri ve tatlılar için dolgular, üst malzemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.534241,
+    82.284401,
+    89.742432,
+    null,
+    9.977951
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gum",
+    "5 000",
+    "",
+    "sakaşlamalar EK ürünleri ve tatlılar için dolgular, üst malzemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gum",
+    "5000",
+    "",
+    "sakaşlamalar EK ürünleri ve tatlılar için dolgular, üst malzemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.893036,
+    95.478401,
+    72.811272,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 423",
+    "Gam arabikle modifiye edilmiş oktenil",
+    "10 000",
+    "",
+    "sadece pasta ve kek üzerine sürülen kremalar (icing)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 423",
+    "Gam arabikle modifiye edilmiş oktenil",
+    "10 000",
+    "",
+    "sadece pasta ve kek üzerine sürülen kremalar (icing)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.563614,
+    50.740501,
+    69.896011,
+    null,
+    92.246918
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E427",
+    "Cassia gum / Sinameki gam",
+    "2500",
+    "",
+    "sa kanlamalar clk ürünleri ve tatlılar için dolgular üst malzemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    "sa kanlamalar clk ürünleri ve tatlılar için dolgular üst malzemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    71.288651,
+    93.013519,
+    76.863701,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    93.217323,
+    91.988029,
+    93.354919,
+    48.107445,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 442",
+    "Amonyum fosfatitler",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 442",
+    "Amonyum fosfatitler",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.827194,
+    92.439598,
+    89.230209,
+    null,
+    95.663094
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "yağa sele OZ esterleri —",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "yağa sele OZ esterleri —",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.273773,
+    3.343948,
+    89.022415,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.193306,
+    73.765396,
+    77.84465,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 476",
+    "Poligliserol polirisinoleat",
+    "5 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 476",
+    "Poligliserol polirisinoleat",
+    "5 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.101379,
+    82.911934,
+    79.24514,
+    null,
+    25.096771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.042221,
+    79.105118,
+    79.105118,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "30 000",
+    "",
+    "sadece krema haricindeki köpük tatlıların üst malzemeleri/ krem şanti"
+   ],
+   "hucreler_ham": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "30 000",
+    "",
+    "sadece krema haricindeki köpük tatlıların üst malzemeleri/ krem şanti"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.706192,
+    77.71167,
+    95.11396,
+    null,
+    91.710526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(D)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(D)",
+    ""
+   ],
+   "dipnot_wl": "(",
+   "min_guven": [
+    null,
+    89.869087,
+    79.562744,
+    95.182373,
+    47.96368,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(0)",
+    ""
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    92.069618,
+    91.837906,
+    79.259933,
+    49.261623,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 492",
+    "Sorbitan tristearat",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.957253,
+    91.975838,
+    72.443581,
+    null,
+    95.834053
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

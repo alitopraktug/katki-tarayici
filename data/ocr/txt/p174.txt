@@ -1,0 +1,16 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+(3): — Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO2 cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>
+içeriği dikkate alınmaz.
+(4): Maksimum miktar P205 cinsinden ifade edilir.
+(7): Üretim sırasında eklenebilecek maksimum miktar, NaNO> veya NaNOs cinsinden ifade edilir.
+(66): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer
+alüminyum laklar kullanılamaz.
+(94): —E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak
+belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez.
+08.3 Et ürünleri
+08.3.1 Isıl işlem görmemiş et ürünleri
+i '00 kastan ha sadece sosisler
+E 100 artamin ananas | sadece Basturmas
+5101 Riboflavinler aramam sari ŞO sadece pasturmas
+E 110 Sunset Yellow FCF / Orange Yellow S 6 sadece sobrasada

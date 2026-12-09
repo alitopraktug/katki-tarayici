@@ -1,0 +1,575 @@
+{
+ "sayfa": 63,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". < Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita im a m",
+    "Bi Dipnotlar",
+    ". Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ". < Kategori numaras",
+    "E-kodu R",
+    "Adı",
+    "Maksimum miktar (mg/ veya me/ke)",
+    "Bi Dipnotlar",
+    ". Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    0,
+    94.087051,
+    74.270691,
+    32.209732,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E415",
+    "Ksantan gam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.398186,
+    88.417709,
+    58.871845,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.163429,
+    92.438911,
+    72.227669,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460",
+    "Selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.361626,
+    96.035492,
+    89.731598,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "— guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.222435,
+    86.852745,
+    73.611702,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    82.636124,
+    59.208027,
+    83.535355,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1404",
+    "Okside edilmiş nişasta",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1404",
+    "Okside edilmiş nişasta",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.612366,
+    90.767929,
+    88.60247,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1410",
+    "Mononişasta fosfat",
+    "uanum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1410",
+    "Mononişasta fosfat",
+    "guanlum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.084908,
+    91.453125,
+    80.989197,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1412",
+    "Dinişasta fosfat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Ei412",
+    "Dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    79.828514,
+    92.014297,
+    75.979309,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1413",
+    "Fosfatlandırılmış dinişasta fosfat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1413",
+    "Fosfatlandırılmış dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    16.722984,
+    91.175529,
+    85.028671,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1414",
+    "Asetillendirilmiş dinişasta fosfat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1414",
+    "Asetillendirilmiş dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.220543,
+    92.631683,
+    80.428711,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1420",
+    "Asetillendirilmiş nişasta",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1420",
+    "Asetillendirilmiş nişasta",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.234802,
+    90.358002,
+    87.798798,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1422",
+    "Asetillendirilmiş dinişasta adipat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1422",
+    "Asetillendirilmiş dinişasta adipat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.075356,
+    92.238441,
+    49.975929,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1440",
+    "Hidroksi propil nişasta",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1440",
+    "Hidroksi propil nişasta",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.241028,
+    88.873756,
+    84.567093,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1442",
+    "Hidroksi propil dinişasta fosfat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1442",
+    "Hidroksi propil dinişasta fosfat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.432396,
+    92.337013,
+    55.159679,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.457108,
+    79.775848,
+    68.692184,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1451",
+    "MASOUNONÇULLUNIŞ UKSLUC VOLUTUŞ nisasta",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1451",
+    "MASOUNONÇULLUNIŞ UKSLUC VOLUTUŞ nisasta",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    0,
+    76.463219,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "01.6.3",
+    "ier reaiar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.6.3",
+    "Diğer kremalar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.79995,
+    96.582916,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "rup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Urup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    13.415588,
+    96.189713,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "rup II",
+    "Juantum satis prensibine göre kullanımına Zin verilen gida renklendiricileri",
+    "uantum satis",
+    "",
+    "sadece aromalandırılmış kremalar ©"
+   ],
+   "hucreler_ham": [
+    "",
+    "Şi Srup lI",
+    "Juantum satis prensibine göre kullanımına Zin verilen gida renklendiricileri",
+    "guantum satis",
+    "",
+    "sadece aromalandırılmış kremalar ©"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    2.693146,
+    6.904846,
+    63.622955,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "rup II",
+    "Birlikte kullanımlarında maksimum miktar yelirlenmiş olanı gıda renklendiricileri",
+    "150",
+    "",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "- İrup Tl",
+    "Birlikte kullanımlarında maksimum miktar yelirlenmiş olanı gıda renklendiricileri",
+    "150",
+    "",
+    "sadece aromalandırılmış kremalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    40.785942,
+    96.60054,
+    null,
+    70.323059
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

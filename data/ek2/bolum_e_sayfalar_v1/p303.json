@@ -1,0 +1,119 @@
+{
+ "sayfa": 303,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1D)a (49) (50)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.651108,
+    92.179733,
+    96.747108,
+    74.085617,
+    96.669716
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964 E 969",
+    "Poliglisitol şurup Advantam",
+    "300 000 10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.347496,
+    90.957413,
+    90.383064,
+    null,
+    61.554359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya (2): Maksimum miktar, bu maddeler (4): Maksimum miktar P20s cinsindı",
+    "birlikte kullanılabilir. n toplamı için geçerlidir ve b n ifade edilir.",
+    ". miktarlar serbest asi",
+    "cinsinden ifade edilir. KE"
+   ],
+   "min_guven": [
+    null,
+    null,
+    12.324066,
+    92.361649,
+    84.338173,
+    18.481514
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6): Propiyonik asit ve tuzları, İyi Ür (CD: Limitler (a) Asesülfam K eşdeğe (49): — Aspartam- Asesülfam tuzu için i kullanım miktarlarına göre belir",
+    "tim Uygulamalarını/GMP ta 'i veya (b) Aspartam eşdeğer saksimum kullanım miktarı, | enir.",
+    "iben gerçekleşen ferr olarak ifade edilir. unun ana bileşenleri «",
+    "entasyon işlemi sonucu bazı fermente ürünlerde bulunabilir. lan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    0.946915,
+    0,
+    49.384132,
+    89.672913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin m",
+    "ktarları, Aspartam- Asesülfa",
+    "1 tuzunun tek başına »",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.637283,
+    88.743523,
+    61.834396,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): — Maksimum kullanım miktarları :",
+    "erbest asit cinsinden ifade ed",
+    "lir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.522865,
+    92.789352,
+    95.71563,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "Kategori numarası E-kodu Adı en men (mg/ Dipnotlar Sınırlamalar/istisnalar",
+  "E 961 Neotam 32 sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+ ],
+ "tablo_alti": []
+}

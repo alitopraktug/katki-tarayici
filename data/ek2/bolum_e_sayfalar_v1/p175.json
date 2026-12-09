@@ -1,0 +1,134 @@
+{
+ "sayfa": 175,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.516106,
+    91.254982,
+    95.69088,
+    50.605698,
+    96.655617,
+    82.033981
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "50",
+    "",
+    "sadece aşağıdaki tuzlarımış geleneksel domuz sakatatı ve spesiyal sığır etleri :! groin de porc â la erdole, güene de porc â la crdole, pied de porc â la erdole ve paleron de beeuf â la erdole. Bu ürünler tuzu giderildikten ve pişirildikten sonra tüketilir."
+   ],
+   "min_guven": [
+    null,
+    93.155952,
+    92.354698,
+    94.966576,
+    null,
+    11.207993
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(66)",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    92.799774,
+    91.689377,
+    96.797607,
+    96.502869,
+    92.204277
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "200",
+    "",
+    "sadece chorizo sausage/salchichon"
+   ],
+   "min_guven": [
+    null,
+    72.598404,
+    91.39225,
+    96.590424,
+    null,
+    84.583633
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "guantum satis",
+    "(66)",
+    "sadece paslurmas"
+   ],
+   "min_guven": [
+    null,
+    92.171432,
+    91.148636,
+    84.350479,
+    96.774193,
+    38.537079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "50",
+    "",
+    "sadece chorizo sausage/salchichon"
+   ],
+   "min_guven": [
+    null,
+    90.431915,
+    90.540947,
+    96.059105,
+    null,
+    58.050529
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    88.935608,
+    89.517128,
+    86.519905,
+    null,
+    92.080215
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

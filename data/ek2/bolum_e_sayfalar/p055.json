@@ -1,0 +1,281 @@
+{
+ "sayfa": 55,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Ri aa aa)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.201736,
+    91.341286,
+    95.51123,
+    10.333672,
+    95.842278,
+    67.030441
+   ]
+  },
+  {
+   "hucreler": [
+    "0",
+    "gida aegrieri",
+    "de izin verilen gıda katkı maddeleri (özellik",
+    "itimi, i",
+    "ve küçük çocuklar",
+    "in gıdalar hariç)"
+   ],
+   "hucreler_ham": [
+    "0",
+    "Tüm gıda kategorileri",
+    "de izin verilen gıda katkı maddeleri (özellik",
+    ": belirtilmedikçe, bebel",
+    "ve küçük çocuklar",
+    "in gıdalar hariç)"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    88.367218,
+    95.97245,
+    92.995888,
+    92.995888,
+    85.835396,
+    96.259148
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 290",
+    "Karbon dioksit",
+    "uantum atis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 290",
+    "Karbon dioksit",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.495903,
+    96.000816,
+    81.102325,
+    null,
+    70.997864
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 938",
+    "Argon",
+    "uantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 938",
+    "Argon",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.12384,
+    96.683647,
+    75.171219,
+    null,
+    95.677521
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 939",
+    "Helyum",
+    "auantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 939",
+    "Helyum",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.232529,
+    95.010712,
+    90.87606,
+    null,
+    95.805763
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E941",
+    "Azot",
+    "uantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E941",
+    "Azot",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    87.914421,
+    96.780159,
+    86.219551,
+    null,
+    96.237221
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 942",
+    "Azot oksit",
+    "uantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 942",
+    "Azot oksit",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.233299,
+    76.09861,
+    81.961327,
+    null,
+    94.176331
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 948",
+    "Oksijen",
+    "uantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gidalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 948",
+    "Oksijen",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gidalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.248497,
+    96.457817,
+    88.455055,
+    null,
+    91.000015
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 949",
+    "Hidrojen",
+    "uantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 949",
+    "Hidrojen",
+    "guantum satis",
+    "",
+    "bebek ve küçük çocuklar için olan gıdalarda da kullanılabilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.235405,
+    96.054573,
+    73.842506,
+    null,
+    87.772346
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "ik ait edi. tri. — Pos tari aşil fosfatlar — di-, tri- ve P",
+    "10 000",
+    "(1) (4) (57*)",
+    "sadece kurutulmuş toz formdaki gıdalar, EK JI Bölüm A Tablo 1'de listelenen gıdalar hariç (örneğin; üretim prosesi sırasında kurutulmuş gıdalar ve bunların karışımları)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "ik ait edi. tri. — Pos tari aşil fosfatlar — di-, tri- ve P",
+    "10 000",
+    "(1) (4) (57*)",
+    "sadece kurutulmuş toz formdaki gıdalar, EK JI Bölüm A Tablo 1'de listelenen gıdalar hariç (örneğin; üretim prosesi sırasında kurutulmuş gıdalar ve bunların karışımları)"
+   ],
+   "dipnot_wl": "(1) (4) (574)",
+   "min_guven": [
+    null,
+    93.061386,
+    0,
+    76.845886,
+    19.91687,
+    61.825977
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "BÖLÜME",
+  "GIDA KATEGORİ .ERİNDE İZİN VERİ! ©N GIDA KATKI MADDELERİ VE KULI ANIM KOŞULLARI"
+ ],
+ "tablo_alti": []
+}

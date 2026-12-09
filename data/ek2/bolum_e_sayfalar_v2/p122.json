@@ -1,0 +1,268 @@
+{
+ "sayfa": 122,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numara:",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numara:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    84.661827,
+    90.746597,
+    95.087471,
+    25.091713,
+    96.478111,
+    67.284637
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(72)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "(72)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    85.892975,
+    40.207424,
+    96.197723,
+    96.919479,
+    96.015823
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.033157,
+    90.206902,
+    85.8004,
+    null,
+    96.37426
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller .",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller .",
+    ", guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz nişasta bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.158791,
+    39.91367,
+    23.119537,
+    null,
+    96.111404
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "; Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı, süt veya yağ bazlı sürülebilir ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "; Polioller",
+    ", guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao veya kurutulmuş meyve bazlı, süt veya yağ bazlı sürülebilir ürünler"
+   ],
+   "min_guven": [
+    null,
+    74.629967,
+    42.930264,
+    23.115738,
+    null,
+    95.799591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "3rup IV",
+    "Polioller ş",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao bazlı veya kurutulmuş meyve bazlı şekerlemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "— Srup IV",
+    "Polioller ş",
+    "; guanlum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kakao bazlı veya kurutulmuş meyve bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    0,
+    67.888153,
+    28.098709,
+    null,
+    95.618591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kristalize edilmiş meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz kristalize edilmiş meyveler"
+   ],
+   "min_guven": [
+    null,
+    90.296829,
+    92.927505,
+    89.139534,
+    null,
+    95.757935
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz sert şekerlemeler ve lolipoplar, çiğnenebilir şekerlemeler, meyve sakızı ve köpük şeker ürünleri / marshmallow, meyan şekeri /meyan kökü şekeri, nuga, badem ezmesi, nefes tazeleyici mikro şekerlemeler ve yoğun aromalandırılmış nefes tazeleyici boğaz pastilleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz sert şekerlemeler ve lolipoplar, çiğnenebilir şekerlemeler, meyve sakızı ve köpük şeker ürünleri / marshmallow, meyan şekeri /meyan kökü şekeri, nuga, badem ezmesi, nefes tazeleyici mikro şekerlemeler ve yoğun aromalandırılmış nefes tazeleyici boğaz pastilleri"
+   ],
+   "min_guven": [
+    null,
+    84.675186,
+    90.924706,
+    88.09124,
+    null,
+    87.752296
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "inoli Kinolin sarısı",
+    "30",
+    "(61)",
+    "meyve ve sebze şekerlemeleri hariç; genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve- bazlı veya kakao-bazlı şekerlemeler hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "inoli Kinolin sarısı",
+    "50",
+    "(61)",
+    "meyve ve sebze şekerlemeleri hariç; genellikle kutlama, düğün gibi özel günlerde tüketilen ve genel olarak 2 cm den daha uzun, badem şeklinde ya da isteğe bağlı olarak şekillendirilmiş geleneksel şeker kaplı sert kabuklu meyve- bazlı veya kakao-bazlı şekerlemeler hariç"
+   ],
+   "min_guven": [
+    null,
+    92.062813,
+    78.082336,
+    65.338882,
+    94.358932,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(61)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "30",
+    "(61)",
+    "sadece meyve ve sebze şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    87.207001,
+    89.943611,
+    96.714584,
+    94.875053,
+    90.307137
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,46 @@
+Katkı e * ;
+maddesinin E Katkı maddesinin adı Katkı maddesinin eklenebileceği Maksimum miktar
+kodu aroma vericinin kategorisi
+Aroma vericilerde:
+E 392 Biberiye ekstraktları Tüm aroma vericiler 1000 mg/kg (toplam karnosol ve
+karnosik asit cinsinden
+E 416 Karaya gam Tüm aroma vericiler Aroma vericilerde
+50 000 mg/kg
+03:“Yenilebilir buzlar ve Dondurma',
+07.2: “Hafif Fırıncılık Ürünleri”,
+08.3: *Et ürünleri kategorisinde sadece
+işlenmiş kanatlı ürünleri”,
+09.2: “İşlenmiş balık ve su ürünleri, Son üründe 500 mg/kg
+yumuşakçalar ve kabuklular dâhil”,
+16: “Tatlılar; kategori 1, 3 ve 4
+kapsamında yer alan ürünler hariç”
+adlı gıda kategorilerinde kullanılan aroma
+vericilerin yağ emülsiyonlarında
+14.1.3: “Aromalandırılmış
+içecekler'kategorisi kapsamında bulunan
+sadece meyve suyu içermeyen
+aromalandırılmış içecekler ve meyve
+suyu içeren gazlı aromalandırılmış
+içeceklerde
+ve Son üründe 220 mg/kg
+14.2: “Alkollü içkiler, alkolsüz ve düşük
+alkollü içkiler dâhil”
+Gam arabikle modifiye kategorilerinde kullanılan aroma
+edilmiş oktenil süksinik asit | vericilerin yağ emülsiyonlarında
+05.1: Türk Gıda Kodeksi Kakao ve
+Çikolata Ürünleri Tebliği'nde yer alan
+kakao ve çikolata ürünleri;
+05.2: “Diğer şekerlemeler, nefes
+tazeleyici minik şekerlemeler dâhil”;
+05.4: “Süslemeler, kaplamalar ve : Son üründe 300 mg/kg
+dolgular, (4.2.4) numaralı kategori
+kapsamında yer alan meyve bazlı
+dolgular hariç';
+06.3: “Kahvaltılık tahıllar”;
+kategorilerinde kullanılan aroma
+vericilerin yağ emülsiyonlarında
+01.7.5: “İşlenmiş peynir (Eritme peyniri
+dâhil)” kategorisinde kullanılan aroma Son üründe 120 mg/kg
+vericilerin yağ emülsiyonlarında
+05.3: “Sakız | kategorisinde kullanılan Son üründe 60 mg/kg
+aroma vericilerin yağ emülsiyonlarında

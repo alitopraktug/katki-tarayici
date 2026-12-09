@@ -1,0 +1,116 @@
+{
+ "sayfa": 152,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas an arka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.412437,
+    92.020767,
+    95.167908,
+    4.818413,
+    96.759666,
+    90.890381
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadede enerjisi Hzallıkmış veya şeker ilavesiz kahvaltılık tahıllar veya"
+   ],
+   "min_guven": [
+    null,
+    87.777565,
+    87.332527,
+    94.871933,
+    null,
+    0.7827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece en az V020 kepek içeren ve Yol 5'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    92.761299,
+    90.681511,
+    96.904358,
+    null,
+    53.139553
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkt maddeleri tek başına ve",
+    "a birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.86412,
+    95.36322,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P2Oş cinsit",
+    "len ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    21.134995,
+    94.114479,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdı",
+    "jeri veya (b) Aspartam eşde",
+    "eri olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    13.340805,
+    88.820526,
+    96.48745,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

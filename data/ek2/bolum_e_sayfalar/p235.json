@@ -1,0 +1,521 @@
+{
+ "sayfa": 235,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan marka) (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.04351,
+    90.790901,
+    95.702141,
+    3.069916,
+    96.619263,
+    65.944641
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "uantum satis",
+    "",
+    "sadece L(*4)-formu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum Satis",
+    "",
+    "sadece L(*4)-formu"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.249207,
+    96.528625,
+    80.649155,
+    null,
+    31.626846
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304(i)",
+    "L-askorbil palmitat",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 304(i)",
+    "L-askorbil palmitat",
+    "10",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    83.192734,
+    91.096489,
+    96.850601,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 306",
+    "Tokoferolce-zengin ekstrakt",
+    "10",
+    "(16)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 306",
+    "Tokoferolce-zengin ekstrakt",
+    "10",
+    "(16)",
+    ""
+   ],
+   "dipnot_wl": "(16)",
+   "min_guven": [
+    null,
+    93.203239,
+    91.088257,
+    96.732155,
+    96.836311,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 307",
+    "Alfa-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 307",
+    "Alfa-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "dipnot_wl": "(16)",
+   "min_guven": [
+    null,
+    92.920692,
+    90.655792,
+    96.934105,
+    96.716072,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 308",
+    "Gama-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 308",
+    "Gama-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "dipnot_wl": "(16)",
+   "min_guven": [
+    null,
+    93.066887,
+    90.14724,
+    96.687462,
+    96.710983,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 309",
+    "Delta-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 309",
+    "Delta-tokoferol",
+    "10",
+    "(16)",
+    ""
+   ],
+   "dipnot_wl": "(16)",
+   "min_guven": [
+    null,
+    93.068756,
+    91.799782,
+    96.923019,
+    96.743698,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "1000",
+    "(14)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 322",
+    "Lesitinler",
+    "1 000",
+    "(14)",
+    ""
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    93.176498,
+    91.765167,
+    68.796196,
+    96.738808,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.120842,
+    96.215118,
+    88.387131,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "2000",
+    "(43)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "2000",
+    "(43)",
+    ""
+   ],
+   "dipnot_wl": "(43)",
+   "min_guven": [
+    null,
+    90.403297,
+    91.764938,
+    74.011002,
+    96.798965,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "",
+    "(43)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "",
+    "(43)",
+    ""
+   ],
+   "dipnot_wl": "(43)",
+   "min_guven": [
+    null,
+    93.080177,
+    92.617157,
+    null,
+    96.454018,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "1000",
+    "(4) (44)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "1000",
+    "(4) (44)",
+    ""
+   ],
+   "dipnot_wl": "(4) (44)",
+   "min_guven": [
+    null,
+    93.142715,
+    96.519539,
+    91.901672,
+    93.666725,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(4) (15)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(4) (15)",
+    ""
+   ],
+   "dipnot_wl": "(4) (15)",
+   "min_guven": [
+    null,
+    93.088745,
+    96.44088,
+    93.006187,
+    91.314491,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "",
+    "(4) (15)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "",
+    "(4) (15)",
+    ""
+   ],
+   "dipnot_wl": "(4) (15)",
+   "min_guven": [
+    null,
+    93.176598,
+    95.758949,
+    null,
+    79.12944,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "1000",
+    "",
+    "sadece kısmen hidrolize olmuş protein içeren sıvı ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "1000",
+    "",
+    "sadece kısmen hidrolize olmuş protein içeren sıvı ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.584381,
+    91.616341,
+    91.800682,
+    null,
+    95.756927
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "4 000",
+    "(14)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E471",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "4 000",
+    "(14)",
+    ""
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    89.887451,
+    91.569107,
+    80.314194,
+    95.035065,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin Mmono- Ve digliseritlerinin sitrik asit esterleri",
+    "7 500",
+    "(14)",
+    "sadece toz olarak satıldığında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 472c",
+    "Yağ asitlerinin Mmono- Ve digliseritlerinin sitrik asit esterleri",
+    "7 500",
+    "(14)",
+    "sadece toz olarak satıldığında"
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    86.414902,
+    23.934639,
+    68.503548,
+    96.721931,
+    96.142891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E472c",
+    "şeb asitlerinin mono ve digliseritlerinin",
+    "9 000",
+    "(14)",
+    "Yaya Sivi OS iceren ürü kismen hidrolize olmuş protein, peptit"
+   ],
+   "hucreler_ham": [
+    "",
+    "E472c",
+    "şeb asitlerinin mono ve digliseritlerinin",
+    "9 000",
+    "(14)",
+    "Yaya Sivi OS iceren ürü kismen hidrolize olmuş protein, peptit"
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    67.398987,
+    13.279449,
+    85.978912,
+    96.340759,
+    3.762733
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "(14)",
+    "sadece hidrolize olmuş protein, peptit veya aminoasit içeren ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473",
+    "Yağ asitlerinin sukroz esterleri",
+    "120",
+    "(14)",
+    "sadece hidrolize olmuş protein, peptit veya aminoasit içeren ürünler"
+   ],
+   "dipnot_wl": "(14)",
+   "min_guven": [
+    null,
+    13.014603,
+    96.077438,
+    96.700439,
+    96.862907,
+    96.17099
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

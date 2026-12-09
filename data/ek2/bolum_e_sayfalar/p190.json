@@ -1,0 +1,332 @@
+{
+ "sayfa": 190,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar .",
+    "er Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ". Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "er Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    10.794449,
+    91.767448,
+    94.92807,
+    22.83107,
+    13.312241,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "10",
+    "(39) (59)",
+    "sadece fellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "10",
+    "(39) (59)",
+    "sadece fellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme yapılır."
+   ],
+   "dipnot_wl": "(39) (59)",
+   "min_guven": [
+    null,
+    89.664955,
+    93.209183,
+    96.700005,
+    79.881409,
+    59.503662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar :",
+    "300",
+    "(40)(7)",
+    "sadece rohwürste (salami ve kantwurst): Ürün en az 4 haftalık olgunlaşma periyoduna sahiptir ve su/protein oranı 1,7'den azdır."
+   ],
+   "hucreler_ham": [
+    "",
+    "Bası.252",
+    "Nitratlar :",
+    "300",
+    "(40)(7)",
+    "sadece rohwürste (salami ve kantwurst): Ürün en az 4 haftalık olgunlaşma periyoduna sahiptir ve su/protein oranı 1,7'den azdır."
+   ],
+   "dipnot_wl": "(40) (7)",
+   "min_guven": [
+    null,
+    79.760315,
+    0,
+    95.706406,
+    74.275085,
+    90.591614
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar .",
+    "250",
+    "(40) (7) (59)",
+    "sadece Salchichon y chorizo traducionales de larga curacion ve benzeri ürünler: Olgunlaşma periyodu en az 30 gündür."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar .",
+    "250",
+    "(40) (7) (59)",
+    "sadece Salchichon y chorizo traducionales de larga curacion ve benzeri ürünler: Olgunlaşma periyodu en az 30 gündür."
+   ],
+   "dipnot_wl": "(40) (7) (59)",
+   "min_guven": [
+    null,
+    93.128624,
+    19.142059,
+    96.762283,
+    65.741188,
+    80.014778
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler a",
+    "80",
+    "D)",
+    "sadece vysodina, selskj salâm, turisticki trvanlivy salam, poliğan, herkules, loveckij salâm, dunjaskâ klobâsa, paprikâs ve benzeri ürünler: Kurutulmuş ürün 70 “C'ye kadar pişirilir ve bunu 8 — 12 günlük kurutma ve tütsüleme işlemi takip eder. Fermente ürün 3 aşamadan oluşan ve 14 — 30 gün arasında değisen fermentasyon islemine tabii tutulur ve ardından tütsülenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250 i",
+    "Nitritler a",
+    "80",
+    "D)",
+    "sadece vysodina, selskj salâm, turisticki trvanlivy salam, poliğan, herkules, loveckij salâm, dunjaskâ klobâsa, paprikâs ve benzeri ürünler: Kurutulmuş ürün 70 “C'ye kadar pişirilir ve bunu 8 — 12 günlük kurutma ve tütsüleme işlemi takip eder. Fermente ürün 3 aşamadan oluşan ve 14 — 30 gün arasında değisen fermentasyon islemine tabii tutulur ve ardından tütsülenir."
+   ],
+   "dipnot_wl": "(7)",
+   "min_guven": [
+    null,
+    0,
+    0,
+    79.646049,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E251-252",
+    "Nitratlar",
+    "50",
+    "(40) (7) (59)",
+    "sadece saucissons sec ve benzeri ürünler: Nitrit ilave edilmeyen çiğ fermente kurutulmuş sosis. Ürün 18 — 22 “C aralığındaki veya daha düşük sıcaklıklarda (10 — 12*C) fermentasyona tabi tutulur ve sonra en az 3 hafta olgunlaşma periyodu olur. Ürünün su/protein oranı 1,7'den azdır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "S0",
+    "(40) (7) (59)",
+    "sadece saucissons sec ve benzeri ürünler: Nitrit ilave edilmeyen çiğ fermente kurutulmuş sosis. Ürün 18 — 22 “C aralığındaki veya daha düşük sıcaklıklarda (10 — 12*C) fermentasyona tabi tutulur ve sonra en az 3 hafta olgunlaşma periyodu olur. Ürünün su/protein oranı 1,7'den azdır."
+   ],
+   "dipnot_wl": "(40) (7) (59)",
+   "min_guven": [
+    null,
+    92.117531,
+    91.485329,
+    56.924156,
+    92.595757,
+    29.186943
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek m",
+    "simum mita, a2",
+    "NaNO3 cinsinden ifad",
+    "edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek m",
+    ":simum miktar, NaNO> vey",
+    "NaNO3 cinsinden ifad",
+    "edilir."
+   ],
+   "dipnot_wl": "0",
+   "min_guven": [
+    null,
+    null,
+    38.168205,
+    86.881943,
+    10.337944,
+    96.222359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(39): Maksimum kalıntı miktarı, üretim",
+    "assinin snunai aint",
+    "seviyesi, NaNO> veya",
+    "aNOs cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(39): Maksimum kalıntı miktarı, üretim",
+    "»rosesinin sonundaki kalınt.",
+    "seviyesi, NaNO> veya",
+    "aNOs cinsinden ifade edilir."
+   ],
+   "dipnot_wl": ", 02",
+   "min_guven": [
+    null,
+    null,
+    92.886528,
+    0,
+    45.698517,
+    43.869255
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    88.506203,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin dı",
+    "ia aa nitata nusms",
+    "1edeniyle bazı ısıl işler",
+    "uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin dı",
+    "al olarak nitrata dönüşmes:",
+    "1edeniyle bazı ısıl işler",
+    "uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    88.807648,
+    24.678673,
+    41.896179,
+    92.913498
+   ]
+  },
+  {
+   "hucreler": [
+    "09",
+    "a ve u uru",
+    "i",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09",
+    "Balık ve su ürünk",
+    "i",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.440346,
+    83.009903,
+    86.715309,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "09.1",
+    "eei ba",
+    ": su ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09.1",
+    "İşlenmemiş balık",
+    ": su ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    94.792007,
+    76.401863,
+    20.148499,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

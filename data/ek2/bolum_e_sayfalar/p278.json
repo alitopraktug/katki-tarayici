@@ -1,0 +1,143 @@
+{
+ "sayfa": 278,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.221764,
+    84.13974,
+    95.341385,
+    72.003845,
+    96.397797,
+    91.274467
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.6",
+    "r Gida dei",
+    "| Distile Alkollü İçkiler Tebliği'nde tanır",
+    "anan isti aaii ii",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.6",
+    "Türk Gıda Kodel",
+    "| Distile Alkollü İçkiler Tebliği'nde tanır",
+    "anan distile alkollü içkile",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.416817,
+    90.526367,
+    86.465797,
+    73.739975,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    ". Katkı maddeleri",
+    "",
+    "",
+    "viski, whisky veya whiskey hariç; likörlerin haricinde E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    ". Katkı maddeleri",
+    "",
+    "",
+    "viski, whisky veya whiskey hariç; likörlerin haricinde E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    40.332001,
+    21.322243,
+    null,
+    null,
+    71.659882
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-İ'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi distilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi, Meyve alkola içkileri), Elma şarabı distilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılar hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-İ'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi distilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi, Meyve alkola içkileri), Elma şarabı distilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılar hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    76.720337,
+    82.129677,
+    87.266113,
+    null,
+    73.159439
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda rehnklendiricileri",
+    "200",
+    "(87)",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-İ'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi distilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi, Meyve alkola içkileri), Elma şarabı diştilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup INI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda rehnklendiricileri",
+    "200",
+    "(87)",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-İ'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi distilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi, Meyve alkola içkileri), Elma şarabı diştilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "dipnot_wl": "(87)",
+   "min_guven": [
+    null,
+    27.618538,
+    64.27314,
+    96.81385,
+    96.494324,
+    21.304253
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

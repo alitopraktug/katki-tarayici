@@ -1,0 +1,332 @@
+{
+ "sayfa": 142,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar ;",
+    "NN Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ;",
+    "NN Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    91.342545,
+    94.836594,
+    77.149155,
+    44.745773,
+    14.309555
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-219",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar; p- hidroksibenzoatlar",
+    "1500",
+    "(D) (2) (5)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-219",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar; p- hidroksibenzoatlar",
+    "1500",
+    "(D) (2) (5)",
+    ""
+   ],
+   "dipnot_wl": "( (2) (5)",
+   "min_guven": [
+    null,
+    93.126991,
+    90.944862,
+    93.270569,
+    24.94796,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "taşma Blukoz şurubu bazlı şekerlemeler (sadece glukoz şurubundan"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "taşma Blukoz şurubu bazlı şekerlemeler (sadece glukoz şurubundan"
+   ],
+   "dipnot_wl": "3)",
+   "min_guven": [
+    null,
+    90.862221,
+    90.369446,
+    94.158836,
+    94.861786,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "abes MN Kükürt dioksit — sülfitler",
+    "40",
+    "3)",
+    "sadece üst malzemeler (pankek/krep. için şuruplar, milkshake ve dondurmalar için aromalandırılmış şuruplar; benzer ürünler)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "abes MN Kükürt dioksit — sülfitler",
+    "40",
+    "3)",
+    "sadece üst malzemeler (pankek/krep. için şuruplar, milkshake ve dondurmalar için aromalandırılmış şuruplar; benzer ürünler)"
+   ],
+   "dipnot_wl": "3)",
+   "min_guven": [
+    null,
+    90.810898,
+    28.526138,
+    96.340645,
+    94.228416,
+    91.119904
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "3)",
+    "sadece pastacılıkta kullanılan meyve dolguları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "3)",
+    "sadece pastacılıkta kullanılan meyve dolguları"
+   ],
+   "dipnot_wl": "3)",
+   "min_guven": [
+    null,
+    92.916473,
+    92.24205,
+    96.455841,
+    92.013008,
+    91.815201
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "1000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "1000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.216835,
+    90.834206,
+    78.174866,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "2 500",
+    "",
+    "sadece hafif fırıncılık ürünleri için dolgular ve üst malzemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "2 500",
+    "",
+    "sadece hafif fırıncılık ürünleri için dolgular ve üst malzemeler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.145569,
+    90.991806,
+    81.262199,
+    null,
+    96.258766
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "\"1 (4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5000",
+    "\"1 (4)",
+    ""
+   ],
+   "dipnot_wl": ")",
+   "min_guven": [
+    null,
+    89.908424,
+    91.257172,
+    69.219055,
+    60.301098,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "3 000",
+    "1) (4)",
+    "sadece üst malzemeler (pankek/krep için şuruplar, milkshake ve dondurmalar için aromalandırılmış şuruplar; benzer ürünler)"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "3000",
+    "1) (4)",
+    "sadece üst malzemeler (pankek/krep için şuruplar, milkshake ve dondurmalar için aromalandırılmış şuruplar; benzer ürünler)"
+   ],
+   "dipnot_wl": "04)",
+   "min_guven": [
+    null,
+    60.583099,
+    89.865158,
+    75.219589,
+    68.185898,
+    87.501839
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "2000",
+    "1)",
+    "sadece hafif fırıncılık ürünleri için dolgular ve üst malzemeler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "2000",
+    "1)",
+    "sadece hafif fırıncılık ürünleri için dolgular ve üst malzemeler"
+   ],
+   "dipnot_wl": "1)",
+   "min_guven": [
+    null,
+    93.212975,
+    91.051285,
+    62.620369,
+    86.733902,
+    92.353142
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "41) (46)",
+    "sadece soslar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "100",
+    "41) (46)",
+    "sadece soslar"
+   ],
+   "dipnot_wl": "41) (46)",
+   "min_guven": [
+    null,
+    93.033173,
+    96.347145,
+    96.911835,
+    0,
+    96.380554
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1500",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.898621,
+    83.604446,
+    96.148949,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

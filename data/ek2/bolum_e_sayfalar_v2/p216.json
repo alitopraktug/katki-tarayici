@@ -1,0 +1,424 @@
+{
+ "sayfa": 216,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a mas",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maks a me/ka) (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.859444,
+    91.750046,
+    95.473663,
+    23.085365,
+    96.036484,
+    91.239975
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.158897,
+    91.809402,
+    88.545387,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460",
+    "Selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.462677,
+    92.99749,
+    91.12561,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460 (fi)",
+    "Mikrokristalin Selüloz, Selüloz jel",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460 (i)",
+    "Mikrokristalin Selüloz, Selüloz jel",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.867508,
+    96.302322,
+    16.064644,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460(i)",
+    "Toz selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 460(ii)",
+    "Toz selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    96.130302,
+    72.375443,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 461",
+    "Metil selüloz",
+    "uantum satis",
+    "İ",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 461",
+    "Metil selüloz",
+    "guantum satis",
+    "İ",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.871429,
+    95.613876,
+    89.838844,
+    7.869949,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 463",
+    "Hidroksipropil selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 463",
+    "Hidroksipropil selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.263123,
+    90.632034,
+    90.020821,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 464",
+    "Hidroksipropil metil selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 464",
+    "Hidroksipropil metil selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.060661,
+    91.747528,
+    83.147041,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 465",
+    "Etil metil selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 465",
+    "Etil metil selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.028572,
+    96.082443,
+    88.514915,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sayım karboksi metil selüloz, Selüloz",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 466",
+    "Sayım karboksi metil selüloz, Selüloz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.246773,
+    0,
+    87.354263,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 468",
+    "Çapraz bağlı sodyum karboksi metil",
+    "50 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 468",
+    "Çapraz bağlı sodyum karboksi metil",
+    "50 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    30.554878,
+    80.78537,
+    81.734024,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 470a",
+    "Basina azla yum, potasyum ve",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 470a",
+    "Basina azla yum, potasyum ve",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.599022,
+    0,
+    85.589638,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 470b",
+    "Yağ asitlerinin magnezyum tuzları",
+    "auantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 470b",
+    "Yağ asitlerinin magnezyum tuzları",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.088799,
+    95.571686,
+    90.52784,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E4â7I",
+    "Yağ asitlerinin mono- ve digliseritleri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    25.8853,
+    91.254868,
+    85.954254,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.170479,
+    90.897812,
+    63.304619,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    76.526886,
+    92.266235,
+    72.630806,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

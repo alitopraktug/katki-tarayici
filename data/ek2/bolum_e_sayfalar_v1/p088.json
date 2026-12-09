@@ -1,0 +1,170 @@
+{
+ "sayfa": 88,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miytar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.223732,
+    92.054543,
+    95.581116,
+    0,
+    96.124916,
+    90.646896
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates ve tüketim öncesi ileri bir işleme (ısıl işlem dahil) tabi tutulacak olan hazır ambalajlı beyaz sebzeler"
+   ],
+   "min_guven": [
+    null,
+    92.675484,
+    96.258591,
+    87.511253,
+    null,
+    92.007591
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.217697,
+    93.179474,
+    88.795235,
+    null,
+    95.79184
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.205078,
+    90.874756,
+    90.856888,
+    null,
+    94.541054
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates ve tüketim öncesi ileri bir işleme (ısıl işlem dahil) tabi tutulacak olan hazır ambalajlı beyaz sebzeler"
+   ],
+   "min_guven": [
+    null,
+    92.635368,
+    96.545341,
+    73.450531,
+    null,
+    84.823715
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.239449,
+    91.610176,
+    88.616753,
+    null,
+    95.574341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    92.344185,
+    92.476715,
+    88.862473,
+    null,
+    95.684715
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler ve hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "min_guven": [
+    null,
+    93.1847,
+    91.953537,
+    84.561211,
+    null,
+    95.78363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E401",
+    "Sod inat oyum ağına!",
+    "2400",
+    "(82)",
+    "sadece son tüketiciye sunulmak üzere; hazır ambalajlı tüketime hazır soğutulmuş işlenmemiş meyve ve sebzeler"
+   ],
+   "min_guven": [
+    null,
+    30.308578,
+    0,
+    79.786682,
+    96.402046,
+    96.081963
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

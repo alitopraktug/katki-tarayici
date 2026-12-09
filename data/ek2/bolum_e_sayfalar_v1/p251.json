@@ -1,0 +1,242 @@
+{
+ "sayfa": 251,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.380852,
+    92.627281,
+    94.740196,
+    46.106995,
+    96.835541,
+    90.386963
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(88): Sadece ısıl işlem görmüş sıvı gidi maksimum miktar 3mg/kg'dır. D",
+    "larda; E 120 Karminik asit, Şer alüminyum laklar kullar",
+    ":armin adlı renklendiric lamaz.",
+    "den hazırlanan alüminyum laklardan gelen alüminyum için"
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.223717,
+    71.562485,
+    70.288261,
+    87.796677
+   ]
+  },
+  {
+   "hucreler": [
+    "13.3",
+    "Türk Gıda Kodek için diyetin yerin Kilo verme amaç",
+    "i Bebek ve Küçük Çocuklara Yönelik Gia alan gıdalar 1 öğün yerine geçen gıdalar",
+    "tlar ile Vücut Ağırlığı Kont",
+    "olü İçin Diyetin Yerini",
+    "Alan Gıdalar Yönetmeliği'nde tanımlanan vücut ağırlığı kontrolü"
+   ],
+   "min_guven": [
+    96.725388,
+    92.352386,
+    31.646744,
+    56.396523,
+    92.526451,
+    96.380623
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    42.715321,
+    96.408104,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "gudcantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    52.425041,
+    81.844513,
+    29.4991,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "s0",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    81.422226,
+    91.202354,
+    63.996181,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    86.273849,
+    91.325287,
+    84.739761,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.272079,
+    91.967087,
+    96.874168,
+    96.674622,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.229904,
+    91.791649,
+    96.767914,
+    96.863823,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.777946,
+    92.273178,
+    96.868423,
+    96.275139,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.54924,
+    92.364326,
+    96.995773,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1500 :",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.031616,
+    90.246964,
+    9.952759,
+    85.500969,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "5 000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.182907,
+    90.75061,
+    92.034691,
+    53.072533,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

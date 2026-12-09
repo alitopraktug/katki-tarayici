@@ -1,0 +1,178 @@
+{
+ "sayfa": 215,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Mn nz (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.91452,
+    92.128204,
+    95.927452,
+    0,
+    96.317635,
+    91.176086
+   ]
+  },
+  {
+   "hucreler": [
+    "11.4.3",
+    "Tablet formunda!",
+    "i sofralık tatlandırıcılar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.408463,
+    0,
+    92.420753,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup Iv",
+    "Polioller",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    77.799118,
+    71.558517,
+    72.409897,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.031006,
+    91.51017,
+    84.145576,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    66.507156,
+    96.09642,
+    86.94577,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 952",
+    "Şiklamik asit ve sodyum ve kalsiyum",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.5821,
+    86.34433,
+    86.975983,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "kalsiyam ve sodyı um, potasyum ve",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.254074,
+    44.588165,
+    89.805115,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955 E 957 E 959 E 960a — 960d",
+    "Sukraloz Taumatin Neohesperidin DC Steviol glikozitler",
+    "guantum satis guantum satis guantum satis guantum satis",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.138496,
+    55.120522,
+    79.731209,
+    89.50943,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.094009,
+    90.905121,
+    78.611679,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 962 Aspartam-Asesülfam tuzu guantum satis",
+  "E 296 Malik asit guantüm satis",
+  "E 330 Sitrik asit guantum satis",
+  "E331 Sodyum sitratlar guantum satis",
+  "E 334 Yartarik asit (L(4)-) guantum satis",
+  "E 336 Potasyum tartaratlar guantum satis",
+  "E414 Gam arabik (akasya gamı) guantum satis"
+ ]
+}

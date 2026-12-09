@@ -1,0 +1,24 @@
+E - kodu Adı
+E 341 Kalsiyum fosfatlar
+E 343 Magnezyum fosfatlar
+E 350 Sodyum malatlar
+E351 Potasyum malat
+E 352 Kalsiyum malatlar
+E 353 Metatartarik asit
+E 354 Kalsiyum tartarat
+E 355 Adipik asit
+E 356 Sodyum adipat
+E 357 Potasyum adipat
+E 363 Süksinik asit
+E 380 Triamonyum sitrat
+E 385 Kalsiyum disodyum etilen diamin tetra-asetat (Kalsiyum disodyum
+EDTA)
+E 392 Biberiye ekstraktları
+E 400 Aljinik asit
+E401 Sodyum aljinat
+E 402 Potasyum aljinat
+E 403 Amonyum aljinat
+E 404 Kalsiyum aljinat
+E 405 Propan-1, 2-diol aljinat
+E 406 Agar
+E 407a İşlenmiş eucheuma deniz yosunu

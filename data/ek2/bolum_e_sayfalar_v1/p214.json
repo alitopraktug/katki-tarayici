@@ -1,0 +1,278 @@
+{
+ "sayfa": 214,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Kn (me/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.283745,
+    91.071465,
+    95.831192,
+    31.614502,
+    96.275513,
+    91.53891
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 468",
+    "Çapraz bağlı sodyum karboksi metil",
+    "50 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.964035,
+    78.685127,
+    60.889198,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.227852,
+    92.138367,
+    87.59877,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.96479,
+    91.350677,
+    87.398323,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(0)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.830551,
+    91.782227,
+    80.241287,
+    60.296513,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 575",
+    "Glukono-delta-lakton",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    55.517433,
+    90.257401,
+    85.787659,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 576",
+    "Sodyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.264511,
+    96.396317,
+    90.975616,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 577",
+    "Potasyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.149887,
+    96.194527,
+    44.973049,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 578",
+    "Kalsiyum glukonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.989052,
+    96.385765,
+    89.660782,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 640",
+    "Glisin ve glisinin sodyum tuzu",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.165253,
+    92.684372,
+    88.530334,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.7976,
+    91.340721,
+    82.817139,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1200",
+    "Polidekstroz",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.207993,
+    91.450821,
+    90.349815,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1521",
+    "Polietilen glikol",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.137154,
+    96.405685,
+    81.567062,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya |",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.23494,
+    92.416168,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade e",
+    "lilir,",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.495281,
+    84.312836,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

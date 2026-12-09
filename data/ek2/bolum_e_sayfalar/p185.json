@@ -1,0 +1,305 @@
+{
+ "sayfa": 185,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m7",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.215286,
+    92.360893,
+    96.065239,
+    16.29998,
+    96.538315,
+    90.317184
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(62): — E104 ve Grup Hİ'teki renklere",
+    "iiin tam mitai, n",
+    "» H'te belirtilen maks",
+    "um miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(62): — E104 ve Grup Hİ'teki renklere",
+    "'icilerin toplam miktarı, Gr",
+    "» H'te belirtilen maks",
+    "um miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    10.385925,
+    0,
+    23.263046,
+    43.814243
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(78): — E 120 karminik asit, karmin ad! alüminyum laklar kullanılamaz",
+    "tnniiin aiana",
+    "Ilüminyum laklardan £",
+    "len alüminyum için maksimum miktar I0mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(78): — E 120 karminik asit, karmin ad! alüminyum laklar kullanılamaz",
+    "renklendiriciden hazırlanar",
+    "Ilüminyum laklardan £",
+    "len alüminyum için maksimum miktar I0mg/kg'dır. Diğer"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    61.985786,
+    86.298149,
+    18.075943,
+    65.464066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(89): — Son üründe taşınma yoluyla ge",
+    "n mita 250m an",
+    "z.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(89): — Son üründe taşınma yoluyla ge",
+    "n miktar 250mg/kg'ı geçen",
+    "z.",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    38.583786,
+    68.08033,
+    90.721191,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "30ii9 natta nisin isin a natt ni",
+    "likte eklendiğinde; dal n için ayrı ayrı belirler",
+    "| yüksek olan bireysel maksimum miktar, toplam miktar olarak tiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "50b(ii) (Anatto norbiksin) b biksin veya Anatto norbik:",
+    "likte eklendiğinde; dal n için ayrı ayrı belirler",
+    "| yüksek olan bireysel maksimum miktar, toplam miktar olarak tiş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    53.195244,
+    67.143005,
+    43.811043,
+    10.357323
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4",
+    "ifri ve iraa",
+    "a ilgili özel hükümler içeren gelenekse",
+    "nmi t ni",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.3.4",
+    "Nitrit ve Nitratla",
+    "a ilgili özel hükümler içeren gelenekse",
+    "kürlenmiş et ürünleri",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    87.939629,
+    91.971985,
+    84.956169,
+    91.719597,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.1",
+    "aidira e",
+    "ile kürlenmiş geleneksel ürünler (Nitr",
+    "a nitat, tu ii",
+    "* bileşenleri içeren bir",
+    "kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)"
+   ],
+   "hucreler_ham": [
+    "08.3.4.1",
+    "Daldırma yönten",
+    "ile kürlenmiş geleneksel ürünler (Nitr",
+    "ve/veya nitrat, tuz ve diği",
+    "* bileşenleri içeren bir",
+    "kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    89.940689,
+    91.583618,
+    89.636742,
+    62.241108,
+    44.369804,
+    92.25235
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nütritler emi",
+    "175",
+    "(39)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 249.250 i",
+    "Nütritler emi",
+    "115",
+    "(39)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "dipnot_wl": "(39)",
+   "min_guven": [
+    null,
+    0,
+    31.641678,
+    75.721298,
+    86.8265,
+    90.924538
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "dipnot_wl": "(39) (59)",
+   "min_guven": [
+    null,
+    81.160301,
+    92.238297,
+    96.59874,
+    94.328537,
+    91.201454
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "100",
+    "(39)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "100",
+    "(39)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "dipnot_wl": "(39)",
+   "min_guven": [
+    null,
+    91.172508,
+    91.453232,
+    96.852409,
+    96.556793,
+    90.906631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratl: Hratlar",
+    "250",
+    "69) 69)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 251-252",
+    "Nitratl: Hratlar",
+    "250",
+    "69) 69)",
+    "sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda mikrobiyolojik starter kültür içerir."
+   ],
+   "dipnot_wl": "(39) (59)",
+   "min_guven": [
+    null,
+    39.997383,
+    9.201057,
+    96.478699,
+    64.268051,
+    91.670677
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

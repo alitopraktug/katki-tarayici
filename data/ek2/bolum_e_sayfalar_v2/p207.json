@@ -1,0 +1,216 @@
+{
+ "sayfa": 207,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Kemer (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.391953,
+    91.637222,
+    94.513222,
+    13.985809,
+    66.09185,
+    89.006439
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "1 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "1.000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.822357,
+    90.259102,
+    53.26226,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 520",
+    "Alüminyum sülfat",
+    "25",
+    "(38)",
+    "sadece yumurta köpüğü için sıvı yumurtanın beyazı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 520",
+    "Alüminyum sülfat",
+    "25",
+    "(38)",
+    "sadece yumurta köpüğü için sıvı yumurtanın beyazı"
+   ],
+   "min_guven": [
+    null,
+    91.89595,
+    96.399803,
+    96.900505,
+    96.628601,
+    95.751945
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "5 400",
+    "",
+    "sadece soyulmamış renklendirilmiş haşlanmış yumurtaların yüzeyinde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 553b",
+    "Talk",
+    "5 400",
+    "",
+    "sadece soyulmamış renklendirilmiş haşlanmış yumurtaların yüzeyinde"
+   ],
+   "min_guven": [
+    null,
+    90.615898,
+    96.367699,
+    92.253197,
+    null,
+    96.131355
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "3 600",
+    "",
+    "süzen salmamış renklendirilmiş haşlanmış yumurtaların"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "3600",
+    "",
+    "süzen salmamış renklendirilmiş haşlanmış yumurtaların"
+   ],
+   "min_guven": [
+    null,
+    93.264671,
+    86.567856,
+    85.946487,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece soyulmamış haşlanmış yumurtaların yüzeyinde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece soyulmamış haşlanmış yumurtaların yüzeyinde"
+   ],
+   "min_guven": [
+    null,
+    93.235909,
+    91.462029,
+    72.198418,
+    null,
+    96.121429
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1505",
+    "Trietil sitrat",
+    "auantum satis",
+    "",
+    "sadece kurutulmuş yumurta beyazı"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1505",
+    "Trietil sitrat",
+    "guantum satis",
+    "",
+    "sadece kurutulmuş yumurta beyazı"
+   ],
+   "min_guven": [
+    null,
+    92.365234,
+    91.866394,
+    73.48262,
+    null,
+    96.253967
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına vey",
+    "ittit utaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına vey",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.78347,
+    74.178047,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

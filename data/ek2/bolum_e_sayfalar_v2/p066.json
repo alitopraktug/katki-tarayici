@@ -1,0 +1,372 @@
+{
+ "sayfa": 66,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksan ia) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.110458,
+    92.981987,
+    88.662689,
+    11.1138,
+    95.604156,
+    88.701843
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red ve green pesto peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red ve green pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    47.792221,
+    77.402611,
+    96.473633,
+    59.315163,
+    92.62426
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "ve; Anatto norbiksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red ve green pesto peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "DR E 160bdii)",
+    "ve; Anatto norbiksin",
+    "15",
+    "(94)",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red ve green pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    8.823051,
+    23.491699,
+    96.029587,
+    96.622963,
+    49.947628
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "50",
+    "",
+    "sadece red Leicester peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "50",
+    "",
+    "sadece red Leicester peynir"
+   ],
+   "min_guven": [
+    null,
+    61.618057,
+    91.170364,
+    96.630028,
+    null,
+    95.991913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "35",
+    "",
+    "sadece Mimolette peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(lii)",
+    "Anatto norbiksin",
+    "35",
+    "",
+    "sadece Mimolette peynir"
+   ],
+   "min_guven": [
+    null,
+    25.468407,
+    90.586304,
+    96.817711,
+    null,
+    90.547363
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin * ,",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red pesto peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin * ,",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış turuncu, sarı ve kırık beyaz renkte peynir ve red pesto peynir"
+   ],
+   "min_guven": [
+    null,
+    63.588379,
+    0,
+    80.848495,
+    null,
+    91.047569
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "uantum satis",
+    "",
+    "sadece red marbled peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece red marbled peynir"
+   ],
+   "min_guven": [
+    null,
+    90.560677,
+    92.573143,
+    88.39566,
+    null,
+    91.436371
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.186241,
+    96.243668,
+    78.343506,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "ib asit Sorbik asit — potasyum sorbat",
+    "1 000",
+    "92)",
+    "sadece hazır ambalajlı kesilmiş ve dilimlenmiş peynir; katmanlı peynir ve çeşitli gıda bileşenleri ilave edilmiş peynirler"
+   ],
+   "hucreler_ham": [
+    "",
+    "il E 200-202",
+    "ib asit Sorbik asit — potasyum sorbat",
+    "1000",
+    "92)",
+    "sadece hazır ambalajlı kesilmiş ve dilimlenmiş peynir; katmanlı peynir ve çeşitli gıda bileşenleri ilave edilmiş peynirler"
+   ],
+   "min_guven": [
+    null,
+    33.098465,
+    11.913132,
+    47.735237,
+    13.874962,
+    96.236359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "uantum satis",
+    "",
+    "sadece olgunlaştırılmış peynirlerin yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "guantum satis",
+    "",
+    "sadece olgunlaştırılmış peynirlerin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    91.798447,
+    90.924919,
+    89.37458,
+    null,
+    91.702629
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "(29)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "(29)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.53907,
+    90.735245,
+    96.284157,
+    96.522636,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 235",
+    "Vatamisin",
+    "1 mmi u 5mmi intit uunmamai",
+    "",
+    "sadece kesilmemiş/dilimlenmemiş sert, yarı-sert ve yarı-yumuşak kabuklu peynirlerin dış yüzey uygulamaları için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 235",
+    "Vatamisin",
+    "(Smra'lik dizede bulunmamalı)",
+    "",
+    "sadece kesilmemiş/dilimlenmemiş sert, yarı-sert ve yarı-yumuşak kabuklu peynirlerin dış yüzey uygulamaları için"
+   ],
+   "min_guven": [
+    null,
+    81.379837,
+    59.51511,
+    0,
+    null,
+    91.657845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "5 239",
+    "Hekzametilen tetramin",
+    "25 m ainti mitai, mait insinn",
+    "R",
+    "sadece Provolone peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "5 239",
+    "Hekzametilen tetramin",
+    "25 mg/kg kalıntı miktari, formaldehit cinsinden",
+    "R",
+    "sadece Provolone peynir"
+   ],
+   "min_guven": [
+    null,
+    53.271336,
+    91.002953,
+    82.285034,
+    0,
+    91.215714
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "2251-252",
+    "Nitratlar",
+    "150",
+    "(30)",
+    "sadece sert, yarı-sert ve yarı-yumuşak peynirler"
+   ],
+   "hucreler_ham": [
+    "",
+    "2251-252",
+    "Nitratlar",
+    "150",
+    "(30)",
+    "sadece sert, yarı-sert ve yarı-yumuşak peynirler"
+   ],
+   "min_guven": [
+    null,
+    33.700554,
+    88.48008,
+    96.876389,
+    74.18763,
+    67.71347
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

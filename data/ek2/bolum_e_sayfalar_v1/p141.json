@@ -1,0 +1,296 @@
+{
+ "sayfa": 141,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maks a ne/ka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.12748,
+    91.942886,
+    94.323761,
+    9.581795,
+    96.411255,
+    88.627411
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum şatiş",
+    "",
+    "sadece soslar"
+   ],
+   "min_guven": [
+    null,
+    83.087349,
+    89.549347,
+    77.00206,
+    null,
+    95.685394
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "s0",
+    "(6D)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "min_guven": [
+    null,
+    92.310974,
+    91.848991,
+    5.642532,
+    66.878342,
+    96.401291
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "50",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "min_guven": [
+    null,
+    93.242348,
+    91.764809,
+    77.58963,
+    92.345726,
+    95.975845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "min_guven": [
+    null,
+    91.990654,
+    90.094376,
+    73.646866,
+    96.516457,
+    95.975105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "35",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "min_guven": [
+    null,
+    90.824066,
+    90.010262,
+    57.102394,
+    94.680992,
+    96.273079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece süslemeler, kaplamalar ve soslar; dolgular hariç"
+   ],
+   "min_guven": [
+    null,
+    92.748039,
+    85.957436,
+    96.098274,
+    96.72451,
+    96.133972
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "55",
+    "(61)",
+    "sadece dolgular"
+   ],
+   "min_guven": [
+    null,
+    92.759521,
+    91.414528,
+    91.820114,
+    94.797768,
+    96.235161
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "80",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "min_guven": [
+    null,
+    46.110996,
+    91.863663,
+    96.841965,
+    95.420837,
+    96.517326
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    "sadece süslemeler ve kaplamalar"
+   ],
+   "min_guven": [
+    null,
+    13.239456,
+    91.32019,
+    96.929901,
+    96.426079,
+    96.229172
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplaması hariç"
+   ],
+   "min_guven": [
+    null,
+    88.898979,
+    92.602776,
+    96.631714,
+    null,
+    91.249504
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "200",
+    "",
+    "sadece sert şekerle kaplı çikolata şekerlemesinin kırmızı kaplamasında"
+   ],
+   "min_guven": [
+    null,
+    92.046646,
+    92.015823,
+    96.783142,
+    null,
+    91.414665
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E173",
+    "Alüminyum",
+    "guantum satis",
+    "",
+    "sekerle Balarin die kapla Şüslenmesinde kullanılan şeker bazlı"
+   ],
+   "min_guven": [
+    null,
+    88.644531,
+    96.311081,
+    72.331726,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 174 |",
+    "Gümüş",
+    "guantum Satiş",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "min_guven": [
+    null,
+    55.951962,
+    95.826416,
+    49.799919,
+    null,
+    96.277306
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 175",
+    "Altın",
+    "guantum satis",
+    "",
+    "sadece çikolataların süslemeleri"
+   ],
+   "min_guven": [
+    null,
+    93.103333,
+    95.62529,
+    92.38002,
+    null,
+    96.392662
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "1) (2)",
+    "rada ararat Harbe Yanlar benrer ürünler) ve"
+   ],
+   "min_guven": [
+    null,
+    93.111755,
+    87.354225,
+    61.09623,
+    16.342079,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

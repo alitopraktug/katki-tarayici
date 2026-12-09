@@ -1,0 +1,36 @@
+K . E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+ategori numarası veya mpe/kg)
+sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 262 Sodyum asetatlar guantum satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 263 Kalsiyum asetat guantum satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 270 Laktik asit guantum satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece gehaki;
+E 300 Askorbik asit fi ti. sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+guanTum satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece gehakt;
+E301 Sodyum askorbat UANTUM SALİS sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+y g karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece gehaki;
+E 302 Kalsiyum askorbat fi ti sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+Gguantüne satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 325 Sodyum laktat guantum satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 326 Potasyum laktat guantum Satis karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+: sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+E 327 Kalsiyum laktat guantum satiş karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları
+sadece gehaki;
+E 330 Sitrik asit guantum satis sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et
+karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de
+eklendiği hazırlanmış et karışımları

@@ -1,0 +1,242 @@
+{
+ "sayfa": 174,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.610809,
+    91.809418,
+    93.186569,
+    26.105797,
+    96.487259,
+    88.70356
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut t içeriği dikkate alınmaz.",
+    "m kaynaklardan gelecek top",
+    "am miktar olarak SO2 c",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.834923,
+    96.007645,
+    64.833847,
+    85.020905
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsin",
+    "> ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    17.231293,
+    56.542999,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): — Üretim sırasında eklenebilecek",
+    "naksimum miktar, NaNO> vı",
+    "ya NaNOs cinsinden ifi",
+    "de edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.983749,
+    51.515587,
+    25.860901,
+    93.925682
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin ad alüminyum laklar kullanılamaz",
+    "| renklendiriciden hazırlanan",
+    "alüminyum laklardan g",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.602005,
+    64.736282,
+    91.750725,
+    88.362885
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "G60b(ii) (Anatto norbiksin) bi » biksin veya Anatto norbiks",
+    "likte eklendiğinde; dah n için ayrı ayrı belirlen",
+    "yüksek olan bireysel maksimum miktar, toplam miktar olarak vtiş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    59.360703,
+    51.833755,
+    54.205647,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3",
+    "Et ürünleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.693611,
+    96.123268,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.1",
+    "Isıl işlem görmem",
+    "; et ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    88.904755,
+    87.906052,
+    90.675247,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    61.074902,
+    96.687744,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "20",
+    "",
+    "sadece sosisler"
+   ],
+   "min_guven": [
+    null,
+    92.836754,
+    91.673615,
+    96.773491,
+    null,
+    91.871193
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "guantum şatiş",
+    "",
+    "sadece pasturmas"
+   ],
+   "min_guven": [
+    null,
+    92.88958,
+    92.158058,
+    60.407581,
+    null,
+    33.733818
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece pasturmas"
+   ],
+   "min_guven": [
+    null,
+    86.873665,
+    90.757744,
+    88.684967,
+    null,
+    81.195312
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "15",
+    "",
+    "sadece sobrasada"
+   ],
+   "min_guven": [
+    null,
+    91.167732,
+    84.923531,
+    93.346107,
+    null,
+    88.887421
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

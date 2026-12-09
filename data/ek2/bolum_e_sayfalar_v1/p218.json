@@ -1,0 +1,260 @@
+{
+ "sayfa": 218,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksan Taka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.068825,
+    91.398354,
+    95.462608,
+    17.615433,
+    96.486115,
+    89.698906
+   ]
+  },
+  {
+   "hucreler": [
+    "12",
+    "Tuzlar, baharat",
+    "ar, çorbalar, soslar, salatalar ve protein",
+    "rünleri",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.786964,
+    96.291954,
+    89.097641,
+    89.097641,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.1",
+    "Tuz ve tuz ikam",
+    "leri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    94.374542,
+    93.166061,
+    0,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "121.1",
+    "Tuz",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    31.810661,
+    96.54081,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.1101,
+    96.320145,
+    88.092201,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "olifoefatlar — fosfatlar — di-, tri- ve",
+    "10 000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    87.849068,
+    0,
+    91.599808,
+    83.078918,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 535-538",
+    "Ferrosiyanürler",
+    "20",
+    "(1)X57)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.581894,
+    91.260841,
+    96.298103,
+    58.968658,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.517143,
+    91.783463,
+    70.882011,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 504",
+    "Magnezyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.261246,
+    92.345497,
+    90.142509,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "ES",
+    "Magnezyum klorür",
+    "guantum satis",
+    "",
+    "sadece deniz tuzu"
+   ],
+   "min_guven": [
+    null,
+    35.931641,
+    95.911385,
+    91.038765,
+    null,
+    96.47905
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 530",
+    "Magnezyum oksit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.245941,
+    96.130829,
+    69.537193,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 534",
+    "Demir tartarat",
+    "110",
+    "(92)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.258514,
+    92.278984,
+    95.980583,
+    96.120445,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.551254,
+    92.610527,
+    92.860207,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E554",
+    "Sodyum alüminyum silikat",
+    "Tan ea a gelen miktar",
+    "(38)",
+    "sadece kategori 01,7.2'de yer alan olgunlaştırılmış peynirin yüzey uygulamalarında kullanılması amaçlanan tuzlar için"
+   ],
+   "min_guven": [
+    null,
+    91.090515,
+    96.423309,
+    0,
+    95.742111,
+    65.435158
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

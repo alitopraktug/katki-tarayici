@@ -1,0 +1,278 @@
+{
+ "sayfa": 60,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Gağri vaya müeyke)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.804382,
+    91.138458,
+    95.626579,
+    0,
+    96.110016,
+    89.607948
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "32",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    67.714584,
+    91.735291,
+    96.755302,
+    null,
+    96.305023
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.500076,
+    91.592873,
+    96.536781,
+    null,
+    96.267105
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya birlil",
+    "te kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    61.028191,
+    96.335487,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin tor",
+    "amı için geçerlidir ve bu",
+    "miktarlar serbest asit",
+    "cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.909473,
+    90.567482,
+    86.920723,
+    96.647705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>Os cinsinden ifa",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    18.683083,
+    95.428207,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(11): Limitler (a) Asesülfam K eşdeğeri ve:",
+    "a (b) Aspartam eşdeğeri",
+    "»larak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    67.994286,
+    93.302444,
+    69.072456,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksi kullanım miktarlarına göre belirlenir.",
+    "num kullanım miktarı, b",
+    "ınun ana bileşenleri «",
+    "lan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.186768,
+    92.773956,
+    82.183029,
+    83.368156
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E9SI hem de E 950'nin miktar!",
+    "rı, Aspartam- Asesülfan",
+    "tuzunun tek başına v",
+    "'ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    53.832512,
+    91.90107,
+    28.020721,
+    69.015602
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları serbe",
+    "t asit cinsinden ifade edi",
+    "ir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    81.960899,
+    91.04866,
+    96.046799,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları serbe",
+    "t imid cinsinden ifade e",
+    "ilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    77.961395,
+    77.207191,
+    84.531891,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.441177,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(6D): E 104, E 110, E 124 ve Grup İlİ'teki |",
+    ">nklendiricilerin toplam",
+    "niktarı, Grup Ili için",
+    "relirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.823349,
+    8.944336,
+    41.305866,
+    15.531357
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(74): Tüm alüminyum laklardan gelen alün",
+    "inyum için maksimum n",
+    "iktar 15 mg/kg'dır.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    72.509842,
+    74.08004,
+    66.944168,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b(i belirlenir, fakat bu miktar Anatto bik:",
+    ") (Anatto norbiksin) birl n veya Anatto norbiksin",
+    "cte eklendiğinde; dat için ayrı ayrı belirlen",
+    "ı yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    11.526939,
+    81.592621,
+    85.61219,
+    76.319527
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

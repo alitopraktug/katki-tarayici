@@ -1,0 +1,16 @@
+Kategori numarası Kategori Adı
+11.1 . “Türk Gıda Kodeksi Şeker Tebliği” nde tanımlanan şekerler ve şuruplar
+11.2 Diğer şekerler ve şuruplar
+11.3 “Türk Gıda Kodeksi Bal Tebliği” nde tanımlanan bal
+İşlenmemiş arı ürünleri
+11.4 Sofralık tatlandırıcılar
+11.4.1 Sıvı formdaki sofralık tatlandırıcılar
+11.4.2 Toz formdaki sofralık tatlandırıcılar
+11.4.3 Tablet formundaki sofralık tatlandırıcılar
+12. Tuzlar, baharatlar, çorbalar, soslar, salatalar ve protein ürünleri
+12.1 Tuz ve tuz ikameleri
+12.1.1 Tuz
+12.1.2 Tuz ikameleri
+12.2 Otlar, baharatlar, çeşniler
+12.2.1 Otlar ve baharatlar
+12.2.2 Çeşniler ve lezzet verici soslar

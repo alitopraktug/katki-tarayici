@@ -1,0 +1,6 @@
+{
+  "_aciklama": "Her fotoğraf için ambalaja bakarak ELLE yazılır. dosya: foto/ içindeki ad. e_kodlari: etikette yazan kodlar. alerjenler: etikette vurgulanan alerjen sözcükleri. Örnek kaydı silip kendi kayıtlarınızı ekleyin.",
+  "urunler": [
+    { "dosya": "ornek_01.jpg", "urun": "Örnek bisküvi", "e_kodlari": ["E322", "E500"], "alerjenler": ["buğday", "süt"], "iz": "fındık içerebilir" }
+  ]
+}

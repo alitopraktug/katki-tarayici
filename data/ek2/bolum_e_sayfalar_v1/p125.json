@@ -1,0 +1,242 @@
+{
+ "sayfa": 125,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-ködu",
+    "Adı",
+    "Marsa area) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    89.616875,
+    87.657562,
+    93.006157,
+    0,
+    96.350662,
+    90.73671
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "saliha — fosfatlar — di., tri- ve",
+    "—",
+    "(1) (4)",
+    "sadece meyve şekerlemeleri"
+   ],
+   "min_guven": [
+    null,
+    89.978973,
+    0,
+    0,
+    0,
+    95.990952
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "1500",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.530396,
+    59.97543,
+    95.412994,
+    null,
+    95.866318
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(1)",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.073685,
+    91.572075,
+    88.79274,
+    46.854248,
+    96.033081
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 442",
+    "Amonyum fosfatitler",
+    "10 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    91.648529,
+    92.356232,
+    82.406525,
+    null,
+    91.858681
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri ——",
+    "320",
+    "",
+    "sadece özel ve/veya reklam amaçlı seri kaplanmış şekerleme"
+   ],
+   "min_guven": [
+    null,
+    33.651367,
+    27.257393,
+    96.785774,
+    null,
+    42.896709
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 459",
+    "Beta-siklodekstrin",
+    "guantum satis",
+    "",
+    "sadece tablet ve kaplanmış tablet formundaki gıdalar"
+   ],
+   "min_guven": [
+    null,
+    93.12458,
+    91.552689,
+    87.608543,
+    null,
+    96.23745
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "saceliseiler esterleri —",
+    "5 000",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.753204,
+    0,
+    66.215546,
+    null,
+    96.592468
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2000",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.298782,
+    92.554199,
+    73.798347,
+    null,
+    96.226311
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 476",
+    "Poligliserol polirisinoleat",
+    "5 000",
+    "",
+    "sadece kakao bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.260178,
+    91.133698,
+    84.742081,
+    null,
+    95.359596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "5 000",
+    "",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    91.358498,
+    79.790131,
+    79.790131,
+    null,
+    96.246246
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "5 000",
+    "(0)",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.860367,
+    91.084503,
+    93.00515,
+    6.619736,
+    95.825821
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    "sadece şeker bazlı şekerlemeler"
+   ],
+   "min_guven": [
+    null,
+    92.355972,
+    91.980431,
+    92.863762,
+    33.275536,
+    96.34671
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

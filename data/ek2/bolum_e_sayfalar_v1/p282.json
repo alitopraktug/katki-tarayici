@@ -1,0 +1,195 @@
+{
+ "sayfa": 282,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "| Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.27401,
+    92.12973,
+    96.304871,
+    54.043537,
+    96.493996,
+    90.578728
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>0: cinsinde",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    68.971504,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİİ",
+    "teki renklendiricilerin toplan",
+    "miktarı, Grup Il içir",
+    "belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    33.476776,
+    91.944008,
+    51.836456,
+    95.931145
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): E 120 karminik asit, karmin adl. alüminyum laklar kullanılamaz.",
+    "renklendiriciden hazırlanan :",
+    "lüminyum laklardan ;",
+    ":len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.999222,
+    92.124069,
+    87.819359,
+    48.593826
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7",
+    "Türk Gıda Kodek,",
+    "Aromatize Şarap, Aromatize Şarap Bazlı",
+    "İçki ve Aromatize Şarap Koi",
+    "teyli Tebliği'nde tanı",
+    "nlanan aromatize şarap ürünleri"
+   ],
+   "min_guven": [
+    90.810646,
+    39.615883,
+    91.798859,
+    91.621063,
+    83.182434,
+    91.649818
+   ]
+  },
+  {
+   "hucreler": [
+    "142.7.1",
+    "Aromatize şarapl",
+    "r",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    82.754898,
+    90.752609,
+    86.828773,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    76.843239,
+    96.288628,
+    null,
+    null,
+    89.873474
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    85.762939,
+    91.76432,
+    83.348892,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "min_guven": [
+    null,
+    93.250298,
+    92.211754,
+    96.550301,
+    93.615944,
+    91.822906
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "100",
+    "(26) (27)",
+    "sadece americano, bitter vino"
+   ],
+   "min_guven": [
+    null,
+    93.203667,
+    91.407318,
+    96.382011,
+    92.478088,
+    27.471001
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 102 Tartrazin 100 (26) (27) sadece americano, bitter vino",
+  "E 104 Kinolin sarısı 50 (26) (27) sadece americano, bitter vino",
+  "E 110 Sunset Yellow FCF / Orange Yellow S 50 (27) sadece bitter vino",
+  "E 120 Karminik asit, Karmin 100 (26) (27) (87) sadece americano, bitter vino",
+  "E 122 Azorubin, Karmosin 100 (26) (27) sadece americano, bitter vino",
+  "E 123 Amarant 100 (26) (27) sadece americano, bitter vino"
+ ]
+}

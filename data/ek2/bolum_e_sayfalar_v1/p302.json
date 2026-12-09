@@ -1,0 +1,91 @@
+{
+ "sayfa": 302,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "",
+    "E 952 E 954 E 955",
+    "Siklamik asit ve sodyum ve kalsiyum Dakiarin ve sodyum, potasyum ve yum tuzları Sukraloz",
+    "250 100 400",
+    "(5D) (52)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler sadece enerjisi azaltılmış veya şeker ilavesiz ürünler sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    78.99398,
+    0,
+    96.32019,
+    70.376205,
+    96.160278
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.350845,
+    90.730766,
+    95.692894,
+    null,
+    95.328438
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler ——"
+   ],
+   "min_guven": [
+    null,
+    93.234207,
+    90.914879,
+    96.143913,
+    null,
+    7.59024
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "100",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    91.275948,
+    90.123222,
+    96.162666,
+    92.757042,
+    96.017792
+   ]
+  }
+ ],
+ "tablo_ustu": [
+  "Kategori numarası E-kodu Adı Maksan ka) (me/l Dipnotlar Sınırlamalar/istisnalar",
+  "E 473-474 yağ selseriller sukroz esterleri — 5 000 (1)",
+  "——— ——————— 0 e e",
+  "E475 Yağ asitlerinin poligliserol esterleri 2 000",
+  "E 477 Yağ asitlerinin propan-1,2-diol esterleri — 5 000",
+  "E 481-482 Stearol-2-laktilatlar 5 000 (D",
+  "E 483 Stearil tartarat 5 000",
+  "E 491-495 Sorbitan esterleri 5 000 (1)",
+  "E 950 Asesülfam K 350 sadece enerjisi azaltılmış veya şeker ilavesiz ürünler",
+  "E9SI Aspartam 1000 sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+ ],
+ "tablo_alti": []
+}

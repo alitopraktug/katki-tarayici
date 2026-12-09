@@ -1,0 +1,548 @@
+{
+ "sayfa": 117,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita im1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Meksa an Tia) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.440201,
+    91.726059,
+    96.421883,
+    1.172409,
+    96.633904,
+    91.145767
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade",
+    "dilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    91.096199,
+    90.311836,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "30ii9 natt nisin isin a natt ni",
+    "irlikte eklendiğinde; © in için ayrı ayrı belirl",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak imiş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Anat",
+    "30b(ii) (Anatto norbiksin) biksin veya Anatto norbi",
+    "irlikte eklendiğinde; © in için ayrı ayrı belirl",
+    "ha yüksek olan bireysel maksimum miktar, toplam miktar olarak imiş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    40.471092,
+    60.401901,
+    7.784721,
+    12.308685
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.4",
+    "er abuu exveer",
+    "1 ezmeleri ve sürülebilir ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.5.4",
+    "Sert kabuklu meyveler",
+    "1 ezmeleri ve sürülebilir ürünleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    85.224686,
+    96.026047,
+    89.488144,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    54.952374,
+    96.465279,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(DG)",
+    "sadece işlenmiş sert kabuklu meyveler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(DG)",
+    "sadece işlenmiş sert kabuklu meyveler"
+   ],
+   "dipnot_wl": "(4)",
+   "min_guven": [
+    null,
+    92.758621,
+    90.267136,
+    96.755035,
+    48.6409,
+    95.840271
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    92.026199,
+    96.372856,
+    96.344582,
+    65.93927,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(): Katkı maddeleri tek başına vey",
+    "iit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(): Katkı maddeleri tek başına vey",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    30.313713,
+    86.676765,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinc",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsinc",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    24.345749,
+    89.896255,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    23.584854,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik a",
+    "t insinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik a",
+    "t cinsinden",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    36.282139,
+    78.492821,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.6",
+    "ei paae ur",
+    "i",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.6",
+    "İşlenmiş patates ürünl:",
+    "i",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.249329,
+    16.828918,
+    90.431961,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup I",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    74.462318,
+    96.332726,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumit",
+    "uantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 100",
+    "Kurkumit",
+    "guantum satiş",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.036285,
+    58.174137,
+    9.667267,
+    null,
+    92.428703
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "uantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.331978,
+    91.462219,
+    83.108871,
+    null,
+    91.352089
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum salis",
+    "",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    86.831001,
+    91.533768,
+    25.117409,
+    null,
+    91.55777
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    80.943802,
+    91.666664,
+    96.933014,
+    95.867157,
+    91.092857
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "10",
+    "(94)",
+    "sadece kurutulmuş patates granülleri ve gevrekleri"
+   ],
+   "dipnot_wl": "(94)",
+   "min_guven": [
+    null,
+    22.922119,
+    91.977028,
+    96.959885,
+    96.465103,
+    40.7435
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "12)",
+    "Salata Dalates hamuru ve önckızartma işlemi yapılmış"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "12)",
+    "Salata Dalates hamuru ve önckızartma işlemi yapılmış"
+   ],
+   "dipnot_wl": "02)",
+   "min_guven": [
+    null,
+    87.989151,
+    92.448914,
+    86.444763,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "400",
+    "3)",
+    "sadece kurutulmuş (dehidrate) patates ürünleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "400",
+    "3)",
+    "sadece kurutulmuş (dehidrate) patates ürünleri"
+   ],
+   "dipnot_wl": "3)",
+   "min_guven": [
+    null,
+    93.239822,
+    91.913109,
+    96.616135,
+    96.449104,
+    92.145432
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

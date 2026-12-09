@@ -1,0 +1,278 @@
+{
+ "sayfa": 93,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.147057,
+    91.059143,
+    94.658875,
+    38.436127,
+    96.122063,
+    87.637131
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 162",
+    "Pancar kökü kırmızısı, betanin",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.217201,
+    91.306244,
+    83.523598,
+    null,
+    96.063675
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 163",
+    "Antosiyaninler",
+    "guantum satis",
+    "",
+    "sadece sebzeler (zeytin ve turşu hariç)"
+   ],
+   "min_guven": [
+    null,
+    93.179031,
+    91.261703,
+    88.143867,
+    null,
+    95.962364
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit -- potasyum sorbat; Benzoik asit — benzoatlar",
+    "2 000",
+    "(1)(2)",
+    "sadece sebzeler (zeytin hariç)"
+   ],
+   "min_guven": [
+    null,
+    92.936295,
+    45.772968,
+    84.459656,
+    78.557396,
+    96.257324
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "min_guven": [
+    null,
+    91.638405,
+    90.157013,
+    90.368454,
+    76.673737,
+    95.763138
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(1) (2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "min_guven": [
+    null,
+    93.10701,
+    91.503754,
+    96.841324,
+    18.569336,
+    96.323013
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Bereli asit potasyum sorbat;",
+    "1 000",
+    "(0) (2)",
+    "sadece zeytin ve zeytin bazlı preparatlar"
+   ],
+   "min_guven": [
+    null,
+    92.959396,
+    0,
+    79.544594,
+    29.625847,
+    96.085403
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "100",
+    "(3)",
+    "salamura içindeki zeytin ve dolmalık biber hariç"
+   ],
+   "min_guven": [
+    null,
+    93.106293,
+    92.498924,
+    96.591232,
+    96.416916,
+    96.383179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "500",
+    "(3)",
+    "sadece salamura içindeki dolmalık biber"
+   ],
+   "min_guven": [
+    null,
+    93.004974,
+    92.58847,
+    95.909683,
+    96.847321,
+    95.850067
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 579",
+    "Ferro glukonat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler"
+   ],
+   "min_guven": [
+    null,
+    93.233948,
+    96.370056,
+    96.889885,
+    96.535049,
+    90.582771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 585",
+    "Ferro laktat",
+    "150",
+    "(56)",
+    "sadece oksidasyonla karartılan zeytinler ve İsveç karaciğer patelerinde bir gıda bileşeni olarak kullanılan Albatrellus ovinus mantarı"
+   ],
+   "min_guven": [
+    null,
+    93.206108,
+    96.489906,
+    96.627914,
+    96.193947,
+    66.506393
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "200",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    91.945938,
+    91.172691,
+    96.69574,
+    null,
+    91.054031
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9si",
+    "Aspartam",
+    "300",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi Ürünleri"
+   ],
+   "min_guven": [
+    null,
+    34.396606,
+    96.355469,
+    96.76091,
+    null,
+    92.225014
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "160",
+    "(52)",
+    "sadece meyve ve sebzelerin korunarak hazırlarımış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    92.331718,
+    91.678238,
+    96.550377,
+    96.730812,
+    83.962601
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "180",
+    "",
+    "sadece meyve ve sebzelerin korunarak hazırlanmış tatlı-ekşi ürünleri"
+   ],
+   "min_guven": [
+    null,
+    92.464256,
+    91.010139,
+    96.832825,
+    null,
+    92.091301
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,424 @@
+{
+ "sayfa": 312,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adi",
+    "asimum mita m1 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adi",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.048599,
+    91.360123,
+    78.750725,
+    0,
+    96.636635,
+    75.916321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "80",
+    "(52)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "80",
+    "(52)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.906212,
+    92.010994,
+    91.569572,
+    96.581161,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "1200",
+    "(52)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "1200",
+    "(52)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    93.194908,
+    93.049896,
+    84.345993,
+    96.623856,
+    89.869934
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "240",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "240",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.168785,
+    91.356239,
+    96.887848,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "2 400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "2 400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.81517,
+    91.114189,
+    76.030167,
+    null,
+    95.941147
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.239807,
+    87.798141,
+    96.543365,
+    null,
+    92.960533
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.760643,
+    91.884949,
+    94.406677,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "400",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    91.782433,
+    91.960838,
+    96.908836,
+    null,
+    90.856201
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "200",
+    "(1) (60)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.764908,
+    92.839348,
+    96.328468,
+    70.09993,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "1800",
+    "(1) (60)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "1800",
+    "(1) (60)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    90.451202,
+    91.101501,
+    76.625725,
+    76.447189,
+    92.378517
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "20",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.143051,
+    90.112198,
+    96.908463,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E961",
+    "Neotam",
+    "185",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E961",
+    "Neotam",
+    "185",
+    "",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    82.610992,
+    90.722961,
+    96.684738,
+    null,
+    96.13987
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak, şurup formundaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak, şurup formundaki takviye edici gıdalar hariç"
+   ],
+   "min_guven": [
+    null,
+    26.372673,
+    92.614815,
+    94.351761,
+    null,
+    95.226463
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece vitamin ve/veya mineral bazlı şurup formundaki takviye edici gidalar; aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece vitamin ve/veya mineral bazlı şurup formundaki takviye edici gidalar; aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    91.593285,
+    91.258713,
+    89.685219,
+    null,
+    87.29438
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "3509",
+    "(1 D)a (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(1 D)a (49) (50)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.199867,
+    92.057304,
+    95.88208,
+    26.371246,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2 000",
+    "(1D)a (49) (50)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2 000",
+    "(1D)a (49) (50)",
+    "sadece şurup formundaki takviye edici gıdalar"
+   ],
+   "min_guven": [
+    null,
+    92.088051,
+    92.012962,
+    85.969971,
+    20.36351,
+    83.557098
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

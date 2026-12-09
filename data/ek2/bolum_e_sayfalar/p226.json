@@ -1,0 +1,467 @@
+{
+ "sayfa": 226,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m s",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    94.660332,
+    91.46106,
+    93.57769,
+    36.036102,
+    96.352425,
+    59.127773
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Kaliitafatlar fosfatlar tri- — — di-, ve",
+    "3 000",
+    "(1) 4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 338-452",
+    "Kaliitafatlar fosfatlar tri- — — di-, ve",
+    "3 000",
+    "(1) 4)",
+    ""
+   ],
+   "dipnot_wl": "(1)(4)",
+   "min_guven": [
+    null,
+    66.628319,
+    0,
+    65.26281,
+    9.386719,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.252205,
+    92.618942,
+    88.882942,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "50",
+    "(46)",
+    ""
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    93.018105,
+    96.05722,
+    96.845718,
+    96.561119,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    "sadece suyu alınmış/kurutulmuş çorbalar ve etsuları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    "sadece suyu alınmış/kurutulmuş çorbalar ve etsuları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.086998,
+    92.253937,
+    87.759079,
+    null,
+    91.148041
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(0)",
+    "sadece çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1000",
+    "(0)",
+    "sadece çorbalar"
+   ],
+   "dipnot_wl": "0)",
+   "min_guven": [
+    null,
+    93.188911,
+    91.197701,
+    89.899109,
+    66.997009,
+    96.027657
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Sroelseiller OZ celer leri —",
+    "2000",
+    "(a)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Sroelseiller OZ celer leri —",
+    "2 000",
+    "(a)",
+    ""
+   ],
+   "dipnot_wl": "(0)",
+   "min_guven": [
+    null,
+    92.909637,
+    0,
+    91.101212,
+    34.009659,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan",
+    "10",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.01339,
+    90.467079,
+    96.487984,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "110",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "110",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.04808,
+    91.584045,
+    96.776054,
+    null,
+    96.265251
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "m1",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "no",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    83.583748,
+    96.500809,
+    65.547333,
+    null,
+    95.913483
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalan bazlar m, potasyum ve",
+    "110",
+    "(52)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Kalan bazlar m, potasyum ve",
+    "110",
+    "(52)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": "62)",
+   "min_guven": [
+    null,
+    93.093597,
+    10.456055,
+    94.170059,
+    96.658073,
+    96.002319
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "45",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "45",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.249268,
+    91.353439,
+    96.932037,
+    null,
+    96.152321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "s0",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.110779,
+    91.308601,
+    70.854141,
+    null,
+    96.189499
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "40",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "40",
+    "(1) (60)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": "(0) (60)",
+   "min_guven": [
+    null,
+    83.852921,
+    90.29509,
+    96.932304,
+    82.680466,
+    95.905388
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "5",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "5",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.984863,
+    91.541542,
+    95.265884,
+    null,
+    96.327087
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "110",
+    "(10)b (49) (50)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "110",
+    "(10)b (49) (50)",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": "(1) (49) (50)",
+   "min_guven": [
+    null,
+    93.206543,
+    90.295906,
+    96.152061,
+    0,
+    79.110359
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "2",
+    "",
+    "sadece enerjisi azaltılmış çorbalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.843857,
+    91.977509,
+    96.914734,
+    null,
+    95.827995
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

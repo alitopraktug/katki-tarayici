@@ -1,0 +1,294 @@
+{
+ "sayfa": 165,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mitat m7 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.16993,
+    91.062653,
+    96.159531,
+    48.665771,
+    96.614563,
+    90.147232
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9I",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "1000",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    78.176849,
+    96.666245,
+    93.973984,
+    null,
+    91.767845
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "800",
+    "(52)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "Sakkarin ve sodyum, potasyum ve kalsiyum tuzları",
+    "800",
+    "(52)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    92.252716,
+    92.049797,
+    96.871658,
+    96.329163,
+    92.718437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "800",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    92.34053,
+    91.661148,
+    96.78376,
+    null,
+    91.115112
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "330",
+    "1) (60)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "330",
+    "1) (60)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    89.628128,
+    90.714951,
+    96.506744,
+    68.889328,
+    91.634079
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "60",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "60",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    90.25267,
+    92.608017,
+    96.292854,
+    null,
+    91.507736
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1 000",
+    "'1D)b (49) (50)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "1000",
+    "'1D)b (49) (50)",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    93.069702,
+    91.483055,
+    73.744385,
+    20.300148,
+    92.306686
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece essoblaten — kağıt helva"
+   ],
+   "min_guven": [
+    null,
+    93.266403,
+    91.742447,
+    96.734604,
+    null,
+    91.370049
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "300 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "300 000",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.156883,
+    91.25621,
+    93.924927,
+    null,
+    96.320679
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya",
+    "iit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.89566,
+    48.055138,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeler",
+    "tami iin nii",
+    "miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeler",
+    "— toplamı için geçerlidir vet",
+    "miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.354008,
+    20.206314,
+    83.186455,
+    92.530212
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

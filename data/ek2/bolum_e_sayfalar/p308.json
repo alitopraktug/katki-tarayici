@@ -1,0 +1,440 @@
+{
+ "sayfa": 308,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "i Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita mi a ms",
+    "Dipnotlar ,",
+    "Sınırlamalar/istisnalar MR"
+   ],
+   "hucreler_ham": [
+    "i Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar ,",
+    "Sınırlamalar/istisnalar MR"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    0,
+    92.223282,
+    96.028786,
+    37.805893,
+    19.633743,
+    16.020416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)a (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)a (49) (50)",
+    ""
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    93.248848,
+    81.11467,
+    94.541916,
+    79.167236,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2000",
+    "(11D)a (49) (50)",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "2 000",
+    "(11D)a (49) (50)",
+    "sadece çiğnenebilir formdaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": "(11) (49) (50)",
+   "min_guven": [
+    null,
+    93.227516,
+    59.724545,
+    57.674198,
+    0,
+    92.504257
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "20",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.060715,
+    93.011002,
+    96.824028,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "55",
+    "",
+    "sadece çiğnenebilit formdaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "55",
+    "",
+    "sadece çiğnenebilit formdaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.709625,
+    92.680443,
+    96.575912,
+    null,
+    71.128403
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1201",
+    "Polivinilpirolidon",
+    "uantum satis",
+    "",
+    "sdalar tablet ve kaplanmış tablet formundaki takviye edici"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1201",
+    "Polivinilpirolidon",
+    "guantum satis",
+    "",
+    "sdalar tablet ve kaplanmış tablet formundaki takviye edici"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.565529,
+    90.391998,
+    89.410179,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1202",
+    "Polivinilpolipirolidon",
+    "uantum satis",
+    "",
+    "sdelar tablet ve kaplanmış tablet formundaki takviye edici"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1202",
+    "Polivinilpolipirolidon",
+    "guantum satis",
+    "",
+    "sdelar tablet ve kaplanmış tablet formundaki takviye edici"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.030411,
+    90.597351,
+    81.065063,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1203",
+    "Polivinil alkol (PVA)",
+    "18 000",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1203",
+    "Polivinil alkol (PVA)",
+    "18 000",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.823883,
+    92.450401,
+    94.40255,
+    null,
+    73.055779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1204",
+    "Pullulan",
+    "uantum satis",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1204",
+    "Pullulan",
+    "guantum satis",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.102989,
+    92.48645,
+    68.550797,
+    null,
+    90.260941
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1205",
+    "Bazik metakrilat kopolimeri",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1205",
+    "Bazik metakrilat kopolimeri",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.138229,
+    91.909035,
+    93.044907,
+    null,
+    89.927643
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Nötr metakrilat kopolimeri",
+    "200 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Nötr metakrilat kopolimeri",
+    "200 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    90.935272,
+    92.274124,
+    null,
+    90.735184
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Anyonik metakrilat kopolimeri",
+    "100000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Anyonik metakrilat kopolimeri",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    91.643372,
+    95.214943,
+    null,
+    79.461388
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Polivinilpirolidon-vinil asetat kopolimeri",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Polivinilpirolidon-vinil asetat kopolimeri",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    91.762909,
+    73.199043,
+    null,
+    91.96386
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1209",
+    "Kopolimer polietilen glikolaşılı- ——",
+    "100 000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1209",
+    "Kopolimer polietilen glikolaşılı- ——",
+    "100,000",
+    "",
+    "çiğnenebilir formdaki takviye edici gıdalar hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.973854,
+    17.189423,
+    69.550095,
+    null,
+    91.739449
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1210",
+    "Karbomer",
+    "200 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1210",
+    "Karbomer",
+    "200 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.071899,
+    91.993576,
+    92.513153,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1505",
+    "Trietil sitrat",
+    "3 500",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1505",
+    "Trietil sitrat",
+    "3 500",
+    "",
+    "sadece kapsül ve tablet formundaki takviye edici gıdalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.267723,
+    91.351967,
+    76.338959,
+    null,
+    92.969429
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

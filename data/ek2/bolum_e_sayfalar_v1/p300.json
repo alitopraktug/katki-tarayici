@@ -1,0 +1,242 @@
+{
+ "sayfa": 300,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Marsa a Tülka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.00325,
+    92.574005,
+    96.635246,
+    0,
+    96.374245,
+    90.08902
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    73.299316,
+    96.281105,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup lI",
+    "Cuantum satis prensibine göre kullanımına izin verilen gıda",
+    "guantum satis",
+    "(714)",
+    "eynir helvası, saray helvası, çekme helva, tahin helvası, yaz elvası benzeri ürünler hariç : > yi ve"
+   ],
+   "min_guven": [
+    null,
+    75.99884,
+    42.873245,
+    87.361938,
+    74.419876,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup Il",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda , : .",
+    "150",
+    "(74)",
+    ". : peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    45.99337,
+    0,
+    96.677238,
+    84.276688,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    81.061081,
+    92.437782,
+    88.641907,
+    null,
+    96.179688
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "ks Kinolin sarısı",
+    "10",
+    "(61)",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    93.08976,
+    3.052002,
+    69.666214,
+    96.297417,
+    96.025871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "5",
+    "(61)",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    90.766212,
+    90.596909,
+    94.304337,
+    93.71846,
+    96.241905
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "; Ponzo 4R, Koşineal Red A",
+    "10",
+    "(61)",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    92.119972,
+    0,
+    96.662376,
+    96.248505,
+    95.872307
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "R E 160bçi)",
+    "Lee Anatto biksin",
+    "15",
+    "(94)",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    15.978783,
+    21.114365,
+    96.0159,
+    79.483055,
+    95.969734
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "i. E 160b€ü)",
+    "Lei Anatto norbiksin",
+    "7.5",
+    "(94)",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    0,
+    22.980278,
+    85.060837,
+    95.469185,
+    96.174301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E-160d",
+    "Likopen R",
+    "30",
+    "",
+    "peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler hariç"
+   ],
+   "min_guven": [
+    null,
+    41.596443,
+    0,
+    96.595207,
+    null,
+    96.206665
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik aşit — potasyum sorbat",
+    "1000",
+    "(1)(2)",
+    "sadece frugigred, rote Grütze ve pasha"
+   ],
+   "min_guven": [
+    null,
+    92.460579,
+    82.865883,
+    85.72319,
+    69.338287,
+    24.825592
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2 000",
+    "()(2)",
+    "sadece ostkaka"
+   ],
+   "min_guven": [
+    null,
+    90.773605,
+    90.449066,
+    56.679932,
+    33.572891,
+    90.443642
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

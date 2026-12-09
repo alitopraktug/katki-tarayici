@@ -1,0 +1,11 @@
+E - kodu Spesifik maksimum miktar
+(1) Jelatinli mini-şekilli şekerlemelerde kullanılamaz.
+(2) Yenilmesi sırasında tekrar sulandırılacak olan suyu alınmış gıdaların üretiminde kullanılamaz.
+(3) Jelatinli şekerlemelerde kullanılamaz,
+(2) Grup II: Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri
+E - kodu Adı
+E 101 Riboflavinler
+E 140 Klorofiller, Klorofilinler
+E 141 Klorofillerin ve klorofilinlerin bakır kompleksleri
+E 150a Sade karamel
+E 150b Kostik sülfit karamel

@@ -1,0 +1,98 @@
+{
+ "sayfa": 168,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.442619,
+    92.100098,
+    96.043686,
+    13.918549,
+    96.234627,
+    90.373528
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(66)",
+    "sadece tahıl içeriği en az 6 olan kahvaltılık sosisler (breakfası sausages ) ve etin içine karıştırılan sebze ve/veya tahıl içeriği en az 44 olan burger etleri (burger meat) (Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır), merguez tipi ürünler, salsicha fresca, mici, butifarra fresca, longaniza Jresca, chorizo fresco, cevapcici ve pljeskavice"
+   ],
+   "min_guven": [
+    null,
+    92.832344,
+    91.861443,
+    96.934654,
+    96.659424,
+    30.942917
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "25",
+    "",
+    "sadece tahıl içeriği en az 46 olan kahvaltılık sosisler (breakfası sausages ) ve etin içine karıştırılan sebze ve/veya tahıl içeriği en az Yo4 olan burger etleri (burger meat) Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır."
+   ],
+   "min_guven": [
+    null,
+    78.498413,
+    90.387985,
+    95.401321,
+    null,
+    26.562424
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece tahıl içeriği en az “46 olan kahvaltılık sosisler (breakfası sâusages ) ve etin içine karıştırılan sebze ve/veya tahıl içeriği en az 64 olan burger etleri (burger meat) (Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır), merguez tipi ürünler, salsicha fresca, mici, butifarra fresca, Tonganiza fresca ve chorizo fresco"
+   ],
+   "min_guven": [
+    null,
+    86.030365,
+    92.493965,
+    92.268661,
+    null,
+    30.214729
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    ". E 160b€i)",
+    "e. Anatto biksin",
+    "20",
+    "(94)",
+    "sadece tahıl içeriği en az 6 olan kahvaltılık sosisler (breakfast sâusages ) ve etin içine karıştırılan sebze ve/veya tahıl içeriği en az Yi olan burger etleri (burger meat) Bu ürünlerde et; kas ve yağ doku tamamen dağılacak şekilde kıyılır. Böylece lifler, yağ ile emülsiyon oluşturarak bu ürünlere kendine has görünümünü kazandırır."
+   ],
+   "min_guven": [
+    null,
+    6.236832,
+    4.166252,
+    96.971695,
+    96.341225,
+    21.785881
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

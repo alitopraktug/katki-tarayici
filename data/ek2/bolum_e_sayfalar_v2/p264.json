@@ -1,0 +1,372 @@
+{
+ "sayfa": 264,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m 1 t m as aiat",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/ l or mg/kg as appropriate)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.944633,
+    92.736328,
+    95.867683,
+    0,
+    96.358261,
+    90.623619
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.4.2",
+    "iereri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.1.4.2",
+    "Diğerleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    87.076263,
+    96.598167,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri atkı maddeleri",
+    "",
+    "",
+    "aromalandırılmamış yaprak çay hariç; aromalandırılmış instant il pi kahve dâhil; E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kodlu katkı maddeleri içeceklerde kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1 TUP",
+    "Katkı maddeleri atkı maddeleri",
+    "",
+    "",
+    "aromalandırılmamış yaprak çay hariç; aromalandırılmış instant il pi kahve dâhil; E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kodlu katkı maddeleri içeceklerde kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    79.721771,
+    84.726669,
+    null,
+    null,
+    20.263779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "600",
+    "1)(2)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "600",
+    "1)(2)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "min_guven": [
+    null,
+    92.705872,
+    90.612167,
+    96.846519,
+    0,
+    94.959534
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    "sadece sıvı çay konsantresi"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    "sadece sıvı çay konsantresi"
+   ],
+   "min_guven": [
+    null,
+    93.168472,
+    91.47644,
+    96.386559,
+    96.826973,
+    95.455338
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 246",
+    "Glikolipitler VE:",
+    "20",
+    "(93)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 246",
+    "Glikolipitler VE:",
+    "20",
+    "(93)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "min_guven": [
+    null,
+    91.510735,
+    19.225914,
+    96.942558,
+    94.067162,
+    94.846855
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    ". . Furnarik asit",
+    "1000",
+    "",
+    "sadece aromalandırılmış çay ve bitkisel infüzyonların hazırlanması için instant ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "EB297",
+    ". . Furnarik asit",
+    "t 000",
+    "",
+    "sadece aromalandırılmış çay ve bitkisel infüzyonların hazırlanması için instant ürünler"
+   ],
+   "min_guven": [
+    null,
+    40.531826,
+    34.701378,
+    36.919743,
+    null,
+    76.159332
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "2 000",
+    "(D (4)",
+    "sadece otomatik satış makineleri için kahve bazlı içecekler; instant çay ve instant bitkisel infüzyonlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "2 000",
+    "(D (4)",
+    "sadece otomatik satış makineleri için kahve bazlı içecekler; instant çay ve instant bitkisel infüzyonlar"
+   ],
+   "min_guven": [
+    null,
+    89.917572,
+    91.943237,
+    56.422157,
+    0,
+    92.04969
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "10 000",
+    "(0)",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "10 000",
+    "(0)",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "min_guven": [
+    null,
+    93.261406,
+    91.736275,
+    87.687469,
+    59.240704,
+    95.743614
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "3 000",
+    "",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "3 000",
+    "",
+    "sadece evde hazırlama amaçlı içecek tozları"
+   ],
+   "min_guven": [
+    null,
+    93.090065,
+    92.306519,
+    93.639992,
+    null,
+    96.222214
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "1000",
+    "0)",
+    "sadece teneke ambalajda satılan sıvı kahve"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "1000",
+    "0)",
+    "sadece teneke ambalajda satılan sıvı kahve"
+   ],
+   "min_guven": [
+    null,
+    91.274719,
+    82.578247,
+    75.134239,
+    73.59771,
+    96.035553
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "hede dne eee esterleri —",
+    "10 000",
+    "0)",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "hede dne eee esterleri —",
+    "10 000",
+    "0)",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar"
+   ],
+   "min_guven": [
+    null,
+    92.946892,
+    0,
+    94.01181,
+    62.116985,
+    96.092552
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Sodyum ve Kalsiyum stearol-2-laktilatlar",
+    "2 000",
+    "(0)",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Sodyum ve Kalsiyum stearol-2-laktilatlar",
+    "2 000",
+    "(0)",
+    "sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar"
+   ],
+   "min_guven": [
+    null,
+    89.823639,
+    89.054985,
+    94.420738,
+    54.220497,
+    95.794144
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "500",
+    "(1)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "500",
+    "(1)",
+    "sadece sıvı çay konsantreleri ve sıvı meyve ve bitkisel infüzyon konsantreleri"
+   ],
+   "min_guven": [
+    null,
+    92.117859,
+    91.998871,
+    94.662666,
+    54.40358,
+    95.642693
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,494 @@
+{
+ "sayfa": 105,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "; Kategori numaras:",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "; Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    48.981392,
+    91.953697,
+    93.80899,
+    66.258949,
+    96.350471,
+    87.518913
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edil",
+    ",",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edil",
+    ",",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    51.27417,
+    25.195305,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İlİ'tek",
+    "tnniiiin tam mita",
+    "Grup ll için belir ,",
+    "en maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grüp İlİ'tek",
+    "renklendiricilerin toplam mikta",
+    "Grup ll için belir ,",
+    "en maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    13.639336,
+    89.909943,
+    50.950527,
+    95.339165
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.4.2",
+    "p, aegri 1",
+    "kapsamında yer alan ürünler hariç",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.4.2",
+    "Komposto, kategori 1",
+    "kapsamında yer alan ürünler hariç",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    86.258224,
+    62.995853,
+    95.680061,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.83168,
+    96.315277,
+    87.654259,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askarbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 301",
+    "Sodyum askarbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.199471,
+    89.624786,
+    71.228088,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.120255,
+    91.475746,
+    89.446136,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.001427,
+    96.402908,
+    83.40406,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    24.903061,
+    91.748184,
+    58.193993,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.004982,
+    91.698952,
+    25.599144,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.448204,
+    92.285973,
+    74.538559,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler",
+    "uantum satis",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 440",
+    "Pektinler",
+    "guantum Satis",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.290001,
+    92.387215,
+    72.778618,
+    null,
+    91.199684
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "uantum satis",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 509",
+    "Kalsiyum klorür",
+    "guantum satiş",
+    "",
+    "sadece elma kompostosu haricindeki meyve kompostoları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.21608,
+    96.609322,
+    90.26445,
+    null,
+    91.646988
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5",
+    "eer, ie ve are",
+    "lar ve benzer ürünler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.2.5",
+    "Reçel, jöle ve marmel",
+    "lar ve benzer ürünler",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.791306,
+    82.15123,
+    95.657951,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.2.5.1",
+    "r Gida dei egra ie",
+    "vel, Jöle, Marmelat ve Tatlandırılmış Kesta",
+    "2 si iii n tanma",
+    "(n ekstra reçel, eks",
+    "'a geleneksel reçel, geleneksel reçel, geleneksel marmelat ve"
+   ],
+   "hucreler_ham": [
+    "04.2.5.1",
+    "“Türk Gıda Kodeksi R. ekstra jöle",
+    "vel, Jöle, Marmelat ve Tatlandırılmış Kesta",
+    "2 Püresi Tebliği” nde tanımlar",
+    "(n ekstra reçel, eks",
+    "'a geleneksel reçel, geleneksel reçel, geleneksel marmelat ve"
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    92.132103,
+    84.802383,
+    85.272079,
+    65.658478,
+    52.399872,
+    91.261017
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz reçel, jöle ve marmelatlar"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış veya şeker ilavesiz reçel, jöle ve marmelatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.397049,
+    92.290207,
+    88.460197,
+    null,
+    95.812202
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; > Vince Benzoik asit — benzoatlar",
+    "1000",
+    "DE)",
+    "sadece düşük şekerli ve benzeri düşük kalorili ürünler veya şekersiz ürünler, mermeladas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; > Vince Benzoik asit — benzoatlar",
+    "1000",
+    "DE)",
+    "sadece düşük şekerli ve benzeri düşük kalorili ürünler veya şekersiz ürünler, mermeladas"
+   ],
+   "dipnot_wl": "(2)",
+   "min_guven": [
+    null,
+    91.225319,
+    31.293671,
+    96.163086,
+    93.98217,
+    91.831558
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(D)(2)",
+    "sadece düşük şekerli ve benzeri düşük kalorili veya şekersiz ürünler, mermeladas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "500",
+    "(D)(2)",
+    "sadece düşük şekerli ve benzeri düşük kalorili veya şekersiz ürünler, mermeladas"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    91.208305,
+    91.951492,
+    96.254471,
+    48.561737,
+    90.319275
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

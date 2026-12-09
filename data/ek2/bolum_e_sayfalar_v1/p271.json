@@ -1,0 +1,188 @@
+{
+ "sayfa": 271,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum mia (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.211853,
+    92.117859,
+    95.382187,
+    0,
+    95.938538,
+    90.559074
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 334",
+    "Tartarik asit (L(4)-I",
+    "2 500",
+    "",
+    "çiş şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm"
+   ],
+   "min_guven": [
+    null,
+    92.673096,
+    34.080666,
+    77.387848,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 336",
+    "Potasyum tartaratlar",
+    "2500",
+    "",
+    "rası şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm"
+   ],
+   "min_guven": [
+    null,
+    92.831482,
+    92.300819,
+    79.737488,
+    null,
+    0.997688
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 353",
+    "Metatartarik asit",
+    "100",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    88.017578,
+    92.61454,
+    96.96907,
+    null,
+    93.221619
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E354",
+    "Kalsiyum tartarat",
+    "2000",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    90.483269,
+    92.906815,
+    62.270443,
+    null,
+    93.980766
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 402",
+    "Potasyum aljinat",
+    "guantum satis",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    92.690292,
+    92.436211,
+    85.540382,
+    null,
+    93.94651
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 404",
+    "Kalsiyum aljinat",
+    "guantum satis",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    91.37735,
+    90.766342,
+    89.71212,
+    null,
+    92.519653
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E414",
+    "Akasya gamı",
+    "300",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    90.161819,
+    50.789124,
+    96.857162,
+    null,
+    95.950752
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 456",
+    "Potasyum poliaspartat",
+    "100",
+    "",
+    "sadece şaraplar"
+   ],
+   "min_guven": [
+    null,
+    0,
+    92.21936,
+    96.674355,
+    null,
+    96.184326
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E S01(ü)",
+    "Potasyum hidrojen karbonat",
+    "5000",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "min_guven": [
+    null,
+    38.94355,
+    95.180267,
+    81.290886,
+    null,
+    94.266556
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

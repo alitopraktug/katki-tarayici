@@ -1,0 +1,260 @@
+{
+ "sayfa": 202,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Maksan naia (mg/l Dipnotlar Sınırlâmalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı Maksan naia (mg/l Dipnotlar Sınırlâmalar/istisnalar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.168449,
+    91.946693,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin toplamı için geçerlidir ve bu miktarlar serbest asit olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    30.037621
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO> cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO> içeriği dikkate alınmaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm kaynaklardan gelecek toplam miktar olarak SO> cinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO> içeriği dikkate alınmaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    32.011002
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinden ifade edilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinden ifade edilir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    37.328491
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Op E315 ve E316 tek başına veya birlikte kullanılabilir, maksimum miktar eritorbik asit cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Op E315 ve E316 tek başına veya birlikte kullanılabilir, maksimum miktar eritorbik asit cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.131046
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): Yenilebilir kısımlarındaki maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(10): Yenilebilir kısımlarındaki maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    92.880951
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(ID): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(ID): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    39.605484
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(35). E 100, E 102, E 120, E 122, E 142, E 151, E 1606, E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(35). E 100, E 102, E 120, E 122, E 142, E 151, E 1606, E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    16.853195
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(36): E 100, E 102, E 120, E 122, E 129, E 142, E 151, E 160e, E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(36): E 100, E 102, E 120, E 122, E 129, E 142, E 151, E 160e, E 161b kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    72.833878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(37): E 100, E 102, E 120, E 151 ve E 160e kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(37): E 100, E 102, E 120, E 151 ve E 160e kodlu renklendiricilerin tek başına veya birlikte kullanılabileceği maksimum miktar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    75.117767
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ üzerinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    29.358665
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik aşit cinsinden"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik aşit cinsinden"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    19.631516
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    55.489166
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(63): E 110, E 124 ve Grüp İİ'teki renklendiricilerin toplam miktarı, Grup IH'te belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(63): E 110, E 124 ve Grüp İİ'teki renklendiricilerin toplam miktarı, Grup IH'te belirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    42.667534
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

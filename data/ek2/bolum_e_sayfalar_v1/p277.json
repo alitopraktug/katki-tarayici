@@ -1,0 +1,181 @@
+{
+ "sayfa": 277,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". < Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mpe/kg)",
+    "İ Ri Dipnotlar",
+    "TE Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    10.307892,
+    91.504845,
+    96.082161,
+    42.772141,
+    13.771889,
+    30.582794
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>Os5 cinsind",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    3.405754,
+    92.688301,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen 1",
+    "riktar. Kalıntı tespit edileme!",
+    "rektedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    79.215965,
+    32.07534,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ",
+    "'teki renklendiricilerin toplar",
+    "» miktarı, Grup IlI içir",
+    "belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.224545,
+    57.761005,
+    2.929047,
+    95.312759
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.5",
+    "Bal likörü (Mead",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    92.383751,
+    95.511482,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "| Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz"
+   ],
+   "min_guven": [
+    null,
+    40.609711,
+    96.315498,
+    null,
+    null,
+    92.161301
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup lI",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    34.468414,
+    42.9006,
+    81.445892,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.150505,
+    89.482399,
+    96.868851,
+    67.786789,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.432777,
+    91.309692,
+    96.891731,
+    95.642403,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "Fosforik asit—fosfatlar—di-,tri- ve",
+  "E 338-452 polifosfatlar 1000 (1)(4)",
+  "Yağ asitlerinin sukroz esterleri—",
+  "E 473-474 sukrogliseritler 5 000 (24)",
+  "(5: Katkı maddeleri tek başına veya »irlikte kullanılabilir.",
+  "(2): Maksimum miktar, bu maddeler 1 toplamı için geçerlidir ve t 1 miktarlar serbest aşil! cinsinden ifade edilir.",
+  "(3): Maksimum miktarlar, mevcut tü 1 kaynaklardan gelecek topli m miktar olarak SO2> © nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir",
+  "SO> içeriği dikkate alınmaz.",
+  "(4): Maksimum miktar P>05 cinsinde ıı ifade edilir.",
+  "(24): Ürüne katılmasına izin verilen m ktar. Kalıntı tespit edilemerr :ktedir."
+ ]
+}

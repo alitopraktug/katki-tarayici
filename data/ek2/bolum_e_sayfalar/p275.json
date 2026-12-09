@@ -1,0 +1,413 @@
+{
+ "sayfa": 275,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "; Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar :",
+    "eti Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "; Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar :",
+    "eti Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    20.294456,
+    91.41993,
+    92.734558,
+    83.523682,
+    64.591576,
+    40.700066
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mik",
+    "ia, satam ssuam",
+    "ızunun tek başına ve:",
+    "1 E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): Hem E 951 hem de E 950'nin mik",
+    "rrları, Aspartam- Asesülfam",
+    "ızunun tek başına ve:",
+    "1 E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    33.842163,
+    33.421036,
+    18.804321,
+    83.240898
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se",
+    "st imi insinn ia i",
+    ">.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se",
+    "est imid cinsinden ifade edi",
+    ">.",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    91.348801,
+    91.375343,
+    78.221634,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mik",
+    "a. ainti tsit itmma",
+    "edir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mik",
+    "ır. Kalıntı tespit edilememel",
+    "edir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    76.607872,
+    88.974846,
+    89.095444,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplanı",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplanı",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    89.165154,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(64): E 104, E 110 ve Grup İİ'teki renk",
+    "miiiin tam mita,",
+    "irup Il'te belirtilen 1",
+    "ıksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(64): E 104, E 110 ve Grup İİ'teki renk",
+    "(ndiricilerin toplam miktarı,",
+    "irup Il'te belirtilen 1",
+    "ıksimum miktarı geçemez."
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    25.631477,
+    30.190735,
+    24.009926,
+    17.765419
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.4",
+    "eve arabi ve",
+    "1ade wine",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.4",
+    "Meyve şarabı ve",
+    "1ade wine",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.771034,
+    85.588196,
+    63.166195,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    79.841316,
+    95.811913,
+    null,
+    null,
+    91.11705
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    50.293869,
+    41.30722,
+    89.210045,
+    null,
+    83.989624
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II Pp",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    62.975723,
+    90.686951,
+    96.697128,
+    null,
+    55.111969
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "20",
+    "(6D)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "20",
+    "(6D)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    71.05838,
+    92.395149,
+    96.962807,
+    90.25267,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "10",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    89.447441,
+    89.699539,
+    96.378777,
+    95.632622,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "i",
+    "(61)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 124",
+    "Ponceau AR, Koşineal Red A",
+    "1",
+    "(61)",
+    ""
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.121742,
+    51.786217,
+    61.293316,
+    95.314232,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "10",
+    "",
+    "wino owocowe markowe hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.815506,
+    92.678032,
+    96.936333,
+    null,
+    62.662373
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "1)02)",
+   "min_guven": [
+    null,
+    93.142967,
+    91.28228,
+    96.624924,
+    27.745529,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

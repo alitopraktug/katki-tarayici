@@ -1,0 +1,159 @@
+{
+ "sayfa": 196,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu BE",
+    "Adı",
+    "Maks maka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.014038,
+    0,
+    95.139168,
+    0,
+    96.284874,
+    90.570831
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    93.070297,
+    80.01815,
+    96.772636,
+    96.586594,
+    96.278244
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 129",
+    "Allura Red AG",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    91.38472,
+    92.592621,
+    96.850754,
+    96.909462,
+    96.200821
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 140",
+    "Klorofiller, Klorofilinler",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    93.158646,
+    91.964561,
+    91.419136,
+    null,
+    96.176811
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Bis",
+    "bone ilerin ve klorofilinlerin bakır",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    78.859802,
+    null,
+    96.117966
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 142",
+    "Green S",
+    "250",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    91.843124,
+    90.959999,
+    95.834602,
+    96.93924,
+    95.971672
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    "sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    89.280693,
+    90.961945,
+    89.343437,
+    null,
+    95.834824
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E151 E 153",
+    "Brilliant Black PN Bitkisel karbon |",
+    "250 guantum satis",
+    "(36)",
+    "sadece ön pişirme yapılmış kabuklular sadece ön pişirme yapılmış kabuklular"
+   ],
+   "min_guven": [
+    null,
+    89.246071,
+    43.967003,
+    84.958206,
+    96.994514,
+    95.938118
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 155 Brown HT guantum satis sadece ön pişirme yapılmış kabuklular",
+  "E 160a Karotenler guantum satis sadece ön pişirme yapılmış kabuklular",
+  "E 160c Paprika ekstraktı, kapsantin, kapsorubin guantum satis sadece ön pişirme yapılmış kabuklular",
+  "E 160e Beta-apo-8'-karotenal (C 30) 250 (36) sadece ön pişirme yapılmış kabuklular",
+  "E 161b Lutein 250 (36) sadece ön pişirme yapılmış kabuklular",
+  "E 162 Pancar kökü kırmızısı, betanin guantum satis sadece ön pişirme yapılmış kabuklular"
+ ]
+}

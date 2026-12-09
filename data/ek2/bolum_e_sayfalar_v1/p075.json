@@ -1,0 +1,314 @@
+{
+ "sayfa": 75,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum arar (me/i veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.076767,
+    90.892662,
+    95.641098,
+    6.470833,
+    95.55027,
+    90.913834
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "1000",
+    "",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    93.282478,
+    67.780251,
+    82.078568,
+    null,
+    91.439209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterleri",
+    "5s 000",
+    "",
+    "sadece süt ve krema analogları"
+   ],
+   "min_guven": [
+    null,
+    89.717522,
+    82.240807,
+    54.765984,
+    null,
+    94.44722
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "3000",
+    "(0)",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    92.342278,
+    90.511467,
+    82.77652,
+    76.924416,
+    60.28194
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    "sadece süt ve krema analogları; içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    93.165855,
+    91.91095,
+    84.093658,
+    57.91748,
+    91.19416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(1)",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    92.929337,
+    92.427536,
+    73.337143,
+    68.749985,
+    92.080978
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bir",
+    "kte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    88.983582,
+    93.075859,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddelerin !",
+    "ıplamı için geçerlidir ve bu mikti",
+    "“lar serbest asit cin:",
+    "inden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.99115,
+    41.664696,
+    4.029572,
+    89.749336
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P20: cinsinden |",
+    "ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    26.486992,
+    96.353134,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(30): Peynire işlenecek sütte veya peynir",
+    "ıltı suyunun uzaklaştırılmasının :",
+    "rdından eşdeğer mi",
+    "tarda yerine eklenen suda"
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.123779,
+    79.515129,
+    21.012283,
+    95.263237
+   ]
+  },
+  {
+   "hucreler": [
+    "01.9",
+    "Yenilebilir kazeinatlar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.196259,
+    90.830933,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.409103,
+    96.88913,
+    88.882454,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.583511,
+    91.581291,
+    90.787041,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.037674,
+    90.829147,
+    86.84716,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.928391,
+    91.990608,
+    88.554619,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 380",
+    "Triamonyum sitrat",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.156563,
+    91.892982,
+    91.114456,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.455368,
+    91.308205,
+    86.712059,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

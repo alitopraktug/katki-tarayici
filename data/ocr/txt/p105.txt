@@ -1,0 +1,17 @@
+; E-kodu Adı Maksimum miktar (mg/l veya Dipnotlar Sınırlamalar/istisnalar
+Kategori numarası mg/kg)
+(60):  Steviol eşdeğerleri olarak ifade edilir.
+(61): E 104, E 110, E 124 ve Grüp Nİ'teki renklendiricilerin toplam miktarı, Grup İl için belirtilen maksimum miktarı geçemez.
+04.2.4.2 Komposto, kategori 16 kapsamında yer alan ürünler hariç
+£301 Sodyum askorbat nani satir OP |
+E 509 Kalsiyum klorür | aantım satis sadece elma kompostosu haricindeki meyve kompostoları
+04.2.5 Reçel, jöle ve marmelatlar ve benzer ürünler
+04.2.5.1 “Türk Gıda Kodeksi Reçel, Jöle, Marmelat ve Tatlandırılmış Kestane Püresi Tebliği” nde tanımlanan ekstra reçel, ekstra geleneksel reçel, geleneksel reçel, geleneksel marmelat ve
+ekstra jöle
+Grup IV Polioller uantum satis sadece enerjisi azaltılmış veya şeker ilavesiz reçel, jöle ve
+g marmelatlar
+E 200-213 Sorbik asit — potasyum sorbat; 1) ©) sadece düşük şekerli ve benzeri düşük kalorili ürünler veya
+Benzoik asit — benzoatlar şekersiz ürünler, mermeladas
+sadece düşük şekerli ve benzeri düşük kalorili veya şekersiz
+E 210-213 Benzoik asit — benzoatlar 500 (1)(2) ürünler,
+mermeladas

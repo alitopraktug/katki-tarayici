@@ -1,0 +1,164 @@
+{
+ "sayfa": 152,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa ma",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas an arka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.412437,
+    92.020767,
+    95.167908,
+    4.818413,
+    96.759666,
+    90.890381
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadede enerjisi Hzallıkmış veya şeker ilavesiz kahvaltılık tahıllar veya"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 964",
+    "Poliglisitol şurup",
+    "200 000",
+    "",
+    "sadede enerjisi Hzallıkmış veya şeker ilavesiz kahvaltılık tahıllar veya"
+   ],
+   "min_guven": [
+    null,
+    87.777565,
+    87.332527,
+    94.871933,
+    null,
+    0.7827
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece en az V020 kepek içeren ve Yol 5'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "10",
+    "",
+    "sadece en az V020 kepek içeren ve Yol 5'ten fazla lif içeriğine sahip enerjisi azaltılmış veya şeker ilavesiz kahvaltılık tahıllar"
+   ],
+   "min_guven": [
+    null,
+    92.761299,
+    90.681511,
+    96.904358,
+    null,
+    53.139553
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkt maddeleri tek başına ve",
+    "3 iit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkt maddeleri tek başına ve",
+    "a birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.86412,
+    77.224747,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P20ş cinsi:",
+    "n ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P20ş cinsi:",
+    "len ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.136578,
+    96.150444,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşd",
+    "i a satam",
+    "2ri olarak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşd",
+    ";eri veya (b) Aspartam eşde",
+    "2ri olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.99168,
+    90.593849,
+    88.703018,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

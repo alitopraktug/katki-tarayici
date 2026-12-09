@@ -1,0 +1,296 @@
+{
+ "sayfa": 193,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mae Da E/ka) (mp/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    93.48925,
+    91.981003,
+    96.097809,
+    0,
+    96.256775,
+    91.216316
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar",
+    "guantum satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "min_guven": [
+    null,
+    92.900314,
+    90.487167,
+    90.486511,
+    96.702721,
+    91.792122
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 501",
+    "Potasyum karbonatlar",
+    "guantum Satis",
+    "(95)",
+    "sadece dondurulmuş ve derin dondurulmuş kafadanbacaklılar"
+   ],
+   "min_guven": [
+    null,
+    92.96933,
+    92.720734,
+    80.670357,
+    96.439919,
+    92.573837
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 586",
+    "4-Heksilresorsinol",
+    "2",
+    "(90)",
+    "sadece taze, dondurulmuş veya derin dondurulmuş kabuklular"
+   ],
+   "min_guven": [
+    null,
+    93.164772,
+    91.922607,
+    96.84375,
+    96.682297,
+    95.990921
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına vey:",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    96.246269,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut ti SO: içeriği dikkate alınmaz.",
+    "n kaynaklardan gelecek top",
+    "ım miktar olarak SO2 c",
+    "isinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    60.521004,
+    91.683685,
+    59.501251,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P205 cinsind",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    83.336975,
+    92.463356,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): — Yenilebilir kısımlarındaki maks",
+    "num miktar",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.439243,
+    95.421883,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(90): — Ette kalıntı olarak",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.545479,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(95): — Fosforik asit — fosfatlar — di-,",
+    "“i-ve polifosfatlar (E 338 £ —",
+    "32) ile birlikte kullanıl",
+    "naz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.979858,
+    60.63641,
+    0,
+    96.378525
+   ]
+  },
+  {
+   "hucreler": [
+    "09.2",
+    "İşlenmiş balık ve",
+    "u ürünleri, yumuşakçalar ve kabuklul:",
+    "» dâhil",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.589142,
+    92.501442,
+    89.292183,
+    61.669048,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.460281,
+    96.095139,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II p",
+    "içten Beya aile © Bare B renklendiricileri",
+    "KM uantum satis",
+    "",
+    "sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    51.597992,
+    7.43251,
+    26.412704,
+    null,
+    62.522602
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup Iİ",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(84)",
+    "> PER sadece surimi ve benzeri ürünler ve Theragra chalcogramma, Pollachius virens ve Clupea harengus bazlı somon ikameleri"
+   ],
+   "min_guven": [
+    null,
+    46.294357,
+    91.986847,
+    96.58062,
+    96.95356,
+    5.114639
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 100",
+    "Kurkumin",
+    "100",
+    "(35)",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    92.53009,
+    91.356628,
+    96.696442,
+    96.172928,
+    95.97953
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 101",
+    "Riboflavinler",
+    "guantum satis",
+    "",
+    "sadece balık ezmesi ve kabuklu ezmesi"
+   ],
+   "min_guven": [
+    null,
+    10.636024,
+    92.285004,
+    83.931633,
+    null,
+    96.323257
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

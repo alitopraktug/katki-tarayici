@@ -1,0 +1,23 @@
+E - kodu Adı
+E 904 Şellak
+E 905 Mikrokristalin mum
+E 907 Hidrojenize poli-l1-deken
+E 914 Oksitlenmiş polietilen mumu
+E 920 L-sistein
+E 927b Karbamid
+E 938 Argon
+E 939 Helyum
+E 941 Azot
+E 942 Azot oksit
+E 943a Bütan
+E 943b İzobütan
+E 944 Propan
+E 948 Oksijen
+E 949 Hidrojen
+E 999 Kuilaya ekstraktı
+E 1103 İnvertaz
+E 1105 Lisozim
+E 1200 Polidekstroz
+E 1201 Polivinilpirolidon
+E 1202 Polivinilpolipirolidon
+E 1203 Polivinil alkol (PVA)

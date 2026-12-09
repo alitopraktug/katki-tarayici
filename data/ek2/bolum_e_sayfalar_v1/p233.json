@@ -1,0 +1,278 @@
+{
+ "sayfa": 233,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    83.684731,
+    91.128662,
+    95.327988,
+    65.555984,
+    96.309906,
+    88.47982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları se:",
+    "est imid cinsinden ifade «",
+    "lilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    84.631279,
+    27.578362,
+    15.939186,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.8",
+    "Maya ve maya Ürü",
+    "nleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.366608,
+    77.729507,
+    82.420914,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.273895,
+    96.140823,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "guantum satis",
+    "",
+    "sadece kuru maya ve firıncılıkta kullanılan maya"
+   ],
+   "min_guven": [
+    null,
+    93.231575,
+    91.584923,
+    48.473526,
+    null,
+    79.04847
+   ]
+  },
+  {
+   "hucreler": [
+    "12.9",
+    "Protein ürünleri, k",
+    "ategori 1.8 kapsamında yer alan ürünler",
+    "hariç",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.381622,
+    86.743256,
+    91.965103,
+    93.188202,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    73.754768,
+    96.418152,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Cuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.700439,
+    63.819061,
+    86.293053,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup INI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "100",
+    "",
+    "sadece bitkisel protein bazlı et ve balık analogları"
+   ],
+   "min_guven": [
+    null,
+    18.999878,
+    88.940331,
+    96.474884,
+    null,
+    94.888885
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(6D)",
+    "sadece bitkisel protein bazlı et ve balık analogları"
+   ],
+   "min_guven": [
+    null,
+    93.115891,
+    91.847084,
+    96.626205,
+    63.735386,
+    94.830582
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "20",
+    "(6D)",
+    "sadece bitkisel protein bazlı et ve balık analogları"
+   ],
+   "min_guven": [
+    null,
+    89.645973,
+    89.881302,
+    96.97422,
+    71.198433,
+    94.735802
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "10",
+    "(6D)",
+    "sadece bitkisel protein bazlı et ve balık analogları"
+   ],
+   "min_guven": [
+    null,
+    92.827164,
+    87.908585,
+    96.849487,
+    91.052475,
+    66.965286
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    "sadece bitkisel protein bazlı et ve balık analogları"
+   ],
+   "min_guven": [
+    null,
+    91.634979,
+    90.218849,
+    96.938293,
+    null,
+    94.46666
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2000",
+    "(0)(2)",
+    "sadece et, balik, kabuklular ve kafadan bacaklıların analogları"
+   ],
+   "min_guven": [
+    null,
+    92.823349,
+    91.659996,
+    77.160049,
+    68.617752,
+    88.694534
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece et, balık, kabuklular ve kafadan bacaklıların analogları"
+   ],
+   "min_guven": [
+    null,
+    93.098846,
+    92.405121,
+    96.678818,
+    95.181015,
+    91.54203
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,413 @@
+{
+ "sayfa": 209,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.385971,
+    91.63472,
+    94.905724,
+    41.508987,
+    96.349556,
+    89.46489
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(D)",
+    "sadece kuru toz gıdalar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(D)",
+    "sadece kuru toz gıdalar"
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    93.181015,
+    91.767395,
+    92.425133,
+    38.524075,
+    92.755249
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "tit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    59.472229,
+    65.798248,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür SO, içeriği dikkate alınmaz.",
+    "anaaan ta",
+    "1 miktar olarak SO2 cin",
+    "inden verilmiştir; 10 mg/kg veya 10 meg/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür SO, içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek topla",
+    "1 miktar olarak SO2 cin",
+    "inden verilmiştir; 10 mg/kg veya 10 meg/L'den fazla olmayan bir"
+   ],
+   "dipnot_wl": "1 02",
+   "min_guven": [
+    null,
+    null,
+    46.200352,
+    96.501709,
+    66.779114,
+    49.284309
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    49.918564,
+    86.09214,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "11.2",
+    "ier eerder ve",
+    "uruplar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "11.2",
+    "Diğer şekerler ve",
+    "uruplar",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.783173,
+    93.167229,
+    91.881256,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    61.156002,
+    95.9104,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit —sülfitler",
+    "40",
+    "(3)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit —sülfitler",
+    "40",
+    "(3)",
+    ""
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    92.519623,
+    33.128075,
+    96.753883,
+    96.076797,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "70",
+    "(3)",
+    "sadece şeker pekmezi ve melas"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "70",
+    "(3)",
+    "sadece şeker pekmezi ve melas"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    92.821732,
+    81.98452,
+    96.645981,
+    95.167915,
+    96.302788
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür içeriği dikkate alınmaz.",
+    "anaaan ta",
+    "miktar olarak SO> cins",
+    "den verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür içeriği dikkate alınmaz.",
+    "caynaklardan gelecek toplar",
+    "miktar olarak SO> cins",
+    "den verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir SO>"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    87.371262,
+    89.252495,
+    80.857719,
+    14.820923
+   ]
+  },
+  {
+   "hucreler": [
+    "11.3",
+    "r Gida de Ieei ari 1",
+    "Bal Tebliği'nde tanımlanan bal nleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "11.3",
+    "Türk Gıda Kodek: İşlenmemiş arı dı",
+    "Bal Tebliği'nde tanımlanan bal nleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.493629,
+    25.726807,
+    91.501183,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "114",
+    "frai afaadr",
+    "©1lar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "114",
+    "Sofralık tatlandır",
+    "©1lar",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    84.20256,
+    53.013832,
+    34.05378,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "114.1",
+    "ivi frdai gf",
+    "ılık tatlandırıcılar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "114.1",
+    "Sıvı formdaki sof",
+    "ılık tatlandırıcılar",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    65.511475,
+    91.33857,
+    82.591484,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    65.510994,
+    90.070068,
+    87.381226,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.811256,
+    91.564362,
+    87.940155,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

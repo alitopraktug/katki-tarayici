@@ -1,0 +1,278 @@
+{
+ "sayfa": 181,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.628685,
+    91.821571,
+    75.582062,
+    62.8946,
+    96.133041,
+    89.256866
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "1500",
+    "",
+    "Kavurma, döner ve kanatlı döner, ısıl işlem görmüş sucuk hariç"
+   ],
+   "min_guven": [
+    null,
+    93.155739,
+    91.659767,
+    96.305954,
+    null,
+    96.097755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri— sukrogliseritler",
+    "5 000",
+    "(1) (41)",
+    "kavurma hariç fole gras, foie gras entier, blocs de foiegras, Libamâj, libamâj | | NR . egöszben, libamdj tömbben hariç"
+   ],
+   "min_guven": [
+    null,
+    91.579033,
+    90.889702,
+    75.723724,
+    0,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "4000",
+    "(a)",
+    "sadece kıyma şeklinde ve küp şeklinde doğranmış teneke ambalajdaki et ürünleri"
+   ],
+   "min_guven": [
+    null,
+    93.173706,
+    91.793571,
+    72.023514,
+    53.512695,
+    91.807419
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    "sadece sosislerin yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    93.019646,
+    95.939415,
+    90.766121,
+    null,
+    91.258995
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece aroma artırıcı olarak, fode gras, foie gras entier, blocsde foie gras, Libamâj, libamâj egeszben, libamdj tömbben hariç kavurma hariç"
+   ],
+   "min_guven": [
+    null,
+    74.584915,
+    92.769386,
+    96.047539,
+    null,
+    17.262787
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Katkı maddeleri tek başına veya",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    29.532265,
+    95.288223,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "n toplamı için geçerlidir ve t",
+    "1 miktarlar serbest asit",
+    "larak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    64.160187,
+    71.865799,
+    89.476761,
+    49.655815
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P2Os cinsindiı",
+    "n ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    49.666294,
+    91.959167,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(7): Üretim sırasında eklenebilecek 1",
+    "'aksimum miktar, NaNO> ve",
+    "a NaNO:ş cinsinden ifa",
+    "le edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    78.07962,
+    0.119484,
+    0,
+    95.872498
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(8): 1 mg/dm”'lik yüzeyde (5 mm'li!",
+    "derinlikte bulunmayacak)",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    12.772705,
+    96.36277,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(9): E 315 ve E 316 tek başına veya",
+    "irlikte kullanılabilir, maksin",
+    "ım miktar eritorbik asi",
+    "cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    72.55352,
+    72.55352,
+    83.027382,
+    94.768799
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): — Maksimum miktar yağ üzerinde",
+    "1 ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.393486,
+    77.954811,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): — Yağ üzerinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.318012,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46). — Toplam karnosol ve karnosik as",
+    "t cinsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.687519,
+    93.161552,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

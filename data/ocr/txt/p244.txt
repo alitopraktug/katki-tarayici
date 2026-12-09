@@ -1,0 +1,7 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mp/kg)
+(2l)p E410,E412, E414, E415 ve E 440 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir.
+(22): E47I, E 4729, E 472b ve E 472c adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir.
+(23): E400, E 401, E 402 ve E 404 adlı katkı maddelerinin tek başına veya birlikte kullanılmasına izin verilir.
+(42): Kalıntı olarak
+13.14 Türk Gıda Kodeksi Özel Tıbbi Amaçlı Diyet Gıdalar Tebliği'nde tanımlanan bebekler ve küçük çocuklar için özel tıbbi amaçlı diyet gıdalar/ Bebekler için özel formüller

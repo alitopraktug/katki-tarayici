@@ -1,0 +1,26 @@
+Kategori numarası Kategori Adı
+
+02.3 Tavalar için püskürtülebilir bitkisel yağ
+
+03. Yenilebilir buzlar ve Dondurma
+
+04. Meyve ve sebzeler
+
+04.1 İşlenmemiş meyve ve sebzeler
+
+04.1.1 Bütün haldeki taze meyve ve sebzeler
+
+04.1.2 Soyulmuş, kesilmiş ve dilimlenmiş meyve ve sebzeler
+04.1.3 Dondurulmuş meyve ve sebzeler
+
+04.2 İşlenmiş meyve ve sebzeler
+
+04.2.1 Kurutulmuş meyve ve sebzeler
+
+04.2.2 Sirke, yağ veya salamura içindeki meyve ve sebzeler
+04.2.3 Teneke veya cam ambalajdaki meyve ve sebzeler
+
+04.2.4 Meyve ve sebze preparatları, kategori 5.4 kapsamındaki ürünler hariç
+04.2.4.1 Meyve ve sebze preparatları (komposto hariç)
+
+04.2.4.2 Komposto, kategori 16 kapsamında yer alan ürünler hariç

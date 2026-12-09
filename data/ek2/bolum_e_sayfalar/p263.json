@@ -1,0 +1,413 @@
+{
+ "sayfa": 263,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.67189,
+    91.616501,
+    94.705734,
+    39.933716,
+    96.330063,
+    91.920761
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları s",
+    "st asit insinn ia",
+    "ir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(51): Maksimum kullanım miktarları s",
+    "best asit cinsinden ifade ed",
+    "ir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    71.160202,
+    81.188667,
+    95.528366,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları s",
+    "st imi insinn ia",
+    "lir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): Maksimum kullanım miktarları s",
+    "best imid cinsinden ifade e",
+    "lir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    62.654095,
+    91.996407,
+    96.183907,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mi",
+    "ta. anti tsit itmm",
+    "<tedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): Ürüne katılmasına izin verilen mi",
+    "tar. Kalıntı tespit edilemem",
+    "<tedir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    81.691628,
+    82.325401,
+    82.325401,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiri",
+    "tin mita 50 ma .",
+    "50 mg/l yi geçemez.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiri",
+    "lerin miktarı 50 mg/kg vey:",
+    "50 mg/l yi geçemez.",
+    ""
+   ],
+   "dipnot_wl": "50 ,",
+   "min_guven": [
+    null,
+    null,
+    61.518761,
+    86.362679,
+    94.520172,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplar",
+    "n",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(45): Susuz ekstrakt cinsinden hesaplar",
+    "r.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    60.521332,
+    89.65168,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "i.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade &",
+    "lir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    29.15889,
+    96.318962,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): EB 104, E 110, E 124 ve Grup Vi",
+    "i tnniiitnin tam",
+    "aiktarı, Grup IN için",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): EB 104, E 110, E 124 ve Grup Vi",
+    "<i renklendiricilerin toplam",
+    "aiktarı, Grup IN için",
+    "elirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": "2,",
+   "min_guven": [
+    null,
+    null,
+    45.395565,
+    88.522995,
+    53.274616,
+    77.95047
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(74): Tüm alüminyum laklardan gelen",
+    "minum iin masimum",
+    "ktar 15mg/kg'dır.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(74): Tüm alüminyum laklardan gelen",
+    "üminyum için maksimum t",
+    "ktar 15mg/kg'dır.",
+    ""
+   ],
+   "dipnot_wl": "15,",
+   "min_guven": [
+    null,
+    null,
+    79.311302,
+    36.882915,
+    88.056274,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "141.4",
+    "ave, ax, bi reri arii",
+    "el ve meyve infüzyonları, hindiba; çay, ları ve hazır/instant karışımları",
+    "itis m inan",
+    "rı ve hindiba ekstra",
+    "tları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu"
+   ],
+   "hucreler_ham": [
+    "1414",
+    "Kahve, çay, bitk ürünlerin karışı",
+    "el ve meyve infüzyonları, hindiba; çay, ları ve hazır/instant karışımları",
+    "itkisel ve meyve infüzyon!",
+    "rı ve hindiba ekstra",
+    "tları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    73.807472,
+    77.612717,
+    90.550316,
+    59.651596,
+    90.161011,
+    90.161011
+   ]
+  },
+  {
+   "hucreler": [
+    "14.1.4.1",
+    "ave, ave e",
+    ":raktları",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.1.4.1",
+    "Kahve, kahve ek",
+    ":raktları",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    52.054825,
+    62.398029,
+    91.005798,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "auantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.165733,
+    96.028259,
+    84.899635,
+    null,
+    95.645233
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.252373,
+    91.959114,
+    66.628868,
+    null,
+    95.395081
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.173096,
+    91.679626,
+    96.737801,
+    null,
+    92.705383
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece kahve çekirdekleri, parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.93663,
+    91.87175,
+    37.946621,
+    null,
+    96.279442
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

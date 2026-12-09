@@ -1,0 +1,242 @@
+{
+ "sayfa": 189,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita m1 a m2",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.918022,
+    90.852791,
+    96.360802,
+    46.664959,
+    71.404724,
+    91.203484
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar .",
+    "250",
+    "(39) (59)",
+    "sadece rohschinken, trockengepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 10-14 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "EB 251-252 l",
+    "Nitratlar .",
+    "250",
+    "(39) (59)",
+    "sadece rohschinken, trockengepökelt ve benzeri ürünler: Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 10-14 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    0,
+    49.107941,
+    96.901665,
+    20.910599,
+    80.938576
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(39): Maksimum kalıntı miktarı, üret",
+    "1 tassinin snunai a",
+    "- seviyesi, NANO> vey",
+    "NaNOz cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(39): Maksimum kalıntı miktarı, üret",
+    "| prosesinin sonundaki kalı:",
+    "- seviyesi, NANO> vey",
+    "NaNOz cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.885597,
+    55.81176,
+    34.183434,
+    72.48114
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(40): Nitrit ilave edilmeden",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.594826,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin",
+    "a aa nitata nm",
+    "— nedeniyle bazı ısıl iş.",
+    "n uygulanmış et ürünlerinde nitrat bulunabilir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(59): Düşük asitli ortamlarda, nitritin",
+    ">ğal olarak nitrata dönüşme",
+    "— nedeniyle bazı ısıl iş.",
+    "n uygulanmış et ürünlerinde nitrat bulunabilir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    66.5401,
+    40.939327,
+    33.216316,
+    87.461906
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.4.3",
+    "ier geeee ree geii",
+    "ürlenmiş ürünler (Daldırma ve kuru | in pişirme öncesinde ürünün içine enj.",
+    "tm iminin iit t iii un",
+    "uygulandığı veya nitı",
+    "ve/veya nitratın bir : bileşik ürün içerisinde yer aldığı veya"
+   ],
+   "hucreler_ham": [
+    "08.3.4.3 e",
+    "Diğer geleneksel kürleme çözeltisi",
+    "ürlenmiş ürünler (Daldırma ve kuru | in pişirme öncesinde ürünün içine enj.",
+    "rleme işlemlerinin birlikt te edildiği ürünler)",
+    "uygulandığı veya nitı",
+    "ve/veya nitratın bir : bileşik ürün içerisinde yer aldığı veya"
+   ],
+   "min_guven": [
+    40.15094,
+    89.304375,
+    54.70837,
+    90.576309,
+    90.002876,
+    89.536018
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "50",
+    "(39)",
+    "sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler: Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "50",
+    "(39)",
+    "sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler: Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    92.891357,
+    91.632706,
+    96.937935,
+    96.505577,
+    50.398941
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler: Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 251-252",
+    "Nitratlar",
+    "250",
+    "(39) (59)",
+    "sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler: Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından stabilizasyon/olgunlaştırma yapılır."
+   ],
+   "min_guven": [
+    null,
+    93.147507,
+    91.661987,
+    96.936699,
+    94.868187,
+    63.913677
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "50",
+    "(39)",
+    "sadece jellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme yapılır."
+   ],
+   "hucreler_ham": [
+    "",
+    "E 249-250",
+    "Nitritler",
+    "50",
+    "(39)",
+    "sadece jellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme yapılır."
+   ],
+   "min_guven": [
+    null,
+    93.060272,
+    92.524925,
+    85.916573,
+    96.634903,
+    90.181969
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,278 @@
+{
+ "sayfa": 220,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "lm enez (mg/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.106804,
+    92.369743,
+    95.91774,
+    0,
+    96.5896,
+    87.019791
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 620-625",
+    "Glutamik asit — glutamatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.157104,
+    92.359467,
+    88.491821,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 626-635",
+    "Ribonükleotitler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.028641,
+    91.877396,
+    90.586075,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya b",
+    "dikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.687759,
+    44.566467,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0s cinsinden",
+    "fade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    40.521759,
+    96.53833,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(57): Maksimum miktar susuz potasyun",
+    "ferrosiyanür cinsinden if:",
+    "le edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.199371,
+    24.430336,
+    96.516724,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(92): Kuru madde üzerinden ifade edilir",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    75.249741,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2",
+    "Otlar, baharatlar",
+    "çeşniler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.836197,
+    93.25618,
+    92.182693,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.1",
+    "Otlar ve baharat!",
+    "ir",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.967346,
+    40.268341,
+    94.531357,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "150",
+    "(3)",
+    "sadece tarçın (Cinnamomum ceylanicum)"
+   ],
+   "min_guven": [
+    null,
+    93.229401,
+    86.814362,
+    96.482597,
+    96.410797,
+    87.163063
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 460",
+    "Selüloz",
+    "guantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "min_guven": [
+    null,
+    86.001884,
+    95.827019,
+    83.86412,
+    null,
+    93.025848
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 470a",
+    "Kalsın mz in sodyum, potasyum ve",
+    "guantum satis",
+    "",
+    "sadece kurutulduğu zaman"
+   ],
+   "min_guven": [
+    null,
+    84.929962,
+    0,
+    49.573723,
+    null,
+    92.234558
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO2 içeriği dikkate alınmaz.",
+    "<aynaklardan gelecek topl",
+    "m miktar olarak SO> cir",
+    "sinden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    10.817802,
+    73.451935,
+    89.208275,
+    84.61924
+   ]
+  },
+  {
+   "hucreler": [
+    "12.2.2",
+    "Çeşniler ve lezzet",
+    "verici soslar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    89.805252,
+    95.123573,
+    96.30941,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    63.800282,
+    95.951202,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

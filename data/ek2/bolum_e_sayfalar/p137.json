@@ -1,0 +1,386 @@
+{
+ "sayfa": 137,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maks arka) (mg",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.324608,
+    91.532204,
+    94.893501,
+    0,
+    96.072311,
+    91.331413
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "1200",
+    "(47)",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "1200",
+    "(47)",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": "(47)",
+   "min_guven": [
+    null,
+    93.179062,
+    92.124107,
+    90.603378,
+    95.986221,
+    96.506149
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.334427,
+    91.175003,
+    50.443909,
+    null,
+    95.666672
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamalarında"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.898178,
+    95.31855,
+    90.129074,
+    null,
+    95.879303
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 907",
+    "Hidrojenize poli-1-deken",
+    "2 000",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 907",
+    "Hidrojenize poli-1-deken",
+    "2 000",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.046715,
+    44.061855,
+    69.002106,
+    null,
+    96.342133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 927b",
+    "Karbamid",
+    "30 000",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 927b",
+    "Karbamid",
+    "30 000",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    88.629967,
+    91.864479,
+    73.269829,
+    null,
+    96.086227
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "800",
+    "(12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "800",
+    "(12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "(12)",
+   "min_guven": [
+    null,
+    93.122673,
+    91.734589,
+    96.051559,
+    89.761429,
+    91.636353
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95I",
+    "Aspartam",
+    "2500",
+    "(12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E95I",
+    "Aspartam",
+    "2 500",
+    "(12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "(12)",
+   "min_guven": [
+    null,
+    47.672371,
+    96.318321,
+    70.109184,
+    87.747208,
+    87.077957
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1200",
+    "12)",
+    "sadece şeker veya poltol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "1200",
+    "12)",
+    "sadece şeker veya poltol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "12)",
+   "min_guven": [
+    null,
+    92.441734,
+    92.078293,
+    83.95108,
+    82.940086,
+    28.470192
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "10",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 957",
+    "Taumatin",
+    "10",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "12)",
+   "min_guven": [
+    null,
+    93.001389,
+    91.92646,
+    96.574364,
+    87.66008,
+    91.110344
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "150",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "150",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "12)",
+   "min_guven": [
+    null,
+    90.079048,
+    91.322205,
+    96.599541,
+    90.765869,
+    90.430992
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "3",
+    "12)",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": "12)",
+   "min_guven": [
+    null,
+    93.254578,
+    91.245972,
+    96.948914,
+    86.811356,
+    92.352776
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "200",
+    "",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "200",
+    "",
+    "sadece şeker veya poliol ilaveli ürünler, aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.762032,
+    91.510017,
+    96.674141,
+    null,
+    90.890244
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2 000",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "2.000",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.028732,
+    91.170273,
+    60.984123,
+    null,
+    79.373222
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,294 @@
+{
+ "sayfa": 247,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    81.406517,
+    92.3479,
+    95.941544,
+    18.900589,
+    96.43705,
+    89.391647
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.4.2",
+    "r Gida de",
+    "si Özel Tıbbi Amaçlı Diyet Gıdalar Teb",
+    "in tanimanan",
+    "r ve küçük çocuklar",
+    "in özel tıbbi amaçlı diyet gıdalar"
+   ],
+   "hucreler_ham": [
+    "151.42",
+    "Türk Gıda Kode",
+    "si Özel Tıbbi Amaçlı Diyet Gıdalar Teb",
+    "ği'nde tanımlanan bebek",
+    "r ve küçük çocuklar",
+    "in özel tıbbi amaçlı diyet gıdalar"
+   ],
+   "min_guven": [
+    18.066284,
+    88.26693,
+    93.237976,
+    47.06097,
+    77.021194,
+    93.775604
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270, E 333,E3",
+    "1 hariç; 13.1.2 ve 13.1.3 numaralı kategori;",
+    "in iin in ati ma",
+    "leri kullanılabilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 270, E333,E3",
+    "1 hariç; 13.1.2 ve 13.1.3 numaralı kategori;",
+    ":rde izin verilen katkı mad",
+    "leri kullanılabilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    74.875168,
+    26.78933,
+    54.262955,
+    33.184959,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 401",
+    "Sodyum aljinat",
+    "1 000",
+    "",
+    "4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip özel gida ürünlerinde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 401",
+    "Sodyum aljinat",
+    "1 000",
+    "",
+    "4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip özel gida ürünlerinde"
+   ],
+   "min_guven": [
+    null,
+    92.413643,
+    92.471306,
+    53.330513,
+    null,
+    95.403679
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "200",
+    "",
+    "12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya doğuştan gelen metabolizma bozukluklukları olan küçük çocuklar için amaçlanan özel diyetlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "200",
+    "",
+    "12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya doğuştan gelen metabolizma bozukluklukları olan küçük çocuklar için amaçlanan özel diyetlerde"
+   ],
+   "min_guven": [
+    null,
+    92.941116,
+    64.478531,
+    96.815063,
+    null,
+    92.481209
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması için amaçlanan ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 410",
+    "Locust bean gum / Keçiboynuzu gamı",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması için amaçlanan ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    13.493881,
+    83.534386,
+    71.155853,
+    null,
+    91.086365
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya aminoasit içeren sıvı formüle sahip ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "10000",
+    "",
+    "Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya aminoasit içeren sıvı formüle sahip ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    46.411556,
+    91.879639,
+    82.787323,
+    null,
+    47.006416
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 415",
+    "Ksanthan gam",
+    "1200",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu olan, protein malabsorbsiyonu olan veya doğuştan metabolizma bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "1 E415",
+    "Ksanthan gam",
+    "1200",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu olan, protein malabsorbsiyonu olan veya doğuştan metabolizma bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    56.940006,
+    92.708611,
+    81.803398,
+    null,
+    83.371033
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 440",
+    "Pektinler .",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastro-intestinal bozukluk > durumlarında kullanılan ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "44 E 440",
+    "Pektinler .",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastro-intestinal bozukluk > durumlarında kullanılan ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    0,
+    0,
+    75.880783,
+    null,
+    81.146667
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, metabolik bozuklukların diyet yönetimine yönelik üretilen ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 466",
+    "Sodyum karboksi metil selüloz, Selüloz gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, metabolik bozuklukların diyet yönetimine yönelik üretilen ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    89.102104,
+    91.829605,
+    90.823013,
+    null,
+    96.167137
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri 7",
+    "5 000",
+    "",
+    "Doğuştan itibaren kullanılabilen özel diyetlerde, özellikle proteinden yoksun diyetler için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E47I",
+    "Yağ asitlerinin mono- ve digliseritleri 7",
+    "5 000",
+    "",
+    "Doğuştan itibaren kullanılabilen özel diyetlerde, özellikle proteinden yoksun diyetler için"
+   ],
+   "min_guven": [
+    null,
+    83.641762,
+    17.545235,
+    79.587067,
+    null,
+    95.50621
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

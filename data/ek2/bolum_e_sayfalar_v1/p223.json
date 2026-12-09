@@ -1,0 +1,296 @@
+{
+ "sayfa": 223,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.085037,
+    89.246399,
+    93.007713,
+    1.620209,
+    96.379539,
+    91.265427
+   ]
+  },
+  {
+   "hucreler": [
+    "12.3",
+    "Sirkeler ve seyrelt",
+    "k asetik asit (hacmen 04-30 oranında sı:",
+    "ile seyreltilmiş)",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.715668,
+    91.807487,
+    22.365379,
+    96.220772,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    50.89077,
+    96.366165,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    86.661766,
+    92.18885,
+    60.856438,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "170",
+    "(3)",
+    "sadece fermente sirke"
+   ],
+   "min_guven": [
+    null,
+    93.018478,
+    92.129669,
+    96.589798,
+    96.488365,
+    96.261276
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcut tüm SO: içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek top",
+    "ım miktar olarak SO>2 ciı",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.988731,
+    96.115646,
+    50.472801,
+    73.263306
+   ]
+  },
+  {
+   "hucreler": [
+    "12.4",
+    "Hardal",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    93.9515,
+    96.054291,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    84.279343,
+    96.292099,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Çuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    43.424515,
+    54.988182,
+    15.151947,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.290375,
+    91.994736,
+    96.83181,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    82.465782,
+    91.571205,
+    84.546097,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.718109,
+    92.761635,
+    94.258965,
+    95.634117,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "50",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    30.847069,
+    57.427277,
+    43.034302,
+    96.386513,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "35",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    26.881668,
+    73.02063,
+    96.244781,
+    88.478546,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "EB 200213 i",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "1 000",
+    "(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    2.51796,
+    89.651993,
+    83.309021,
+    19.746361,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "250",
+    "(3)",
+    "Dijon hardalı hariç"
+   ],
+   "min_guven": [
+    null,
+    92.745674,
+    91.891525,
+    96.898842,
+    89.107132,
+    96.076195
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

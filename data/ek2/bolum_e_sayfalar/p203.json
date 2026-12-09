@@ -1,0 +1,332 @@
+{
+ "sayfa": 203,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/I veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.34037,
+    92.224968,
+    96.185593,
+    11.198807,
+    96.423828,
+    91.437561
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(79): Maksimum miktar; tek başına ve",
+    "a iit uanian 450,",
+    "451 ve E 452 kodlu ka",
+    "cı maddelerinin toplamı için geçerlidir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(79): Maksimum miktar; tek başına ve",
+    "a birlikte kullanılan E 450, |",
+    "451 ve E 452 kodlu ka",
+    "cı maddelerinin toplamı için geçerlidir."
+   ],
+   "dipnot_wl": "451 452",
+   "min_guven": [
+    null,
+    null,
+    65.239517,
+    17.25267,
+    92.995422,
+    93.94799
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(84): E 120 karminik asit, karmin adlı olarak, sadece somon ikamelerin",
+    "manitiin aianan a 3 masimum mita 5,5 m7",
+    "iminyum laklardan gel g'dır. Diğer alüminyur",
+    "1 alüminyum için maksimum miktar 4 mg/kg'dır. Bu hükme istisna laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(84): E 120 karminik asit, karmin adlı olarak, sadece somon ikamelerin",
+    ":nklendiriciden hazırlanan a : maksimum miktar 5,5 mg/",
+    "iminyum laklardan gel g'dır. Diğer alüminyur",
+    "1 alüminyum için maksimum miktar 4 mg/kg'dır. Bu hükme istisna laklar kullanılamaz."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    65.038422,
+    87.721809,
+    86.964691,
+    65.088074
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(85). Sadece balık ezmelerinde, E 120 mg/kg'dır. Diğer alüminyum lak",
+    "amini asit, amin a uanama.",
+    "dendiriciden hazırlana",
+    "alüminyum laklardan gelen alüminyum için maksimum miktar 2"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(85). Sadece balık ezmelerinde, E 120 mg/kg'dır. Diğer alüminyum lak",
+    "<arminik asit, karmin adlı re: Tr kullanılamaz.",
+    "dendiriciden hazırlana",
+    "alüminyum laklardan gelen alüminyum için maksimum miktar 2"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    84.876083,
+    10.348007,
+    92.338333,
+    92.457588
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E lı belirlenir, fakat bu miktar Anattc",
+    "ii natt ntisin i sisin a natta nisit",
+    "<te eklendiğinde; daha için ayrı ayrı belirlenm",
+    "üksek olan bireysel maksimum miktar, toplam miktar olarak — maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E lı belirlenir, fakat bu miktar Anattc",
+    ")blii) (Anatto norbiksin) bir »iksin veya Anatto norbiksit",
+    "<te eklendiğinde; daha için ayrı ayrı belirlenm",
+    "üksek olan bireysel maksimum miktar, toplam miktar olarak — maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    46.569057,
+    73.880959,
+    59.540043,
+    63.39904
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(96): E 300, E 301 ve E 302 tek başını",
+    "a iit uianiaii,",
+    "ıksimum miktar askorl",
+    "k asit cinsinden ifade edilen toplam miktar için geçerlidir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(96): E 300, E 301 ve E 302 tek başını",
+    "#eya birlikte kullanılabilir,r",
+    "ıksimum miktar askorl",
+    "k asit cinsinden ifade edilen toplam miktar için geçerlidir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    24.866028,
+    57.141666,
+    10.949875,
+    93.268509
+   ]
+  },
+  {
+   "hucreler": [
+    "09.3",
+    "ai uura",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "09.3",
+    "Balık yumurtası",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.516533,
+    95.933517,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece işlenmiş balık yumurtası"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "sadece işlenmiş balık yumurtası"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    70.69693,
+    96.457428,
+    null,
+    null,
+    96.165741
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup ll",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guanlum satis",
+    "",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    17.771492,
+    74.776146,
+    71.956993,
+    null,
+    95.805565
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup I",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "(86)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup HI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "300",
+    "(86)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": "(86)",
+   "min_guven": [
+    null,
+    74.572327,
+    89.158737,
+    96.053963,
+    96.575378,
+    96.250496
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    93.250336,
+    91.863617,
+    96.635506,
+    95.389145,
+    86.160759
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "— 200",
+    "(61)",
+    "Mersin balığı yumurtası (Havyar) hariç"
+   ],
+   "dipnot_wl": "(61)",
+   "min_guven": [
+    null,
+    92.138931,
+    42.982162,
+    37.288265,
+    95.069923,
+    96.175682
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

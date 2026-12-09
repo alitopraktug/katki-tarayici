@@ -1,0 +1,320 @@
+{
+ "sayfa": 286,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita ma a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.524574,
+    91.350563,
+    95.751923,
+    51.417328,
+    96.585022,
+    88.610779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.909004,
+    92.005424,
+    96.818466,
+    96.770302,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Poltamşe atlar dbarleve",
+    "1000",
+    "v4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Poltamşe atlar dbarleve",
+    "1 ooo",
+    "v4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.458054,
+    0,
+    17.87056,
+    23.315979,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "slmalseriler esterleri —",
+    "5 000",
+    "©)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "slmalseriler esterleri —",
+    "5 000",
+    "©)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    86.242279,
+    0,
+    84.82357,
+    22.838715,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına veya",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(D): Katkı maddeleri tek başına veya",
+    "rlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.527725,
+    67.161087,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri",
+    "tam iin aii i",
+    "miktarlar serbest asit",
+    "(insinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeleri",
+    "toplamı için geçerlidir ve bı",
+    "miktarlar serbest asit",
+    "(insinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.569016,
+    93.068527,
+    93.266846,
+    13.795029
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "6): Maksimum miktarlar, mevcut tür SO içeriği dikkate alınmaz.",
+    "anaanan a ta",
+    "miktar olarak SO2> c",
+    "ısinden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "6): Maksimum miktarlar, mevcut tür SO içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek topla",
+    "miktar olarak SO2> c",
+    "ısinden verilmiştir; 10 mg/kg veya 10 me/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.479519,
+    96.178032,
+    49.645901,
+    52.452148
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ia ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(4): Maksimum miktar P>05 cinsinde",
+    "ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    24.749359,
+    75.094528,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen m",
+    "ta, ainti tsit imm",
+    "<tedir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen m",
+    "tar. Kalıntı tespit edilemem:",
+    "<tedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.56385,
+    28.395622,
+    89.897934,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(28): Bitter soda'da E 100, E 101, EM verilir.",
+    ", 104, 110, 120, 12",
+    ",E 123, E 124, E 12$",
+    "adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(28): Bitter soda'da E 100, E 101, EM verilir.",
+    "!, E 104, E 110, E 120,E 12",
+    ",E 123, E 124, E 12$",
+    "adlı renklendiricilerin tek başına veya birlikte kullanılmasına izin"
+   ],
+   "min_guven": [
+    null,
+    null,
+    12.863556,
+    73.790321,
+    38.774155,
+    91.487755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı alüminyum laklar kullanılamaz.",
+    "miniiin aianan a",
+    "minyum laklardan gı",
+    "en alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(87): — E 120 karminik asit, karmin adlı alüminyum laklar kullanılamaz.",
+    "»mklendiriciden hazırlanan a",
+    "minyum laklardan gı",
+    "en alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer"
+   ],
+   "min_guven": [
+    null,
+    null,
+    67.128708,
+    52.482101,
+    90.109001,
+    95.351585
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.7.3",
+    "raie arap",
+    "okteylleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.7.3",
+    "Aromatize şarap",
+    "okteylleri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.384186,
+    70.572182,
+    70.572182,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

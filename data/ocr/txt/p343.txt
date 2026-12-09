@@ -1,0 +1,38 @@
+E kodu Adı
+
+E 472b Yağ asitlerinin mono- ve digliseritlerinin laktik asit esterleri
+E 472c Yağ asitlerinin mono- ve digliseritlerinin sitrik asit esterleri
+E472d Yağ asitlerinin mono- ve digliseritlerinin tartarik asit esterleri
+E 472e Yağ asitlerinin mono- ve digliseritlerinin mono- ve diasetil tartarik asit esterleri
+E472f Yağ asitlerinin mono- ve digliseritlerinin tartarik ve asetik asit karışımlarının esterleri
+E 500 Sodyum karbonatlar
+ES01 Potasyum karbonatlar
+
+| E 503 Amonyum karbonatlar
+E 504 Magnezyum karbonatlar
+E 507 Hidroklorik asit
+E 508 Potasyum klorür
+E 509 Kalsiyum klorür
+ES Magnezyum klorür
+E513 Sülfürik asit
+E514 Sodyum sülfatlar
+E515 Potasyum sülfatlar
+E516 Kalsiyum sülfat
+E 524 Sodyum hidroksit
+E 525 Potasyum hidroksit
+E 526 Kalsiyum hidroksit
+E 527 Amonyum hidroksit
+E 528 Magnezyum hidroksit
+E 529 Kalsiyum oksit
+E 530 Magnezyum oksit
+E 570 Yağ asitleri
+E574 Glukonik asit
+E 575 Glukono-delta-lakton
+E 576 Sodyum glukonat
+
+EesTi Potasyum glukonat
+E 578 Kalsiyum glukonat
+E 640 Glisin ve glisinin sodyum tuzu
+E 938 Argon
+E 939 Helyum
+E941 Azot

@@ -1,0 +1,242 @@
+{
+ "sayfa": 74,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.53891,
+    92.028625,
+    95.347099,
+    23.818573,
+    96.479424,
+    92.358208
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifoofatlar — fosfatlar — di., tri- ve ———",
+    "5 000",
+    "(1) (4)",
+    "sadece çırpılmış krema analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolifoofatlar — fosfatlar — di., tri- ve ———",
+    "ç çe",
+    "(1) (4)",
+    "sadece çırpılmış krema analogları"
+   ],
+   "min_guven": [
+    null,
+    90.777695,
+    0,
+    15.84465,
+    33.76709,
+    95.694717
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Belifosfa asit — fosfatlar — di, tri- ve",
+    "30 000",
+    "(1)(4)",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Belifosfa asit — fosfatlar — di, tri- ve",
+    "30 000",
+    "(1)(4)",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    87.490288,
+    0,
+    85.237144,
+    82.534546,
+    91.838554
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "bolifoefatlar — fosfatlar — di-, tri- ve",
+    "50 000",
+    "(1)(4)",
+    "bayaslalları satış makineleri için kullanılan içecek"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "bolifoefatlar — fosfatlar — di-, tri- ve",
+    "50 000",
+    "(1)(4)",
+    "bayaslalları satış makineleri için kullanılan içecek"
+   ],
+   "min_guven": [
+    null,
+    92.542015,
+    0,
+    73.271393,
+    81.641693,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    "sadece süt ve krema analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    "sadece süt ve krema analogları"
+   ],
+   "min_guven": [
+    null,
+    92.292557,
+    92.237267,
+    65.758835,
+    23.587845,
+    95.678429
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "slreslseriler esterleri —",
+    "5 000",
+    "(0)",
+    "sadece krema analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "slreslseriler esterleri —",
+    "5 000",
+    "(0)",
+    "sadece krema analogları"
+   ],
+   "min_guven": [
+    null,
+    92.247231,
+    0,
+    75.12413,
+    57.484432,
+    96.082146
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "e ieriler OZ esterleri —",
+    "20 000",
+    "()",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "e ieriler OZ esterleri —",
+    "20 000",
+    "()",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    93.16703,
+    0,
+    57.149792,
+    25.233521,
+    91.388855
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    "sadece süt ve krema analogları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    "sadece süt ve krema analogları"
+   ],
+   "min_guven": [
+    null,
+    84.204521,
+    91.825806,
+    88.954124,
+    null,
+    94.051514
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "500",
+    "",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "500",
+    "",
+    "sadece içecek beyazlatıcıları"
+   ],
+   "min_guven": [
+    null,
+    91.554375,
+    91.196228,
+    77.316696,
+    null,
+    91.572037
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

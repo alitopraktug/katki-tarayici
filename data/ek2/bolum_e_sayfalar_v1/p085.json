@@ -1,0 +1,188 @@
+{
+ "sayfa": 85,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimam ia) (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.021561,
+    92.038956,
+    95.651237,
+    0,
+    95.499504,
+    90.280182
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(75): Alüminyum laklardan gelen alüminy",
+    "im için maksimum miktar 30 me;",
+    ":g dır.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.514755,
+    56.693199,
+    31.396545,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04",
+    "Meyve ve sebzeler",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.056793,
+    95.83181,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1",
+    "İşlenmemiş meyve ve se",
+    "»zeler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.569687,
+    90.87986,
+    65.924835,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.1",
+    "Bütün haldeki taze mey",
+    "*e ve sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    86.196976,
+    93.303375,
+    0,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E172",
+    "Demir oksitler ve hidroksitler",
+    "6",
+    "",
+    "sadece turunçgiller, kavun, karpuz ve narların işaretlenmeleri amacıyla kontrast geliştirici olarak. Kullanım amacı: — mevzuata göre zorunlu olan bilgilerin tamamının veya bir kısmının verilmesi. — isteğe bağlı bilgilendirme kapsamında üretim metodu, PLU (price look-up) - kod, OR (guick response) - kod, barkod ve/veya ticari adı gibi bilgilerin sağlanması."
+   ],
+   "min_guven": [
+    null,
+    89.970139,
+    92.627213,
+    96.838959,
+    null,
+    88.610847
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200 — 202",
+    "Sorbik asit — potasyum sorbat",
+    "20",
+    "",
+    "sadece soyulmamış taze turunçgil meyvesinin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    89.41301,
+    89.659706,
+    97.002777,
+    null,
+    96.084167
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "10",
+    "6)",
+    "sadece sofralık üzüm, taze liçi (yenilebilir kısmında tespit edilen) ve yabanmersini (Vaccinium corymbosum)"
+   ],
+   "min_guven": [
+    null,
+    91.57489,
+    89.149246,
+    96.950195,
+    84.758965,
+    88.493546
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "100",
+    "(3)",
+    "sadece vakum paketlenmiş tatlı mısır"
+   ],
+   "min_guven": [
+    null,
+    89.068817,
+    90.216843,
+    96.917992,
+    94.91449,
+    95.914993
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 445",
+    "Ağaç reçinesinin gliserol esterleri",
+    "50",
+    "",
+    "sadece turunçgil meyvesinin yüzey uygulamaları"
+   ],
+   "min_guven": [
+    null,
+    93.172302,
+    92.140396,
+    96.477577,
+    null,
+    95.612152
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

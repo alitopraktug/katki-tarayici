@@ -1,0 +1,23 @@
+E - kodu Adı
+E 252 Potasyum nitrat
+E 260 Asetik asit
+E 261 Potasyum asetatlar
+E 262 Sodyum asetatlar
+E 263 Kalsiyum asetat
+E 270 Laktik asit
+E 280 Propiyonik asit
+E 281 Sodyum propiyonat
+E 282 Kalsiyum propiyonat
+E 283 Potasyum propiyonat
+E 284 Borik asit
+E 285 Sodyum tetraborat (boraks)
+E 290 Karbon dioksit
+E 296 Malik asit
+E 297 Fumarik asit
+EFE 300 Askorbik asit
+E 301 Sodyum askorbat
+E 302 Kalsiyum askorbat
+E 304 Askorbik asidin yağ asidi esterleri
+E 306 Tokoferolce zengin ekstrakt
+E 307 Alfa-tokoferol
+E 308 Gama-tokoferol

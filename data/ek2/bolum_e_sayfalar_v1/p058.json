@@ -1,0 +1,332 @@
+{
+ "sayfa": 58,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "4 Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar .",
+    "NR Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    41.559032,
+    92.075409,
+    95.076355,
+    14.846695,
+    7.683022,
+    27.339012
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    "sadece enerjisi azalltılmış veya şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.063843,
+    85.925835,
+    88.7062,
+    null,
+    91.880188
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.022781,
+    91.407501,
+    96.737007,
+    96.322914,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "5",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.506607,
+    89.444756,
+    94.406349,
+    96.371338,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 124",
+    "Ponceau 4R, Koşineal Red A",
+    "5",
+    "(61)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.92659,
+    90.489815,
+    94.753242,
+    96.846741,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bli)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    0,
+    91.660225,
+    96.451683,
+    96.725746,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "4",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    24.437103,
+    90.4813,
+    96.905617,
+    95.863747,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.202644,
+    92.431793,
+    96.05896,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik asit — potasyum sorbat; Benzoik asit — benzoatlar",
+    "300",
+    "(1)(2)",
+    "sadece ısıl işlem görmemiş süt bazlı tatlılar"
+   ],
+   "min_guven": [
+    null,
+    93.170044,
+    91.068222,
+    96.669678,
+    72.765457,
+    95.856979
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 297",
+    "Fumarik asit",
+    "4 000",
+    "",
+    "sadece meyve ile aromalandırılmış tatlılar"
+   ],
+   "min_guven": [
+    null,
+    93.220116,
+    92.485924,
+    73.835007,
+    null,
+    91.076515
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "3 000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.043144,
+    91.394844,
+    85.341972,
+    70.554138,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 355-357",
+    "Adipik asit — adipatlar",
+    "1000",
+    "",
+    "sadece meyve ile aromalandırılmış tatlılar"
+   ],
+   "min_guven": [
+    null,
+    93.213348,
+    91.638153,
+    91.277344,
+    null,
+    91.884491
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 363",
+    "Süksinik asit",
+    "6 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.205139,
+    91.707794,
+    83.209198,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 416",
+    "Karaya gum",
+    "6 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.927887,
+    88.924606,
+    96.216217,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.230293,
+    91.121063,
+    65.479439,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "1.000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.167747,
+    91.937302,
+    55.883175,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.89975,
+    65.280762,
+    83.910469,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "2 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.206345,
+    91.188324,
+    80.764091,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

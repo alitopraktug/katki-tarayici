@@ -1,0 +1,224 @@
+{
+ "sayfa": 293,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (mg/l NAR : Adı Dipnotlar Sınırlamalar/istisnalar veya me/ke)"
+   ],
+   "hucreler_ham": [
+    ": Kategori numarası",
+    "E-kodu",
+    "Maksimum miktar (mg/l NAR : Adı Dipnotlar Sınırlamalar/istisnalar veya me/ke)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    8.338165,
+    91.808456,
+    26.751106
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(10): — Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(10): — Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    38.420341
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    55.501308
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E 951 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    64.20372
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    62.605881
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    65.482475
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    35.564758
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): — E 104, E 110, E 124 ve Grup İİİ'teki renklendiricilerin toplam miktarı, Grup HI için belirtilen maksimum miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(61): — E 104, E 110, E 124 ve Grup İİİ'teki renklendiricilerin toplam miktarı, Grup HI için belirtilen maksimum miktarı geçemez."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    41.619041
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(87): — EB 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(87): — EB 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum laklar kullanılamaz."
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    34.755928
+   ]
+  },
+  {
+   "hucreler": [
+    "15",
+    "Tüketime hazır a",
+    "ştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "15",
+    "Tüketime hazır a",
+    "ştırmalıklar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.26152,
+    87.623077,
+    92.07962
+   ]
+  },
+  {
+   "hucreler": [
+    "15.1",
+    "Patates-,tahıl-,un",
+    "veya nişasta-bazlı atıştırmalıklar"
+   ],
+   "hucreler_ham": [
+    "15.1",
+    "Patates-,tahıl-,un",
+    "veya nişasta-bazlı atıştırmalıklar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    83.589539,
+    23.493202,
+    61.887032
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup |",
+    "Katkı maddeleri | | |"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup |",
+    "Katkı maddeleri | | |"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    77.165726,
+    69.00074
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

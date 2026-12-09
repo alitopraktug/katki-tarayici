@@ -1,0 +1,35 @@
+Tablo 4
+Polisorbatlar
+E - kodu Adı
+E 432 Polioksietilen sorbilan monolaurat (polisorbat 20)
+E 433 Polioksietilen sorbitan monooleat (polisorbat 80)
+E 434 Polioksietilen sorbitan monopalmitat (polisorbat 40)
+E 435 Polioksietilen sorbitan monostearat (polisorbat 60)
+EF 436 Polioksietilen sorbitan tristearat (polisorbat 65)
+Tablo 5
+Sorbitan esterleri
+E - kodu Adı
+E491 Sorbitan monostearat
+E 492 Sorbitan tristearat
+E 493 Sorbitan monolaurat
+E 494 Sorbitan monooleat
+E 495 Sorbitan monopalmitat
+Tablo 6
+Fosforik asit —fosfatlar—di-, tri- ve polifosfatlar
+E - kodu Adı
+E 338 Fosforik asit
+E 339 Sodyum fosfatlar
+E 340 Potasyum fosfatlar
+E341 Kalsiyum fosfatlar
+E 343 Magnezyum fosfatlar
+E 450 Difosfatlar
+E 451 Trifosfatlar
+E 452 Polifosfatlar
+Tablo 7
+Aljinik asit—aljinatlar
+E - kodu Adı
+E 400 Aljinik asit
+E401 Sodyum aljinat
+E 402 Potasyum aljinat
+E 403 Amonyum aljinat
+E 404 Kalsiyum aljinat

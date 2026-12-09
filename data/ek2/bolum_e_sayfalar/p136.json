@@ -1,0 +1,521 @@
+{
+ "sayfa": 136,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maasa a ne/ka) (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.129318,
+    92.173492,
+    94.249214,
+    0,
+    96.109604,
+    90.557777
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Ballar — fosfatlar — di-, tri- ve",
+    "uantum satis",
+    "(1) (4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Ballar — fosfatlar — di-, tri- ve",
+    "guantum satis",
+    "(1) (4)",
+    ""
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.26519,
+    0,
+    85.388641,
+    50.125774,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(46)",
+    ""
+   ],
+   "dipnot_wl": "(46)",
+   "min_guven": [
+    null,
+    93.244446,
+    96.480194,
+    96.795372,
+    92.986923,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.675278,
+    79.664658,
+    86.548027,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E416",
+    "Karaya gum",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gum",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.149963,
+    96.076775,
+    85.010727,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "()",
+   "min_guven": [
+    null,
+    91.817741,
+    92.819427,
+    82.438576,
+    20.486801,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 473-474",
+    "Sağ asitlerinin sukroz esterleri —",
+    "10 000",
+    "0)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 473-474",
+    "Sağ asitlerinin sukroz esterleri —",
+    "10 000",
+    "0)",
+    ""
+   ],
+   "dipnot_wl": "()",
+   "min_guven": [
+    null,
+    92.516548,
+    25.568764,
+    94.925781,
+    39.960575,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E475",
+    "Yağ asitlerinin poligliserol esterleri",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.366806,
+    91.982742,
+    72.654671,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E477",
+    "Yağ asitlerinin propan-1,2-diol esterler:",
+    "5 000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 477",
+    "Yağ asitlerinin propan-1,2-diol esterler:",
+    "5 000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.726387,
+    85.453651,
+    94.969833,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 481-482",
+    "Stearol-2-laktilatlar",
+    "2 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "(1)",
+   "min_guven": [
+    null,
+    91.816986,
+    91.737915,
+    63.042519,
+    48.053688,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 491-495",
+    "Sorbitan esterleri",
+    "5 000",
+    "(1)",
+    ""
+   ],
+   "dipnot_wl": "1)",
+   "min_guven": [
+    null,
+    92.520645,
+    92.181778,
+    92.063095,
+    85.379433,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E55I",
+    "Silikon dioksit",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E5S5I",
+    "Silikon dioksit",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    6.50441,
+    96.125877,
+    89.784462,
+    null,
+    95.969994
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 552",
+    "Kalsiyum silikat",
+    "uantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 552",
+    "Kalsiyum silikat",
+    "guantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.013489,
+    96.116219,
+    90.925888,
+    null,
+    95.869766
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553a",
+    "Magnezyum silikat",
+    "auantum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 553a",
+    "Magnezyum silikat",
+    "guanlum satis",
+    "",
+    "sadece yüzey uygulamaları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    85.229401,
+    95.766304,
+    75.938004,
+    null,
+    96.029091
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.2687,
+    95.915047,
+    87.058868,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 650",
+    "Çinko asetat",
+    "1000",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 650",
+    "Çinko asetat",
+    "1000",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.471725,
+    59.351154,
+    85.005615,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan *",
+    "100",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 900",
+    "Dimetil polisiloksan *",
+    "100",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.004845,
+    80.321167,
+    96.503143,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.498367,
+    95.949448,
+    82.378479,
+    null,
+    96.097488
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.521881,
+    91.478477,
+    89.593452,
+    null,
+    96.101173
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

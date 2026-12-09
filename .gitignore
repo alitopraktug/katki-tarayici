@@ -1,0 +1,12 @@
+node_modules/
+tessdata/
+data/ocr/png/
+.dev.vars
+.env
+.env.*
+.wrangler/
+.expo/
+*.log
+dist/
+web-build/
+.yedek/

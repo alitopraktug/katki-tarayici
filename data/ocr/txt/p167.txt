@@ -1,0 +1,9 @@
+Kategori numarası Sınırlamalar/istisnalar
+(76): E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklarından gelen alüminyum için maksimum miktar 5mg/kg'dır. Diğer
+alüminyum laklar kullanılamaz.
+E (81):  Fosfatların toplam miktarı, E 338-452 için belirlenen maksimum miktarı geçemez.
+08 Et
+08.1 Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği kapsamında tanımlanan çiğ et (hazırlanmış et karışımları hariç)
+08.2 Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği kapsamında tanımlanan hazırlanmış et karışımları
+se iss Oh P | sadece merguez tipi ürünler, salsicha fresca, butifarra fresca,
+Tonganiza fresca ve chorizo fresco

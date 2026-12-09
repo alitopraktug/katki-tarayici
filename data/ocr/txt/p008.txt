@@ -1,0 +1,29 @@
+E 110 Sunset Yellow FCF / Orange Yellow S
+
+E 120 Karminik asit, Karmin
+
+E 122 Azorubin, Karmosin
+
+E 123 Amarant
+
+E 124 Ponzo AR, Koşineal Red A
+
+E 127 Eritrosin
+
+E 129 Allura Red AC
+
+E 131 Patent Blue V
+
+E 132 İndigotin, İndigo karmin
+
+E 133 Brilliant Blue FCF |
+E141 Klorofillerin ve klorofilinlerin bakır kompleksleri
+E 142 Green S
+
+E151 Brilliant Black PN
+
+E 155 Brown HT
+
+E 163 Antosiyaninler
+
+E 180 Litolrubin BK

@@ -1,0 +1,33 @@
+E kodu Adı
+E 352 Kalsiyum malatlar
+E 354 Kalsiyum tartarat
+E 380 Triamonyum sitrat
+E 400 Aljinik asit
+E401 Sodyum aljinat
+E 402 Potasyum aljinat EE e
+E 403 Amonyum aljinat
+E 404 Kalsiyum aljinat
+E 406 Agar
+E 407 Karragenan
+E 407a İşlenmiş eucheuma deniz yosunu
+E410 Locust bean gum / Keçiboynuzu gamı
+E412 Guar gam
+E413 Tragacanth / Kitre gamı
+E414 Akasya gamı (Gam arabik)
+E 415 Ksantan gam
+E417 Tara gam
+E418 Jellan gam
+E 422 Gliserol
+E 440 Pektinler
+E 460 Selüloz
+E 461 Metil selüloz
+E 462 Etil selüloz
+E 463 Hidroksipropil selüloz
+E 464 Hidroksipropil metil selüloz
+E 465 Etil metil selüloz
+E 466 Sodyum karboksi metil selüloz, Selüloz gam
+E 469 Enzimatik hidrolize karboksi metil selüloz, Enzimatik hidrolize selüloz gam
+E 470a Yağ asitlerinin sodyum, potasyum ve kalsiyum tuzları
+E470b | Yağasitlerinin magnezyum tuzları —
+EÂ47İ Yağ asitlerinin mono- ve digliseritleri
+E 472a Yağ asitlerinin mono- ve digliseritlerinin asetik asit esterleri

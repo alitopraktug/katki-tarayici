@@ -1,0 +1,398 @@
+{
+ "sayfa": 70,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Mars aaa aka) (mg/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.081345,
+    92.181252,
+    96.327644,
+    1.73761,
+    95.950287,
+    91.029518
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(33) (66)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 120",
+    "Karminik asit, Karmin",
+    "100",
+    "(33) (66)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "min_guven": [
+    null,
+    93.246269,
+    91.596283,
+    96.543571,
+    96.324585,
+    90.600754
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 122",
+    "Azorubin, Karmosin",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "min_guven": [
+    null,
+    93.034286,
+    92.449379,
+    96.393921,
+    96.590904,
+    91.442444
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160e",
+    "Beta-apo-8'-karotenal (C 30)",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "min_guven": [
+    null,
+    90.592026,
+    89.660667,
+    96.510963,
+    96.830643,
+    92.024216
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 161b",
+    "Lutein",
+    "100",
+    "(33)",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "min_guven": [
+    null,
+    90.979507,
+    90.380867,
+    96.258659,
+    96.66613,
+    91.667801
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "5",
+    "",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "5",
+    "",
+    "sadece aromalandırılmış işlenmiş peynir"
+   ],
+   "min_guven": [
+    null,
+    89.372223,
+    90.217209,
+    93.768356,
+    null,
+    90.671089
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160a",
+    "Karotenler",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.240234,
+    92.091766,
+    73.313812,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160c",
+    "Paprika ekstraktı, kapsantin, kapsorubin",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.067238,
+    91.183121,
+    86.909286,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "15",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    21.586884,
+    91.950806,
+    96.512939,
+    96.123688,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "8",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160bdii)",
+    "Anatto norbiksin",
+    "8",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    33.294708,
+    92.214661,
+    95.895325,
+    94.072983,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2000",
+    "D(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "2000",
+    "D(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.359116,
+    89.019386,
+    78.232025,
+    59.931641,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "(29)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 234",
+    "Nisin",
+    "12,5",
+    "(29)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.156616,
+    90.936958,
+    96.11747,
+    96.668327,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Kolifonfa bini — foflklar — db, Veb ve",
+    "20 000",
+    "(04)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Kolifonfa bini — foflklar — db, Veb ve",
+    "20 000",
+    "(04)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.180771,
+    0,
+    86.698402,
+    36.294647,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 427",
+    "Cassia gum / Sinameki gam",
+    "2 500",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.326889,
+    92.107094,
+    69.771988,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(1)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "10 000",
+    "(1)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.122276,
+    92.755424,
+    95.585693,
+    0.957306,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

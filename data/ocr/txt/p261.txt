@@ -1,0 +1,26 @@
+: Maksimum miktar (mg/l : TA
+Kategori numarası E-kodu Adı veya me/ke) Dipnotlar Sınırlamalar/istisnalar
+E 473-474 Yağ asitlerinin sukroz esterleri — 10 000 (1) sadece sıcak içeceklerin hazırlanmasında kullanılanı tozlar
+sukrogliseritler
+E 481-482 | Sodyum ve Kalsiyum stearol-2-laktilatlar| 2 000 sadece sıcak içeceklerin hazırlanmasında kullanılan tozlar
+520 Dinci poliloksan |
+|
+E 950 Asesülfam K 6D | sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+|
+|
+E 951 | Aspartam sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+E 952 | Siklamik asit ve sodyum ve kalsiyum (51) sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+|
+E 954 Sakkarin ve sodyum, potasyum ve (52) sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+kalsiyum tuzları
+E 954 Sakkarin ve sadyum, potasyum ve (52) sadece enerjisi azaltılmış veya şeker ilavesiz “gaseosa'
+kalsiyum tuzları
+E 955 | Sukraloz aa sadece enerjisi azaltılmış veya şeker ilavesiz ürünler
+| sadece enerjisi azal i iz ürü
+h idi rjisi azaltılmış veya şeker ilavesiz ürünler,
+BE 959 Neohesperidin DC 30 süt ve süt türevi bazlı aromalandırılmış içecekler hariç
+E 959 Neohesperidin DC 50 sadece enerjisi azaltılmış veya şeker ilavesiz süt ve süt türevi
+bazlı aromalandırılmış içecekler
+E957 Taumatin 0,5 sadece su bazlı aromalandırılmış alkolsüz içecekler, sadece aroma
+artırıcı olarak
+E 960a — 960d Steviol glikozitler | (1) (60) sadece enerjisi azaltılmış veya şeker ilavesiz ürünler

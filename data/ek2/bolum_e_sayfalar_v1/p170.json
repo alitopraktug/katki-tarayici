@@ -1,0 +1,206 @@
+{
+ "sayfa": 170,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "K . ategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mpe/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    48.741257,
+    90.275223,
+    95.789993,
+    37.998844,
+    96.2621,
+    89.645065
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 262",
+    "Sodyum asetatlar",
+    "guantum satis",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    93.209259,
+    92.520309,
+    89.346138,
+    null,
+    92.399391
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 263",
+    "Kalsiyum asetat",
+    "guantum satis",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    92.567055,
+    96.417809,
+    90.048309,
+    null,
+    92.744217
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 270",
+    "Laktik asit",
+    "guantum satis",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    93.182167,
+    96.87619,
+    88.657913,
+    null,
+    90.822014
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "fi ti. guanTum satis",
+    "",
+    "sadece gehaki; sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    91.940788,
+    95.976364,
+    28.254723,
+    null,
+    79.917297
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E301",
+    "Sodyum askorbat y",
+    "UANTUM SALİS g",
+    "",
+    "sadece gehakt; sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    91.411385,
+    65.810074,
+    8.222153,
+    null,
+    48.363884
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "fi ti Gguantüne satis",
+    "",
+    "sadece gehaki; sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    69.823364,
+    92.88546,
+    0,
+    null,
+    89.455399
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 325",
+    "Sodyum laktat",
+    "guantum satis",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    92.736946,
+    95.970818,
+    81.185631,
+    null,
+    56.475719
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 326",
+    "Potasyum laktat",
+    "guantum Satis",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    90.897629,
+    95.849983,
+    73.177658,
+    null,
+    84.937584
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 327",
+    ": Kalsiyum laktat",
+    "guantum satiş",
+    "",
+    "sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    93.187485,
+    18.256973,
+    83.581726,
+    null,
+    91.860153
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "guantum satis",
+    "",
+    "sadece gehaki; sadece taze kıymadan elde edilen hazır ambalajlı hazırlanmış et karışımları ve katkı maddeleri veya tuz dışında diğer bileşenlerin de eklendiği hazırlanmış et karışımları"
+   ],
+   "min_guven": [
+    null,
+    91.654045,
+    96.062912,
+    83.644913,
+    null,
+    91.702896
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

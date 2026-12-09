@@ -1,0 +1,152 @@
+{
+ "sayfa": 173,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimüm mukar (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.876175,
+    92.523422,
+    95.986465,
+    0,
+    96.336876,
+    91.395844
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E413",
+    ", Tragacanth / Kitre gamı",
+    "| guanlum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    33.30764,
+    0,
+    26.340378,
+    null,
+    90.305321
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 415",
+    "Ksantan gam",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    24.36718,
+    92.030815,
+    53.175568,
+    null,
+    90.138412
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 500",
+    "Sodyum karbonatlar yu",
+    "uantum satis 4",
+    "",
+    "sadece hazırlanmış kanatlı eti karışımları, mici, bifteki, soutzoukaki, kebap, sefialia, cevapdidi ve pljeskavice"
+   ],
+   "min_guven": [
+    null,
+    89.22007,
+    54.980854,
+    56.727707,
+    null,
+    8.434982
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    "sadece sosislerin yüzey uygulamalarında"
+   ],
+   "min_guven": [
+    null,
+    91.263412,
+    96.834854,
+    76.361526,
+    null,
+    91.169556
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1414",
+    "Asetillendirilmiş dinişasta fosfat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) gyros, souvlaki, bifteki, soutzoukaki, kebap ve seftalia"
+   ],
+   "min_guven": [
+    null,
+    81.598839,
+    91.72644,
+    88.976013,
+    null,
+    65.719086
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1442",
+    "Hidroksi propil dinişasta fosfat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) &gyros, souvlaki, bifteki, soutzoukaki, kebap ve seftalia"
+   ],
+   "min_guven": [
+    null,
+    90.83345,
+    91.644821,
+    88.376404,
+    null,
+    31.815559
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(0): Katkı maddeleri tek başına ve",
+    "a birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    95.910591,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

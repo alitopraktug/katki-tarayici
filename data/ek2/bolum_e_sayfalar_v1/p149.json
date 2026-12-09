@@ -1,0 +1,296 @@
+{
+ "sayfa": 149,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.44783,
+    90.416336,
+    95.824348,
+    40.463379,
+    96.011902,
+    91.592369
+   ]
+  },
+  {
+   "hucreler": [
+    "06",
+    "Tahıllar ve tahıl üri",
+    "leri",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    96.867722,
+    92.183929,
+    30.708611,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.1",
+    "Bütün veya kırık tal",
+    "Il veya tahıl gevreği",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.2967,
+    95.877426,
+    42.677673,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "30",
+    "(3)",
+    "sadece sago (hint irmiği/bazı hurma ağaçlarının özünden çıkarılan ve pirinç gibi kullanılan nişastalı bir madde) ve öğütülmüş arpa/frenk arpası"
+   ],
+   "min_guven": [
+    null,
+    93.137985,
+    91.89254,
+    96.914711,
+    94.915733,
+    90.36216
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 553b",
+    "Talk",
+    "guantum satis",
+    "",
+    "sadece pirinç"
+   ],
+   "min_guven": [
+    null,
+    92.882179,
+    96.534286,
+    57.99958,
+    null,
+    96.135437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tür. SO: içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek topla",
+    "n miktar olarak SO> ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    62.42318,
+    61.682213,
+    85.595459,
+    92.03286
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2",
+    "Unlar ve diğer öğüti",
+    "müş ürünler ve nişastalar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    95.245773,
+    92.165413,
+    92.600082,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "06.2.1",
+    "Unlar",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.711586,
+    96.246521,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "2500",
+    "(1)(4)",
+    ". buğday unu hariç"
+   ],
+   "min_guven": [
+    null,
+    93.023895,
+    90.383163,
+    56.435844,
+    77.684723,
+    37.665871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "be nolifoefatlar fosfatlar — di-, tri-",
+    "20 000",
+    "(1)(4)",
+    "sadece kendiliğinden kabaran un"
+   ],
+   "min_guven": [
+    null,
+    92.674782,
+    10.262604,
+    86.131012,
+    65.07637,
+    96.564438
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 450 (ix)",
+    "Magnezyum dihidrojen difosfat",
+    "15 000",
+    "(4) (81)",
+    "sadece kendiliğinden kabaran un"
+   ],
+   "min_guven": [
+    null,
+    91.115768,
+    90.52829,
+    95.518059,
+    44.254932,
+    96.227997
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askarbik asit",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.657997,
+    81.605682,
+    72.566025,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 920",
+    "L-sistein",
+    "guantum satis",
+    "",
+    "buğday unu hariç"
+   ],
+   "min_guven": [
+    null,
+    92.652954,
+    86.652458,
+    90.236115,
+    null,
+    96.333382
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    41.725945,
+    59.60939,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>035 cinsinde",
+    "|; ifade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    20.603897,
+    57.315956,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(81): Fosfatların toplam miktarı, E 334",
+    "452 için belirlenen maksim",
+    "m miktarı geçemez.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.892643,
+    0,
+    96.297554,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

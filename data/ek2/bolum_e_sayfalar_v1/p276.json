@@ -1,0 +1,224 @@
+{
+ "sayfa": 276,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/I veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.893089,
+    91.585571,
+    94.452034,
+    0,
+    96.816658,
+    90.765816
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.872551,
+    92.020523,
+    96.714447,
+    96.817581,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "260",
+    "(3)",
+    "sadece made wine"
+   ],
+   "min_guven": [
+    null,
+    92.751328,
+    91.854279,
+    96.821098,
+    95.393135,
+    96.514488
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "AA Dimetil dikarbonat",
+    "250",
+    "(24)",
+    "sadece meyve şarapları ve alkolü azaltılmış şarap ve WİNO Owocowe markowe, wino öowocowe wzmocnione, wino oWwocowe aromatyzowane, wino z soku winogronowego ve aromatyzowane wino z soku winogronowego"
+   ],
+   "min_guven": [
+    null,
+    92.231049,
+    42.094048,
+    89.039238,
+    92.846481,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-,tri-ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.102058,
+    89.169014,
+    80.124458,
+    86.306702,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 353",
+    "Metatartarik asit",
+    "1 00",
+    "",
+    "sadece made wine ve wino z soku winogronowego ve aromatyzowane wino z soku winogronowego"
+   ],
+   "min_guven": [
+    null,
+    92.479866,
+    91.994019,
+    57.768791,
+    null,
+    87.3881
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 432-436",
+    "Polisorbatlar",
+    "10",
+    "(0)",
+    "sadece gazlı içkiler"
+   ],
+   "min_guven": [
+    null,
+    93.22084,
+    92.080452,
+    96.627266,
+    72.72084,
+    96.25502
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "B 473-474",
+    "Yağ asitlerinin sukroz esterleri — sukrogliseritler",
+    "5 000",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    36.397114,
+    91.997375,
+    90.591736,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "bi uantum Satis",
+    "",
+    "sadece wino z soku winogronowego ve aromaltyzowane wino z soku winogronowego"
+   ],
+   "min_guven": [
+    null,
+    92.824974,
+    92.242073,
+    45.788948,
+    null,
+    22.383377
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    0,
+    56.997597,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve b",
+    "miktarlar serbest asit",
+    "cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    70.992012,
+    90.501465,
+    88.964378,
+    95.258804
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tü SO: içeriği dikkate alınmaz.",
+    "n kaynaklardan gelecek toplı",
+    "m miktar olarak SO2> «",
+    "nsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    78.428406,
+    41.625248,
+    34.468597,
+    76.324402
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

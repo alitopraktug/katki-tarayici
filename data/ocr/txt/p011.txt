@@ -1,0 +1,41 @@
+E - kodu Adı
+
+E 173 Alüminyum
+
+E 174 Gümüş
+
+E 175 Altın
+
+E 180 Litolrubin BK
+
+O) Karamel ifadesi renklendirici amaçli üretilen, açık veya koyu kahverengi ürünlere
+ilişkindir. Gıdaları (örneğin; şekerlemeler, pastacılık, alkollü içecekler)
+aromalandırmak için kullanılan ve şekerin ısıtılması ile elde edilen, şekerli aromatik
+ürünlere karşılık gelmemektedir.
+
+(*) Kantaksantin, Bölüm D ve E”de listelenen gıda kategorileri için izin verilmemektedir.
+Bu maddenin BI listesinde bulunmasının nedeni tıbbi ürünlerde kullanılıyor olmasıdır.
+
+2. Tatlandırıcılar
+
+E - kodu Adı
+
+E 420 Sorbitoller
+
+E421 Mannitol
+
+E 950 Asesülfam K
+
+E 951 Aspartam
+
+E 952 Siklamatlar
+
+E 953 İzomalt
+
+E 954 Sakkarinler
+
+E 955 Sukraloz
+
+E 957 Taumatin
+
+E 959 Neohesperidin DC

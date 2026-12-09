@@ -1,0 +1,346 @@
+{
+ "sayfa": 222,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksim miktar (mg/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.13858,
+    92.064224,
+    93.567703,
+    2.449127,
+    95.964935,
+    85.967133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.089699,
+    96.000298,
+    96.615486,
+    94.7033,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "30 000",
+    "(1)",
+    "sadece çeşniler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 551-553",
+    "Silikon dioksit — silikatlar",
+    "30 000",
+    "(1)",
+    "sadece çeşniler"
+   ],
+   "min_guven": [
+    null,
+    90.493927,
+    92.297363,
+    72.768898,
+    86.489624,
+    92.818924
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 620-625",
+    "Glutamik asit — glutamatlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 620-625",
+    "Glutamik asit — glutamatlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.479858,
+    89.087234,
+    88.86203,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 626-635",
+    "Ribonükleotitler",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 626-635",
+    "Ribonükleotitler",
+    "guanftum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.036163,
+    90.950378,
+    41.51083,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya b",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD: — Katkı maddeleri tek başına veya b",
+    "likte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    27.021904,
+    95.381332,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "ami iin ii",
+    "1 miktarlar serbest asit«",
+    "1sinden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "oplamı için geçerlidir ve",
+    "1 miktarlar serbest asit«",
+    "1sinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    47.76495,
+    92.422707,
+    70.121124,
+    17.233871
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Ğ): Maksimum miktarlar, mevcut tür SO: içeriği dikkate alınmaz.",
+    "anaaan ta",
+    "m miktar olarak SO2 cir",
+    "inden verilmiştir; 10 me/kg veya 10 mg/L”'den fazla olmayan bir"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "Ğ): Maksimum miktarlar, mevcut tür SO: içeriği dikkate alınmaz.",
+    "<aynaklardan gelecek top",
+    "m miktar olarak SO2 cir",
+    "inden verilmiştir; 10 me/kg veya 10 mg/L”'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    52.272789,
+    65.712791,
+    52.808361,
+    45.606895
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(13): Maksimum limit yağ cinsinden ifi",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(13): Maksimum limit yağ cinsinden ifi",
+    "e edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    34.063675,
+    81.611282,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(41): Yağ cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(41): Yağ cinsinden ifade edilir.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    95.724976,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit",
+    "nsinn",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(46): Toplam karnosol ve karnosik asit",
+    "nsinden",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    90.722298,
+    90.214348,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(62): E 104 ve Grup İİ'teki renklendiri",
+    "in tam mitai, u",
+    "HI'te belirtilen maksim",
+    "m miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(62): E 104 ve Grup İİ'teki renklendiri",
+    "lerin toplam miktarı, Gru",
+    "HI'te belirtilen maksim",
+    "m miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    22.44548,
+    81.730309,
+    31.305984,
+    95.635094
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(70): Tüm alüminyum laklardan gelen a",
+    "iminum iin masimum",
+    "siktar 120 mg/kg'dır.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(70): Tüm alüminyum laklardan gelen a",
+    "iminyum için maksimum",
+    "siktar 120 mg/kg'dır.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    92.24205,
+    90.783775,
+    0,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

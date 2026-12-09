@@ -1,0 +1,191 @@
+{
+ "sayfa": 138,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.892136,
+    90.299622,
+    94.891502,
+    0,
+    96.124107,
+    89.982025
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 951",
+    "Aspartam",
+    "$ 500",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    80.745293,
+    96.137566,
+    20.711601,
+    null,
+    96.227974
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "kaim bime um, potasyum ve",
+    "1200",
+    "(52)",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.156151,
+    27.526978,
+    95.142006,
+    96.752502,
+    96.415596
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "3 000",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    0,
+    90.197212,
+    92.872841,
+    null,
+    96.480988
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 957",
+    "Taumatin",
+    "50",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.20063,
+    92.336105,
+    96.927292,
+    null,
+    96.154991
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "400",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.280533,
+    89.855675,
+    96.703995,
+    null,
+    96.113403
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a — 960d",
+    "Steviol glikozitler",
+    "3 300",
+    "(D) (60)",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    87.812752,
+    91.964981,
+    87.441422,
+    76.567017,
+    96.280037
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "250",
+    "",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    92.991928,
+    90.370895,
+    96.28479,
+    null,
+    96.183228
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam — Asesülfam tuzu",
+    "2000",
+    "(1D)a (49) (50)",
+    "sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.188484,
+    91.198418,
+    70.508202,
+    60.776741,
+    96.261703
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 964 E 969 E 1518",
+    "Poliglisitol şurup Advantam Gliseril triasetat (triasetin)",
+    "200 000 400 guantum satis",
+    "",
+    "sadece şeker ilavesiz ürünler sadece şeker ilavesiz ürünler"
+   ],
+   "min_guven": [
+    null,
+    15.745934,
+    90.681091,
+    74.736328,
+    null,
+    96.07132
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "(0): Katkı maddeleri tek başına veya | rlikte kullanılabilir.",
+  "(2): — Maksimum miktar, bu maddeleri: toplamı için geçerlidir ve yu miktarlar serbest as cinsinden ifade edilir."
+ ]
+}

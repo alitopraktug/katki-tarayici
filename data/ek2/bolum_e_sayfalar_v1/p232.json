@@ -1,0 +1,278 @@
+{
+ "sayfa": 232,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Ma ra lke) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.220428,
+    91.80175,
+    95.035995,
+    0,
+    96.44101,
+    91.277229
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-213",
+    "Sorbik gsit — potasyum sorbat; Benzoik",
+    "1500",
+    "(102)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.844299,
+    72.563698,
+    74.582092,
+    13.397835,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    93.082077,
+    90.767784,
+    96.878929,
+    null,
+    89.22934
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI",
+    "Aspartam",
+    "350",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    60.840603,
+    96.46801,
+    96.636864,
+    null,
+    88.699402
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "Kalım Yagar potasyum ve",
+    "160",
+    "(52)",
+    "sadece Feinkosisalat"
+   ],
+   "min_guven": [
+    null,
+    79.811111,
+    8.993111,
+    96.947197,
+    90.336037,
+    22.313759
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "140",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    92.561867,
+    91.157845,
+    96.595406,
+    null,
+    91.98761
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    93.224442,
+    91.638969,
+    96.819138,
+    null,
+    84.672409
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "12",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    93.03688,
+    90.563828,
+    96.854141,
+    null,
+    88.663452
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "350",
+    "(11)b (49) (50)",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    92.87233,
+    92.419342,
+    96.593445,
+    71.23172,
+    84.372055
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "4",
+    "",
+    "sadece Feinkostsalat"
+   ],
+   "min_guven": [
+    null,
+    92.156502,
+    91.79184,
+    95.329086,
+    null,
+    86.83744
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(O): Katkı maddeleri tek başına veya",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    39.535034,
+    96.604881,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddeler",
+    "n toplamı için geçerlidir w",
+    "bu miktarlar serbest asit",
+    "sinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    91.321655,
+    86.941864,
+    93.300072,
+    43.739708
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): Limitler (a) Asesülfam K eşdeği",
+    "“i veya (b) Aspartam eşdeğ",
+    "'©ri olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    55.604706,
+    71.571365,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): Aspartam- Asesülfam tuzu için ! kullanım miktarlarına göre belir",
+    "raksimum kullanım miktar enir.",
+    "bunun ana bileşenleri o ,",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "min_guven": [
+    null,
+    null,
+    53.791103,
+    0,
+    90.320572,
+    90.803864
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E951 hem de E 950'nin m",
+    "ktarları, Aspartam- Asesül",
+    "am tuzunun tek başına v",
+    "ya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz,"
+   ],
+   "min_guven": [
+    null,
+    null,
+    44.577045,
+    91.586723,
+    92.920212,
+    90.938049
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

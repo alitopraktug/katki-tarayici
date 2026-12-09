@@ -1,0 +1,24 @@
+E - kodu Adı
+E 212 Potasyum benzoat (')
+E213 Kalsiyum benzoat (')
+E 214 Etil-p-hidroksibenzoat
+E 215 Sodyum etil p-hidroksibenzoat
+E 218 Metil p-hidroksibenzoat
+E 219 Sodyum metil p-hidroksibenzoat
+E 220 Kükürt dioksit
+E 221 Sodyum sülfit
+E 222 Sodyum hidrojen sülfit
+E 223 Sodyum metabisülfit
+E 224 Potasyum metabisülfit
+E 226 Kalsiyum sülfit
+E 227 Kalsiyum hidrojen sülfit
+E 228 Potasyum hidrojen sülfit
+E 234 Nisin
+E 235 Natamisin
+E 239 Hekzamnetilen tetramin
+E 242 Dimetil dikarbonat
+E 243 Etil laurol arjinat
+E 246 Glikolipitler
+E 249 Potasyum nitrit
+E 250 Sodyum nitrit
+E251 Sodyum nitrat

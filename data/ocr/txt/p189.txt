@@ -1,0 +1,24 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+sadece rohschinken, trockengepökelt ve benzeri ürünler: Et
+l . parçalarının şekline ve ağırlığına bağlı olarak kürleme süresi
+E 251-252 Nitratlar 250 (39) (59) yaklaşık 10-14 gün olup, ardından stabilizasyon/olgunlaştırma
+yapılır.
+(39): Maksimum kalıntı miktarı, üretim prosesinin sonundaki kalıntı seviyesi, NANO> veya NaNOz cinsinden ifade edilir.
+(40): Nitrit ilave edilmeden
+(59): Düşük asitli ortamlarda, nitritin doğal olarak nitrata dönüşmesi nedeniyle bazı ısıl işlem uygulanmış et ürünlerinde nitrat bulunabilir
+08.3.4.3 Diğer geleneksel kürlenmiş ürünler (Daldırma ve kuru kürleme işlemlerinin birlikte uygulandığı veya nitrit ve/veya nitratın bileşik bir ürün içerisinde yer aldığı veya
+e kürleme çözeltisinin pişirme öncesinde ürünün içine enjekte edildiği ürünler)
+sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler:
+Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme
+E 249-250 Nitritler (39) çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına
+bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından
+stabilizasyon/olgunlaştırma yapılır.
+sadece rohschinken, trocken-/nasgepökelt ve benzeri ürünler:
+Kuru kürleme ve daldırma ile kürleme birlikte uygulanır (kürleme
+E 251-252 Nitratlar 250 (39) (59) çözeltisi enjekte edilmeksizin). Et parçalarının şekline ve ağırlığına
+bağlı olarak kürleme süresi yaklaşık 14-35 gün olup, ardından
+stabilizasyon/olgunlaştırma yapılır.
+sadece jellied veal ve brisket: Kürleme çözeltisinin enjeksiyonunun
+E 249-250 Nitritler BİLİ (39) ardından, en az 2 gün sonra, 3 saate kadar kaynayan suda pişirme
+yapılır.

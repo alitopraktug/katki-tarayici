@@ -1,0 +1,386 @@
+{
+ "sayfa": 270,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras:",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras:",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    75.209877,
+    91.976257,
+    96.416809,
+    66.381439,
+    96.24617,
+    91.123779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içini kullanım miktarlarına göre belir!",
+    "isimum uianm mita, ni.",
+    "nun ana bileşenleri -",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu içini kullanım miktarlarına göre belir!",
+    "ıksimum kullanım miktarı, nir.",
+    "nun ana bileşenleri -",
+    "an Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    0,
+    27.020195,
+    0,
+    88.637154
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E9Sİ hem de E 950'nin m olamaz.",
+    "taai, satam ssis",
+    "1 tuzunun tek başına",
+    "eya E 951 ve E 950 ile birlikte kullanım miktarından fazla"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(50): — Hem E9Sİ hem de E 950'nin m olamaz.",
+    "<tarları, Aspartam- Asesülfe",
+    "1 tuzunun tek başına",
+    "eya E 951 ve E 950 ile birlikte kullanım miktarından fazla"
+   ],
+   "dipnot_wl": "1",
+   "min_guven": [
+    null,
+    null,
+    37.940651,
+    85.534515,
+    28.96946,
+    90.632507
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları.",
+    "ist imi insinn ia",
+    "ilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları.",
+    ":rbest imid cinsinden ifade €",
+    "ilir.",
+    ""
+   ],
+   "dipnot_wl": ",",
+   "min_guven": [
+    null,
+    null,
+    45.097485,
+    29.112274,
+    88.255402,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade |",
+    "ii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade |",
+    "lilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    28.201759,
+    89.173676,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.2",
+    "r Gida de,",
+    "| — Şarap Tebliği'nde tanımlanan şarap",
+    "i un s",
+    "ırap benzeri ürünle",
+    ""
+   ],
+   "hucreler_ham": [
+    "14.2.2",
+    "Türk Gıda Kodek",
+    "| — Şarap Tebliği'nde tanımlanan şarap",
+    "e diğer ürünler / Alkolsüz",
+    "ırap benzeri ürünle",
+    ""
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    90.790649,
+    90.826637,
+    90.489067,
+    89.158829,
+    0,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    "sadece alkolsüz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    "sadece alkolsüz ürünler"
+   ],
+   "dipnot_wl": "(1)(2)",
+   "min_guven": [
+    null,
+    90.119476,
+    91.670494,
+    96.719467,
+    79.680878,
+    94.13163
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece alkolsüz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "200",
+    "(1) (2)",
+    "sadece alkolsüz ürünler"
+   ],
+   "dipnot_wl": "(142)",
+   "min_guven": [
+    null,
+    36.188858,
+    91.660629,
+    96.872696,
+    2.859161,
+    92.241631
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "6)",
+    "sadece alkolsüz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "6)",
+    "sadece alkolsüz ürünler"
+   ],
+   "dipnot_wl": "6)",
+   "min_guven": [
+    null,
+    93.015244,
+    91.903984,
+    96.886093,
+    85.625229,
+    96.458633
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    "sadece alkolsüz ürünler"
+   ],
+   "hucreler_ham": [
+    "",
+    "BR 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    "sadece alkolsüz ürünler"
+   ],
+   "dipnot_wl": "(24)",
+   "min_guven": [
+    null,
+    56.020668,
+    91.582451,
+    96.910172,
+    96.871933,
+    96.519081
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis",
+    "",
+    "sadece belli bölgelerde üretilen likör şarapları, kalite likör şarapları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "uantum satis d",
+    "",
+    "sadece belli bölgelerde üretilen likör şarapları, kalite likör şarapları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.140991,
+    91.687775,
+    37.49202,
+    null,
+    96.10273
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "dipnot_wl": "(1) (2)",
+   "min_guven": [
+    null,
+    92.745216,
+    89.254486,
+    96.802742,
+    56.959045,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "250",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "250",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.234032,
+    96.648582,
+    96.550774,
+    null,
+    96.1147
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "1000",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 330",
+    "Sitrik asit",
+    "1000",
+    "",
+    "sadece şaraplar, köpüren şaraplar, kısmen fermente olmuş üzüm şırası"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.333977,
+    96.869682,
+    85.383835,
+    null,
+    95.305466
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,320 @@
+{
+ "sayfa": 269,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mitat mi aa m",
+    "Dipnotlar",
+    "Sırırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Ma aaa aa) (me/i",
+    "Dipnotlar",
+    "Sırırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.161278,
+    92.841888,
+    94.235023,
+    1.374039,
+    95.737244,
+    50.704403
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    93.111229,
+    92.301819,
+    96.527557,
+    null,
+    96.550354
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "10",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    93.278992,
+    90.314774,
+    96.799507,
+    null,
+    96.389816
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "1",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "1",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    92.967422,
+    91.524963,
+    76.362106,
+    null,
+    91.06778
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "25",
+    "(1D)b (49) (50)",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "25",
+    "(1D)b (49) (50)",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    92.89724,
+    90.365295,
+    96.81015,
+    42.228363,
+    96.524437
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "0,5",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 969",
+    "Advantam",
+    "0,5",
+    "",
+    "sadece enerjisi azaltılmış bira"
+   ],
+   "min_guven": [
+    null,
+    93.060623,
+    91.631355,
+    96.271881,
+    null,
+    96.423042
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "uantum satis",
+    "",
+    "sadece pastörizasyon ve/veya steril filtrasyon yapılmayacak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1105",
+    "Lisozim",
+    "guantum satis",
+    "",
+    "sadece pastörizasyon ve/veya steril filtrasyon yapılmayacak"
+   ],
+   "min_guven": [
+    null,
+    93.18335,
+    91.805267,
+    63.370281,
+    null,
+    91.590118
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1200",
+    "Polidekstroz",
+    "uantum satis",
+    "",
+    "sadece enerjisi azaltılmış ve düşük alkollü biralar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1200",
+    "Polidekstroz",
+    "guantum satis",
+    "",
+    "sadece enerjisi azaltılmış ve düşük alkollü biralar"
+   ],
+   "min_guven": [
+    null,
+    92.988449,
+    91.42189,
+    82.044357,
+    null,
+    96.348473
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına vey:",
+    "iit uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(DD): Katkı maddeleri tek başına vey:",
+    "birlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    2.141174,
+    95.015266,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele;",
+    "n tami iin tii",
+    "1 miktarlar serbest as",
+    "cinsinden ifade edilir. :"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddele;",
+    "n toplamı için geçerlidir ve",
+    "1 miktarlar serbest as",
+    "cinsinden ifade edilir. :"
+   ],
+   "min_guven": [
+    null,
+    null,
+    69.669022,
+    90.979393,
+    70.495148,
+    43.771915
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut ti bir SO> içeriği dikkate alınmaz.",
+    "n anaaan s t",
+    "m miktar olarak SO>",
+    "sinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut ti bir SO> içeriği dikkate alınmaz.",
+    "n kaynaklardan gelecek top",
+    "m miktar olarak SO>",
+    "sinsinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.881149,
+    89.988281,
+    91.351189,
+    54.967709
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1D): — Limitler (a) Asesülfam K eşdeğ",
+    "i a satam",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1D): — Limitler (a) Asesülfam K eşdeğ",
+    "*i veya (b) Aspartam eşdeğe",
+    "olarak ifade edilir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    26.128265,
+    65.81498,
+    96.429726,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

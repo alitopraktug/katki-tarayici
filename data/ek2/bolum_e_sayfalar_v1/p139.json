@@ -1,0 +1,155 @@
+{
+ "sayfa": 139,
+ "sutun_sayisi": 3,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı | Maksan nefe) Ri Dipnotlar Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.41227,
+    90.533218,
+    11.796555
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>0s cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    45.530476
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Limitler (a) Asesülfam K eşdeğeri veya (b) Aspartam eşdeğeri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    51.259102
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(49): — Aspartam- Asesülfam tuzu için maksimum kullanım miktarı, bunun ana bileşenleri olan Aspartam (E 951) ve Asesülfam K (E 950)'nın maksimum kullanım miktarlarına göre belirlenir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    21.709068
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(50): — Hem E9S1 hem de E 950'nin miktarları, Aspartam- Asesülfam tuzunun tek başına veya E 951 ve E 950 ile birlikte kullanım miktarından fazla olamaz."
+   ],
+   "min_guven": [
+    null,
+    null,
+    28.338081
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(52): — Maksimum kullanım miktarları serbest imid cinsinden ifade edilir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.040878
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(12) E950,E951, E 955, E 957, E 959 ve E 961 kodlu gıda katkı maddelerinin sakızlarda birlikte kullanılması halinde, herbirinin maksimum kullanım miktarı oransal olarak azaltılır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.313057
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(25): E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l yi geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    65.438141
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(46): — Toplam karnosol ve karnosik asit cinsinden"
+   ],
+   "min_guven": [
+    null,
+    null,
+    31.474457
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(47): EKİN te yer alan hükümler dâhil olmak üzere, bu Yönetmelik kapsamındaki tüm kullanımlar için maksimum miktar uygulanır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    43.238632
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): — Steviol eşdeğerleri olarak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    37.07653
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İİ'teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "ön Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 300 mg/kg'dır.",
+  "—— eee"
+ ]
+}

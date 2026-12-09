@@ -1,0 +1,190 @@
+{
+ "sayfa": 172,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 a ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/| veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.276047,
+    91.335037,
+    95.761047,
+    0,
+    96.079445,
+    86.72493
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 403",
+    "Amonyum aljinat",
+    "uantum atis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 403",
+    "Amonyum aljinat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    88.289932,
+    92.259514,
+    89.921158,
+    null,
+    82.633415
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 404",
+    "Kalsiyum aljinat",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 404",
+    "Kalsiyum aljinat",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    91.688095,
+    92.102074,
+    84.989998,
+    null,
+    91.120087
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407",
+    "Karragenan",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407",
+    "Karragenan",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    30.14682,
+    91.853745,
+    89.06366,
+    null,
+    89.955841
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 407a",
+    ", İşlenmiş eucheuma deniz yosunu",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukâki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 407a",
+    ", İşlenmiş eucheuma deniz yosunu",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukâki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    88.878128,
+    0,
+    78.602562,
+    null,
+    88.706345
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı —",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gamı —",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    87.222145,
+    79.948669,
+    89.235756,
+    null,
+    90.486649
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 412",
+    "Guar gam",
+    "uantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 412",
+    "Guar gam",
+    "guantum satis",
+    "",
+    "sadece bileşenlerin içerisine enjekte edildiği karışımlar; farklı şekilde işlenen et parçalarından oluşan et karışımları (kıyılan, dilimlenen veya işlem gören ve bunların birleştirildiği karışımlar) Bifteki, soutzoukaki, kebap gyros ve souvlaki hariç Döner ve kanatlı döner hariç"
+   ],
+   "min_guven": [
+    null,
+    76.295906,
+    85.980118,
+    91.904572,
+    null,
+    90.970963
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,14 @@
+(g2) EE 249 — 250: Nitritler
+E - kodu Adı
+E 249 Potasyum nitrit
+E 250 Sodyum nitrit
+(8) E 251 — 252: Nitratlar
+E - kodu Adı
+E 251 Sodyum nitrat
+E 252 Potasyum nitrat
+(h) E 280 — 283: Propiyonik asit — propiyonatlar
+E - kodu Adı
+E 280 Propiyonik asit
+E 281 Sodyum propiyonat
+E 282 Kalsiyum propiyonat
+E 283 Potasyum propiyonat

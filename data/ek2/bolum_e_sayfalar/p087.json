@@ -1,0 +1,305 @@
+{
+ "sayfa": 87,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-adu",
+    "Adı",
+    "asimum mita mi a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    95.759338,
+    75.633614,
+    95.799133,
+    11.156799,
+    96.283653,
+    90.317574
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece turunçgil meyvesi, Kavun, Karpuz, elma, armut, şeftali, ananas, nar, mango, avokado ve papayanın yüzey uygulamaları için ve sert kabuklu meyvelerde parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece turunçgil meyvesi, Kavun, Karpuz, elma, armut, şeftali, ananas, nar, mango, avokado ve papayanın yüzey uygulamaları için ve sert kabuklu meyvelerde parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.035004,
+    91.475677,
+    86.051727,
+    null,
+    34.088104
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "uantum satis",
+    "",
+    "sadece kavun, karpuz, papaya, mango, avokado ve ananasın yüzey uygulamaları için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 905",
+    "Mikrokristalin mum",
+    "guantum satis",
+    "",
+    "sadece kavun, karpuz, papaya, mango, avokado ve ananasın yüzey uygulamaları için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.479897,
+    95.511154,
+    84.594879,
+    null,
+    92.384857
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E914",
+    ". . PE Oksitlenmiş polietilen mumu",
+    "uantum satis",
+    "",
+    "sadece turunçgil meyvesi, kavun, karpuz, papaya, mango, avokado ve ananasın yüzey uygulamaları için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E914",
+    ". . PE Oksitlenmiş polietilen mumu",
+    ". guantum satis",
+    "",
+    "sadece turunçgil meyvesi, kavun, karpuz, papaya, mango, avokado ve ananasın yüzey uygulamaları için"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.258804,
+    12.000885,
+    26.647552,
+    null,
+    92.650429
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyabi",
+    "it uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veyabi",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    54.560974,
+    88.519989,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcuttüm bir SO> içeriği dikkate alınmaz.",
+    "ainaaan tam mi",
+    "ır olarak SO2 cinsir",
+    "en verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(3): — Maksimum miktarlar, mevcuttüm bir SO> içeriği dikkate alınmaz.",
+    "ıynaklardan gelecek toplam mil",
+    "ır olarak SO2 cinsir",
+    "en verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan"
+   ],
+   "dipnot_wl": "2",
+   "min_guven": [
+    null,
+    null,
+    57.906693,
+    45.112617,
+    84.173088,
+    55.067059
+   ]
+  },
+  {
+   "hucreler": [
+    "04.1.2",
+    "vuu, eii ve",
+    "imlenmiş meyve ve sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "04.1.2",
+    "Soyulmuş, kesilmiş ve €",
+    "imlenmiş meyve ve sebzeler",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    74.653305,
+    90.365547,
+    90.127052,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "s0",
+    "(3)",
+    "sadece soyulmuş patates"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "50",
+    "(3)",
+    "sadece soyulmuş patates"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    92.699471,
+    91.548935,
+    63.36673,
+    96.740074,
+    96.350075
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "300",
+    "(3)",
+    "sadece soğan, sarımsak ve arpacık soğanı pulpu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "300",
+    "(3)",
+    "sadece soğan, sarımsak ve arpacık soğanı pulpu"
+   ],
+   "dipnot_wl": "68)",
+   "min_guven": [
+    null,
+    91.974045,
+    90.576889,
+    96.604897,
+    96.71463,
+    92.427971
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "800",
+    "(3)",
+    "sadece bayır turpu pulpu"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit—sülfitler",
+    "800",
+    "(3)",
+    "sadece bayır turpu pulpu"
+   ],
+   "dipnot_wl": "(3)",
+   "min_guven": [
+    null,
+    93.200409,
+    76.599007,
+    96.425926,
+    95.136215,
+    92.77771
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 296",
+    "Malik asit",
+    "uantum satis",
+    "",
+    "sadece hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 296",
+    "Malik asit",
+    "guantum satis",
+    "",
+    "sadece hazır ambalajlı işlenmemiş ve soyulmuş patates"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.727638,
+    95.921906,
+    55.492722,
+    null,
+    95.740685
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

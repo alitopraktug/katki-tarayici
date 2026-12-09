@@ -1,0 +1,305 @@
+{
+ "sayfa": 272,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Bane nz (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.198021,
+    91.346046,
+    95.21344,
+    0,
+    96.353424,
+    91.122742
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 - 228",
+    "re Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece kırmizı şarap (şeker oranı 5g/L'den çok olanlar) ,"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220 — 228",
+    "re Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece kırmizı şarap (şeker oranı 5g/L'den çok olanlar) ,"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.294151,
+    6.349091,
+    96.026405,
+    null,
+    55.963001
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220- 228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "",
+    "sadece kırmızı şarap (şeker oranı 5g/L'den az olanlar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "150",
+    "",
+    "sadece kırmızı şarap (şeker oranı 5g/L'den az olanlar)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    56.783772,
+    92.0326,
+    96.710175,
+    null,
+    82.766052
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 - 228",
+    "Kükürt dioksit — sülfitler LELE ALALSR",
+    "250",
+    "",
+    ", sadece beyaz ve roze şarap (şeker oranı Sg/L'den çok olanlar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220 — 228",
+    "Kükürt dioksit — sülfitler LELE ALALSR",
+    "250",
+    "",
+    ", sadece beyaz ve roze şarap (şeker oranı Sg/L'den çok olanlar)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    76.67495,
+    0,
+    96.591888,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 - 228",
+    "Ri atra NN Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece beyaz ve roze şarap (şeker oranı 5g/L'den az olanlar) >"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220 — 228",
+    "Ri atra NN Kükürt dioksit — sülfitler",
+    "200",
+    "",
+    "sadece beyaz ve roze şarap (şeker oranı 5g/L'den az olanlar) >"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    83.097092,
+    0,
+    96.7854,
+    null,
+    35.266426
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 - 228",
+    "Kükürt dioksit — sülfitler",
+    "235",
+    "",
+    "sadece köpüklü şarap"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "235",
+    "",
+    "sadece köpüklü şarap"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    0,
+    88.309372,
+    96.408356,
+    null,
+    95.842155
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler MALAR KLRA R",
+    "200",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den çok olanlar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E220—228 2",
+    "Kükürt dioksit — sülfitler MALAR KLRA R",
+    "200",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den çok olanlar)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    69.710716,
+    0,
+    96.477745,
+    null,
+    78.820801
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220 - 228",
+    "Kükürt dioksit — sülfitler Hin leci Hlemtet x",
+    "150",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den az olanlar)"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler Hin leci Hlemtet x",
+    "150",
+    "",
+    "sadece likör şarabı (şeker oranı 5g/L'den az olanlar)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    23.986664,
+    0,
+    96.842087,
+    null,
+    11.218719
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1105",
+    "Lisozim KALI",
+    "500",
+    "",
+    "sadece şaraplar"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 1105",
+    "Lisozim KALI",
+    "500",
+    "",
+    "sadece şaraplar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    57.316166,
+    49.67144,
+    96.431763,
+    null,
+    96.069016
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bir!",
+    "t uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(1): Katkı maddeleri tek başına veya bir!",
+    "te kullanılabilir.",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    null,
+    33.502686,
+    9.307022,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin ©",
+    "ami iin ii u m",
+    "tarlar serbest asit ci",
+    "inden ifade edilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin ©",
+    "lamı için geçerlidir ve bum",
+    "tarlar serbest asit ci",
+    "inden ifade edilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    33.382172,
+    57.801872,
+    43.081596,
+    94.092194
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

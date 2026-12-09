@@ -1,0 +1,34 @@
+BÖLÜM &
+Bölüm 1-5 teki amaçlar için gıda katkı maddelerinin gruplarının tanımlanması
+Tablo 1
+E kodu Adı
+E 170 Kalsiyum karbonat
+E 260 Asetik asit
+E261 Potasyum asetatlar
+E 262 Sodyum asetatlar e
+E 263 Kalsiyum asetat
+E 270 Laktik asit
+E 290 Karbon dioksit
+E 296 Malik asit
+E 300 Askorbik asit
+E 301 Sodyum askorbat
+E 302 Kalsiyum askorbat
+E 304 Askorbik asidin yağ asidi esterleri
+E 306 Tokoferolce zengin ekstrakt
+E 307 Alfa-tokoferol
+E 308 Gama-tokoferol
+E 309 Delta-tokoferol
+E 322 Lesitinler
+E 325 Sodyum laktat
+E 326 Potasyum laktat
+E 327 Kalsiyum laktat
+E 330 Sitrik asit
+E331 Sodyum sitratlar
+E 332 Potasyum sitratlar
+E 333 Kalsiyum sitratlar
+E 334 Tartarik asit (L(H)-)
+E 335 Sodyum tartaratlar
+E 336 Potasyum tartaratlar
+E 337 Sodyum potasyum tartarat
+E 350 Sodyum malatlar
+E 351 Potasyum malat

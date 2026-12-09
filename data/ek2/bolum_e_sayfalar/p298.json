@@ -1,0 +1,494 @@
+{
+ "sayfa": 298,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m71 aa ms",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas ka) (me/!",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.111359,
+    91.014496,
+    93.746078,
+    0,
+    96.30117,
+    90.435806
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 310- 320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 310-320",
+    "Propil gallat, TBHO ve BHA",
+    "200",
+    "(1) (13)",
+    ""
+   ],
+   "dipnot_wl": "(1)(13)",
+   "min_guven": [
+    null,
+    17.45491,
+    79.478752,
+    96.786423,
+    68.411491,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Bolfoafatlar — fosfatlar — di-, tri- ve",
+    "5 000",
+    "(1)4)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338-452",
+    "Bolfoafatlar — fosfatlar — di-, tri- ve",
+    "5 000",
+    "(1)4)",
+    ""
+   ],
+   "dipnot_wl": "04)",
+   "min_guven": [
+    null,
+    79.55954,
+    0,
+    69.205818,
+    62.981308,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 392",
+    "Biberiye ekstraktları",
+    "200",
+    "(41) (46)",
+    ""
+   ],
+   "dipnot_wl": "(41) (46)",
+   "min_guven": [
+    null,
+    92.792923,
+    96.455116,
+    96.685974,
+    73.3526,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 416",
+    "Karaya gam",
+    "10 000",
+    "",
+    "sadece sert kabuklu meyvelerin kaplamaları"
+   ],
+   "hucreler_ham": [
+    "",
+    "E416",
+    "Karaya gam",
+    "10 000",
+    "",
+    "sadece sert kabuklu meyvelerin kaplamaları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.75975,
+    96.135635,
+    91.028351,
+    null,
+    95.661942
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 901",
+    "Balmumu, beyaz ve sarı",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.188042,
+    96.540154,
+    86.605881,
+    null,
+    96.156517
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 902",
+    "Kandelila mumu",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.09436,
+    91.925377,
+    87.161407,
+    null,
+    96.180779
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 903",
+    "Karnauba mumu",
+    "200",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.240913,
+    92.540825,
+    96.193611,
+    null,
+    96.392776
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 904",
+    "Şellak",
+    "uantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 904",
+    "Şellak",
+    "guantum satis",
+    "",
+    "sadece parlatıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    92.081436,
+    92.435219,
+    78.091164,
+    null,
+    95.917747
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "350",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.146133,
+    89.682663,
+    96.954468,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E95i",
+    "Aspartam",
+    "500",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E9Sİ",
+    "Aspartam",
+    "500",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    75.258881,
+    96.569389,
+    96.071571,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 954",
+    "kalsiyam ye Sodyum, potasyum ve",
+    "100",
+    "(52)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 954",
+    "kalsiyam ye Sodyum, potasyum ve",
+    "100",
+    "(52)",
+    ""
+   ],
+   "dipnot_wl": "(52)",
+   "min_guven": [
+    null,
+    93.267281,
+    45.837978,
+    96.880302,
+    96.185402,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 955",
+    "Sukraloz",
+    "200",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    93.246124,
+    83.890816,
+    96.447639,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "50",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    89.873062,
+    90.929138,
+    96.635056,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 960a - 960d",
+    "Steviol glikozitler",
+    "20",
+    "(1) (60)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 960a 960d —",
+    "Steviol glikozitler",
+    "20",
+    "(1) (60)",
+    ""
+   ],
+   "dipnot_wl": "(1) (60)",
+   "min_guven": [
+    null,
+    89.97625,
+    91.453682,
+    96.98571,
+    94.070763,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "18",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "18",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    91.897873,
+    91.182457,
+    96.102669,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 961",
+    "Neotam",
+    "2",
+    "",
+    "sadece aroma artırıcı olarak"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    90.108078,
+    91.191772,
+    96.917908,
+    null,
+    94.583527
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)b (49) (50)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 962",
+    "Aspartam-Asesülfam tuzu",
+    "500",
+    "(11)b (49) (50)",
+    ""
+   ],
+   "dipnot_wl": "(11)6 (49) (50)",
+   "min_guven": [
+    null,
+    91.961136,
+    90.083275,
+    95.857803,
+    64.459885,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

@@ -1,0 +1,450 @@
+{
+ "sayfa": 245,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    ". Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m1 aa m",
+    "Dipnotlar ;",
+    "Sınırlamalar/istisnalar ri"
+   ],
+   "hucreler_ham": [
+    ". Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya me/kg)",
+    "Dipnotlar ;",
+    "Sınırlamalar/istisnalar ri"
+   ],
+   "min_guven": [
+    45.842934,
+    91.977249,
+    96.325935,
+    50.030685,
+    45.79739,
+    53.032066
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.4.1",
+    "eidar ici",
+    "zel tıbbi amaçlı diyet gıdalar ve yenidoğ",
+    "n iin mi",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "13.1.4.1",
+    "Yenidoğan için",
+    "zel tıbbi amaçlı diyet gıdalar ve yenidoğ",
+    "n için özel formüller",
+    "",
+    ""
+   ],
+   "min_guven": [
+    26.796158,
+    96.573502,
+    91.018944,
+    87.628365,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "13,1,1 ve 13,12",
+    "umaralı kategorilerde izin verilen katkı m:",
+    "ti uaniaii.",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "13.1.1 ve 13.1.2",
+    "umaralı kategorilerde izin verilen katkı m:",
+    "deleri kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    70.835754,
+    72.459488,
+    90.543968,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "uantum atis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 170",
+    "Kalsiyum karbonat",
+    "guantum Satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.066444,
+    96.200027,
+    58.767639,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 304(i)",
+    "L-askorbil palmitat",
+    "100",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 304(i)",
+    "L-askorbil palmitat",
+    "100",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.087715,
+    91.97998,
+    96.470291,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 331",
+    "Sodyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E331",
+    "Sodyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.582527,
+    91.377365,
+    88.740738,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 332",
+    "Potasyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.205734,
+    92.660591,
+    88.962524,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "uantum satis",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.855362,
+    92.017349,
+    84.886848,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "1000",
+    "(1)(4)",
+    "sadece pH ayarlaması için"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 338",
+    "Fosforik asit",
+    "1000",
+    "(1)(4)",
+    "sadece pH ayarlaması için"
+   ],
+   "min_guven": [
+    null,
+    93.169518,
+    96.213768,
+    78.28479,
+    2.102196,
+    96.319435
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1 000",
+    "(1) (4) (20)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 339",
+    "Sodyum fosfatlar",
+    "1000",
+    "(1) (4) (20)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.146141,
+    96.473518,
+    75.747734,
+    47.415901,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "1000",
+    "(1) (4) (20)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 340",
+    "Potasyum fosfatlar",
+    "1000",
+    "(1) (4) (20)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.245354,
+    96.455811,
+    74.845894,
+    82.261978,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E341",
+    "Kalsiyum fosfatlar",
+    "1 000",
+    "(1)(4) (20)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E341",
+    "Kalsiyum fosfatlar",
+    "1 000",
+    "(1)(4) (20)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    90.619614,
+    96.674042,
+    55.993763,
+    63.638069,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 401",
+    "Sodyum aljinat",
+    "1000",
+    "",
+    "4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip özel gıda ürünlerinde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E401",
+    "Sodyum aljinat",
+    "1000",
+    "",
+    "4. aydan itibaren kullanılabilen, metabolik bozukluklar ve tüple beslenme için gereksinim duyulan uyarlanmış kompozisyona sahip özel gıda ürünlerinde"
+   ],
+   "min_guven": [
+    null,
+    88.644073,
+    91.896233,
+    64.947395,
+    null,
+    72.752411
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "200",
+    "",
+    "12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya doğuştan gelen metabolizma bozukluklukları oları küçük çocuklar için amaçlanan özel diyetlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "200",
+    "",
+    "12. aydan itibaren kullanılabilen, inek sütü intoleransı olan veya doğuştan gelen metabolizma bozukluklukları oları küçük çocuklar için amaçlanan özel diyetlerde"
+   ],
+   "min_guven": [
+    null,
+    93.159775,
+    83.593735,
+    96.783798,
+    null,
+    88.095757
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 410",
+    "Locust bean gum/ Keçiboynuzu gamı Bu çIDOY! &",
+    "10.000",
+    "",
+    "Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması için amaçlanan ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E410",
+    "Locust bean gum/ Keçiboynuzu gamı Bu çIDOY! &",
+    "10.000",
+    "",
+    "Doğuştan itibaren kullanılabilen, mide-özofagus reflünün azalması için amaçlanan ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    90.249519,
+    0,
+    57.067703,
+    null,
+    91.475822
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya aminoasit içeren sıvı formüle sahip ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "E412",
+    "Guar gam",
+    "10 000",
+    "",
+    "Doğuştan itibaren kullanılabilen, hidrolize protein, peptid veya aminoasit içeren sıvı formüle sahip ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    27.049355,
+    88.984528,
+    59.960144,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 415",
+    "Ksantan gam",
+    "1200",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu olan, protein malabsorbsiyonu olan veya doğuştan metabolizma bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı ürünlerde"
+   ],
+   "hucreler_ham": [
+    "",
+    "Ed5",
+    "Ksantan gam",
+    "1200",
+    "",
+    "Doğuştan itibaren kullanılabilen, gastrointestinal sistem bozukluğu olan, protein malabsorbsiyonu olan veya doğuştan metabolizma bozukluğu olan hastalar için kullanılan aminoasit veya peptid bazlı ürünlerde"
+   ],
+   "min_guven": [
+    null,
+    24.897934,
+    92.820534,
+    95.351898,
+    null,
+    74.875717
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

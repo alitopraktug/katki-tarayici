@@ -1,0 +1,152 @@
+{
+ "sayfa": 199,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (me/i veya me/kg)",
+    "Dipnatlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.165398,
+    91.552963,
+    95.37532,
+    0,
+    68.304443,
+    91.51236
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 210-213",
+    "Benzoik asit — benzoatlar",
+    "IT 500",
+    "(1)(2)",
+    "sadece pişmiş salamura karides"
+   ],
+   "min_guven": [
+    null,
+    92.758827,
+    91.17421,
+    51.074429,
+    88.765984,
+    95.838997
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3) (10)",
+    "sadece pişmiş kabuklular ve kafadanbacaklılar"
+   ],
+   "min_guven": [
+    null,
+    93.200165,
+    92.241943,
+    93.983177,
+    15.965988,
+    92.522179
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "135",
+    "(3) (10)",
+    "sadece 80 adet/ikg'a kadar Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "min_guven": [
+    null,
+    92.72979,
+    92.007996,
+    96.552437,
+    89.505928,
+    52.729511
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "180",
+    "(3) (10)",
+    "sadece 80-120 adet/kg arası Penaeidae, Solenoceridae ve Aristaecidae familyasının pişmiş kabukluları"
+   ],
+   "min_guven": [
+    null,
+    93.040024,
+    92.195694,
+    95.838593,
+    25.984909,
+    59.947136
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "200",
+    "(3)",
+    "sadece *Gadidae'türlerinin kurutulmuş tuzlanmış balıkları"
+   ],
+   "min_guven": [
+    null,
+    93.23024,
+    91.334671,
+    96.345345,
+    95.803383,
+    59.943939
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "270",
+    "(3) (10)",
+    "sadece 120 adet/kg üzeri Penaeidae, Solenoceridae ve Aristaeidae familyasının pişmiş kabukluları"
+   ],
+   "min_guven": [
+    null,
+    87.960922,
+    92.664459,
+    96.729118,
+    67.38942,
+    91.225945
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 251-252 E 300 E 301 E 302 E 315 E 316 EB 392 9",
+    "Nitratlar Askorbik asit Sodyum askorbat Kalsiyum askorbat Eritorbik asit Sodyum eritorbat hari Biberiye ekstraktları",
+    "500 300 300 300 1500 1500 5",
+    "(96) (96) (96) (9) (9) (46)",
+    "sadece salamura ringa balığı ve salamura çaça balığı sadece ton balığı sadece ton balığı sadece ton balığı sadece korunmuş ve yarı korunmuş balık ürünleri sadece korunmuş ve yarı korunmuş balık ürünleri sadece yağ içeriği 10'dan fazla olmayan balık ve su ürünleri, yumuşakçalar ve kabuklular dâhil"
+   ],
+   "min_guven": [
+    null,
+    48.477318,
+    15.166824,
+    61.721542,
+    95.401215,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

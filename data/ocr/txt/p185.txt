@@ -1,0 +1,26 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+(62): — E 104 ve Grup Hİ'teki renklendiricilerin toplam miktarı, Grup İ'te belirtilen maksimum miktarı geçemez.
+(78): — E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar I0mg/kg'dır. Diğer
+alüminyum laklar kullanılamaz.
+(89): — Son üründe taşınma yoluyla gelen miktar 250mg/kg'ı geçemez.
+(94): — E 160b(i) (Anatto biksin) ve E 160b(ii) (Anatto norbiksin) birlikte eklendiğinde; daha yüksek olan bireysel maksimum miktar, toplam miktar olarak
+belirlenir, fakat bu miktar Anatto biksin veya Anatto norbiksin için ayrı ayrı belirlenmiş maksimum miktarları geçemez.
+08.3.4 Nitrit ve Nitratlarla ilgili özel hükümler içeren geleneksel kürlenmiş et ürünleri
+08.3.4.1 Daldırma yöntemi ile kürlenmiş geleneksel ürünler (Nitrit ve/veya nitrat, tuz ve diğer bileşenleri içeren bir kürleme çözeltisine daldırılarak kürlenmiş et ürünleri)
+sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi
+i emi enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile
+EB 249.250 Nütritler 115 (39) kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda
+mikrobiyolojik starter kültür içerir.
+sadece Wiltshire bacon ve benzeri ürünler: Ete kürleme çözeltisi
+E 251-252 Nitratlar 250 (39) (59) enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile
+kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda
+mikrobiyolojik starter kültür içerir.
+sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi
+E 249-250 Nitritler (39) enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile
+kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda
+mikrobiyolojik starter kültür içerir.
+sadece Wiltshire ham ve benzeri ürünler: Ete kürleme çözeltisi
+EB 251-252 Nitratl: enjekte edilmesinin ardından, 3-10 gün boyunca daldırma ile
+Hratlar 250 69) 69) kürleme işlemi uygulanır. Daldırılan tuz çözeltisi aynı zamanda
+mikrobiyolojik starter kültür içerir.

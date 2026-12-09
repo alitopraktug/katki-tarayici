@@ -1,0 +1,14 @@
+(ö) E 551 — 553: Silikon dioksit — silikatlar
+E - kodu Adı
+E 551 Silikon dioksit
+E 552 Kalsiyum silikat
+E 553a Magnezyum silikat
+E 553b Taik
+(p) E 620 — 625: Glutamik asit — glutamatlar
+E - kodu Adı
+E 620 Glutamik asit
+E 621 Monosodyum glutamat
+E 622 Monopotasyum glutamat
+E 623 Kalsiyum diglutamat
+E 624 Monoamonyum glutamat
+E 625 Magnezyum diglutamat

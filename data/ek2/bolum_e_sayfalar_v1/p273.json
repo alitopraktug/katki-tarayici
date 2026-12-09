@@ -1,0 +1,278 @@
+{
+ "sayfa": 273,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/l veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.127846,
+    91.880775,
+    96.543808,
+    64.157684,
+    96.469765,
+    91.419304
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO2 içeriği dikkate alınmaz.",
+    "kaynaklardan gelecek toplar",
+    "miktar olarak SO> ci",
+    "sinden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.890999,
+    96.238152,
+    63.571095,
+    38.25486
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(24): — Ürüne katılmasına izin verilen mi",
+    "tar. Kalıntı tespit edilememe",
+    ":tedir.",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    42.736973,
+    92.190506,
+    90.150757,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "14.2.3",
+    "Elma şarabı ve a",
+    "mut şarabı",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.771057,
+    91.414337,
+    94.099861,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    "E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz."
+   ],
+   "min_guven": [
+    null,
+    50.303368,
+    95.239975,
+    null,
+    null,
+    90.861794
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup II",
+    "Ovuantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "cidre bouche hariç"
+   ],
+   "min_guven": [
+    null,
+    64.276718,
+    19.445312,
+    86.415024,
+    null,
+    86.659477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "200",
+    "",
+    "cidre bouch&â hariç"
+   ],
+   "min_guven": [
+    null,
+    33.007874,
+    91.699028,
+    96.817474,
+    null,
+    47.164349
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısi",
+    "25",
+    "(64)",
+    "cidre bouchâ hariç"
+   ],
+   "min_guven": [
+    null,
+    91.660866,
+    91.997726,
+    96.806259,
+    96.744141,
+    38.676571
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF/Orange Yellow S",
+    "10",
+    "(64)",
+    "cidre bouche hariç"
+   ],
+   "min_guven": [
+    null,
+    90.106255,
+    89.648544,
+    96.826134,
+    96.610184,
+    23.097038
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 150a-d",
+    "Karameller",
+    "guantum sâtis",
+    "",
+    "sadece cidre bouchi"
+   ],
+   "min_guven": [
+    null,
+    91.769035,
+    91.818855,
+    84.035576,
+    null,
+    26.852646
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 200-202",
+    "Sorbik asit — potasyum sorbat",
+    "200",
+    "(1)(2)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    88.39447,
+    92.507378,
+    96.503708,
+    72.631042,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit sülfitler —",
+    "200",
+    "8)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.953636,
+    91.543716,
+    96.757866,
+    77.305702,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 242",
+    "Dimetil dikarbonat",
+    "250",
+    "(24)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.330505,
+    91.63311,
+    96.751274,
+    96.578438,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "Fosforik asit — fosfatlar — di-, tri- ve polifosfatlar",
+    "1000",
+    "(1)(4)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.671059,
+    70.852448,
+    64.801041,
+    47.832001,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 405",
+    "Propan-1, 2-diol aljinat",
+    "100",
+    "",
+    "cidre bouche hariç"
+   ],
+   "min_guven": [
+    null,
+    93.25618,
+    82.877052,
+    96.70829,
+    null,
+    67.557266
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

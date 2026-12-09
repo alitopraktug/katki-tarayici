@@ -1,0 +1,33 @@
+Gıda katkı
+Gıda katkı maddesinin Taşıyıcı olarak
+maddesinin | Gıda katkı maddesinin adı Maksimum miktar bil haci ki ila NA ilir mi?
+E kodu eklenebileceği besin ullanılabilir mi?
+öğesi
+E 527 Amonyum hidroksit Tüm besin öğeleri
+E 528 Magnezyum hidroksit Tüm besin öğeleri
+E 529 Kalsiyum oksit Tüm besin öğeleri Evet
+E 530 Magnezyum oksit Tüm besin öğeleri Evet
+Kuru toz preparatlarda 50 | .... A Ağalarini
+AA 000 me/kg (lek başına — | Tüm besin öğelerinin
+ESSI, Silikon dioksit veya birlikte) uru toz prepara
+E 552 Kalsiyum silikat Preparatlarda 10 000 Tuz ikamelerinde
+me/kg (sadece E 551) — | Kullanılan potasyum
+klorür preparatlarında
+. “ıt Preparatlarda 15 000 Yağda çözünen vitamin
+E 554 Sodyum alüminyum silikat me/kg preparatlarında
+Doymamış yağ asitlerini
+leri . içeren besin öğeleri
+E 570 Yağ asitleri guantum satis haricindeki tüm besin
+öğeleri
+E5S74 Glukonik asit Tüm besin öğeleri
+E 575 Glukono-delta-lakton Tüm besin öğeleri
+E 576 Sodyum glukonat Tüm besin öğeleri
+E 577 Potasyum glukonat Tüm besin öğeleri
+E578 Kalsiyum glukonat Tüm besin öğeleri
+E 640 Glisin ve glisinin sodyum tuzu Tüm besin öğeleri
+AR NR Preparatlarda 200 mg/kg, | Beta-karoten ve likopen
+E 900 Dimetil polisiloksan Son üründe 0,2 mg/i preparatlarında
+E 901 Balmumu, beyaz ve sarı Tüm besin öğeleri Pet, sadece taşıyıcı
+P038 Tüm besin öbeleri
+BOA Tüm besin öğeleri
+Pos Tüm besin öğeleri

@@ -1,0 +1,218 @@
+{
+ "sayfa": 44,
+ "sutun_sayisi": 2,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "Kategori Adı"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.112328,
+    96.110733
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.1",
+    "Olgunlaştırılmamış peynirler (kategori 16 kapsamındaki ürünler hariç)"
+   ],
+   "hucreler_ham": [
+    "01.7.1",
+    "Olgunlaştırılmamış peynirler (kategori 16 kapsamındaki ürünler hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.883339,
+    91.226242
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.2",
+    "Olgunlaştırılmış peynir"
+   ],
+   "hucreler_ham": [
+    "01.7.2",
+    "Olgunlaştırılmış peynir"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    91.46254,
+    90.058815
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.3",
+    "Yenilebilir peynir kabuğu"
+   ],
+   "hucreler_ham": [
+    "01.7.3",
+    "Yenilebilir peynir kabuğu"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.914062,
+    95.535103
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.4",
+    "Peynir altı suyu peynirleri"
+   ],
+   "hucreler_ham": [
+    "01.7.4",
+    "Peynir altı suyu peynirleri"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    89.129982,
+    95.885574
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.5",
+    "İşlenmiş peynir (Eritme peyniri dâhil)"
+   ],
+   "hucreler_ham": [
+    "01.7.5",
+    "İşlenmiş peynir (Eritme peyniri dâhil)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.757156,
+    95.849297
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.6",
+    "Peynir ürünleri (kategori 16 kapsamındaki ürünler hariç)"
+   ],
+   "hucreler_ham": [
+    "01.7.6",
+    "Peynir ürünleri (kategori 16 kapsamındaki ürünler hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    92.285263,
+    95.731552
+   ]
+  },
+  {
+   "hucreler": [
+    "01.8",
+    "Süt analogları, içecek beyazlatıcıları dâhil"
+   ],
+   "hucreler_ham": [
+    "01.8",
+    "Süt analogları, içecek beyazlatıcıları dâhil"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    95.860619,
+    91.98632
+   ]
+  },
+  {
+   "hucreler": [
+    "01.9",
+    "Yenilebilir kazeinatlar"
+   ],
+   "hucreler_ham": [
+    "01.9",
+    "Yenilebilir kazeinatlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.095306,
+    78.300545
+   ]
+  },
+  {
+   "hucreler": [
+    "02.",
+    "Katı yağlar ve sıvı yağlar ve katı ve sıvı yağ emülsiyonları"
+   ],
+   "hucreler_ham": [
+    "02.",
+    "Katı yağlar ve sıvı yağlar ve katı ve sıvı yağ emülsiyonları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.005989,
+    91.52874
+   ]
+  },
+  {
+   "hucreler": [
+    "02.1",
+    "Temel olarak susuz katı ve sıvı yağlar (sadeyağ hariç)"
+   ],
+   "hucreler_ham": [
+    "02.1",
+    "Temel olarak susuz katı ve sıvı yağlar (sadeyağ hariç)"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    93.172379,
+    92.503609
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2",
+    "Ağırlıklı olarak yağ-içinde-su tipi katı ve sıvı yağ emülsiyonları"
+   ],
+   "hucreler_ham": [
+    "02.2",
+    "Ağırlıklı olarak yağ-içinde-su tipi katı ve sıvı yağ emülsiyonları"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    96.501038,
+    90.571831
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.1",
+    "Tereyağı ve konsantre tereyağı ve sıvı tereyağı ve sadeyağ"
+   ],
+   "hucreler_ham": [
+    "02.2.1",
+    "Tereyağı ve konsantre tereyağı ve sıvı tereyağı ve sadeyağ"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.907692,
+    91.130295
+   ]
+  },
+  {
+   "hucreler": [
+    "02.2.2",
+    "Türk Gıda Kodeksi Sürülebilir Yağlar / Margarin ve Yoğun Yağlar Tebliği'nde tanımlanan sürülebilir yağlar dâhil olmak üzere diğer katı ve sıvı yağ emülsiyonları Sıvı emülsiyonlar"
+   ],
+   "hucreler_ham": [
+    "02.2.2",
+    "Türk Gıda Kodeksi Sürülebilir Yağlar / Margarin ve Yoğun Yağlar Tebliği'nde tanımlanan sürülebilir yağlar dâhil olmak üzere diğer katı ve sıvı yağ emülsiyonları Sıvı emülsiyonlar"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    88.206245,
+    79.16922
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

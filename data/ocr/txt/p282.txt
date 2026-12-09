@@ -1,0 +1,16 @@
+Kategori numarası E-kodu Adı Maksimum miktar (mg/l Dipnotlar Sınırlamalar/istisnalar
+veya mg/kg)
+(4): Maksimum miktar P>0: cinsinden ifade edilir.
+İ——————————— — — —  —  — ——— ——— ———— — — —— ——e
+(61): E 104, E 110, E 124 ve Grup İİİ'teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez.
+(87): E 120 karminik asit, karmin adlı renklendiriciden hazırlanan alüminyum laklardan gelen alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer
+alüminyum laklar kullanılamaz.
+14.2.7 Türk Gıda Kodeksi Aromatize Şarap, Aromatize Şarap Bazlı İçki ve Aromatize Şarap Kokteyli Tebliği'nde tanımlanan aromatize şarap ürünleri
+14.2.7.1 Aromatize şaraplar
+Katkı maddeleri alı E 420, E 421, E 953, E 965, E 966, E 967 ve E 968 kullanılamaz.
+E 100 artamin he | Cc) c7) sadece americano, Bitter vine
+E 101 Riboflavinler (26) (27) sadece americano, bitter vino
+E 110 Sunset Yellow FCF / Orange Yellow S (27) sadece bitler vino
+E 120 Karminik asit, Karmin 4 | (26) (27) (87) sadece americano, bitter vino
+Be kaan kam İla cd) e) sadece americana, bitter yöno
+Pı Aman ht cd cn sadece ENEİCAN0, biner yine

@@ -1,0 +1,177 @@
+{
+ "sayfa": 212,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "| Men nz (mgfi",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.239914,
+    91.919922,
+    95.816986,
+    0,
+    96.801292,
+    90.073372
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 969",
+    "Advantam",
+    "guantum satiş",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.108635,
+    90.773079,
+    79.385651,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya",
+    "irlikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.117805,
+    34.346191,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): — Maksimum miktar, bu maddeler",
+    "1 toplamı için geçerlidir ve t",
+    "1 miktarlar serbest asit",
+    "insinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    29.525177,
+    86.108154,
+    81.332695,
+    92.855003
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(60): Steviol eşdeğerleri olarak ifade «",
+    "lilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.071358,
+    90.353767,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "11.4.2",
+    "Toz formdaki sofi",
+    "Ilık tatlandırıcılar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    90.551254,
+    95.861145,
+    51.48616,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup IV",
+    "Polioller",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    83.87072,
+    92.11554,
+    81.60878,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 950",
+    "Asesülfam K",
+    "guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    93.267372,
+    80.160149,
+    83.903191,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E9SI B952",
+    "Aspartam Şiklamik asit ve sodyum ve kalsiyum",
+    "guantum satis guantum satis",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    50.777626,
+    48.739246,
+    89.987198,
+    null,
+    null
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": [
+  "E 954 kalsiyum ve sodyum, potasyum ve guantum satis",
+  "E 955 Sukraloz guantum satis",
+  "E 957 Taumatin guantum satis",
+  "E 959 Neohesperidin DC guantum satis",
+  "E 960a — 960d Steviol glikozitler guantum satis (1) (60)",
+  "E 961 Neotam guantum satiş"
+ ]
+}

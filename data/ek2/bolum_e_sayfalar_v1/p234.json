@@ -1,0 +1,296 @@
+{
+ "sayfa": 234,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Makal Tiz (mg/i",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.147331,
+    88.270348,
+    94.108711,
+    13.142281,
+    96.11702,
+    86.94223
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 220-228",
+    "Kükürt dioksit — sülfitler",
+    "50",
+    "(3)",
+    "sadece jelatin"
+   ],
+   "min_guven": [
+    null,
+    93.055573,
+    91.298485,
+    96.911949,
+    96.428558,
+    96.389519
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 338-452",
+    "polifasfader — fosfatlar — di-, tri- ve —",
+    "20,009",
+    "A) 4)",
+    "sadece bitkisel protein içecekleri"
+   ],
+   "min_guven": [
+    null,
+    92.129448,
+    0,
+    57.715408,
+    26.567528,
+    96.420441
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 959",
+    "Neohesperidin DC",
+    "5",
+    "",
+    "sadece bitkisel protein ürünleri, sadece aroma artırıcı olarak"
+   ],
+   "min_guven": [
+    null,
+    93.19664,
+    91.293663,
+    88.689537,
+    null,
+    95.917946
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(1): — Katkı maddeleri tek başına veya bi",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    57.982956,
+    77.490402,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(2): Maksimum miktar, bu maddelerin",
+    "»plamı için geçerlidir ve b",
+    ". miktarlar serbest asit ol:",
+    "rak ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    28.533813,
+    78.058929,
+    78.214256,
+    96.467133
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(3): Maksimum miktarlar, mevcut tüm SO içeriği dikkate alınmaz.",
+    "aynaklardan gelecek topls",
+    "n miktar olarak SO> cins",
+    "nden verilmiştir; 10 mg/kg veya 10 mg/L'den fazla olmayan bir"
+   ],
+   "min_guven": [
+    null,
+    null,
+    36.810593,
+    32.549858,
+    90.944023,
+    89.648651
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): Maksimum miktar P>0s cinsinden",
+    "“ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    48.92712,
+    65.865967,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(61): E 104, E 110, E 124 ve Grup İlİ'tel",
+    "i renklendiricilerin topları",
+    "miktarı, Grup III için bel",
+    "rtilen maksimum miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    63.366718,
+    56.00116,
+    46.188313,
+    79.916901
+   ]
+  },
+  {
+   "hucreler": [
+    "v",
+    "Türk Gıda Kodek: Kilo verme amaçlı Özel tıbbi amaçlı d Gluten intoleranslı",
+    "Bebek ve Küçük Çocuklara Yönelik Gı iğün yerine geçen gıdalar iyet gıdalar birevlere uygun gıdalar",
+    "(alar ile Vücut Ağırlığı K",
+    "»ntrolü Için Diyetin Ye:",
+    "ini Alan Gıdalar Yönetmeliği'nde tanımlanan gıdalar,"
+   ],
+   "min_guven": [
+    0,
+    90.814827,
+    55.542313,
+    65.133064,
+    56.124416,
+    94.522469
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1",
+    "Bebek ve küçük ça",
+    "t'uklara yönelik gıdalar",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    83.726105,
+    47.006927,
+    31.061249,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "GİRİŞ KISMI, TÜN.",
+    "ALT KATEGORİLERE UYGULANIR.",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    89.29393,
+    96.451263,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Belirtilen maksimum kullanım miktarları;",
+    "ireticilerin talimatları doğ",
+    "ultusunda hazırlanmış tü",
+    "etime hazır gıdalar içindir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    93.26696,
+    82.621658,
+    91.340683,
+    90.579117
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "E 307, E 325, E 330, E 331, E 332, E 333 Gıdalar ile Vücut Ağırlığı Kontrolü İçin L Gıda Kodeksi Bebek ve Küçük Çocuk Ek |",
+    "E 338, E 340, E 410, E 47 iyetin Yerini Alan Gıdalar 'ıdaları Tebliği eklerinde ,",
+    "te ve E 1450 kodlu katkı Yönetmeliği ve Türk Gıd. 2r alan hükümler ile uyur",
+    "naddeleri, Türk Gıda Kodeksi Bebek ve Küçük Çocuklara Yönelik Kodeksi Bebek Formülleri ve Devam Formülleri Tebliği ve Türk ılu olarak kullanılır."
+   ],
+   "min_guven": [
+    null,
+    null,
+    87.41655,
+    35.631958,
+    61.095348,
+    89.861458
+   ]
+  },
+  {
+   "hucreler": [
+    "13.1.1",
+    "Bebek formülleri",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    89.73304,
+    95.72493,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "Not: Asitlendirilmiş süt üretiminde, patojı",
+    "2 olmayan L(1)- laktik asi",
+    "üreten kültürler kullanıl:",
+    "bilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    30.531387,
+    61.697788,
+    76.67672,
+    96.474609
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

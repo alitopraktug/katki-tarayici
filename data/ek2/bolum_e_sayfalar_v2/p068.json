@@ -1,0 +1,268 @@
+{
+ "sayfa": 68,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numaras",
+    "E-du",
+    "Adı",
+    "asimum mita m7 a m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numaras",
+    "E-kodu",
+    "Adı",
+    "lann (me/",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.295525,
+    90.120377,
+    96.077255,
+    24.78196,
+    96.03289,
+    89.069717
+   ]
+  },
+  {
+   "hucreler": [
+    "01.7.3",
+    "eiebiir peir a",
+    "uğu",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "01.7.3",
+    "Yenilebilir peynir ka",
+    "uğu",
+    "",
+    "",
+    ""
+   ],
+   "min_guven": [
+    91.803429,
+    92.032669,
+    92.596893,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "10",
+    "(62)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.727356,
+    93.089935,
+    96.574989,
+    96.572517,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160d",
+    "Likopen",
+    "30",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    91.582993,
+    91.40789,
+    96.884262,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 180",
+    "Litolrubin BK",
+    "uantum satis",
+    "(67)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 180",
+    "Litolrubin BK",
+    "guantum satis",
+    "(67)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    92.75042,
+    90.012413,
+    89.266632,
+    96.794228,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(i)",
+    "Anatto biksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    81.674553,
+    92.637596,
+    96.945961,
+    91.308212,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 160b(i)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "E 160b(ii)",
+    "Anatto norbiksin",
+    "20",
+    "(94)",
+    ""
+   ],
+   "min_guven": [
+    null,
+    28.40596,
+    91.381516,
+    96.718582,
+    96.712944,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(62): E 104 ve Grup İİT'teki renklendirici",
+    "in tam mitai, u",
+    "(te belirtilen maks",
+    "num miktarı geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(62): E 104 ve Grup İİT'teki renklendirici",
+    "in toplam miktarı, Grup",
+    "(te belirtilen maks",
+    "num miktarı geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    3.926102,
+    93.818924,
+    38.517166,
+    81.537949
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(67). E 120 Karminik asit, karmin ve E 18 mg/kg'dır. Diğer alüminyum laklar k",
+    "itiuin ai ni aniama.",
+    "(diricilerden hazır!",
+    "1an alüminyum laklardan gelen alüminyum için maksimum miktar 10"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(67). E 120 Karminik asit, karmin ve E 18 mg/kg'dır. Diğer alüminyum laklar k",
+    "Litolrubin BK adlı renki Ilanılamaz.",
+    "(diricilerden hazır!",
+    "1an alüminyum laklardan gelen alüminyum için maksimum miktar 10"
+   ],
+   "min_guven": [
+    null,
+    null,
+    50.430763,
+    0,
+    0,
+    75.023491
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b( belirlenir, fakat bu miktar Anatto bik",
+    "natt nisin ii n a natt nisin",
+    "€ eklendiğinde; da in ayrı ayrı belirle",
+    "a yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): E 160b(i) (Anatto biksin) ve E 160b( belirlenir, fakat bu miktar Anatto bik",
+    ") (Anatto norbiksin) birli n veya Anatto norbiksin",
+    "€ eklendiğinde; da in ayrı ayrı belirle",
+    "a yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "min_guven": [
+    null,
+    null,
+    56.466927,
+    92.058678,
+    76.902466,
+    95.749985
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

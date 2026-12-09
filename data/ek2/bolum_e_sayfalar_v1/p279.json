@@ -1,0 +1,62 @@
+{
+ "sayfa": 279,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mg/I veya mg/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    96.27066,
+    91.001495,
+    95.363434,
+    1.966904,
+    96.192917,
+    89.287926
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 104",
+    "Kinolin sarısı",
+    "180",
+    "(61)",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-!'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi distilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi; Meyve alkola içkileri), Elma şarabı distilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "min_guven": [
+    null,
+    93.221245,
+    91.994476,
+    96.724625,
+    95.381058,
+    2.343918
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 110",
+    "Sunset Yellow FCF / Orange Yellow S",
+    "100",
+    "(61)",
+    "Türk Gıda Kodeksi Distile Alkollü İçkiler Tebliği'nde yer alan Distile Alkollü İçki Kategorilerinin Tanımları ve Özellikleri başlıklı EK-I'de tanımlanan; Rom, Viski / whisky / whiskey, Tahıl distilat içkisi, Şarap distilatı, Brendi / Brandy / Weinbrand, Üzüm cibresi diştilat içkisi / üzüm cibresi, Meyve cibresi distilat içkisi, Kuru üzüm distilat içkisi / kuru üzüm brendisi / raisin brandy, Meyve distilat içkisi (Meyve brendisi, Meyve alkola içkileri), Elma şarabı distilat içkisi/cider spirit-armut şarabı distilat içkisi/perry spirit, Bal Distilat İçkisi, Hefebrand veya tortu distile içkisi, Bierbrand veya eau de vie de biere, Topinambur veya Jerusalem artichoke distile içkisi hariç;, Maserasyon ve distilasyon ile elde edilen meyve ön adı ile anılan distile alkollü içkiler hariç; Geist (kullanılan hammadde veya meyvenin ismi ile), London Cin, Sambuca, Maraschino veya Marrasguino, Mistra hariç"
+   ],
+   "min_guven": [
+    null,
+    34.682419,
+    84.026283,
+    96.561874,
+    96.015755,
+    9.398155
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

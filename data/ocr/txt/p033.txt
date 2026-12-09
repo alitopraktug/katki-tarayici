@@ -1,0 +1,16 @@
+E - kodu Adı
+E 133 Brilliant Blue FCF
+E 142 Green S
+E151 Brilliant Black PN
+E 155 Brown HT
+E 160e Beta-apo-8'-karotenal (C 30)
+E 161b Lutein
+(4) Grup IV: Polioller
+E - kodu Adı
+E 420 Sorbitoller
+E 421 Mannitol
+E 953 İzomalt
+E 965 Maltitoller
+E 966 Laktitol
+E 967 Ksilitol
+E 968 Eritritol

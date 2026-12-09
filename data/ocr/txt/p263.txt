@@ -1,0 +1,12 @@
+(51): Maksimum kullanım miktarları serbest asit cinsinden ifade edilir.
+(52): Maksimum kullanım miktarları serbest imid cinsinden ifade edilir.
+(24): Ürüne katılmasına izin verilen miktar. Kalıntı tespit edilememektedir.
+(25): E 122 ve E 155 kodlu renklendiricilerin miktarı 50 mg/kg veya 50 mg/l yi geçemez.
+(45): Susuz ekstrakt cinsinden hesaplanır.
+| (60):  Steviol eşdeğerleri olarak ifade edilir.
+(61): EB 104, E 110, E 124 ve Grup Nİ teki renklendiricilerin toplam miktarı, Grup Il için belirtilen maksimum miktarı geçemez.
+(74): Tüm alüminyum laklardan gelen alüminyum için maksimum miktar 1 5mg/kg'dır.
+1414 Kahve, çay, bitkisel ve meyve infüzyonları, hindiba; çay, bitkisel ve meyve infüzyonları ve hindiba ekstraktları; çay, bitki, meyve ve tahılların infüzyon preparatları, bu
+ürünlerin karışımları ve hazır/instant karışımları
+14.11.4.1 Kahve, kahve ekstraktları
+laser set amana AP sadece kahve çekirdekleri, parlatıcı olarak

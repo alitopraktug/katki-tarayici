@@ -1,0 +1,296 @@
+{
+ "sayfa": 243,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maas aa a aka) (mg/l",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "min_guven": [
+    95.974815,
+    91.997765,
+    96.191475,
+    0,
+    96.229439,
+    91.157745
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1413",
+    "Fosfatlandırılmış dinişasta fosfat",
+    "50 000",
+    "",
+    "adalar tahıl bazlı ek gıdalar ve tahil bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    0,
+    92.36837,
+    81.643349,
+    null,
+    0.852997
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1414",
+    "Asetillendirilmiş dinişasta fosfat",
+    "50 000",
+    "",
+    "gidalar tahıl bazlı ek gidalar ve tahil bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    51.608421,
+    89.406769,
+    77.943893,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1420",
+    "Asetillendirilmiş nişasta",
+    "50000",
+    "",
+    "sada İS tahıl bazlı ek gidalar ve tahil bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    92.61348,
+    90.237328,
+    59.882431,
+    null,
+    3.300407
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1422",
+    "Asetillendirilmiş dinişasta adipat",
+    "50 000",
+    "",
+    "sdalar nis tahıl bazlı ek gıdalar ve tahil bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    89.862442,
+    89.026955,
+    71.269569,
+    null,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1450",
+    "Nişasta sodyum oktenil suksinat",
+    "50 000",
+    "",
+    "salaş iŞ tahıl bazlı ek gıdalar ve tahil bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    93.236122,
+    91.834702,
+    87.059212,
+    null,
+    3.242409
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 1451",
+    "Asetillendirilmiş okside edilmiş nişasta",
+    "50 000",
+    "",
+    "salar işlenmiş tahıl bazlı ek gidalar ve tahıl bazlı olmayan ek"
+   ],
+   "min_guven": [
+    null,
+    92.772209,
+    92.414627,
+    69.454163,
+    null,
+    4.376823
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 300",
+    "Askorbik asit",
+    "300",
+    "(18)",
+    "BN bazlama BE alar AN meyve ve sebze suları ve"
+   ],
+   "min_guven": [
+    null,
+    87.410782,
+    95.556641,
+    96.764359,
+    95.776962,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 301",
+    "Sodyum askorbat",
+    "300",
+    "(18)",
+    "sadece düne ar ek Bidala içecekler, meyve ve sebze suları ve"
+   ],
+   "min_guven": [
+    null,
+    20.252594,
+    93.205772,
+    96.77523,
+    95.871231,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 302",
+    "Kalsiyum askorbat",
+    "300",
+    "(18)",
+    "sadece AŞAMA San ek odala Secokler, meyve ve sebze suları ve"
+   ],
+   "min_guven": [
+    null,
+    91.96682,
+    92.371849,
+    96.64093,
+    92.067101,
+    0
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "E 333",
+    "Kalsiyum sitratlar",
+    "guantum satis",
+    "",
+    "sadece düşük şekerli meyve bazlı ürünler"
+   ],
+   "min_guven": [
+    null,
+    93.044914,
+    91.74762,
+    84.12883,
+    null,
+    95.815643
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(D: — Katkı maddeleri tek başına veya bir",
+    "ikte kullanılabilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    58.331177,
+    91.717743,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(4): — Maksimum miktar P>0Os cinsinden |",
+    "ade edilir.",
+    "",
+    ""
+   ],
+   "min_guven": [
+    null,
+    null,
+    34.171974,
+    96.134682,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(18): E300, E 301 ve E 302 adlı katkı m",
+    "ddelerinin tek başına veya",
+    "rirlikte kullanılmasına i:",
+    "n verilir, miktarlar askorbik asit cinsinden ifade edilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    80.65638,
+    92.26651,
+    18.979095,
+    92.710526
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(19): E 304, E 306, E 307, E 308 ve E 3(",
+    ") adlı katkı maddelerinin te",
+    ": başına veya birlikte ku",
+    "lanılmasına izin verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    38.856586,
+    68.207458,
+    93.144402,
+    91.798477
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(20): E 339, E 340 ve E 341 adlı katkı m",
+    "ddelerinin tek başına veya",
+    "irlikte kullanılmasına i:",
+    "n verilir."
+   ],
+   "min_guven": [
+    null,
+    null,
+    85.208771,
+    92.445076,
+    63.029549,
+    92.940704
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}

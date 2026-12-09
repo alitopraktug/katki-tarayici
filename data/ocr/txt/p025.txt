@@ -1,0 +1,18 @@
+E - kodu Adı
+
+E 1519 Benzil alkol
+
+E 1520 Propan-1, 2-diol (propilen glikol)
+
+E 1521 Polietilen glikol
+
+(1) Benzoik asit, İyi Üretim Uygulamaları(GMP)'nı takiben gerçekleşen fermentasyon
+işlemi sonucu bazı fermente ürünlerde bulunabilir.
+BÖLÜM C
+
+KATKI MADDELERİNİN GRUPLARININ BELİRLENMESİ
+(DD) Grup I
+
+E 170 Kalsiyum karbonat guantum satis
+
+E 290 Karbon dioksit guanlum satis

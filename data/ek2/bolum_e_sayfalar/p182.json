@@ -1,0 +1,278 @@
+{
+ "sayfa": 182,
+ "sutun_sayisi": 6,
+ "satirlar": [
+  {
+   "hucreler": [
+    "Kategori numarası",
+    "E-du",
+    "Adı",
+    "asimum mita m aa m",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "hucreler_ham": [
+    "Kategori numarası",
+    "E-kodu",
+    "Adı",
+    "Maksimum miktar (mel veya me/kg)",
+    "Dipnotlar",
+    "Sınırlamalar/istisnalar"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    96.33934,
+    92.162842,
+    96.691292,
+    0,
+    96.435715,
+    91.64502
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(58): — Fo—değeri: 121*C'de 3 dakika indirgenmesi)",
+    "a1 ima 1 000 a",
+    "seve kutusundaki | mi",
+    "on spor bakteri yükünün, 1 000 konserve kutusundaki | spora"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(58): — Fo—değeri: 121*C'de 3 dakika indirgenmesi)",
+    "sl işleme eşdeğer (1 000 ko:",
+    "seve kutusundaki | mi",
+    "on spor bakteri yükünün, 1 000 konserve kutusundaki | spora"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    50.95105,
+    70.666992,
+    81.949577,
+    87.192497
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(59): — Düşük asitli ortamlarda, nitriti:",
+    "a aa nitata nsm",
+    "si nedeniyle bazı ısıl i;",
+    "em uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(59): — Düşük asitli ortamlarda, nitriti:",
+    "doğal olarak nitrata dönüşm",
+    "si nedeniyle bazı ısıl i;",
+    "em uygulanmış et ürünlerinde nitrat bulunabilir."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    19.503334,
+    92.464043,
+    87.468079,
+    95.921692
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin ad laklar kullanılamaz.",
+    "tnniiin naianat",
+    "alüminyum laklardan ;",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(66): — E 120 karminik asit, karmin ad laklar kullanılamaz.",
+    "renklendiriciden hazırlanat",
+    "alüminyum laklardan ;",
+    "len alüminyum için maksimum miktar 1,5 mg/kg'dır. Diğer alüminyum"
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    11.871719,
+    85.160706,
+    80.936981,
+    12.995865
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Ana",
+    "60ii natt nisin t isin a natt ni",
+    "“likte eklendiğinde; da n için ayrı ayrı belirler",
+    "3 yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(94): — E 160b(i) (Anatto biksin) ve E belirlenir, fakat bu miktar Ana",
+    "GObdii) (Anatto norbiksin)t > biksin veya Anatto norbik",
+    "“likte eklendiğinde; da n için ayrı ayrı belirler",
+    "3 yüksek olan bireysel maksimum miktar, toplam miktar olarak niş maksimum miktarları geçemez."
+   ],
+   "dipnot_wl": "",
+   "min_guven": [
+    null,
+    null,
+    45.143341,
+    55.302429,
+    76.907265,
+    69.379639
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "",
+    "(***): Nitrit için değerlendirme, num sonuçları toplamı 150 mg/kg d",
+    "n tsit in nitit n ini m.",
+    "rat (iyon cinsinden) an",
+    "liz sonuçları üzerinden yapılır. Nitrit ve nitrat (iyon cinsinden) analiz"
+   ],
+   "hucreler_ham": [
+    "",
+    "",
+    "(***): Nitrit için değerlendirme, num sonuçları toplamı 150 mg/kg d",
+    "nede tespit edilen nitrit ven Şerini geçemez.",
+    "rat (iyon cinsinden) an",
+    "liz sonuçları üzerinden yapılır. Nitrit ve nitrat (iyon cinsinden) analiz"
+   ],
+   "dipnot_wl": "( )",
+   "min_guven": [
+    null,
+    null,
+    17.08429,
+    13.792191,
+    95.950607,
+    94.709045
+   ]
+  },
+  {
+   "hucreler": [
+    "08.3.3",
+    "E ii eee",
+    "kaplamalar ve kılıflar",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "08.3.3",
+    "Et için süslemele:",
+    "kaplamalar ve kılıflar",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    90.161461,
+    30.020737,
+    96.083557,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup 1",
+    "Katkı maddeleri",
+    "",
+    "",
+    ""
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    72.193985,
+    95.787209,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup 1I",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "uantum satis",
+    "",
+    "Pastırma ve pasturmas adlı ürünlerin yenilebilir dış kaplamaları hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup II",
+    "Ouantum satis prensibine göre kullanımına izin verilen gıda renklendiricileri",
+    "guantum satis",
+    "",
+    "Pastırma ve pasturmas adlı ürünlerin yenilebilir dış kaplamaları hariç"
+   ],
+   "dipnot_wl": null,
+   "min_guven": [
+    null,
+    39.640469,
+    86.209152,
+    87.314972,
+    null,
+    92.20755
+   ]
+  },
+  {
+   "hucreler": [
+    "",
+    "Grup III",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(78)",
+    "sadece süslemeler ve kaplamalar, pastırma ve pasturmas adlı ürünlerin Tari, - Metin yenilebilir dış kaplamaları hariç"
+   ],
+   "hucreler_ham": [
+    "",
+    "Grup NI",
+    "Birlikte kullanımlarında maksimum miktar belirlenmiş olan gıda renklendiricileri",
+    "500",
+    "(78)",
+    "sadece süslemeler ve kaplamalar, pastırma ve pasturmas adlı ürünlerin Tari, - Metin yenilebilir dış kaplamaları hariç"
+   ],
+   "dipnot_wl": "(78)",
+   "min_guven": [
+    null,
+    78.834206,
+    81.29274,
+    95.93425,
+    93.804985,
+    0
+   ]
+  }
+ ],
+ "tablo_ustu": [],
+ "tablo_alti": []
+}
