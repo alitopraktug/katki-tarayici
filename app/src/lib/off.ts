@@ -13,10 +13,26 @@ export type OffProduct = {
 
 const FIELDS = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,additives_tags,allergens_tags,traces_tags';
 
-export async function fetchProduct(barkod: string): Promise<OffProduct | null> {
+export class BaglantiHatasi extends Error {}
+
+/** Barkod: yalnız rakam, 8–14 hane (EAN-8, UPC, EAN-13, GTIN-14). */
+export function barkodGecerli(b: string): boolean {
+  return /^\d{8,14}$/.test(b);
+}
+
+/** Ürün yoksa null döner; ağ / sunucu sorununda BaglantiHatasi fırlatır ("bulunamadı" ile karıştırılmasın). */
+export async function fetchProduct(barkod: string, zamanAsimiMs = 10000): Promise<OffProduct | null> {
   const url = `https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(barkod)}.json?fields=${FIELDS}`;
-  const res = await fetch(url, { headers: { 'User-Agent': 'KatkiTarayici/0.1 (prototype)' } });
-  if (!res.ok) return null;
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), zamanAsimiMs);
+  let res: Response;
+  try {
+    res = await fetch(url, { headers: { 'User-Agent': 'KatkiTarayici/0.1' }, signal: ctrl.signal });
+  } catch (e: any) {
+    throw new BaglantiHatasi(e?.name === 'AbortError' ? 'Open Food Facts yanıt vermedi (zaman aşımı).' : "İnternet bağlantısı yok ya da Open Food Facts'e ulaşılamadı.");
+  } finally { clearTimeout(t); }
+  if (res.status === 404) return null;
+  if (!res.ok) throw new BaglantiHatasi(`Open Food Facts geçici olarak hata verdi (${res.status}).`);
   const j = await res.json();
   if (j.status !== 1 || !j.product) return null;
   const p = j.product;
