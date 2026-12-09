@@ -88,7 +88,7 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 5. `npx wrangler deploy` → çıkan adresi `app/.env` içine `EXPO_PUBLIC_ETIKET_URL=` olarak yaz
 
 ## 2026-12-09 – EK-VI ürün eşleştirmesi
-- `data/ek2/ek6_off_kategori_eslesme.json`: 8 EK-VI gıdası ↔ OFF kategori etiketi (taksonomiden doğrulandı), 7 gıda eşleştirilemedi (OFF'ta kategori yok ya da anlam farklı: `en:doner-kebab` = sandviç). **Tüm satırlar `onayli: false` — Ali onayı bekliyor.**
+- `data/ek2/ek6_off_kategori_eslesme.json`: 8 EK-VI gıdası ↔ OFF kategori etiketi (taksonomiden doğrulandı), 7 gıda eşleştirilemedi (OFF'ta kategori yok ya da anlam farklı: `en:doner-kebab` = sandviç). **8 satırın tamamı Ali tarafından 2026-12-09 onaylandı (uzman kontrolü değildir).**
 - `tools/build_app_db.mjs` yalnızca `onayli: true` satırları `katki_db.json → ek6_eslesme` içine koyar.
 - `app/src/lib/ek6.ts`: kod aralığı, "tümü", renklendirici sınıfı; istisnalar: sitrik asit (E330), propiyonatlar (E280–283). Emülgatör sınıfı verimizde yok → "değerlendirilemedi".
 - Uyarı turuncu ve koşullu: kural "Türkiye'de üretilen" ürünler için; ithal üründe uygulanmaz. OFF kategorisi topluluk verisi.

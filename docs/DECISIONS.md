@@ -21,3 +21,4 @@
 | 2026-12-09 | Ücretsiz: günde 1 yapay zekâ okuma; telefonda yazı tanıma sınırsız | Ali'nin seçimi |
 | 2026-12-09 | Telefonda OCR için EAS development build | Expo Go yerel modül çalıştırmaz |
 | 2026-12-09 | GitHub özel depo, Claude yükler | Yedek |
+| 2026-12-09 | EK-VI OFF eşleşmelerinin 8'i onaylandı (helva dahil) | Ali'nin kararı; uzman kontrolü değildir |
