@@ -3,3 +3,18 @@ main = "src/index.ts"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 # Anahtar koda yazılmaz: `npx wrangler secret put ANTHROPIC_API_KEY`
+
+# Günlük kota sayaçları. Yayına almadan önce bir kez:
+#   npx wrangler kv namespace create KOTA
+# komutunun verdiği id'yi aşağıya yazın. Yerelde (wrangler dev) bu id kullanılmaz, yerel depo açılır.
+[[kv_namespaces]]
+binding = "KOTA"
+id = "YAYIN_ONCESI_DOLDURULACAK"
+
+[vars]
+# Hangi modelin kullanılacağı ölçüm sonucuna göre değişebilir (docs/DECISIONS.md).
+MODEL = "claude-opus-5-5"
+UCRETSIZ_CIHAZ = "1"   # Ali'nin kararı: ücretsiz kullanıcıya günde 1 yapay zekâ okuması
+PREMIUM_CIHAZ = "30"
+UCRETSIZ_IP = "5"      # aynı ağdan (IP) günlük ücretsiz okuma tavanı
+GUNLUK_TOPLAM = "200"  # tüm sunucu için günlük tavan: fatura bundan fazlasına çıkamaz

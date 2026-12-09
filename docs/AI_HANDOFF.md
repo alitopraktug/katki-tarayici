@@ -69,3 +69,20 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 - Uygulama: `EXPO_PUBLIC_ETIKET_URL` ile sunucu adresi; "Etiketi fotoğrafla" ve ürün bulunamazsa "İçindekileri etiketten oku".
 - Test: yalnız hata yolları ve arayüz test edildi; gerçek etiket okuması API anahtarı olmadığı için DENENMEDİ.
 - Açık: fotoğraftan okunan alerjenlerin profillerle otomatik eşleştirmesi yok (bilinçli: serbest metin eşleştirmesi riskli).
+
+## 2026-12-09 – Sunucu güvenliği ve maliyet koruması (Gün 1–2)
+- `worker/src/kota.ts`: günlük kotalar KV'de (binding `KOTA`). Cihaz başına (ücretsiz 1, premium 30), IP özeti başına (ücretsiz 5), sunucu toplamı (200/gün). Gün Türkiye saatiyle döner. Ham IP saklanmaz (SHA-256 özet), kayıtlar 2 gün sonra silinir.
+- `worker/src/premium.ts`: ödeme entegrasyonu (Gün 4) gelene kadar herkes `premium=false`. Uygulamanın beyanına güvenilmez.
+- `worker/src/sunucu.ts`: `POST /etiket` (başlık `x-cihaz`), `GET /durum`. Görsel ≤ 2 MB base64 (413). Okunamayan fotoğraf hak harcar; sağlayıcı/sunucu hatasında hak iade edilir.
+- `worker/src/index.ts` yalnızca handler dışa aktarır (Workers kuralı).
+- Limitler ve model `wrangler.toml [vars]` içinde; kod değişmeden ayarlanır.
+- Uygulama: `src/lib/etiket.ts` rastgele cihaz UUID'si (AsyncStorage), fotoğrafı 1600 px JPEG'e küçültür (expo-image-manipulator), hata kodlarını Türkçe mesaja çevirir; sonuçta kalan hak gösterilir.
+- `EXPO_PUBLIC_ETIKET_URL` artık sunucunun taban adresi (ör. `http://localhost:8787`); sonunda `/etiket` olsa da çalışır.
+- Testler: app 40 (jest), worker 14 (vitest); CI ikisini de çalıştırır.
+
+### Yayına alma (Ali, Cloudflare hesabıyla)
+1. `cd worker` → `npx wrangler login`
+2. `npx wrangler kv namespace create KOTA` → çıkan id'yi `wrangler.toml` içindeki `YAYIN_ONCESI_DOLDURULACAK` yerine yaz
+3. `npx wrangler secret put ANTHROPIC_API_KEY` (anahtarı sen yapıştırırsın)
+4. Anthropic Console'da aylık harcama limiti koy
+5. `npx wrangler deploy` → çıkan adresi `app/.env` içine `EXPO_PUBLIC_ETIKET_URL=` olarak yaz

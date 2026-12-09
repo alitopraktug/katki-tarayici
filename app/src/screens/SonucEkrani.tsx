@@ -24,6 +24,7 @@ export function SonucEkrani({ sonuc, profiller, etiketOku, yeniTara, anaSayfa }:
           {etiket.vurgulu_alerjenler.length > 0 && <Text style={[s.p, { color: RENK.kirmizi.fg }]}>Etikette vurgulanan alerjenler: {etiket.vurgulu_alerjenler.join(', ')}</Text>}
           {etiket.iz_uyarisi && <Text style={s.p}>İz uyarısı: {etiket.iz_uyarisi}</Text>}
           {etiket.belirsiz_kisimlar.length > 0 && <Text style={s.not}>Emin olunamayan yerler: {etiket.belirsiz_kisimlar.join('; ')}</Text>}
+          {typeof etiket.kalan_hak === 'number' && <Text style={s.not}>Bugün kalan yapay zekâ ile okuma hakkı: {etiket.kalan_hak}</Text>}
           {alerjenProfili && <Text style={s.not}>Fotoğraftan okumada profil alerjenleri otomatik eşleştirilmez; vurgulanan alerjenleri kendiniz kontrol edin.</Text>}
         </View>
       )}

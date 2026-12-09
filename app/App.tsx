@@ -4,7 +4,7 @@ import { ActivityIndicator, SafeAreaView, ScrollView, Text, TextInput, View } fr
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { barkodGecerli, BaglantiHatasi } from './src/lib/off';
 import { barkodSonucu, etiketSonucu, Sonuc } from './src/lib/akis';
-import { etiketOku } from './src/lib/etiket';
+import { etiketOku, fotoHazirla } from './src/lib/etiket';
 import { Profil, profilleriKaydet, profilleriYukle } from './src/lib/profiles';
 import { Profiller } from './src/screens/Profiller';
 import { SonucEkrani } from './src/screens/SonucEkrani';
@@ -40,11 +40,11 @@ export default function App() {
   }
 
   async function fotoCek(barkod: string | null) {
-    const foto = await kamera.current?.takePictureAsync({ base64: true, quality: 0.6 });
-    if (!foto?.base64) return;
+    const foto = await kamera.current?.takePictureAsync({ quality: 0.9 });
+    if (!foto?.uri) return;
     setEkran({ ad: 'yukleniyor', yazi: 'Etiket okunuyor…' });
     try {
-      const et = await etiketOku(foto.base64);
+      const et = await etiketOku(await fotoHazirla(foto.uri));
       if (!et.okunabildi) { setEkran({ ad: 'hata', mesaj: 'İçindekiler bölümü okunamadı. Daha yakından ve net bir fotoğraf deneyin.' }); return; }
       setEkran({ ad: 'sonuc', sonuc: etiketSonucu(et, barkod, 'İçindekiler etiket fotoğrafından yapay zekâ ile okundu. Okuma hatalı olabilir; ambalajla karşılaştırın.') });
     } catch (e: any) { setEkran({ ad: 'hata', mesaj: e?.message ?? String(e) }); }
