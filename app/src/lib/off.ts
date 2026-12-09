@@ -8,10 +8,11 @@ export type OffProduct = {
   katkiKodlari: string[];
   alerjenTag: string[];
   izTag: string[];
+  kategoriTag: string[];
   kaynakUrl: string;
 };
 
-const FIELDS = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,additives_tags,allergens_tags,traces_tags';
+const FIELDS = 'product_name,product_name_tr,brands,ingredients_text,ingredients_text_tr,additives_tags,allergens_tags,traces_tags,categories_tags';
 
 export class BaglantiHatasi extends Error {}
 
@@ -45,6 +46,7 @@ export async function fetchProduct(barkod: string, zamanAsimiMs = 10000): Promis
     katkiKodlari: tags.map(t => t.replace(/^[a-z]{2}:/, '').toUpperCase()),
     alerjenTag: p.allergens_tags || [],
     izTag: p.traces_tags || [],
+    kategoriTag: p.categories_tags || [],
     kaynakUrl: `https://world.openfoodfacts.org/product/${encodeURIComponent(barkod)}`,
   };
 }

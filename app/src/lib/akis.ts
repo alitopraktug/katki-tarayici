@@ -2,6 +2,7 @@
 import { extractECodes, fetchProduct, OffProduct } from './off';
 import { analyze, KatkiSonuc } from './analyze';
 import { EtiketOkuma } from './etiket';
+import { ek6Kontrol, Ek6Sonuc } from './ek6';
 import { AlerjenEslesme, alerjenKontrol, Profil } from './profiles';
 
 export type Sonuc = {
@@ -11,6 +12,7 @@ export type Sonuc = {
   veriKaynagi: string;
   alerjen: AlerjenEslesme[];
   etiket?: EtiketOkuma;
+  ek6?: Ek6Sonuc | null;
 };
 
 /** E-kodu yazımını tek biçime getirir: "e 330" → "E330", "E-160a(ii)" → "E160A(II)" (extractECodes ile aynı biçim). */
@@ -39,6 +41,7 @@ export async function barkodSonucu(barkod: string, profiller: Profil[]): Promise
     katkilar: kodlar.map(analyze),
     veriKaynagi: veriKaynagiMetni(urun, tagKodlari.length),
     alerjen: alerjenKontrol(urun, kodlar, profiller),
+    ek6: urun ? ek6Kontrol(urun.kategoriTag, kodlar) : null,
   };
 }
 

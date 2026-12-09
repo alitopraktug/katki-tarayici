@@ -99,7 +99,7 @@ describe('Barkod doğrulama', () => {
 });
 
 const urun = (o: Partial<OffProduct> = {}): OffProduct => ({
-  barkod: '1', ad: 'Test', marka: null, icindekiler: null, katkiKodlari: [], alerjenTag: [], izTag: [], kaynakUrl: 'x', ...o,
+  barkod: '1', ad: 'Test', marka: null, icindekiler: null, katkiKodlari: [], alerjenTag: [], izTag: [], kategoriTag: [], kaynakUrl: 'x', ...o,
 });
 const profil = (alerjenler: string[]): Profil => ({ id: '1', ad: 'Elif', alerjenler, ek5Uyari: false });
 

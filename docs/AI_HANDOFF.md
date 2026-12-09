@@ -86,3 +86,10 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 3. `npx wrangler secret put ANTHROPIC_API_KEY` (anahtarı sen yapıştırırsın)
 4. Anthropic Console'da aylık harcama limiti koy
 5. `npx wrangler deploy` → çıkan adresi `app/.env` içine `EXPO_PUBLIC_ETIKET_URL=` olarak yaz
+
+## 2026-12-09 – EK-VI ürün eşleştirmesi
+- `data/ek2/ek6_off_kategori_eslesme.json`: 8 EK-VI gıdası ↔ OFF kategori etiketi (taksonomiden doğrulandı), 7 gıda eşleştirilemedi (OFF'ta kategori yok ya da anlam farklı: `en:doner-kebab` = sandviç). **Tüm satırlar `onayli: false` — Ali onayı bekliyor.**
+- `tools/build_app_db.mjs` yalnızca `onayli: true` satırları `katki_db.json → ek6_eslesme` içine koyar.
+- `app/src/lib/ek6.ts`: kod aralığı, "tümü", renklendirici sınıfı; istisnalar: sitrik asit (E330), propiyonatlar (E280–283). Emülgatör sınıfı verimizde yok → "değerlendirilemedi".
+- Uyarı turuncu ve koşullu: kural "Türkiye'de üretilen" ürünler için; ithal üründe uygulanmaz. OFF kategorisi topluluk verisi.
+- OFF'ta bu kategorilerde Türkiye ürün sayısı çok düşük (tahin 13, pekmez 8, humus 5, kaymak 3, pastırma 2).

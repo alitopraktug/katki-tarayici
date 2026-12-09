@@ -9,6 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const J = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
 const B = J('data/ek2/ek2_bolum_b.json'), E = J('data/ek2/ek2_bolum_e.json'), D = J('data/ek2/ek2_bolum_d.json');
 const EK5 = J('data/ek2/ek5_renklendirici_uyarilari.json'), EK6 = J('data/ek2/ek6_turkiye_yasaklari.json');
+const EK6E = J('data/ek2/ek6_off_kategori_eslesme.json');
 const SAG = J('data/katki_maddeleri.json');
 
 const norm = s => (s || '').replace(/\s/g, '').toUpperCase();          // "E 160b(ii)" -> "E160B(II)"
@@ -58,6 +59,9 @@ const db = {
   kodlar,
   ek5: { etiket_bilgisi: EK5.etiket_bilgisi, istisnalar: EK5.istisnalar, kaynak: EK5.kaynak },
   ek6: EK6.yasaklar,
+  ek6_kaynak: EK6.kaynak,
+  // Yalnızca Ali'nin onayladığı eşleşmeler uygulamaya girer.
+  ek6_eslesme: EK6E.eslesmeler.filter(e => e.onayli === true).map(({ gida, off, haric }) => ({ gida, off, haric })),
   kaynaklar: SAG.genel_kaynaklar
 };
 const out = path.join(root, 'app/src/data/katki_db.json');

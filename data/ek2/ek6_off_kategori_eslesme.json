@@ -1,0 +1,33 @@
+{
+  "aciklama": "EK-VI gıdalarının Open Food Facts (OFF) kategori etiketleriyle eşleştirilmesi. Uygulama yalnızca onayli=true olan satırları kullanır.",
+  "hazirlayan": "Claude, 2026-12-09",
+  "kaynak_taksonomi": "https://static.openfoodfacts.org/data/taxonomies/categories.json (2026-12-09 indirildi)",
+  "yontem": "Her EK-VI gıdası için OFF taksonomisinde adı/eş anlamlısı geçen kategoriler arandı; üst/alt kategorileri incelendi. Ad benzerliği tek başına yeterli sayılmadı: kategori tanımı EK-VI'daki gıdayla aynı ürünü anlatmıyorsa eşleştirilmedi.",
+  "onay_durumu": "Ali onayı bekliyor. Onay verilene kadar hiçbir satır uygulamada kullanılmaz.",
+  "sinirlamalar": [
+    "EK-VI başlığı 'Ülkemizde üretilen bazı ürünler' der: kural Türkiye'de üretilen ürünler içindir. OFF'ta üretim yeri çoğu üründe yok, olsa da topluluk verisidir. Bu yüzden uyarı 'Türkiye'de üretildiyse' koşuluyla verilmelidir.",
+    "OFF kategorileri topluluk tarafından girilir; yanlış kategori olabilir.",
+    "2026-12-09 itibarıyla bu kategorilerde Türkiye'den kayıtlı ürün sayısı çok düşük (ör. tahin 13, pekmez 8, humus 5, kaymak 3, pastırma 2). Özelliğin etkisi şimdilik sınırlı olacak.",
+    "'Emülgatörler' sınıfı veritabanımızda tutulmuyor (EK-II Bölüm B yalnızca renklendirici / tatlandırıcı / diğer ayrımı yapıyor). Sucuktaki emülgatör yasağı bu yüzden otomatik değerlendirilemez; uygulama bunu açıkça söyler."
+  ],
+  "eslesmeler": [
+    { "gida": "Sucuk", "off": ["en:sujuk"], "haric": [], "onayli": false, "gerekce": "OFF 'en:sujuk' Türkçe adı 'Sucuk', Wikidata Q1432724 (sucuk). Isıl işlem görmüş sucuk OFF'ta ayrı değil; daha geniş yasak listesi olan 'Sucuk' satırı uygulanır, fark yalnızca emülgatörde ve o zaten otomatik değerlendirilemiyor." },
+    { "gida": "Pastırma", "off": ["en:pastirma"], "haric": [], "onayli": false, "gerekce": "OFF 'en:pastirma' Türkçe adı 'pastırma'. Üst kategori 'en:beef-pastrami' (pastrami) farklı bir ürün olduğu için kullanılmadı. Renklendirici yasağında 'yenilebilir dış kaplama hariç' istisnası var; uygulama renklendiriciyi uyarırken bu istisnayı yazar." },
+    { "gida": "Pekmez", "off": ["en:pekmez"], "haric": [], "onayli": false, "gerekce": "OFF 'en:pekmez'. Daha geniş 'en:molasses' (melas) farklı ürün olduğu için kullanılmadı." },
+    { "gida": "Çiğ köfte ve etsiz çiğ köfte ve mezeler (haydari, arnavut ciğeri, bakla fava, şakşuka, humus ve benzeri)", "off": ["en:hummus"], "haric": ["en:hummus-mixes"], "onayli": false, "gerekce": "Yalnızca humus OFF'ta kategori olarak var. 'en:hummus-mixes' (kuru humus karışımı/toz) hazır meze değil, hariç tutuldu. Çiğ köfte, haydari, fava, şakşuka için OFF kategorisi yok." },
+    { "gida": "Türk Gıda Kodeksi Krema ve Kaymak Tebliği'nde yer alan kaymak", "off": ["en:kaymak"], "haric": [], "onayli": false, "gerekce": "OFF 'en:kaymak' Türkçe adı 'Kaymak', Wikidata Q478654. Not: EK-VI özellikle Tebliğ'deki kaymağı kastediyor; OFF'taki her 'kaymak' ürününün bu tanıma uyduğu doğrulanamaz." },
+    { "gida": "Peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler", "off": ["en:halva"], "haric": [], "onayli": false, "gerekce": "OFF 'en:halva' Türkçe adı 'Helva'; alt kategorileri susam helvası ve ayçiçeği helvası. Yalnızca renklendirici yasağı var. Ayçiçeği helvasının 've benzeri ürünler' kapsamına girip girmediği yorum gerektirir; Ali/uzman kararı." },
+    { "gida": "Tahin", "off": ["en:tahini"], "haric": [], "onayli": false, "gerekce": "OFF 'en:tahini' ve alt kategorileri (beyaz tahin, kepekli tahin). Tüm katkılar yasak." },
+    { "gida": "Baklava", "off": ["en:baklava"], "haric": [], "onayli": false, "gerekce": "OFF 'en:baklava', Wikidata Q187495. Tüm katkılar yasak." }
+  ],
+  "eslestirilmeyenler": [
+    { "gida": "Döner / Kanatlı döner", "neden": "OFF 'en:doner-kebab' üst kategorisi 'sandviçler': ekmek arası döner ürününü anlatıyor, EK-VI'daki döner etini değil. Yanlış eşleşme riski yüksek." },
+    { "gida": "Köfte", "neden": "OFF'ta köfte kategorisi yok. Genel 'meatballs' kategorisi de bulunamadı." },
+    { "gida": "Kavurma", "neden": "OFF'ta kategori yok." },
+    { "gida": "Tarhana", "neden": "OFF'ta kategori yok." },
+    { "gida": "Pide ve bazlama", "neden": "OFF'ta kategori yok." },
+    { "gida": "Köme, pestil, bastık, cevizli sucuk", "neden": "OFF'ta kategori yok." },
+    { "gida": "Isıl işlem görmüş sucuk", "neden": "OFF'ta ayrı kategori yok; 'Sucuk' satırına bakınız." }
+  ],
+  "ad_ile_eslestirme_onerisi": "Kategorisi olmayan gıdalar (tarhana, bazlama, pestil, kavurma...) ürün adında bu sözcük geçiyorsa eşleştirilebilir. Bu bir tahmin yöntemi olduğu için önerilmez; Ali isterse ayrı onayla ve 'ürün adından tahmin' etiketiyle eklenebilir."
+}

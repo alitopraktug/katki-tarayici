@@ -2,6 +2,7 @@ import { Linking, Text, View } from 'react-native';
 import { DB_UYARI, RENK } from '../lib/analyze';
 import { Sonuc } from '../lib/akis';
 import { Profil } from '../lib/profiles';
+import { Ek6Kutusu } from '../ui/Ek6Kutusu';
 import { AlerjenKutusu } from '../ui/AlerjenKutusu';
 import { KatkiKart } from '../ui/KatkiKart';
 import { Buton, s } from '../ui/stil';
@@ -30,6 +31,7 @@ export function SonucEkrani({ sonuc, profiller, etiketOku, yeniTara, anaSayfa }:
       )}
       {urun?.icindekiler ? <Text style={s.icindekiler}>İçindekiler: {urun.icindekiler}</Text> : null}
 
+      <Ek6Kutusu e={sonuc.ek6} />
       <AlerjenKutusu e={sonuc.alerjen} profilVar={alerjenProfili} urunVar={!!urun} />
       {profiller.some(p => p.ek5Uyari) && katkilar.some(k => k.nedenler.some(n => n.includes('EK-V'))) && (
         <Text style={[s.kutu, { backgroundColor: RENK.turuncu.bg, color: RENK.turuncu.fg }]}>Çocuk profili: üründe etiketinde çocuk uyarısı zorunlu olan (EK-V) bir renklendirici var.</Text>
