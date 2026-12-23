@@ -27,7 +27,7 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 | 20 | `ESI1 Magnezyum klorür` |
 
 ## ChatGPT'den istenenler (tur 2)
-1. Ali sayfa görüntülerini yüklerse (`data/ocr/png/p009–p024.png`): Bölüm B'deki 7 şüpheli satırın doğru E-kodu ve adını görüntüden oku.
+1. Proje sahibi sayfa görüntülerini yüklerse (`data/ocr/png/p009–p024.png`): Bölüm B'deki 7 şüpheli satırın doğru E-kodu ve adını görüntüden oku.
 2. `ek2_bolum_b.json` listesini AB 1333/2008 Ek II Part B ile çapraz kontrol et: TR listesinde olup AB'de olmayan / AB'de olup TR'de olmayan kodları bildir (yalnızca kontrol amaçlı).
 3. ChatGPT'nin "verified" dediği EFSA görüşlerinin (E955 2026, E950 2025, E962 2026) doğrudan URL'lerini ver; Claude birincil kaynaktan kontrol edecek.
 4. E407 bebek, E150c/d, E211 – verification_pending olanlar.
@@ -47,7 +47,7 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 - Yapılan tek normalleştirme: `|`, tire, sondaki nokta silme; QS yazım hataları; `E331`→`E 331`. Rakamlar değiştirilmedi.
 
 ### ChatGPT için (tur 3)
-- Rastgele örneklem doğrulaması: Ali'nin yükleyeceği 5 sayfa görüntüsünde (`data/ocr/png/`) satırları `ek2_bolum_e.json` ile karşılaştır, hata oranını raporla.
+- Rastgele örneklem doğrulaması: proje sahibinin yükleyeceği 5 sayfa görüntüsünde (`data/ocr/png/`) satırları `ek2_bolum_e.json` ile karşılaştır, hata oranını raporla.
 - Aspartam (E 951) gibi kritik maddelerde kategori bazlı limitleri AB 1333/2008 Ek II Part E ile çapraz kontrol et (yalnızca kontrol).
 
 ## 2026-12-09 – EK-V/EK-VI + uygulama iskeleti
@@ -80,7 +80,7 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 - `EXPO_PUBLIC_ETIKET_URL` artık sunucunun taban adresi (ör. `http://localhost:8787`); sonunda `/etiket` olsa da çalışır.
 - Testler: app 40 (jest), worker 14 (vitest); CI ikisini de çalıştırır.
 
-### Yayına alma (Ali, Cloudflare hesabıyla)
+### Yayına alma (Proje sahibi, Cloudflare hesabıyla)
 1. `cd worker` → `npx wrangler login`
 2. `npx wrangler kv namespace create KOTA` → çıkan id'yi `wrangler.toml` içindeki `YAYIN_ONCESI_DOLDURULACAK` yerine yaz
 3. `npx wrangler secret put ANTHROPIC_API_KEY` (anahtarı sen yapıştırırsın)
@@ -88,7 +88,7 @@ Mevcut `data/katki_maddeleri.json` (36 kod) değiştirilmedi. Hiçbir OCR verisi
 5. `npx wrangler deploy` → çıkan adresi `app/.env` içine `EXPO_PUBLIC_ETIKET_URL=` olarak yaz
 
 ## 2026-12-09 – EK-VI ürün eşleştirmesi
-- `data/ek2/ek6_off_kategori_eslesme.json`: 8 EK-VI gıdası ↔ OFF kategori etiketi (taksonomiden doğrulandı), 7 gıda eşleştirilemedi (OFF'ta kategori yok ya da anlam farklı: `en:doner-kebab` = sandviç). **8 satırın tamamı Ali tarafından 2026-12-09 onaylandı (uzman kontrolü değildir).**
+- `data/ek2/ek6_off_kategori_eslesme.json`: 8 EK-VI gıdası ↔ OFF kategori etiketi (taksonomiden doğrulandı), 7 gıda eşleştirilemedi (OFF'ta kategori yok ya da anlam farklı: `en:doner-kebab` = sandviç). **8 satırın tamamı proje sahibi tarafından 2026-12-09 onaylandı (uzman kontrolü değildir).**
 - `tools/build_app_db.mjs` yalnızca `onayli: true` satırları `katki_db.json → ek6_eslesme` içine koyar.
 - `app/src/lib/ek6.ts`: kod aralığı, "tümü", renklendirici sınıfı; istisnalar: sitrik asit (E330), propiyonatlar (E280–283). Emülgatör sınıfı verimizde yok → "değerlendirilemedi".
 - Uyarı turuncu ve koşullu: kural "Türkiye'de üretilen" ürünler için; ithal üründe uygulanmaz. OFF kategorisi topluluk verisi.

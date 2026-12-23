@@ -15,10 +15,10 @@
 | 2026-12-09 | "Uzman onaylı" ibaresi inceleme bitene kadar yok | Dürüstlük, hukuki risk |
 | 2026-12-09 | İş bölümü: ChatGPT araştırma/doğrulama, Claude kod/veri | Proje sahibinin kararı |
 | 2026-12-09 | Mobil: Expo; sunucu: Cloudflare Worker | Tek kod iki platform; anahtar gizleme |
-| 2026-12-09 | Ekip Ali + Claude; plan `docs/PROJE_PLANI_6_GUN.md` | Yazılımcı arkadaş katılmıyor |
-| 2026-12-09 | Ad "Katkı Tarayıcı", paket `com.katkitarayici.app` | Ali'nin seçimi |
+| 2026-12-09 | Ekip: proje sahibi + Claude; plan `docs/PROJE_PLANI_6_GUN.md` | Ekip küçük |
+| 2026-12-09 | Ad "Katkı Tarayıcı", paket `com.katkitarayici.app` | Proje sahibinin seçimi |
 | 2026-12-09 | Freemium: güvenlik bilgisi hep ücretsiz; premium = yapay zekâ etiket okuma | Maliyet; çocuklar dahil herkes |
-| 2026-12-09 | Ücretsiz: günde 1 yapay zekâ okuma; telefonda yazı tanıma sınırsız | Ali'nin seçimi |
+| 2026-12-09 | Ücretsiz: günde 1 yapay zekâ okuma; telefonda yazı tanıma sınırsız | Proje sahibinin seçimi |
 | 2026-12-09 | Telefonda OCR için EAS development build | Expo Go yerel modül çalıştırmaz |
 | 2026-12-09 | GitHub özel depo, Claude yükler | Yedek |
-| 2026-12-09 | EK-VI OFF eşleşmelerinin 8'i onaylandı (helva dahil) | Ali'nin kararı; uzman kontrolü değildir |
+| 2026-12-09 | EK-VI OFF eşleşmelerinin 8'i onaylandı (helva dahil) | Proje sahibinin kararı; uzman kontrolü değildir |

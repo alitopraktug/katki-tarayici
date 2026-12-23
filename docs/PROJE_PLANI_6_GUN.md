@@ -1,7 +1,7 @@
 # Katkı Tarayıcı – 6 Günlük Proje ve Görev Planı
 
-Hazırlanma: 2026-12-09 · Hazırlayan: Ali + Claude
-Ekip: **Ali** (ürün sahibi; fotoğraf, hesaplar, ödeme bilgileri, kullanıcı testi, son kararlar) ve **Claude** (tüm kod, veri işleme, testler). ChatGPT araştırma ve doğrulama yapar.
+Hazırlanma: 2026-12-09 · Hazırlayan: Proje sahibi + Claude
+Ekip: **Proje sahibi** (ürün sahibi; fotoğraf, hesaplar, ödeme bilgileri, kullanıcı testi, son kararlar) ve **Claude** (tüm kod, veri işleme, testler). ChatGPT araştırma ve doğrulama yapar.
 
 ---
 
@@ -85,11 +85,11 @@ Ayrıntılı teknik geçmiş için: `docs/AI_HANDOFF.md`, `docs/DECISIONS.md`, `
 
 ## 5. Roller
 
-| | **Ali** | **Claude** |
+| | **Proje sahibi** | **Claude** |
 |---|---|---|
 | Yaptığı | Fotoğraf + doğru cevaplar, hesap açma, anahtar/ödeme bilgisi girme, telefonda deneme, kullanıcı testi, son karar | Tüm kod, veri işleme, testler, CI, sunucu, ölçüm raporları, metin taslakları |
 | Yapamayacağı | — | Anahtar/şifre/ödeme bilgisi girmek, hesap açmak, gerçek ürün fotoğraflamak, kendi yazdığı veriyi kendisi "doğru" saymak |
-| Karar | Veri, etik, fiyat, yayın | Teknik mimari (Ali'ye gerekçesiyle söyler) |
+| Karar | Veri, etik, fiyat, yayın | Teknik mimari (Proje sahibine gerekçesiyle söyler) |
 
 
 
@@ -99,9 +99,9 @@ Ayrıntılı teknik geçmiş için: `docs/AI_HANDOFF.md`, `docs/DECISIONS.md`, `
 
 - **Depo:** GitHub'da özel (private) depo. Bilgisayar bozulursa yedek.
 - **Dallar:** `main` her zaman çalışır durumda.
-  - Claude her işi ayrı dalda yapar; Ali önemli değişiklikleri web önizlemede ya da telefonda dener, onaylarsa `main`e birleşir.
-- **Günlük:** Her günün sonunda Claude ne bittiğini ve Ali'den ne beklediğini yazar; bu belgedeki kutucuklar işaretlenir.
-- **Takıldığında:** Ali'nin yapması gereken bir iş bekliyorsa Claude başka göreve geçer, iş durmaz.
+  - Claude her işi ayrı dalda yapar; proje sahibi önemli değişiklikleri web önizlemede ya da telefonda dener, onaylarsa `main`e birleşir.
+- **Günlük:** Her günün sonunda Claude ne bittiğini ve proje sahibinden ne beklediğini yazar; bu belgedeki kutucuklar işaretlenir.
+- **Takıldığında:** Proje sahibinin yapması gereken bir iş bekliyorsa Claude başka göreve geçer, iş durmaz.
 - **Commit mesajları Türkçe** olabilir, kısa ve ne yaptığını anlatan.
 
 ---
@@ -112,7 +112,7 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 
 ### Gün 1 – Kurulum ve sağlam zemin
 
-**Ali**
+**Proje sahibi**
 - **A1.1 Depoyu GitHub'a yükle.** Özel (private) depo aç, Claude'un verdiği komutla gönder (yedek olur).
   *Bitti:* Depo GitHub'da, özel.
 - **A1.2 Test fotoğrafları.** Markette 20 ürünün içindekiler bölümünü fotoğrafla. Çeşitli olsun: parlak ambalaj, küçük yazı, kıvrık şişe, yerel marka, kötü ışık.
@@ -134,7 +134,7 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 
 ### Gün 2 – Testler ve ölçüm
 
-**Ali + Claude (veri, karar)**
+**Proje sahibi + Claude (veri, karar)**
 - **A2.1 Etiket okuma ölçümü (premium yolu).** Worker'ı çalıştır, `node tools/etiket_olc.mjs` ile 20 fotoğrafı ölç. Sonuçta uydurulan kod, kaçan kod, alerjen yakalama oranı ve fotoğraf başına gerçek maliyet olacak.
   *Bitti:* `data/etiket_test/sonuc_*.json` ve kısa bir rapor. **Uydurulan kod sayısı 0 olmalı.** Değilse sistem komutu (prompt) düzeltilir ve tekrar ölçülür.
 - **A2.2 Model ve maliyet kararı.** Aynı ölçümü daha ucuz modelle (Haiku) de yap. Hangi modelin yettiğine sayılarla karar ver.
@@ -156,9 +156,9 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 
 ### Gün 3 – Ücretsiz etiket okuma ve EK-VI
 
-**Ali + Claude (veri, karar)**
+**Proje sahibi + Claude (veri, karar)**
 - **A3.1 EK-VI eşleştirme tablosu.** EK-VI'daki 16 gıdanın (sucuk, ekmek vb.) her biri için Open Food Facts kategori etiketlerini (`en:sausages` gibi) listele. Her eşleşmeye kaynak ya da gerekçe yaz. Emin olunmayan eşleşme listeye girmez.
-  *Bitti:* `data/ek2/ek6_off_kategori_eslesme.json` hazır ve Ali onayladı.
+  *Bitti:* `data/ek2/ek6_off_kategori_eslesme.json` hazır ve proje sahibi onayladı.
 - **A3.2 EK-VI s.349 doğrulaması.** Sayfa görüntüsüyle karşılaştır.
   *Bitti:* JSON'daki "yalnız OCR" notu kaldırıldı ya da düzeltildi.
 - **A3.3 Arayüz metinleri.** Tüm Türkçe metinleri (renk açıklamaları, uyarılar, hata mesajları) çocukların da anlayacağı sadelikte gözden geçir. Korkutucu dil kullanma.
@@ -175,7 +175,7 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 
 ### Gün 4 – Premium altyapısı
 
-**Ali + Claude (veri, karar)**
+**Proje sahibi + Claude (veri, karar)**
 - **A4.1 Premium kapsamı ve fiyat kararı.**
   - Neyin premium olduğu net: yapay zekâ ile etiket okuma ve daha yüksek günlük hak.
   - Fiyat, 2. gündeki gerçek maliyete göre belirlenir; zarar etmeyecek, ucuz bir rakam.
@@ -186,20 +186,20 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 - **A4.3 Hakkında / Kaynaklar ekranının içeriği.** Yönetmelik linkleri, Open Food Facts teşekkürü (ODbL lisans şartı), "uzman onaylı değildir, bilgilendirme amaçlıdır" uyarısı.
 
 **Claude (kod)**
-- **G4.1 Ödeme (test modunda).** Google Play Billing ile abonelik. RevenueCat gibi bir aracı önerilir: hem Android hem ileride iOS için tek kod. Ödeme hesabı, banka bilgileri ve anahtarları Ali girer.
+- **G4.1 Ödeme (test modunda).** Google Play Billing ile abonelik. RevenueCat gibi bir aracı önerilir: hem Android hem ileride iOS için tek kod. Ödeme hesabı, banka bilgileri ve anahtarları proje sahibi girer.
   *Bitti:* Test kullanıcısı ile satın alma ve iptal çalışıyor, uygulama premium durumunu biliyor.
 - **G4.2 Sunucuda premium kontrolü ve kötüye kullanım koruması.** **En kritik güvenlik işi.**
   - Worker, isteği gönderenin gerçekten premium olduğunu sunucu tarafında doğrulamalı (RevenueCat webhook / API ya da Play doğrulaması). Uygulamadan gelen "ben premiumum" bilgisine güvenilmez.
   - Kullanıcı başı günlük istek sınırı (Cloudflare KV / Durable Objects ya da rate limiting).
   - Fotoğraf boyutu sınırı (ör. en fazla 1,5 MB, uygulama göndermeden önce küçültür).
-  - Anthropic Console'da aylık harcama limiti koy (Ali yapar).
+  - Anthropic Console'da aylık harcama limiti koy (Proje sahibi yapar).
   *Bitti:* Premium olmayan istek reddediliyor. Sınır aşılınca 429 dönüyor. Testleri var.
-- **G4.3 Worker'ı yayına al.** `wrangler deploy`, anahtar `wrangler secret put ANTHROPIC_API_KEY` ile (anahtarı Ali girer). Uygulamada `EXPO_PUBLIC_ETIKET_URL` ayarlanır.
+- **G4.3 Worker'ı yayına al.** `wrangler deploy`, anahtar `wrangler secret put ANTHROPIC_API_KEY` ile (anahtarı proje sahibi girer). Uygulamada `EXPO_PUBLIC_ETIKET_URL` ayarlanır.
   *Bitti:* Telefondan gerçek sunucuya istek gidiyor.
 
 ### Gün 5 – Bütünleştirme ve gerçek kullanıcı testi
 
-**Ali**
+**Proje sahibi**
 - **A5.1 Kullanıcı testi.** EAS build ile çıkan test sürümünü 10 kişiye kurdur: en az 1 çocuk, 1 yaşlı, 1 alerjisi olan. Her birine aynı 5 görevi ver (ürün okut, profil oluştur, uyarıyı açıkla vb.) ve nerede zorlandıklarını not al.
   *Bitti:* Bulgular issue olarak açıldı.
 - **A5.2 Veritabanı son kontrolü.** `tools/build_app_db.mjs` ile son veritabanını üret. Doğrulanmamış hiçbir kaydın "yeşil" olarak girmediğini kontrol et.
@@ -207,7 +207,7 @@ Her görevin bir **"bitti" tanımı** var. O sağlanmadan iş bitmiş sayılmaz.
 
 **Claude (kod)**
 - **G5.1 EAS build.** Android test sürümü (internal distribution / APK). Uygulama adı, ikon ve sürüm numarası ayarlanır.
-  *Bitti:* APK linki Ali'de, 10 kişiye dağıtıldı.
+  *Bitti:* APK linki proje sahibinde, 10 kişiye dağıtıldı.
 - **G5.2 Performans ve boyut.** 2,6 MB'lık JSON açılışta yavaşlatıyor mu, ölç. Gerekirse sıkıştır veya tembel yükle.
   *Bitti:* Açılış süresi ölçüldü, orta seviye bir Android telefonda kabul edilebilir.
 - **G5.3 Hata takibi.** Çökme raporlama (ör. Sentry). **Kişisel veri, profil ya da fotoğraf gönderilmez.**
