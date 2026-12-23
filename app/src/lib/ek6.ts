@@ -1,5 +1,5 @@
 // EK-VI: Türkiye'de üretilen bazı geleneksel ürünlerde yasaklanan katkılar.
-// Yalnızca proje sahibinin onayladığı OFF kategori eşleşmeleri kullanılır (katki_db.json → ek6_eslesme).
+// Yalnızca Ali'nin onayladığı OFF kategori eşleşmeleri kullanılır (katki_db.json → ek6_eslesme).
 // Kural "Ülkemizde üretilen" ürünler içindir; üretim yeri bilinmediği için uyarı koşullu dille verilir.
 import db from '../data/katki_db.json';
 

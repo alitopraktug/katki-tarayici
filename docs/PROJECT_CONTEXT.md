@@ -16,7 +16,7 @@ Kitle: herkes (aile profilleri: çocuk, genç, yetişkin, hamile, alerji).
 ## Ekip ve rol dağılımı
 | Kim | Sorumluluk |
 |---|---|
-| Proje sahibi | Kararlar, fiziksel ürün fotoğrafları, uzman iletişimi |
+| Ali (proje sahibi) | Kararlar, fiziksel ürün fotoğrafları, uzman iletişimi |
 | ChatGPT | Araştırma, bilimsel kaynaklar, mevzuat doğrulama, ürün stratejisi, bağımsız veri kontrolü |
 | Claude (Claude Code) | Kod, veri çıkarma, veri tabanı, backend, frontend, otomatik testler |
 

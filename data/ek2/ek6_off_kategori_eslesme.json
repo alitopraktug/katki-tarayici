@@ -3,7 +3,7 @@
   "hazirlayan": "Claude, 2026-12-09",
   "kaynak_taksonomi": "https://static.openfoodfacts.org/data/taxonomies/categories.json (2026-12-09 indirildi)",
   "yontem": "Her EK-VI gıdası için OFF taksonomisinde adı/eş anlamlısı geçen kategoriler arandı; üst/alt kategorileri incelendi. Ad benzerliği tek başına yeterli sayılmadı: kategori tanımı EK-VI'daki gıdayla aynı ürünü anlatmıyorsa eşleştirilmedi.",
-  "onay_durumu": "8 eşleşmenin tamamı proje sahibi tarafından 2026-12-09 onaylandı (uzman kontrolü değildir).",
+  "onay_durumu": "8 eşleşmenin tamamı Ali tarafından 2026-12-09 onaylandı (uzman kontrolü değildir).",
   "sinirlamalar": [
     "EK-VI başlığı 'Ülkemizde üretilen bazı ürünler' der: kural Türkiye'de üretilen ürünler içindir. OFF'ta üretim yeri çoğu üründe yok, olsa da topluluk verisidir. Bu yüzden uyarı 'Türkiye'de üretildiyse' koşuluyla verilmelidir.",
     "OFF kategorileri topluluk tarafından girilir; yanlış kategori olabilir.",
@@ -19,7 +19,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:sujuk' Türkçe adı 'Sucuk', Wikidata Q1432724 (sucuk). Isıl işlem görmüş sucuk OFF'ta ayrı değil; daha geniş yasak listesi olan 'Sucuk' satırı uygulanır, fark yalnızca emülgatörde ve o zaten otomatik değerlendirilemiyor.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Pastırma",
@@ -29,7 +29,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:pastirma' Türkçe adı 'pastırma'. Üst kategori 'en:beef-pastrami' (pastrami) farklı bir ürün olduğu için kullanılmadı. Renklendirici yasağında 'yenilebilir dış kaplama hariç' istisnası var; uygulama renklendiriciyi uyarırken bu istisnayı yazar.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Pekmez",
@@ -39,7 +39,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:pekmez'. Daha geniş 'en:molasses' (melas) farklı ürün olduğu için kullanılmadı.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Çiğ köfte ve etsiz çiğ köfte ve mezeler (haydari, arnavut ciğeri, bakla fava, şakşuka, humus ve benzeri)",
@@ -51,7 +51,7 @@
       ],
       "onayli": true,
       "gerekce": "Yalnızca humus OFF'ta kategori olarak var. 'en:hummus-mixes' (kuru humus karışımı/toz) hazır meze değil, hariç tutuldu. Çiğ köfte, haydari, fava, şakşuka için OFF kategorisi yok.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Türk Gıda Kodeksi Krema ve Kaymak Tebliği'nde yer alan kaymak",
@@ -61,7 +61,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:kaymak' Türkçe adı 'Kaymak', Wikidata Q478654. Not: EK-VI özellikle Tebliğ'deki kaymağı kastediyor; OFF'taki her 'kaymak' ürününün bu tanıma uyduğu doğrulanamaz.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Peynir helvası, saray helvası, çekme helva, tahin helvası, yaz helvası ve benzeri ürünler",
@@ -70,8 +70,8 @@
       ],
       "haric": [],
       "onayli": true,
-      "gerekce": "OFF 'en:halva' Türkçe adı 'Helva'; alt kategorileri susam helvası ve ayçiçeği helvası. Yalnızca renklendirici yasağı var. Ayçiçeği helvasının 've benzeri ürünler' kapsamına girip girmediği yorum gerektirir; proje sahibi/uzman kararı.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "gerekce": "OFF 'en:halva' Türkçe adı 'Helva'; alt kategorileri susam helvası ve ayçiçeği helvası. Yalnızca renklendirici yasağı var. Ayçiçeği helvasının 've benzeri ürünler' kapsamına girip girmediği yorum gerektirir; Ali/uzman kararı.",
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Tahin",
@@ -81,7 +81,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:tahini' ve alt kategorileri (beyaz tahin, kepekli tahin). Tüm katkılar yasak.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     },
     {
       "gida": "Baklava",
@@ -91,7 +91,7 @@
       "haric": [],
       "onayli": true,
       "gerekce": "OFF 'en:baklava', Wikidata Q187495. Tüm katkılar yasak.",
-      "onaylayan": "Proje sahibi, 2026-12-09"
+      "onaylayan": "Ali, 2026-12-09"
     }
   ],
   "eslestirilmeyenler": [
@@ -124,5 +124,5 @@
       "neden": "OFF'ta ayrı kategori yok; 'Sucuk' satırına bakınız."
     }
   ],
-  "ad_ile_eslestirme_onerisi": "Kategorisi olmayan gıdalar (tarhana, bazlama, pestil, kavurma...) ürün adında bu sözcük geçiyorsa eşleştirilebilir. Bu bir tahmin yöntemi olduğu için önerilmez; proje sahibi isterse ayrı onayla ve 'ürün adından tahmin' etiketiyle eklenebilir."
+  "ad_ile_eslestirme_onerisi": "Kategorisi olmayan gıdalar (tarhana, bazlama, pestil, kavurma...) ürün adında bu sözcük geçiyorsa eşleştirilebilir. Bu bir tahmin yöntemi olduğu için önerilmez; Ali isterse ayrı onayla ve 'ürün adından tahmin' etiketiyle eklenebilir."
 }

@@ -16,7 +16,7 @@
 - Aynı E-kodunun çift kaydı yok
 - OCR çıktısında rastgele örneklem karşılaştırması (sayfa görüntüsüyle)
 
-## Ürün test seti (Proje sahibi toplayacak)
+## Ürün test seti (Ali toplayacak)
 20 ürün × (ön yüz, barkod, içindekiler) = 60 fotoğraf. Liste ve metrikler:
 - Barkod bulunma oranı (Open Food Facts)
 - İçerik bilgisi bulunma oranı
